@@ -36,6 +36,9 @@ const here = Astro.url.pathname;
   {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(switchLang(here, l), Astro.site).href} />)}
   <link rel="alternate" hreflang="x-default" href={new URL(switchLang(here, 'es'), Astro.site).href} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  {(settings as { analyticsToken?: string }).analyticsToken && (
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: (settings as { analyticsToken?: string }).analyticsToken })}></script>
+  )}
 </head>
 <body>
   <header class="site-header">

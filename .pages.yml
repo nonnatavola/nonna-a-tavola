@@ -1143,3 +1143,7 @@ content:
       - name: followLabel
         label: Texto sobre los enlaces a redes
         type: string
+      - name: analyticsToken
+        label: Estadísticas (token de Cloudflare Web Analytics)
+        type: string
+        description: Solo el token, el texto entre comillas que va después de "token" en el código que te da Cloudflare.
