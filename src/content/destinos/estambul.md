@@ -1,11 +1,8 @@
 ---
-title: "Estambul"
+title: Estambul
 slug: estambul
-country: "Turquía"
+country: Turquía
+cover: /media/fc4ae94e897c43db15491bc5e455cf85.jpg
 order: 12
-cover: ""
-quote: ""
-lat: 41.0082
-lng: 28.9784
-radius: 0.3
+hidden: false
 ---
