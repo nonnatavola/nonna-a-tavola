@@ -1,14 +1,18 @@
 ---
-name: "Olea Madrid"
-destino: madrid
+name: Olea Madrid
 category: lunch-dinners
+image: /media/igexport-dbncid8kue4-2.jpg
+gallery:
+  - /media/igexport-dbncid8kue4-5.jpg
+  - /media/igexport-dbncid8kue4-6.jpg
+curiosity: "es el hermano pequeño de Osteria Franca, y el nombre no es casual:
+  *Olea europaea* es el nombre científico del olivo, el árbol que define
+  exactamente ese triángulo Líbano-Italia-España que tienen en la carta."
+glutenFree: cocina mediterránea de verduras, mezze y producto de calidad hummus,
+  ensaladas, pescados, verduras asadas... Carta corta, así que es fácil que te
+  la repasen plato a plato.
+coords: 40.36986, -3.760288
 order: 7
-zone: ""
-image: ""
-address: ""
-curiosity: "es el hermano pequeño de Osteria Franca, y el nombre no es casual: *Olea europaea* es el nombre científico del olivo, el árbol que define exactamente ese triángulo Líbano-Italia-España que tienen en la carta."
-glutenFree: "cocina mediterránea de verduras, mezze y producto de calidad hummus, ensaladas, pescados, verduras asadas... Carta corta, así que es fácil que te la repasen plato a plato."
-coords: "40.36986, -3.760288"
+hidden: false
 ---
-
 Bistró mediterráneo moderno y original, con el lema más directo del mundo: *"good food, good wine"*. La carta es corta y muy apetecible, y lo interesante es cómo cruza fronteras: sabores mediterráneos del Líbano, Italia y España en el mismo menú.
