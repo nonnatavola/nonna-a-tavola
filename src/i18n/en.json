@@ -2562,13 +2562,13 @@
   "_h": {
    "homeIntro": "2f5a1298140d",
    "description": "797c4a8cc3da",
-   "contactText": "eeff149ae720",
+   "contactText": "c38d5325f8d9",
    "followLabel": "e40c0d86a29e"
   },
   "homeIntro": "Travelling, discovering and always coming together around the table.",
   "description": "Real travel guides to help you discover cities through their cuisine: where to have breakfast, lunch and dinner, where to stay, and what to do. With gluten-free options.",
-  "contactText": "If you’ve got a trip in mind and would like a guide tailored specifically to you, based on your plans, your tastes and the sort of places you know you’ll love, please feel free to get in touch and I’ll put one together for you.",
-  "followLabel": "Continue"
+  "followLabel": "Continue",
+  "contactText": "If you’ve got a trip in mind and need a tailor-made guide based on your plans, your tastes and the sort of places you know you’ll love, please don’t hesitate to get in touch with me!"
  },
  "viajes/2025-08-10-una-semana-en-menorca": {
   "_h": {
