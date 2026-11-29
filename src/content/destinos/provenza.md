@@ -1,11 +1,8 @@
 ---
-title: "Provenza"
+title: Provenza
 slug: provenza
-country: "Francia"
+country: Francia
+cover: /media/279859c16cb95ae4188c4ebdf571cf78.jpg
 order: 10
-cover: "/media/provenza/aux-envies.jpg"
-quote: ""
-lat: 43.75
-lng: 5.1
-radius: 0.8
+hidden: false
 ---
