@@ -1685,6 +1685,16 @@
   "curiosity": "È nato con l'obiettivo preciso di preservare la cucina tradizionale dell'isola ed è presente sia nella Guida Michelin che nella Guida Repsol.",
   "glutenFree": "Hanno adattato i fritti alla dieta senza glutine usando la farina di ceci!!!"
  },
+ "lugares/menorca-sa-pedrera-des-pujol": {
+  "_h": {
+   "description": "f3fab04c7be0",
+   "curiosity": "58885a635622",
+   "glutenFree": "fc8d5909a254"
+  },
+  "description": "<p>Una casa di campagna dove lo chef Daniel Mora reinterpreta la cucina minorchina. Tra le sue specialità ci sono l’oliaigua con i fichi, la razza al burro nero e i piatti a base di riso; ha ottenuto un Sol Guía Repsol. ⁠⁠</p>\n",
+  "curiosity": "È nato come locale per la merenda negli anni ’60 e, prima di diventare quello che è oggi, aveva come specialità la fonduta cinese. ⁠",
+  "glutenFree": "Il ristorante chiede di segnalare in anticipo eventuali intolleranze"
+ },
  "lugares/menorca-sant-ignasi": {
   "_h": {
    "description": "5f5c20f417b4",

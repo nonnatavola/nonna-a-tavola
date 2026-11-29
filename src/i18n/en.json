@@ -1685,6 +1685,16 @@
   "curiosity": "It was founded with the specific aim of preserving the island’s traditional cuisine, and is listed in both the Michelin Guide and the Repsol Guide.",
   "glutenFree": "They’ve adapted the fried snacks to be gluten-free using chickpea flour!!!"
  },
+ "lugares/menorca-sa-pedrera-des-pujol": {
+  "_h": {
+   "description": "f3fab04c7be0",
+   "curiosity": "58885a635622",
+   "glutenFree": "fc8d5909a254"
+  },
+  "description": "<p>A country house where chef Daniel Mora reinterprets Menorcan cuisine. His specialities include oliaigua with figs, skate in black lard and rice dishes; the restaurant has been awarded a Repsol Guide Sun. ⁠⁠</p>\n",
+  "curiosity": "It started out as a snack bar in the 1960s and, before it became what it is today, it even specialised in Chinese fondue. ⁠",
+  "glutenFree": "The restaurant asks that you let them know about any food intolerances in advance"
+ },
  "lugares/menorca-sant-ignasi": {
   "_h": {
    "description": "5f5c20f417b4",
