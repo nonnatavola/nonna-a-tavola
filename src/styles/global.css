@@ -223,3 +223,4 @@ a:hover .ph img { transform: scale(1.03); }
 .pop em { display: block; font-style: normal; font-weight: 500; font-size: 13px; margin-top: 8px; }
 .map-link { display: inline-block; margin-top: 28px; font: 400 14px/1 var(--head); letter-spacing: .14em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 4px; }
 @media (max-width: 860px) { .map { height: 70vh; } }
+.leaflet-tile-pane { filter: grayscale(1) contrast(.92) brightness(1.06); }
