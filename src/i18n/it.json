@@ -147,6 +147,14 @@
   },
   "description": "<p>Si trova proprio in centro ed è una panetteria, una caffetteria, un ristorante e un laboratorio di panificazione, tutto in uno. Un posto dove fare colazione, pranzare o fare merenda, con un’atmosfera curatissima. <em>«Una dichiarazione d’intenti a favore del gusto, dell’artigianalità e della salute, con la massima qualità</em>». Dolci e salati, pane, pasticcini. Il quotidiano «El Español» l’ha definito «il locale alla moda di A Coruña che si prende cura dei celiaci», e la formula è proprio questa: un posto dove la gente va perché è buono, non perché è adatto ai celiaci. È il concept store che è riuscito a far sì che il senza glutine smettesse di essere un ghetto in città.</p>\n"
  },
+ "lugares/a-coruna-aperitivo-bonilla": {
+  "_h": {
+   "description": "eab5cb931c98",
+   "curiosity": "0540a48cd972"
+  },
+  "description": "<p>Un classico di La Coruña da gustare all’aperitivo, famoso per le sue patatine fritte croccanti, preparate ad Arteixo con olio d’oliva e sale marino. Le sue churrerías sono famose anche per i churros appena fatti con cioccolato.</p>\n",
+  "curiosity": "Una delle sue iconiche lattine compare nel film “Parasite”, vincitore dell’Oscar come miglior film. "
+ },
  "lugares/a-coruna-arca-do-millo": {
   "_h": {
    "description": "ddefc3340eec",

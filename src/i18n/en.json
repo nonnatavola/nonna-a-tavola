@@ -147,6 +147,14 @@
   },
   "description": "<p>It’s right in the heart of the city, and it’s a bakery, café, restaurant and bakery workshop, all in one. A place to have breakfast, lunch or afternoon tea, with a carefully curated atmosphere. <em>“A celebration of delicious, artisanal and healthy food, of the highest quality.”</em> Sweet and savoury treats, breads and pastries. El Español dubbed it “the trendy spot in A Coruña that caters for coeliacs”, and that’s precisely the formula: a place where people go because the food is delicious, not because it’s gluten-free. It’s the concept store that succeeded in ensuring gluten-free options are no longer confined to a niche in the city.</p>\n"
  },
+ "lugares/a-coruna-aperitivo-bonilla": {
+  "_h": {
+   "description": "eab5cb931c98",
+   "curiosity": "0540a48cd972"
+  },
+  "description": "<p>A classic snack from A Coruña, renowned for its crispy chips, made in Arteixo using olive oil and sea salt. Its churrerías are also famous for their freshly made churros served with chocolate.</p>\n",
+  "curiosity": "One of its iconic tins features in the film *Parasite*, which won the Oscar for Best Picture. "
+ },
  "lugares/a-coruna-arca-do-millo": {
   "_h": {
    "description": "ddefc3340eec",
