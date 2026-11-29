@@ -4,7 +4,7 @@ destino: a-coruna
 category: lunch-dinners
 order: 3
 zone: ""
-image: ""
+image: "/media/a-coruna/a-mundina.jpg"
 address: ""
 curiosity: "lleva haciendo historia desde 2006 y su casa madre, en la calle Estrella 10, es hoy la Taberna de A Mundiña. Forma parte del grupo coruñés Amicalia (Alabaster en Madrid, Omakase en María Pita...), que defiende el llamado \"realismo atlántico\": que nada disfrace al producto."
 glutenFree: "Se adaptan bien."

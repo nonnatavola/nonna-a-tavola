@@ -4,7 +4,7 @@ destino: roma
 category: lunch-dinners
 order: 12
 zone: ""
-image: ""
+image: "/media/roma/antica-latteria-romana.jpg"
 address: ""
 curiosity: "el local era una antigua latteria romana las lecherías de barrio donde se vendía leche, queso y se comía rápido y de ahí viene el nombre y el espíritu de barra."
 glutenFree: "platos naturalmente sin gluten en carta vitello tonnato, roast-beef \"Il Fiorentino\", ensalada de pollo con patatas al romero, salmón ahumado con salsa de aguacate, estofado de cerdo con ciruelas, verduras del día"

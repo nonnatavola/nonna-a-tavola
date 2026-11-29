@@ -4,7 +4,7 @@ destino: londres
 category: lunch-dinners
 order: 7
 zone: ""
-image: ""
+image: "/media/londres/carlotta.jpg"
 address: ""
 curiosity: "la casa la define como \"una carta de amor a la tradición italoamericana\", no es italiano de Italia, es italiano de Nueva York trasplantado a Londres."
 glutenFree: ""

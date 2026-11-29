@@ -4,7 +4,7 @@ destino: a-coruna
 category: mornings
 order: 2
 zone: ""
-image: ""
+image: "/media/a-coruna/arca-do-millo.jpg"
 address: ""
 curiosity: "el nombre y la dirección son un chiste gallego \"Arca do millo\" es el hórreo, la construcción tradicional gallega donde se guardaba el maíz, elevada sobre pilares. Y el maíz es, precisamente, el cereal sin gluten de toda la vida en Galicia, la base del pan de millo. O sea: un obrador sin gluten que se llama \"hórreo\"... ubicado en la Rúa Panaderas, la calle de los panaderos."
 glutenFree: ""

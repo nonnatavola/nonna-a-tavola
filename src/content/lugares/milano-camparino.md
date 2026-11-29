@@ -4,7 +4,7 @@ destino: milano
 category: aperitivo
 order: 3
 zone: ""
-image: ""
+image: "/media/milano/camparino.jpg"
 address: ""
 curiosity: "lo abrió Davide Campari, que literalmente nació dentro de la Galleria, como \"hermano pequeño\" del Caffè Campari de su padre Gaspare. Su gran invento no fue una receta sino una tubería: un sistema que subía agua de seltz desde las bodegas, de modo que el Campari con soda salía siempre a la temperatura exacta. De ahí nació el ritual del aperitivo tal y como lo conocemos."
 glutenFree: ""

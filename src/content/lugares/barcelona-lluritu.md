@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 1
 zone: ""
-image: ""
+image: "/media/barcelona/lluritu.jpg"
 address: ""
 curiosity: "los dueños la definen así: *\"¡Lluritu es la marisquería de nuestros sueños! Hemos creado el tipo de restaurante al que nos gustaría ir. Y de hecho vamos. ¡Y mucho!\"*."
 glutenFree: "buen terreno, marisco y pescado a la brasa y plancha."

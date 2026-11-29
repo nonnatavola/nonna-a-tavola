@@ -4,7 +4,7 @@ destino: menorca
 category: stays
 order: 4
 zone: ""
-image: ""
+image: "/media/menorca/amagatay.jpg"
 address: ""
 curiosity: "parte de una explotación agrícola del siglo XIX y el nombre lo explica todo: *amagatay* viene del catalán *amagar*, \"esconder\" un escondite rural en honor al pasado agrícola de la isla."
 glutenFree: ""

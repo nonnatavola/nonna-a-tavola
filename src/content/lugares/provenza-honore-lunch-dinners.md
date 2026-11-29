@@ -4,7 +4,7 @@ destino: provenza
 category: lunch-dinners
 order: 1
 zone: ""
-image: ""
+image: "/media/provenza/honore-lunch-dinners.jpg"
 address: ""
 curiosity: "la dirección es Avenue des Quatre Otages , \"de los Cuatro Rehenes\", una de las calles centrales del pueblo. Es literalmente el eje por donde se monta el mercado de antigüedades."
 glutenFree: "Opciones de platos"

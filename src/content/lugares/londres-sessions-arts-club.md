@@ -4,7 +4,7 @@ destino: londres
 category: lunch-dinners
 order: 8
 zone: ""
-image: ""
+image: "/media/londres/sessions-arts-club.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""

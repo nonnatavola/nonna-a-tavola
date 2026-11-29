@@ -4,7 +4,7 @@ destino: roma
 category: stays
 order: 1
 zone: ""
-image: ""
+image: "/media/roma/hotel-trame.jpg"
 address: ""
 curiosity: "está asomado al Área Sacra de Largo Argentina, es decir, al lugar exacto donde fue asesinado Julio César. Pocas vistas tan literarias desde la ventana del desayuno."
 glutenFree: ""

@@ -4,7 +4,7 @@ destino: a-coruna
 category: lunch-dinners
 order: 7
 zone: ""
-image: ""
+image: "/media/a-coruna/sicilia-in-bocca.jpg"
 address: ""
 curiosity: "tienen una foodtruck llamada MAGIOLINO, lista para llevar su pizza \"a todos los rincones de España\""
 glutenFree: "tienen carta sin gluten de verdad, extensa: pizza margherita, prosciutto, romana, diavola, 5 formaggi y vegetariana sin gluten, y además pasta sin gluten: spaghetti ragú, spaghetti carbonara, penne pomodoro y penne funghi."

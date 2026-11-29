@@ -4,7 +4,7 @@ destino: roma
 category: mornings
 order: 1
 zone: ""
-image: ""
+image: "/media/roma/ciampini-mornings.jpg"
 address: ""
 curiosity: "la familia Ciampini se hizo en 1989 con un bar entonces destartalado y lo convirtió en el café elegante que terminó dando prestigio a toda la plaza. Hoy está reconocido como Negozio Storico di Eccellenza de Roma, y su orgullo es la gelatería: el helado se sigue haciendo artesanalmente con el tradicional método de la pala vertical, tirado a mano y conservado en las antiguas sorbeteras de siempre."
 glutenFree: "Para desayunar hay pocas opciones"

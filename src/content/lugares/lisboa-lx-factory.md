@@ -4,7 +4,7 @@ destino: lisboa
 category: places
 order: 1
 zone: ""
-image: ""
+image: "/media/lisboa/lx-factory.jpg"
 address: ""
 curiosity: "en 1846 se instaló aquí la **Companhia de Fiação e Tecidos Lisbonense**, uno de los grandes complejos textiles de la ciudad; después pasó por una imprenta y acabó abandonada. En 2008 se reconvirtió casi de la noche a la mañana en una de las direcciones más calientes de Lisboa."
 glutenFree: ""

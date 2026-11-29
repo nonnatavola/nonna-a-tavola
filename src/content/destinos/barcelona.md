@@ -3,6 +3,6 @@ title: "Barcelona"
 slug: barcelona
 country: "España"
 order: 4
-cover: ""
+cover: "/media/barcelona/bar-el-pollo.jpg"
 quote: ""
 ---

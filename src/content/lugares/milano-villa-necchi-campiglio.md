@@ -4,7 +4,7 @@ destino: milano
 category: places
 order: 1
 zone: ""
-image: ""
+image: "/media/milano/villa-necchi-campiglio.jpg"
 address: ""
 curiosity: "la construyó entre 1932 y 1935 el arquitecto **Piero Portaluppi** para las hermanas Necchi (sí, las de las máquinas de coser) y Gigina Necchi Campiglio. Su racionalismo futurista fue luego parcialmente \"suavizado\" al gusto setecentista por otro arquitecto, Tomaso Buzzi. La última heredera la donó al **FAI** y abrió al público en 2001. Si te suena de algo, es porque es la casa de *Yo soy el amor*, con Tilda Swinton."
 glutenFree: ""

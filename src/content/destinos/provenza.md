@@ -3,6 +3,6 @@ title: "Provenza"
 slug: provenza
 country: "Francia"
 order: 10
-cover: ""
+cover: "/media/provenza/aux-envies.jpg"
 quote: ""
 ---

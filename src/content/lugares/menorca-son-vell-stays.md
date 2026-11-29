@@ -4,7 +4,7 @@ destino: menorca
 category: stays
 order: 3
 zone: ""
-image: ""
+image: "/media/menorca/son-vell-stays.jpg"
 address: ""
 curiosity: "Condé Nast Traveller le dedicó un \"First in\" nada más abrir, y pertenece a Vestige Collection, el grupo que rehabilita casas históricas menorquinas (los mismos de Son Ermità y Binidufà)."
 glutenFree: ""

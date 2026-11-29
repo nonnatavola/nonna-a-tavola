@@ -4,7 +4,7 @@ destino: roma
 category: mornings
 order: 3
 zone: ""
-image: ""
+image: "/media/roma/forno-conti.jpg"
 address: ""
 curiosity: "detrás está Sergio Conti, panadero de cuarta generación, que abrió este sitio a finales de 2021 y en apenas cuatro años se ha convertido en un local \"ya histórico\" de la hostelería romana, con el debate abierto de si es el mejor forno de la ciudad. El local es tan poco italiano en su diseño que casi parece ajeno al barrio. Y la saga sigue creciendo: en julio de 2026 abrieron Cafè Conti a pocos metros, y la casa tiene ya tres patas (Forno, Bistrot y Magazzino)."
 glutenFree: "La Pasticciera (Via Varese 43) está a diez minutos andando y es 100 % sin gluten"

@@ -4,7 +4,7 @@ destino: roma
 category: lunch-dinners
 order: 5
 zone: ""
-image: ""
+image: "/media/roma/perilli-a-testaccio.jpg"
 address: ""
 curiosity: "nació en 1911 y lleva cuatro generaciones en manos de la misma familia Perilli. El local está igual desde hace décadas, hasta la disposición de las mesas. Es el sitio donde comen las familias romanas el domingo, padres, abuelos, niños y probablemente algún perro debajo de la mesa."
 glutenFree: ""

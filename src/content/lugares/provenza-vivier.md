@@ -4,7 +4,7 @@ destino: provenza
 category: lunch-dinners
 order: 6
 zone: ""
-image: ""
+image: "/media/provenza/vivier.jpg"
 address: ""
 curiosity: "el juego de palabras es perfecto y Michelin no se resiste: en la capital de los anticuarios, este restaurante es *\"un vivier de talents\"* , un vivero de talentos. Y *vivier* significa literalmente vivero de peces, apropiadísimo para una casa a orillas de la Sorgue. Tienen además un bistró gourmet aparte en el mismo pueblo."
 glutenFree: "estrella Michelin con menú degustación y reserva previa sin gluten."

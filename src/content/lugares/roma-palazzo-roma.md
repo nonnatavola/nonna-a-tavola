@@ -4,7 +4,7 @@ destino: roma
 category: stays
 order: 4
 zone: ""
-image: ""
+image: "/media/roma/palazzo-roma.jpg"
 address: ""
 curiosity: "pertenece al grupo Shedir Collection, el mismo de Vilon, Maalot, Umiltà 36 y el Capri Tiberio Palace una pequeña colección de palacios romanos reconvertidos, todos con mucha personalidad y ninguno con pinta de cadena."
 glutenFree: ""

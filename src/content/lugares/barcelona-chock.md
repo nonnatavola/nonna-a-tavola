@@ -4,7 +4,7 @@ destino: barcelona
 category: mornings
 order: 2
 zone: ""
-image: ""
+image: "/media/barcelona/chock.jpg"
 address: ""
 curiosity: "su lema es \"pecar sin culpa\" y ellos mismos se describen como *\"rebeldes, inconformistas y comprometidos\"* el obrador 100 % GF nació de ahí."
 glutenFree: "100 % GF."

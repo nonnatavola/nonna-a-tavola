@@ -4,7 +4,7 @@ destino: londres
 category: lunch-dinners
 order: 12
 zone: ""
-image: ""
+image: "/media/londres/hobson-s-fish-chips.jpg"
 address: ""
 curiosity: "un cliente no celíaco escribió que prefiere el rebozado sin gluten al normal y tienen hasta cerveza sin gluten para acompañar."
 glutenFree: "freidora dedicada exclusiva para sin gluten y sección entera de carta GF: pescado rebozado, aros de cebolla y postres como apple crumble y sticky toffee pudding."

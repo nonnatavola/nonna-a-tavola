@@ -4,7 +4,7 @@ destino: milano
 category: places
 order: 2
 zone: ""
-image: ""
+image: "/media/milano/pinacoteca-di-brera.jpg"
 address: ""
 curiosity: "tienen una visita guiada llamada *\"Non è un semplice Bacio\"* (90 minutos, 8 € más entrada) dedicada enteramente a descifrar ese único cuadro del gesto de la mano al significado político de los colores del vestido."
 glutenFree: ""

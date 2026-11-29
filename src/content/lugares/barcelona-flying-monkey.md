@@ -4,7 +4,7 @@ destino: barcelona
 category: mornings
 order: 4
 zone: ""
-image: ""
+image: "/media/barcelona/flying-monkey.jpg"
 address: ""
 curiosity: "lo abrieron en 2022 los chefs Ronit Stern y Rafael Campos, y forma parte del Grupo La Balabusta, \"balabusta\" es la palabra yiddish para \"el ama de casa\", la que lo tiene todo bajo control, que explica de dónde viene ese aire de cocina casera con acento israelí."
 glutenFree: "hummus, labneh, shakshuka, ensaladas y huevos son naturalmente sin gluten. Preguntar en local."

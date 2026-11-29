@@ -4,7 +4,7 @@ destino: lisboa
 category: lunch-dinners
 order: 6
 zone: ""
-image: ""
+image: "/media/lisboa/la-joya-cantina.jpg"
 address: ""
 curiosity: "funciona también como espacio social de barrio: montan catas de vino, exposiciones de arte y sesiones de DJ por la noche."
 glutenFree: "no hay menú GF declarado, pero hay cositas, el pulpo a la parrilla, los puerros con puré de almendra, la humita y el flan con dulce de leche son naturalmente aptos."

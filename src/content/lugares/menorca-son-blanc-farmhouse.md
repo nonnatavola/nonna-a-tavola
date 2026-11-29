@@ -4,7 +4,7 @@ destino: menorca
 category: stays
 order: 5
 zone: ""
-image: ""
+image: "/media/menorca/son-blanc-farmhouse.jpg"
 address: ""
 curiosity: "abrió en 2023 y se ha convertido en el hotel más \"visionario\" de la isla según la prensa de viajes: está en plena zona protegida por la UNESCO y tiene un programa de residencias artísticas y comunidad propia. Ojo: espacio muy limitado para niños y mascotas."
 glutenFree: ""

@@ -4,7 +4,7 @@ destino: milano
 category: lunch-dinners
 order: 3
 zone: ""
-image: ""
+image: "/media/milano/veramente.jpg"
 address: ""
 curiosity: "detrás están los fundadores de Il Mannarino junto a los hermanos que lanzaron Miscusi, con la consultoría del chef estrellado Andrea Berton. Y es muy de su filosofía anti-postureo: \"somos para quien se olvida de fotografiar el plato porque ya tiene el tenedor dentro\". Travellers' Choice 2025."
 glutenFree: "opciones sin gluten."

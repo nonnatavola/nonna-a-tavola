@@ -4,7 +4,7 @@ destino: menorca
 category: stays
 order: 7
 zone: ""
-image: ""
+image: "/media/menorca/hotel-sant-patrici.jpg"
 address: ""
 curiosity: "dentro de la tienda tienen el Museo del Queso, el único de su clase en Menorca. Allí se cuenta la historia del queso Mahón-Menorca y se exponen los instrumentos antiguos con los que se elaboraba, *\"una verdadera forma de viajar en el tiempo\"*. O sea: duermes en un palacete de 1919, desayunas el queso que han hecho a cincuenta metros, y puedes ver con qué herramientas lo hacían hace un siglo. Difícil pedir más coherencia."
 glutenFree: ""

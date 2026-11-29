@@ -4,7 +4,7 @@ destino: roma
 category: mornings
 order: 6
 zone: ""
-image: ""
+image: "/media/roma/starbene-roma.jpg"
 address: ""
 curiosity: "no es solo pastelería, se definen como panetteria + pizzeria + pasticceria a la vez, con laboratorio propio en el local, así que es de los pocos sitios de Roma donde puedes resolver desayuno, comida y merienda sin gluten de una sentada. Queda fuera del circuito turístico, en un barrio residencial del norte: es el sitio al que van los celíacos romanos, no los turistas."
 glutenFree: ""

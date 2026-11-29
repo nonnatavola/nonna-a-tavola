@@ -4,7 +4,7 @@ destino: roma
 category: lunch-dinners
 order: 13
 zone: ""
-image: ""
+image: "/media/roma/giulietta.jpg"
 address: ""
 curiosity: "está en Via Giulia, la calle renacentista que mandó abrir el papa Julio II"
 glutenFree: "la carta tiene varios platos naturalmente libres de gluten: vitel tonné, cochinillo con patatas a la sal, cordero a baja temperatura y la propia cacio e pepe o gricia con pasta GF."

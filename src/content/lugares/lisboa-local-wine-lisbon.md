@@ -4,7 +4,7 @@ destino: lisboa
 category: places
 order: 3
 zone: ""
-image: ""
+image: "/media/lisboa/local-wine-lisbon.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""

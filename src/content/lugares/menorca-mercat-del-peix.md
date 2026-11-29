@@ -4,7 +4,7 @@ destino: menorca
 category: places
 order: 3
 zone: ""
-image: ""
+image: "/media/menorca/mercat-del-peix.jpg"
 address: ""
 curiosity: "la estructura metálica central se construyó en 1895 precisamente para proteger los mostradores de venta de pescado. Y lo mejor del plan: en bares como S'Aguait (Plaça de sa Llibertat 3, dentro del propio mercado) te cocinan el pescado que acabas de comprar en el puesto de al lado."
 glutenFree: ""

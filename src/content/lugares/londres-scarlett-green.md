@@ -4,7 +4,7 @@ destino: londres
 category: mornings
 order: 5
 zone: ""
-image: ""
+image: "/media/londres/scarlett-green.jpg"
 address: ""
 curiosity: "hay música en directo los viernes y sábados por la noche, así que el sitio tiene doble vida. Y toda la colección se llama con nombres de mujer, Daisy, Scarlett, Audrey, Barbie Green. Dog friendly."
 glutenFree: "Carta australiana de brunch (huevos, aguacate, bowls)"

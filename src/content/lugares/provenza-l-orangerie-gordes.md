@@ -4,7 +4,7 @@ destino: provenza
 category: lunch-dinners
 order: 8
 zone: ""
-image: ""
+image: "/media/provenza/l-orangerie-gordes.jpg"
 address: ""
 curiosity: "L'Orangerie es solo una de las mesas de un pequeño imperio gastronómico dentro del mismo hotel: comparte dirección con Le Clover Gordes, del chef dos estrellas Jean-François Piège, con La Bastide de Pierres (trattoria de pizzas y antipasti en el pueblo), con Le TIGrr (donde Asia se encuentra con Provenza) y con un Ladurée que acaba de instalarse a dos pasos."
 glutenFree: "Menús degustación y personal entrenado. Avisa al reservar."

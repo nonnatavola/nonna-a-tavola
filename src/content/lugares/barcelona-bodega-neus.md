@@ -4,7 +4,7 @@ destino: barcelona
 category: vermut
 order: 3
 zone: ""
-image: ""
+image: "/media/barcelona/bodega-neus.jpg"
 address: ""
 curiosity: "fundada en 1917, es decir, nació un año después que Bodega Marín y a cinco minutos andando las dos sobrevivieron al siglo XX en el mismo barrio. Su vermut es casero, hecho por ellos, que es el detalle que la distingue de casi todas las demás."
 glutenFree: "vermut casero, conservas, escalivada y platos de producto de calid"

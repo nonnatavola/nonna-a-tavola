@@ -4,7 +4,7 @@ destino: londres
 category: lunch-dinners
 order: 11
 zone: ""
-image: ""
+image: "/media/londres/honest-burgers.jpg"
 address: ""
 curiosity: "sus patatas con sal de romero vienen incluidas con la hamburguesa, no se cobran aparte, y son el sello de la casa."
 glutenFree: "de los mejores de Londres, tienen hamburguesas sin gluten, las patatas con romero son naturalmente sin gluten y los aros de cebolla también."

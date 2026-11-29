@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 2
 zone: ""
-image: ""
+image: "/media/barcelona/bar-el-pepino.jpg"
 address: ""
 curiosity: "el dueño, Gianluca Raimondi, es un apasionado del vino natural de verdad, y eso manda en toda la carta. Lo más bonito es lo que cuentan ellos mismos: *\"la historia de Bar Pepino es que nos encantó, y probablemente no hubiésemos entrado si no fuera por una recomendación, porque desde fuera no lo parece\"* ,es decir, es de los sitios que solo encuentras si alguien te lo dice. Su lema: *\"frescura, energía pura y cero...\"*. Está listado en Raisin, la app de referencia mundial del vino natural."
 glutenFree: "la parte mediterránea de la carta verduras, producto, quesos, pescadose adapta bien. Pregunta directamente, es el tipo de sitio donde te lo resuelven."

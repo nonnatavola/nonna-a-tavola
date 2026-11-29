@@ -4,7 +4,7 @@ destino: roma
 category: places
 order: 3
 zone: ""
-image: ""
+image: "/media/roma/quartiere-coppede.jpg"
 address: ""
 curiosity: "el director de cine de terror Dario Argento quedó tan impresionado que lo usó como escenario de dos de sus obras más famosas, *Inferno* y *El pájaro de las plumas de cristal*. Y hay una leyenda mejor: se cuenta que los Beatles se bañaron en la Fontana delle Rane tras un concierto en Roma en 1965."
 glutenFree: ""

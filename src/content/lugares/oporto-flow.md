@@ -4,7 +4,7 @@ destino: oporto
 category: lunch-dinners
 order: 2
 zone: ""
-image: ""
+image: "/media/oporto/flow.jpg"
 address: ""
 curiosity: "nació de una visita casual. Dos amigos del mundo de la restauración y la hotelería entraron por casualidad en aquel edificio neoárabe de la Baixa, se enamoraron de la traza y de los cientos de metros cuadrados sin explotar, y montaron el proyecto. De ahí salió después todo el grupo Flow & Co, Mistu incluido."
 glutenFree: "listado en las guías para celíacos con la nota de que no es un local sin gluten, pero adaptan los platos retirando los ingredientes con gluten."

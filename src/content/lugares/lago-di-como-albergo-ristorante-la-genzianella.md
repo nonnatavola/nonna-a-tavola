@@ -4,7 +4,7 @@ destino: lago-di-como
 category: lunch-dinners
 order: 6
 zone: ""
-image: ""
+image: "/media/lago-di-como/albergo-ristorante-la-genzianella.jpg"
 address: ""
 curiosity: "el Monte San Primo (1.682 m) es la cima más alta del \"triángulo lariano\", la península que separa los dos brazos del lago, y desde arriba se ven los dos ramales a la vez. La *genzianella* es la genciana alpina, la flor azul de alta montaña que crece justo en esos pastos , un nombre que te sitúa la altitud antes de llegar."
 glutenFree: "cocina típica de montaña: polenta, pasta, embutidos, quesos, carnes a la brasa y verduras."

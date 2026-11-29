@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 13
 zone: ""
-image: ""
+image: "/media/barcelona/bar-manifest.jpg"
 address: ""
 curiosity: "su plato fetiche es el perrito caliente de pulpom, un tentáculo tierno frito y metido en pan brioche, que The Infatuation destaca como lo mejor de una carta *\"llena de sorpresas deliciosas\"*."
 glutenFree: "Tiene pan y opciones sin gluten."

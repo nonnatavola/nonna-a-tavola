@@ -4,7 +4,7 @@ destino: menorca
 category: stays
 order: 1
 zone: ""
-image: ""
+image: "/media/menorca/moorvedra.jpg"
 address: ""
 curiosity: "su dirección lo dice todo está en el Camí de Macarella, la carretera que lleva a una de las calas más míticas de la isla, y a solo 10 minutos de Ciutadella. Posición estratégica perfecta para playear por el sur."
 glutenFree: ""

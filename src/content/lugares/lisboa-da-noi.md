@@ -4,7 +4,7 @@ destino: lisboa
 category: lunch-dinners
 order: 4
 zone: ""
-image: ""
+image: "/media/lisboa/da-noi.jpg"
 address: ""
 curiosity: "\"Da Noi\" significa \"en nuestra casa\" en italiano, y es literal: nació de dos amigos que querían un sitio que fuese la prolongación de su salón, informal y con vibe de casa, donde la gente viniera a hacer amigos. Está en Madragoa, uno de los barrios más auténticos y menos turísticos de Lisboa."
 glutenFree: "no tienen menú sin gluten publicado, pero el formato ayuda cocina mediterránea de temporada con muchas verduras, pescados y carnes a la brasa que suelen ser naturalmente aptos. Al ser local pequeño y con cocina propia desde cero, suelen poder adaptar platos."

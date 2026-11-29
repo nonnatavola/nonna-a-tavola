@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 15
 zone: ""
-image: ""
+image: "/media/barcelona/canete.jpg"
 address: ""
 curiosity: "el alma del sitio está en la barra, donde alguien organiza y literalmente canta las comandas en voz alta, termina los platos y les da vía libre, es un espectáculo. Y ojo con las colas!"
 glutenFree: "Tiene opciones sin gluten: jamón, gambas, quesos, verduras a la brasa, tortilla y producto a la plancha..."

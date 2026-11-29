@@ -4,7 +4,7 @@ destino: milano
 category: lunch-dinners
 order: 9
 zone: ""
-image: ""
+image: "/media/milano/sandi.jpg"
 address: ""
 curiosity: "abrió en diciembre de 2024 en los espacios de una vieja panadería de los años 50-60, y el interiorismo lo firma el estudio Parasite 2.0 conservando ese aire original. Vogue Italia lo describió como un interior de los años 50, un amor y un restaurante \"que parece salido de un cuento de Dino Buzzati\" y la prensa gastronómica ha sentenciado que aquí \"come la nueva burguesía milanesa\". Pocos sitios tan pequeños han generado tanta tinta en tan poco tiempo."
 glutenFree: "Al ser carta corta y cambiante, con cocina a la vista y de autor, lo lógico es avisar al reservar: en este tipo de sitio suelen adaptar un plato sin problema."

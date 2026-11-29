@@ -4,7 +4,7 @@ destino: oporto
 category: lunch-dinners
 order: 5
 zone: ""
-image: ""
+image: "/media/oporto/genuino-porto.jpg"
 address: ""
 curiosity: "está en el epicentro del circuito de arte contemporáneo portuense , Miguel Bombarda es la calle donde todas las galerías inauguran el mismo día, a la vez, varias veces al año. Si aciertas con la fecha, cenas en Genuíno y haces la ruta de inauguraciones sin moverte de la calle."
 glutenFree: "Cocina de mercado con carta corta, adaptable; pregunta al reservar"

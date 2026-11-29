@@ -4,7 +4,7 @@ destino: londres
 category: lunch-dinners
 order: 6
 zone: ""
-image: ""
+image: "/media/londres/la-nonna-brixton.jpg"
 address: ""
 curiosity: "su torta de chocolate con una bola de helado de vainilla es lo más, y es casi imposible entrar sin reserva"
 glutenFree: ""

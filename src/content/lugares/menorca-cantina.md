@@ -4,7 +4,7 @@ destino: menorca
 category: lunch-dinners
 order: 4
 zone: ""
-image: ""
+image: "/media/menorca/cantina.jpg"
 address: ""
 curiosity: "está en la Isla del Rey, un islote en mitad del puerto de Maó que fue hospital naval británico y hoy alberga la sede menorquina de la galería Hauser & Wirth. Se llega en barquita, el trayecto ya es parte del plan."
 glutenFree: "arroces increçibles y opción de Pan sin gluten de calidad."

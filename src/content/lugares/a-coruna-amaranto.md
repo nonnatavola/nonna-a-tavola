@@ -4,7 +4,7 @@ destino: a-coruna
 category: mornings
 order: 1
 zone: ""
-image: ""
+image: "/media/a-coruna/amaranto.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""

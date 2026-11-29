@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 10
 zone: ""
-image: ""
+image: "/media/barcelona/out-of-china.jpg"
 address: ""
 curiosity: "ha salido en Time Out y en la lista de mejores chinos de Barcelona para celebrar el Año Nuevo Chino de Barcelona Secreta."
 glutenFree: "joya absoluta, toda la carta es adaptable sin gluten y se puede pedir de las dos maneras."

@@ -4,7 +4,7 @@ destino: londres
 category: places
 order: 1
 zone: ""
-image: ""
+image: "/media/londres/saatchi-gallery.jpg"
 address: ""
 curiosity: "abrió en 1985 para mostrar la colección privada de Charles Saatchi, y por sus salas han pasado Damien Hirst, Warhol, Jeff Koons, Cy Twombly y Cindy Sherman."
 glutenFree: "no aplica, es museo --- y está a dos pasos de Charlotte's Cloud (191 King's Road) para desayunar antes."

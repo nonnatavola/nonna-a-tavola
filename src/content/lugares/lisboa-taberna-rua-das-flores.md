@@ -4,7 +4,7 @@ destino: lisboa
 category: lunch-dinners
 order: 2
 zone: ""
-image: ""
+image: "/media/lisboa/taberna-rua-das-flores.jpg"
 address: ""
 curiosity: "no aceptan reservas y solo cobran en efectivo el ritual es esperar en la calle a que un camarero salga a buscarte. Es de esos sitios donde se mezclan turistas con lisboetas exigentes."
 glutenFree: "Su cocina es muy de producto pescado, marisco y verdura a la plancha, así que suele haber platos naturalmente aptos."

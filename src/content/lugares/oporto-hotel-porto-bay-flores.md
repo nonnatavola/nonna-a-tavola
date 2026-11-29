@@ -4,7 +4,7 @@ destino: oporto
 category: stays
 order: 1
 zone: ""
-image: ""
+image: "/media/oporto/hotel-porto-bay-flores.jpg"
 address: ""
 curiosity: "el edificio acumula 500 años de historia y el hotel los ha preservado a conciencia azulejos, molduras y patios originales conviven con diseño actual. Está en la selección de hoteles de la Guía Michelin."
 glutenFree: ""

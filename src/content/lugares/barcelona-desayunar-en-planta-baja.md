@@ -4,7 +4,7 @@ destino: barcelona
 category: places
 order: 1
 zone: ""
-image: ""
+image: "/media/barcelona/desayunar-en-planta-baja.jpg"
 address: ""
 curiosity: "El hotel se llama Primero Primera porque la madre de los ocho hermanos Pérez-Sala siguió viviendo en el \"primero primera\" de la casa hasta los 98 años, mientras el resto del edificio se convertía en hotel. Así que el restaurante, lógicamente, es la planta baja: la casa entera leída por pisos."
 glutenFree: "hotel pequeño, cocina propia y servicio muy personalizado. Tienen pan sin gluten Triticum y puedes adapatarlo con cualquier plato de huevos, bacon etc."

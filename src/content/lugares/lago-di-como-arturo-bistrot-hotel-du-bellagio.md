@@ -4,7 +4,7 @@ destino: lago-di-como
 category: lunch-dinners
 order: 2
 zone: ""
-image: ""
+image: "/media/lago-di-como/arturo-bistrot-hotel-du-bellagio.jpg"
 address: ""
 curiosity: "el concepto está pensado como \"el ritmo diario del hotel\": la jornada empieza con calma y termina con un brindis frente al lago. Tienen además un espacio llamado La Balera di Arturo, guiño a las salas de baile italianas de toda la vida."
 glutenFree: "sin información publicada."

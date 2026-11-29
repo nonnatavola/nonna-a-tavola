@@ -4,7 +4,7 @@ destino: menorca
 category: lunch-dinners
 order: 7
 zone: ""
-image: ""
+image: "/media/menorca/pintarroja.jpg"
 address: ""
 curiosity: "es el proyecto del chef Eugeni de Diego, mano derecha durante años de los Adrià en elBulli. Marisquería de puerto vista por alguien de esa escuela: esa es toda la gracia."
 glutenFree: "marisco y pescado son terreno seguro"

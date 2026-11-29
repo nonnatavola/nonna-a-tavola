@@ -4,7 +4,7 @@ destino: milano
 category: mornings
 order: 4
 zone: "Porta Romana - Bocconi"
-image: "/media/milano/stampa.jpg"
+image: "/media/milano/via-stampa.jpg"
 address: ""
 curiosity: "el horneado lo firma La Bruma Bakery, así que el pan no es un acompañamiento sino medio concepto del local. Está en una esquina escondida a un paso del Duomo, lo cual en pleno centro es casi un milagro. Hay alguna reseña crítica con el servicio, por si quieres matizarlo."
 glutenFree: "sin información oficial."

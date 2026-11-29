@@ -4,7 +4,7 @@ destino: roma
 category: lunch-dinners
 order: 6
 zone: ""
-image: ""
+image: "/media/roma/da-enzo.jpg"
 address: ""
 curiosity: "el local está en el número 29 desde los años 30, cuando era una osteria donde solo se servía vino del lugar y los clientes traían su propia pasta de casa. Hoy los ingredientes vienen de la finca familiar, Le Terre di Enzo."
 glutenFree: "Tienen pasta sin gluten (los clásicos romanos en versión GF, además de platos naturalmente aptos como el carciofo, la coda o la trippa)."

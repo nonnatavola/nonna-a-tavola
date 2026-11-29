@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 11
 zone: ""
-image: ""
+image: "/media/barcelona/cafe-de-l-arquitecte.jpg"
 address: ""
 curiosity: "el nombre es un homenaje a Enric Sagnier, el arquitecto que construyó el edificio en 1892 como su vivienda y estudio, el café lleva el nombre del hombre que dibujó la casa donde está."
 glutenFree: "chef propio y cocina de producto mediterráneo, pan sin gluten y cantidad de opciones aptas."

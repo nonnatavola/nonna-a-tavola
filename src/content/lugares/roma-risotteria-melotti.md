@@ -4,7 +4,7 @@ destino: roma
 category: lunch-dinners
 order: 4
 zone: ""
-image: ""
+image: "/media/roma/risotteria-melotti.jpg"
 address: ""
 curiosity: "no es un restaurante que compre arroz, es una familia arrocera que abrió restaurante. Los Melotti cultivan arroz desde 1986 en Isola della Scala (Verona), la patria del Vialone Nano Veronese IGP, con agua de manantial y suelos orgánicos. Giuseppe y Rosetta, con sus hijos Luca, Gianmaria y Francesca, controlan todo el proceso y las recetas de la carta siguen literalmente *\"los consejos de Mamma Rosetta\"*. Solo tienen tres restaurantes en el mundo: Isola della Scala, Nueva York y Roma."
 glutenFree: "el local es 100 % sin gluten, toda la carta. Es probablemente la mejor opción de Roma para una comida/cena completa sin gluten que no sea pizza y el arroz, naturalmente, no lleva."

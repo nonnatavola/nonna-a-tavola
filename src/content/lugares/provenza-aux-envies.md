@@ -4,7 +4,7 @@ destino: provenza
 category: lunch-dinners
 order: 2
 zone: ""
-image: ""
+image: "/media/provenza/aux-envies.jpg"
 address: ""
 curiosity: "es un proyecto recién nacido, la sociedad se constituyó en marzo de 2025, y lo llevan Alexandre Andrianoff y Elsa Galbiati. Es la definición de \"equipo de estrellas en un sitio diminuto\": chef italiano, dueños que te atienden en mesa y carta que cambia con el mercado."
 glutenFree: "Con carta tan corta y producto fresco, es terreno favorable, avisar al reservar."

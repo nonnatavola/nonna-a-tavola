@@ -4,7 +4,7 @@ destino: oporto
 category: mornings
 order: 4
 zone: ""
-image: ""
+image: "/media/oporto/100-culpa.jpg"
 address: ""
 curiosity: "el nombre es un juego de palabras en portugués, \"cem\" (cien) y \"sem\" (sin) suenan casi igual, así que \"100 Culpa\" se lee a la vez como \"cien por cien culpa\" y como \"sin culpa\" Y es 100 % libre de gluten y de leche, no solo de gluten."
 glutenFree: ""

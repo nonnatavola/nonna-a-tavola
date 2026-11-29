@@ -4,7 +4,7 @@ destino: menorca
 category: lunch-dinners
 order: 2
 zone: ""
-image: ""
+image: "/media/menorca/s-amarrador.jpg"
 address: ""
 curiosity: "nació con la vocación expresa de preservar la cocina tradicional de la isla, y está tanto en Michelin como en la Guía Repsol."
 glutenFree: "Adaptan los fritos a GF con harina de garbanzo!!!"

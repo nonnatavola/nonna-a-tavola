@@ -4,7 +4,7 @@ destino: milano
 category: stays
 order: 3
 zone: ""
-image: ""
+image: "/media/milano/room-mate-giulia.jpg"
 address: ""
 curiosity: "fue el primer hotel que Urquiola diseñó íntegramente, y toma sus claves estéticas directamente de la historia cultural de la ciudad."
 glutenFree: ""

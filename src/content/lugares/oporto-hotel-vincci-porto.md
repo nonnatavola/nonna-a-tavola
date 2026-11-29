@@ -4,7 +4,7 @@ destino: oporto
 category: stays
 order: 2
 zone: ""
-image: ""
+image: "/media/oporto/hotel-vincci-porto.jpg"
 address: ""
 curiosity: "está pegado al antiguo edificio de la Bolsa do Pescado, la antigua lonja de pescado de Oporto, y a un paso del Mercado do Bom Sucesso, el mercado gourmet con bares de vino y puestos de producto. El Centro Português de Fotografia queda a unos 25 min andando."
 glutenFree: ""

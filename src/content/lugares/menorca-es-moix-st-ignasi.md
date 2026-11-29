@@ -4,7 +4,7 @@ destino: menorca
 category: lunch-dinners
 order: 1
 zone: ""
-image: ""
+image: "/media/menorca/es-moix-st-ignasi.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""

@@ -4,7 +4,7 @@ destino: menorca
 category: lunch-dinners
 order: 6
 zone: ""
-image: ""
+image: "/media/menorca/son-ermita.jpg"
 address: ""
 curiosity: "la filosofía del chef Christian Nicoló está muy bien formulada y te vale de cita: para él, \"cocinar en Vestige empieza por respetar el lugar\". Y el detalle geográfico que explica el restaurante: Son Ermità está en la costa norte, la salvaje, la de arenas oscuras y acantilados, justo la contraria a Son Vell, que mira al sur turquesa. Dos hoteles del mismo grupo, dos Menorcas opuestas."
 glutenFree: "cocina de autor, carta flexitariana y menú cerrado de noche es terreno más fácil de adaptar. Tienen un plan sin gluten que está de muerte."

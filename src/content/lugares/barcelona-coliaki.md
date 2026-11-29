@@ -4,7 +4,7 @@ destino: barcelona
 category: mornings
 order: 1
 zone: ""
-image: ""
+image: "/media/barcelona/coliaki.jpg"
 address: ""
 curiosity: "lo montó David, el fundador, porque sus hijos son celíacos y quería que pudieran entrar en una panadería como cualquier otro niño."
 glutenFree: "obrador 100 % GF y listado en Celicidad, Gluto y Find Me Gluten Free; de los más seguros de la ciudad."

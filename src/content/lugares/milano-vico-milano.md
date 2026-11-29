@@ -4,7 +4,7 @@ destino: milano
 category: stays
 order: 1
 zone: ""
-image: ""
+image: "/media/milano/vico-milano.jpg"
 address: ""
 curiosity: "el edificio fue la fábrica donde se diseñaban las legendarias bicicletas de carreras Legnano un trozo silencioso del patrimonio industrial milanés. En los años 90 se convirtió en showroom de moda y en 2019 renació como hotel."
 glutenFree: ""

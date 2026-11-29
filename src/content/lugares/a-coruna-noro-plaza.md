@@ -4,7 +4,7 @@ destino: a-coruna
 category: stays
 order: 1
 zone: ""
-image: ""
+image: "/media/a-coruna/noro-plaza.jpg"
 address: ""
 curiosity: "antes se llamaba \"Housingcoruña NORO PLAZA\" y se reposicionó como marca boutique. Su lema lo vende bien: *\"detalles que son para quedarte un ratito más\"*. El nombre NORO es, obviamente, por el noroeste, la esquina atlántica."
 glutenFree: ""

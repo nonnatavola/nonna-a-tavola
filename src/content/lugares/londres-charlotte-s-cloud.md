@@ -4,7 +4,7 @@ destino: londres
 category: mornings
 order: 6
 zone: ""
-image: ""
+image: "/media/londres/charlotte-s-cloud.jpg"
 address: ""
 curiosity: "\"kitsuné\" significa \"zorro\" en japonés, por eso la casa tiene sus cookies de zorro como icono. Es la rama cafetera de Maison Kitsuné, la marca franco-japonesa de moda y música, y esa doble alma se ve en la carta: pastelería francesa cruzada con ingredientes japoneses (el miso, el matcha). Tiene salones en Francia, Japón, Nueva York y el sudeste asiático."
 glutenFree: "es una croissantería, todo gira en torno a la masa hojaldrada. No hay opciones sin gluten, solo aptas bebidas."

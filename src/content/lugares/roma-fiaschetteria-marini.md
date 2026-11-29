@@ -4,7 +4,7 @@ destino: roma
 category: lunch-dinners
 order: 8
 zone: ""
-image: ""
+image: "/media/roma/fiaschetteria-marini.jpg"
 address: ""
 curiosity: "abrió en 1913 y hoy la lleva la cuarta generación de la misma familia un siglo largo de carbonaras seguidas. Y un detalle que no sale en las guías: presumen de tener una de las vistas más bonitas de Roma desde el local, algo muy poco habitual en una trattoria de barrio."
 glutenFree: "Tienen opciones, las albóndigas son sin pan rallado! Quesos muy buenos"

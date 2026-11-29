@@ -4,7 +4,7 @@ destino: milano
 category: lunch-dinners
 order: 1
 zone: ""
-image: ""
+image: "/media/milano/la-gioia.jpg"
 address: ""
 curiosity: "tiene código de vestimenta para la cena (elegant / business casual), algo bastante inusual en Milán hoy. Forma parte de La Gioia Collection, el grupo detrás de Al Baretto San Marco (solo pescado) y Al Baretto Sant'Ambrogio, que ha acuñado la idea del \"New Italian Classic\". Travellers' Choice 2025 y valoración media de 4,83 sobre casi 2.800 reseñas."
 glutenFree: "Hay opciones libres de gluten"

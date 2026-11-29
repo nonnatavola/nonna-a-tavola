@@ -4,7 +4,7 @@ destino: a-coruna
 category: places
 order: 1
 zone: ""
-image: ""
+image: "/media/a-coruna/aperitivo-bonilla.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""

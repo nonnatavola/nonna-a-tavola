@@ -4,7 +4,7 @@ destino: roma
 category: stays
 order: 2
 zone: ""
-image: ""
+image: "/media/roma/casa-monti.jpg"
 address: ""
 curiosity: "es la casa italiana del grupo Leitmotiv Hotels y juega mucho con el concepto de \"home of artists\": arte por todas partes, mayordomo y un ambiente más de casa particular que de hotel. Suitcase lo definió literalmente como \"more is more\"."
 glutenFree: ""

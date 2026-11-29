@@ -4,7 +4,7 @@ destino: barcelona
 category: vermut
 order: 4
 zone: ""
-image: ""
+image: "/media/barcelona/la-font-del-gat.jpg"
 address: ""
 curiosity: "doble premio. Uno, el edificio es obra de Josep Puig i Cadafalch y abrió en 1925, justo antes de la Exposición Universal de 1929, su reapertura coincide con dos centenarios a la vez, el del local y el del gran evento ferial. Y dos: la fuente de la canción existe y es esta. El *\"Baixant de la Font del Gat, una noia, una noia...\"* de La Marieta de l'ull viu, que han cantado generaciones de catalanes, se refiere literalmente a esta fuente, escondida bajo un arco de piedra rústica. Para redondearlo, lo han resucitado los dueños de la que fue \"la mejor coctelería del mundo\" (Grup Confiteria) --- así que el vermut y la coctelería están en buenas manos."
 glutenFree: ""

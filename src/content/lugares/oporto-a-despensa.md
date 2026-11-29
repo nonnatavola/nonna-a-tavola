@@ -4,7 +4,7 @@ destino: oporto
 category: lunch-dinners
 order: 3
 zone: ""
-image: ""
+image: "/media/oporto/a-despensa.jpg"
 address: ""
 curiosity: "lleva ya una década en la misma calle del centro histórico, y es de los pocos italianos de Oporto que se ha ganado a la clientela local y no solo a la turística en las reseñas aparece recurrentemente como \"la mejor cena del viaje\"."
 glutenFree: "opciones sin gluten (también de pasta GF)"

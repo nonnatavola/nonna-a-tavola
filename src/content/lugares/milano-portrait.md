@@ -4,7 +4,7 @@ destino: milano
 category: aperitivo
 order: 2
 zone: ""
-image: ""
+image: "/media/milano/portrait.jpg"
 address: ""
 curiosity: "el edificio es el antiguo Seminario Arzobispal que mandó construir San Carlos Borromeo en el siglo XVI. Durante más de cuatro siglos la Iglesia mantuvo ese claustro cerrado a la ciudad: solo se abrió al público en diciembre de 2022, cuando los Ferragamo lo convirtieron en hotel. La bautizaron Piazza del Quadrilatero porque el barrio de la moda, con sus 450 marcas, no tenía plaza propia. Hoy es paso peatonal entre Corso Venezia y Via Sant'Andrea, y sede de instalaciones artísticas durante la Design Week."
 glutenFree: ""

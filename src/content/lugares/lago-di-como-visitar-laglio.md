@@ -4,7 +4,7 @@ destino: lago-di-como
 category: places
 order: 3
 zone: ""
-image: ""
+image: "/media/lago-di-como/visitar-laglio.jpg"
 address: ""
 curiosity: "la compra de Clooney cambió el pueblo entero: Laglio pasó de ser un pueblecito anónimo a aparecer en la prensa internacional, y el ayuntamiento llegó a aprobar multas de hasta 500 € para quienes se parasen a hacer fotos o merodear frente a la villa."
 glutenFree: ""

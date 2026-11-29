@@ -4,7 +4,7 @@ destino: londres
 category: mornings
 order: 4
 zone: ""
-image: ""
+image: "/media/londres/dendara.jpg"
 address: ""
 curiosity: "lo describen como *\"una panadería diminuta donde todo sabe sorprendentemente indulgente\"* pese a no llevar gluten, ni lácteos, ni azúcar refinado."
 glutenFree: "obrador dedicado 100% sin gluten."

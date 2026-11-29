@@ -4,7 +4,7 @@ destino: milano
 category: places
 order: 4
 zone: ""
-image: ""
+image: "/media/milano/marchesi.jpg"
 address: ""
 curiosity: "fue Angelo Marchesi, en los años veinte, quien empezó a servir café y cócteles a la hora del aperitivo y convirtió una pastelería en café elegante. Desde 2014 pertenece al grupo Prada, que la reformó y la llevó hasta Londres (Mount Street y Brompton Road). Por eso las tiendas de Montenapoleone y la Galleria parecen boutiques de moda; la de Via Santa Maria alla Porta sigue siendo la auténtica, y la menos llena."
 glutenFree: ""

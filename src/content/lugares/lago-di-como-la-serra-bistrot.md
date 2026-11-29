@@ -4,7 +4,7 @@ destino: lago-di-como
 category: lunch-dinners
 order: 4
 zone: ""
-image: ""
+image: "/media/lago-di-como/la-serra-bistrot.jpg"
 address: ""
 curiosity: "está en la Unione Ristoranti del Buon Ricordo, la asociación histórica italiana donde cada restaurante tiene un plato emblema y un plato de cerámica pintado a mano que se regala a quien lo pide. El suyo es un huevo cocido a baja temperatura sobre crema de queso de cabra curado. El Castello di Vezio es una fortaleza medieval sobre Varenna, famosa por sus esculturas de yeso y por su espectáculo de cetrería."
 glutenFree: "cocina creativa de carta corta y producto propio de agriturismo: al decir que eres celíaca te traen un plato con diferentes tipos de panes GF y se adaptan a todo."

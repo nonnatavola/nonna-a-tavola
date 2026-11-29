@@ -4,7 +4,7 @@ destino: menorca
 category: places
 order: 1
 zone: ""
-image: ""
+image: "/media/menorca/illa-del-rei.jpg"
 address: ""
 curiosity: "se llega en barco lanzadera desde el puerto de Maó, que sale cada hora (en verano, de 11:00 a 21:00; en primavera y otoño, de 10:00 a 15:00, con última vuelta a las 16:30). El billete es de ida y vuelta con regreso abierto, así que te quedas lo que quieras. *Tip:* hay también water taxis privados que te recogen cuando avises, sin horarios fijos."
 glutenFree: ""

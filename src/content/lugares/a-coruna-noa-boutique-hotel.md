@@ -4,7 +4,7 @@ destino: a-coruna
 category: stays
 order: 2
 zone: ""
-image: ""
+image: "/media/a-coruna/noa-boutique-hotel.jpg"
 address: ""
 curiosity: "el concepto está declarado con una ambición poco habitual en un hotel de provincias, NOA quiere representar \"la Galicia urbana del siglo XXI, A Coruña como ciudad cosmopolita en movimiento constante, sin perder el carácter y la identidad gallega\". Los tres ejes de la casa son diseño, gastronomía y relajación, y lo resumen como *\"un viaje por los sentidos\"*."
 glutenFree: ""

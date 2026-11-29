@@ -4,7 +4,7 @@ destino: milano
 category: lunch-dinners
 order: 6
 zone: ""
-image: ""
+image: "/media/milano/da-bolognese.jpg"
 address: ""
 curiosity: "el restaurante ocupa el Palazzo Recalcati, y lo mejor es su magnífico patio interior, donde está el *dehors* un oasis de calma elegante en plena zona del Duomo. Dal Bolognese nació en Roma en 1960, en Piazza del Popolo, donde lleva más de medio siglo siendo el comedor de la alta sociedad romana; en 2005 abrió en Milán sin cambiar nada de la fórmula. Lo que une Piazza del Popolo con Via Amedei son, literalmente, los tortellini."
 glutenFree: "Tienen entrantes libres de gluten y pueden hacerte los clásicos bolognese con pasta sin gluten."

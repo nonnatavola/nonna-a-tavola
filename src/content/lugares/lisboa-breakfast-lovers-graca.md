@@ -4,7 +4,7 @@ destino: lisboa
 category: mornings
 order: 2
 zone: ""
-image: ""
+image: "/media/lisboa/breakfast-lovers-graca.jpg"
 address: ""
 curiosity: "empezaron como un solo local escondido en Misericórdia y hoy tienen sedes repartidas entre Lisboa, Porto y Portimão una de ellas directamente bautizada \"Tram 28\", porque el tranvía pasa por la puerta."
 glutenFree: "de los mejores de la lista para desayunar. Tienen pan sin gluten y figuran con \"opciones sem glúten\" en las guías, así que los Benedict se pueden pedir adaptados."

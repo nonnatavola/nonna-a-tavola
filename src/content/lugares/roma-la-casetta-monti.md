@@ -4,7 +4,7 @@ destino: roma
 category: mornings
 order: 4
 zone: ""
-image: ""
+image: "/media/roma/la-casetta-monti.jpg"
 address: ""
 curiosity: "está sobre el trazado del antiguo Argiletum, la calle romana que unía el Foro con el barrio de Suburra, ellos mismos lo presentan como *\"un rincón único por su intimidad y su calidez sobre el antiguo trazado del Argiletum\"*."
 glutenFree: "Son flexibles con dietas (tienen carta vegana), así que pregunta, pero para desayuno GF seguro en Monti te sirve mejor Pasta in Corso (Via dei Serpenti 9), que está a dos calles, o La Pasticciera y Starbene."

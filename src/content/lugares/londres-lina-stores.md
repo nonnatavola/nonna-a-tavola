@@ -4,7 +4,7 @@ destino: londres
 category: lunch-dinners
 order: 5
 zone: ""
-image: ""
+image: "/media/londres/lina-stores.jpg"
 address: ""
 curiosity: "la fundó Lina Parisio, una mujer formidable de Génova, para dar producto italiano a londinenses hambrientos y a italianos con morriña; ya han pasado 80 años y el local sigue en el mismo número de Brewer Street."
 glutenFree: ""

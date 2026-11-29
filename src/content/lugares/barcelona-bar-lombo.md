@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 5
 zone: ""
-image: ""
+image: "/media/barcelona/bar-lombo.jpg"
 address: ""
 curiosity: ""
 glutenFree: "la carta es corta y de producto, lo que facilita mucho adaptarla"

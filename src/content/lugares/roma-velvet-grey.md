@@ -4,7 +4,7 @@ destino: roma
 category: stays
 order: 3
 zone: ""
-image: ""
+image: "/media/roma/velvet-grey.jpg"
 address: ""
 curiosity: "la calle, \"pozo de las cornejas\", es de las típicas callejuelas romanas que casi nadie encuentra a la primera pese a estar a 300 metros de Piazza Navona lo cual explica que la zona esté llena de turistas y la puerta del hotel no."
 glutenFree: ""

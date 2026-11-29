@@ -4,7 +4,7 @@ destino: menorca
 category: stays
 order: 2
 zone: ""
-image: ""
+image: "/media/menorca/sant-ignasi.jpg"
 address: ""
 curiosity: "está en la selección de hoteles de la Guía Michelin, y presume de ser el hotel rural más antiguo de la isla."
 glutenFree: ""

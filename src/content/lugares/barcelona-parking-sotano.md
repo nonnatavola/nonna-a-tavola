@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 7
 zone: ""
-image: ""
+image: "/media/barcelona/parking-sotano.jpg"
 address: ""
 curiosity: "es el hermano carnívoro de Parking Pizza, el proyecto que nació en Carrer de Londres 98 con una idea que ellos mismos repiten como mantra: *\"ni restaurante ni pizzería, Parking Pizza es un bar de pizzas\"*, con masa de larga fermentación y horno de leña."
 glutenFree: "brasa de leña y carbón, chuletón y verduras asadas son naturalmente sin gluten."

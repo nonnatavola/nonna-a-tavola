@@ -4,7 +4,7 @@ destino: milano
 category: lunch-dinners
 order: 2
 zone: ""
-image: ""
+image: "/media/milano/casa-fiori-chiari.jpg"
 address: ""
 curiosity: "pertenece a LMDV Hospitality, el grupo de Leonardo Maria Del Vecchio (heredero de Luxottica), el mismo de Twiga, Vesta y Trattoria del Ciumbia. Y tiene hermanas estacionales en dos de los destinos más pijos de Italia: Marina di Pietrasanta (Versilia) y Porto Cervo (Cerdeña)."
 glutenFree: "hay platos naturalmente sin gluten (crudos de pescado, carnes, verduras, risottos)"

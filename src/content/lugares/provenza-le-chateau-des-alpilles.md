@@ -4,7 +4,7 @@ destino: provenza
 category: stays
 order: 2
 zone: ""
-image: ""
+image: "/media/provenza/le-chateau-des-alpilles.jpg"
 address: ""
 curiosity: "la casa se llamaba antes \"Mas de Gaillard\" y la leyenda dice que la tierra perteneció a un caballero del siglo XIII. Llegó a estar en ruinas y bajo la vegetación hasta que en 1979 la compró la familia Bon, Françoise Bon y su hija Catherine la restauraron y embellecieron durante décadas hasta convertirla en lo que es. Una historia de dos mujeres rescatando un castillo."
 glutenFree: ""

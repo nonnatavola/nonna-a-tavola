@@ -4,7 +4,7 @@ destino: provenza
 category: stays
 order: 3
 zone: ""
-image: ""
+image: "/media/provenza/le-galinier.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""

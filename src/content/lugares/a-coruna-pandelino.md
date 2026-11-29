@@ -4,7 +4,7 @@ destino: a-coruna
 category: mornings
 order: 3
 zone: ""
-image: ""
+image: "/media/a-coruna/pandelino.jpg"
 address: ""
 curiosity: "el modelo es poco habitual y muy bonito de contar: en lugar de hornearlo todo ellos, funcionan como escaparate de obradores pequeños de la zona, vas a Pandelino y pruebas panes de varias casas gallegas en el mismo mostrador."
 glutenFree: "Tienen opciones sin gluten tanto en tienda como en obrador"

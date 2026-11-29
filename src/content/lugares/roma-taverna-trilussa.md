@@ -4,7 +4,7 @@ destino: roma
 category: lunch-dinners
 order: 11
 zone: ""
-image: ""
+image: "/media/roma/taverna-trilussa.jpg"
 address: ""
 curiosity: "su gran seña de identidad es que los primeros llegan a la mesa servidos directamente en la sartén, un gesto ya icónico del local. El nombre es un homenaje a Trilussa, el poeta en dialecto romano, y en su web se presentan con un texto en romanesco: ahí dicen que da igual quién seas, lo único que importa es que salgas habiendo comido y bebido bien."
 glutenFree: "es una de las paradas fáciles de Roma para celíacos la mayoría de sus pastas se pueden pedir sin gluten (carbonara, cacio e pepe, amatriciana, gricia) y tienen varios postres GF."

@@ -4,7 +4,7 @@ destino: barcelona
 category: vermut
 order: 5
 zone: ""
-image: ""
+image: "/media/barcelona/quimet-i-quimet.jpg"
 address: ""
 curiosity: "abrió en 1914 y la lleva la misma familia Quimet desde entonces: van por la quinta generación. Ellos lo cuentan precioso: *\"no era negocio de un solo hombre sino un conjunto familiar, algo muy bonito y un tanto peculiar. Quimet & Quimet, el símbolo de la unión y el conjunto\"*. Empezó sirviendo desayunos de cuchara, que en esos tiempos no era cosa rara."
 glutenFree: "todas las conservas, los salazones y los vinos son naturalmente sin gluten, pide el contenido sin el pan o lo traes de casa, vale la pena!"

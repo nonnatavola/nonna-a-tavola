@@ -4,7 +4,7 @@ destino: oporto
 category: mornings
 order: 1
 zone: ""
-image: ""
+image: "/media/oporto/do-norte.jpg"
 address: ""
 curiosity: "es un negocio familiar abierto en 2019. Tienen un segundo sitio en Oporto del mismo grupo, así que las guías de brunch de la ciudad los listan dos veces. El mobiliario no es decoración de catálogo: son piezas vintage recogidas por media Europa."
 glutenFree: "Tienen opciones sin gluten y te adaptan los platos con ese pan."

@@ -4,7 +4,7 @@ destino: barcelona
 category: stays
 order: 1
 zone: ""
-image: ""
+image: "/media/barcelona/hotel-wittmore.jpg"
 address: ""
 curiosity: "Condé Nast Traveler lo describe como *\"sensual y sexy, más parecido a un club privado que a un hotel\"*; solo mayores de 18 años."
 glutenFree: ""

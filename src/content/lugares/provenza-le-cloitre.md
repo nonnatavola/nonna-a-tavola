@@ -4,7 +4,7 @@ destino: provenza
 category: stays
 order: 5
 zone: ""
-image: ""
+image: "/media/provenza/le-cloitre.jpg"
 address: ""
 curiosity: "la decoración es obra de India Mahdavi, la arquitecta-decoradora de culto (la del Sketch rosa de Londres), que firmó aquí hasta las mesas de ratán. Respetó las capas arquitectónicas que el edificio ha ido acumulando desde la Edad Media, así que conviven piedra medieval y color pop."
 glutenFree: ""

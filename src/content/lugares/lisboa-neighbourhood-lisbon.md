@@ -4,7 +4,7 @@ destino: lisboa
 category: mornings
 order: 4
 zone: ""
-image: ""
+image: "/media/lisboa/neighbourhood-lisbon.jpg"
 address: ""
 curiosity: "han salido dos veces en Condé Nast y hasta TOPJAW paró a desayunar allí."
 glutenFree: "lo dicen ellos mismos en la web *\"¿Vegano o sin gluten? Te cubrimos\"*. Tienen opciones sin gluten confirmadas también en guías y reseñas, así que es una de las cafeterías más cómodas de Lisboa para desayunar sin gluten."

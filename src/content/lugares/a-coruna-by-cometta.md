@@ -4,7 +4,7 @@ destino: a-coruna
 category: lunch-dinners
 order: 5
 zone: ""
-image: ""
+image: "/media/a-coruna/by-cometta.jpg"
 address: ""
 curiosity: "lo que lo distingue no es la pizza, es la bodega. Ellos mismos lo cuentan: apuestan por una selección de vinos naturales que cambia con la temporada y con lo que más les inspira en cada momento. Un italiano de vinos naturales en Federico Tapia, que además está en el Camino de Santiago. Tienen un foto matón dentro!!"
 glutenFree: ""

@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 3
 zone: ""
-image: ""
+image: "/media/barcelona/fino-barcelona.jpg"
 address: ""
 curiosity: "el nombre es un triple juego, \"fino\" por el vino de Jerez, por el buen gusto y por su propia \"gilda Fina\", la versión de la casa del pincho clásico, que han convertido en seña de identidad."
 glutenFree: "Muchas opciones sin gluten"

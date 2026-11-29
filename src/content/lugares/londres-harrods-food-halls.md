@@ -4,7 +4,7 @@ destino: londres
 category: places
 order: 3
 zone: ""
-image: ""
+image: "/media/londres/harrods-food-halls.jpg"
 address: ""
 curiosity: "entre las rarezas del mostrador de quesos está un gruyère exclusivo de 36 meses de maduración, y tienen caviar propio de Harrods."
 glutenFree: ""

@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 16
 zone: ""
-image: ""
+image: "/media/barcelona/en-ville.jpg"
 address: ""
 curiosity: "el local está en un edificio histórico construido en 1877 por el arquitecto Rafael Guastavino, el catalán que luego emigró a Nueva York y firmó las bóvedas de la Grand Central Terminal y el metro neoyorquino."
 glutenFree: "restaurante 100 % sin gluten."

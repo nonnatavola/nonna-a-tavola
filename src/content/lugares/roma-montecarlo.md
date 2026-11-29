@@ -4,7 +4,7 @@ destino: roma
 category: lunch-dinners
 order: 7
 zone: ""
-image: ""
+image: "/media/roma/montecarlo.jpg"
 address: ""
 curiosity: "la lleva la sobrina del dueño de Da Baffetto, la mítica pizzería de la esquina, así que la carta y el espíritu son primos hermanos (y las colas, también). Su lema lo resume todo: : *\"se voi 'na pizza dillo!\"* si quieres una pizza, ¡dilo!"
 glutenFree: "mala noticia aquí no tienen opciones sin gluten ni masa GF, pero en Da Baffetto si! Y es prácticamente igual."

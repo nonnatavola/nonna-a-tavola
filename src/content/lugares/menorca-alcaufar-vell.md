@@ -4,7 +4,7 @@ destino: menorca
 category: lunch-dinners
 order: 3
 zone: ""
-image: ""
+image: "/media/menorca/alcaufar-vell.jpg"
 address: ""
 curiosity: "hay contradicción en la fecha de la casa, y es un dato curioso: su propia web en catalán dice que la finca \"data del segle XVIII\", mientras que Booking y otros portales la describen como \"construida en el siglo XIV\". Cuatro siglos de diferencia."
 glutenFree: "Muchas opciones de platos sin gluten: cocina de producto, carnes, pescados, quesos, verduras."

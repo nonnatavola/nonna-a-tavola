@@ -4,7 +4,7 @@ destino: roma
 category: stays
 order: 5
 zone: ""
-image: ""
+image: "/media/roma/the-first-dolce.jpg"
 address: ""
 curiosity: "su decoración está inspirada en la alta pastelería es literalmente el hotel temático de los dulces de Roma, con una propuesta gastronómica construida alrededor de esa idea. Y hay una fuente rococó alimentada por acueducto a la vuelta de la esquina."
 glutenFree: ""

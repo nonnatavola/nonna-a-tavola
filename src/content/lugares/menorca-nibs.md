@@ -4,7 +4,7 @@ destino: menorca
 category: mornings
 order: 4
 zone: ""
-image: ""
+image: "/media/menorca/nibs.jpg"
 address: ""
 curiosity: "solo walk-in, no aceptan reservas, así que madruga en verano. Reabrió hace poco en un espacio nuevo y más luminoso."
 glutenFree: "Tienen pan sin gluten casero de un horno menorquín 100% GF"

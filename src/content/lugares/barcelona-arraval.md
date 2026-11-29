@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 14
 zone: ""
-image: ""
+image: "/media/barcelona/arraval.jpg"
 address: ""
 curiosity: "Pau Arenós, de El Periódico, lo describió como *\"una apreciable anomalía\"* en un barrio gastronómicamente árido como el Raval, y su crítica se tituló literalmente *\"ah, qué bueno el paté de escudella\"*. La idea del proyecto era dar oxígeno gastro a un barrio complicado."
 glutenFree: "Cocina de autor con equipo pequeño, muy fácil de adaptar. Avisa al reservar."

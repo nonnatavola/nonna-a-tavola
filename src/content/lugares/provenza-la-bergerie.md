@@ -4,7 +4,7 @@ destino: provenza
 category: lunch-dinners
 order: 5
 zone: ""
-image: ""
+image: "/media/provenza/la-bergerie.jpg"
 address: ""
 curiosity: "el domaine fue durante años la auberge gastronómica legendaria del chef Édouard Loubet, y desde 2021 pertenece al grupo hotelero Beaumier (los mismos del Galinier), que lo reformó por completo y repensó La Bergerie de cero. Hoy el hotel tiene tres restaurantes, incluido uno con estrella Michelin, La Bergerie es la pata informal y de leña del conjunto. La cocina la firman Mathieu Guivarch y su equipo, que trabajan al minuto el mejor producto de los alrededores. *Y lo que la hace imprescindible:* desde la terraza hay una vista impresionante del pueblo de Bonnieux, uno de los panoramas más bonitos del Luberon, con el pueblo colgado de la ladera enfrente."
 glutenFree: "Carnes y pescados al fuego de leña, verduras y producto de temporada son naturalmente sin gluten."

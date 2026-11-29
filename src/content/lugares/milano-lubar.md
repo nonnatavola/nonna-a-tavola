@@ -4,7 +4,7 @@ destino: milano
 category: aperitivo
 order: 4
 zone: ""
-image: ""
+image: "/media/milano/lubar.jpg"
 address: ""
 curiosity: "la Villa Reale (1790-1796) fue residencia del conde Belgiojoso y obra del arquitecto austriaco Leopoldo Pollack. El proyecto, en cambio, nació en la calle: LùBar empezó en 2015 como street food sobre una Piaggio Ape, luego pasó por un lido en la Oasi di Vendicari (Sicilia) y por la Estación Central, hasta instalarse aquí en 2017. Hoy tienen también LùBarino en Piazza del Carmine (solo walk-in) y una tienda online."
 glutenFree: ""

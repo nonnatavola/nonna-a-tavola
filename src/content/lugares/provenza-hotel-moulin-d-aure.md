@@ -4,7 +4,7 @@ destino: provenza
 category: stays
 order: 4
 zone: ""
-image: ""
+image: "/media/provenza/hotel-moulin-d-aure.jpg"
 address: ""
 curiosity: "juega al despiste geográfico aparece indistintamente como Saint-Rémy-de-Provence y como Graveson, porque está justo en la frontera entre ambos municipios, en pleno campo entre los dos pueblos. Perfecto si quieres los Alpilles sin dormir en el centro."
 glutenFree: "Muy preparados tanto en desayuno como en comida/cena"

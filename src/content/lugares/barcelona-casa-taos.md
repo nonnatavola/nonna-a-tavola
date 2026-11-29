@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 12
 zone: ""
-image: ""
+image: "/media/barcelona/casa-taos.jpg"
 address: ""
 curiosity: "nació como café de especialidad y comida vegana dentro de un espacio de coworking de Poblenou, con una pata de tienda de productos sostenibles y se mudó de su ubicación original de Poblenou a Sant Martí. El nombre juega con el *\"encuentra tu casa (del café)\"* que repiten las guías de café europeas."
 glutenFree: "cocina casera, vegana-friendly, de temporada y carta corta. Preguntar directamente, son muy cercanos."

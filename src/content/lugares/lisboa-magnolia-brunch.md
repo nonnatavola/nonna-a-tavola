@@ -4,7 +4,7 @@ destino: lisboa
 category: mornings
 order: 5
 zone: ""
-image: ""
+image: "/media/lisboa/magnolia-brunch.jpg"
 address: ""
 curiosity: "la terraza de Praça das Flores se llena temprano, así que ve pronto si la quieres. Detalle de insider: sirven tés de la Companhia Portugueza do Chá, de los mejores del país."
 glutenFree: "está reportado como local con menú sin gluten en las guías para celíacos, con reseñas positivas de celíacos."

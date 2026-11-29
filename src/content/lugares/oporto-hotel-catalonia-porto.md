@@ -4,7 +4,7 @@ destino: oporto
 category: stays
 order: 3
 zone: ""
-image: ""
+image: "/media/oporto/hotel-catalonia-porto.jpg"
 address: ""
 curiosity: "tiene al lado dos imprescindibles muy distintos: las bodegas de la Real Companhia Velha (una de las casas de vino de Oporto más antiguas) y el Mercado do Bolhão, además de la catedral."
 glutenFree: ""

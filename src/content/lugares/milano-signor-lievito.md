@@ -4,7 +4,7 @@ destino: milano
 category: mornings
 order: 3
 zone: ""
-image: ""
+image: "/media/milano/signor-lievito.jpg"
 address: ""
 curiosity: "el proyecto es de Natalija Nikitina, letona trasplantada a Milán, que dejó el mundo de la moda para meterse a panadera. No fue un arrebato: la decisión se fue cociendo con los años y la pandemia acabó de convencerla de que el pan era una forma de vincularse con la gente. El local parece más una galería de arte que una panadería. Tiene Travellers' Choice de Tripadvisor."
 glutenFree: ""

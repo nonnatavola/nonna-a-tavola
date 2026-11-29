@@ -4,7 +4,7 @@ destino: londres
 category: lunch-dinners
 order: 2
 zone: ""
-image: ""
+image: "/media/londres/mimi-mei-fair.jpg"
 address: ""
 curiosity: "además de la emperatriz inventada, tienen un segundo restaurante justo enfrente, MIKO Mei Fair, en el 54 de Curzon Street, y han crecido hasta Dubái. Es del grupo LSL Capital. House & Garden lo ha destacado."
 glutenFree: "fine dining, pueden adaptarte"

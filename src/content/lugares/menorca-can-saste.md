@@ -4,7 +4,7 @@ destino: menorca
 category: stays
 order: 8
 zone: ""
-image: ""
+image: "/media/menorca/can-saste.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""

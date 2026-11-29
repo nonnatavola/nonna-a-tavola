@@ -4,7 +4,7 @@ destino: lisboa
 category: places
 order: 5
 zone: ""
-image: ""
+image: "/media/lisboa/boa-vista-social-club.jpg"
 address: ""
 curiosity: "el nombre juega con el Buena Vista Social Club cubano y con la calle en la que está, Rua da Boavista. Tienen hasta **playlist propia en Spotify** con las selecciones de su colección de discos, y venden slipmats de vinilo."
 glutenFree: ""

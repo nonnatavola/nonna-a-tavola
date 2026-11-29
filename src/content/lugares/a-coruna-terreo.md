@@ -4,7 +4,7 @@ destino: a-coruna
 category: lunch-dinners
 order: 2
 zone: ""
-image: ""
+image: "/media/a-coruna/terreo.jpg"
 address: ""
 curiosity: "está en la Guía Michelin, que destaca que se puede pedir casi todo en media ración, plan perfecto para picotear muchas cosas."
 glutenFree: "Arroces, pescados y carnes a la brasa son tu terreno seguro"

@@ -4,7 +4,7 @@ destino: lisboa
 category: mornings
 order: 1
 zone: ""
-image: ""
+image: "/media/lisboa/etma-bakery.jpg"
 address: ""
 curiosity: "detrás están Hanna y Misha, los mismos de Pomme Eatery y Kefi."
 glutenFree: "No preparado"

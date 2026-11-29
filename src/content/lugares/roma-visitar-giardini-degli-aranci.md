@@ -4,7 +4,7 @@ destino: roma
 category: places
 order: 2
 zone: ""
-image: ""
+image: "/media/roma/visitar-giardini-degli-aranci.jpg"
 address: ""
 curiosity: "el jardín que ves es de 1932, del arquitecto Raffaele De Vico, pero está construido dentro de las murallas de la fortaleza de los Savelli, levantada entre 1285 y 1287 Antes de ser parque público era el huerto de los padres dominicos: se decidió devolver el terreno a la ciudad, y por eso hay naranjos. Aquí San Domingo fundó su convento en el siglo XIII, y en la Basílica de Santa Sabina, justo al lado, se conserva todavía un naranjo considerado descendiente del que plantó él mismo."
 glutenFree: ""

@@ -4,7 +4,7 @@ destino: roma
 category: places
 order: 4
 zone: ""
-image: ""
+image: "/media/roma/via-appia-antica-en-bici.jpg"
 address: ""
 curiosity: "la noticia es muy reciente y muy romana: \"después de solo 73 años, la Appia Antica cierra a los coches\", en 2026 se han instalado cámaras de control electrónico para cerrarla al tráfico también los fines de semana, no solo los domingos. Durante siete décadas, la calzada más antigua de Europa fue literalmente un atajo para ir al trabajo."
 glutenFree: ""

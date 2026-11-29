@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 6
 zone: ""
-image: ""
+image: "/media/barcelona/coure.jpg"
 address: ""
 curiosity: ""
 glutenFree: "cocina de autor, local pequeño, chef en barra y menú de temporada. Avisa al reservar y te aconsejan platos disponibles."

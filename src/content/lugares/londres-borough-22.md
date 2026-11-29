@@ -4,7 +4,7 @@ destino: londres
 category: mornings
 order: 3
 zone: ""
-image: ""
+image: "/media/londres/borough-22.jpg"
 address: ""
 curiosity: "lo fundó Ryan Panchoo en 2014 con un objetivo muy personal: *\"crear un donut seguro, delicioso y apto para alergias para mis hijos y sus amigos\"*."
 glutenFree: "100 % GF y vegano, además Kosher certificado SKA y con opciones bajas en FODMAP y bajas en azúcar."

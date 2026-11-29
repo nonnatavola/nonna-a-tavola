@@ -4,7 +4,7 @@ destino: barcelona
 category: stays
 order: 3
 zone: ""
-image: ""
+image: "/media/barcelona/hotel-casa-sagnier.jpg"
 address: ""
 curiosity: "ocupa el edificio que Enric Sagnier levantó en 1892 como vivienda familiar y estudio propio, duermes en la casa del arquitecto que firmó media Barcelona modernista."
 glutenFree: ""

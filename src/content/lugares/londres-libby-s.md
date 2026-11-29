@@ -4,7 +4,7 @@ destino: londres
 category: mornings
 order: 2
 zone: ""
-image: ""
+image: "/media/londres/libby-s.jpg"
 address: ""
 curiosity: "se definen como *\"una panadería pequeña con un gran puñetazo de sabor\"* y su lema es \"Always Gluten Free\", además hay opciones sin azúcar."
 glutenFree: "obrador dedicado multipremiado, de los más seguros de Londres."

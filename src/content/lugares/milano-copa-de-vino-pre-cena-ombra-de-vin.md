@@ -4,7 +4,7 @@ destino: milano
 category: places
 order: 5
 zone: ""
-image: ""
+image: "/media/milano/copa-de-vino-pre-cena-ombra-de-vin.jpg"
 address: ""
 curiosity: "el local era el refectorio de los frailes agustinos en el siglo XVI, y lo transformó en una de las mejores vinotecas de Milán Giacomo Cora, que abrió en 1973; hoy la lleva su hijo Cristiano, segunda generación en el mismo comedor de los frailes. Y el nombre es puro dialecto milanés: *\"n'ombra de vin\"* significa \"una sombra de vino\", que es como se pedía en Lombardía una copita pequeña, un dedo de vino."
 glutenFree: ""

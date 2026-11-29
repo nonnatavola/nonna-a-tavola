@@ -4,7 +4,7 @@ destino: menorca
 category: mornings
 order: 1
 zone: ""
-image: ""
+image: "/media/menorca/ulisses.jpg"
 address: ""
 curiosity: "ojo con el nombre, porque hay dos \"Ulisses\" en Ciutadella y no tienen nada que ver: este del mercado (desayunos) y Ulisses Bar, un restaurante de cocina de mercado y alta coctelería."
 glutenFree: "Tienen pan sin gluten y adaptan."

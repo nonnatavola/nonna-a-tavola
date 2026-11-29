@@ -4,7 +4,7 @@ destino: lago-di-como
 category: aperitivo
 order: 3
 zone: ""
-image: ""
+image: "/media/lago-di-como/mandarin-oriental.jpg"
 address: ""
 curiosity: "su experiencia estrella es el \"Aperitivo a bordo\" el aperitivo se toma navegando, no en tierra. Tienen además Pizza Class como actividad. Y el hotel está puerta con puerta con L'Aria, su restaurante gastronómico."
 glutenFree: ""

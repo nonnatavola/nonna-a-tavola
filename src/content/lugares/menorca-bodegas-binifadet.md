@@ -4,7 +4,7 @@ destino: menorca
 category: places
 order: 2
 zone: ""
-image: ""
+image: "/media/menorca/bodegas-binifadet.jpg"
 address: ""
 curiosity: "hacen tanto vinos tranquilos como espumosos, algo poco habitual en Baleares, y Lonely Planet la señala como \"top choice\" de la isla. La cata guiada ronda los 25 €."
 glutenFree: ""

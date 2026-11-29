@@ -4,7 +4,7 @@ destino: lisboa
 category: places
 order: 6
 zone: ""
-image: ""
+image: "/media/lisboa/feira-da-ladra.jpg"
 address: ""
 curiosity: "es la feria más antigua de la ciudad se remonta a tiempos afonsinos: en 1273 Don Alfonso III ordenó que se celebrara junto a la Alcazaba. Pasó por el Rossio, se movió tras el terremoto de 1755 y acabó en Santa Clara. El nombre, literalmente \"feria de la ladrona\", viene de su fama histórica de mercado de lo perdido y lo robado. Sérgio Godinho le dedicó una canción."
 glutenFree: ""

@@ -4,7 +4,7 @@ destino: a-coruna
 category: places
 order: 2
 zone: ""
-image: ""
+image: "/media/a-coruna/el-apartamento-zara.jpg"
 address: ""
 curiosity: "el primer Apartamento del mundo se inauguró precisamente aquí, en A Coruña, y de momento solo existe en tres ciudades: A Coruña, París y Madrid (el de Serrano es el más reciente). Es una idea impulsada por Marta Ortega, que insiste en que Zara no quiere ser lujo: \"no queremos cambiar su esencia\". *Sin*"
 glutenFree: ""

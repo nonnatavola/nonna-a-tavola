@@ -4,7 +4,7 @@ destino: barcelona
 category: vermut
 order: 2
 zone: ""
-image: ""
+image: "/media/barcelona/bodega-marin.jpg"
 address: ""
 curiosity: "lleva desde 1916 conquistando paladares. Y la historia detrás es de película: una pareja lo dejó todo en Perú y volvió para rescatar la Bodega Marín, salvando una bodega con más de 120 años a punto de desaparecer. Se la conoce como \"patrimonio vermut de Gràcia\"."
 glutenFree: "formato bodega clásica. Vino a granel, vermut y conservas."

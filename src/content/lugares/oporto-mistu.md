@@ -4,7 +4,7 @@ destino: oporto
 category: lunch-dinners
 order: 1
 zone: ""
-image: ""
+image: "/media/oporto/mistu.jpg"
 address: ""
 curiosity: "forma parte del grupo Flow & Co, que gestiona también Flow, Okra y Barôco , media baixa de Oporto, básicamente. El local, pegado al Palácio da Bolsa, conserva toda la estructura industrial original de la serrallería."
 glutenFree: "listado en las guías para celíacos con la nota de que no es un local sin gluten, pero adaptan los platos retirando los ingredientes con gluten."

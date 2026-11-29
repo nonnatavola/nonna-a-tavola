@@ -4,7 +4,7 @@ destino: lago-di-como
 category: stays
 order: 2
 zone: ""
-image: ""
+image: "/media/lago-di-como/mandarin-oriental-stays.jpg"
 address: ""
 curiosity: "el corazón del resort es la Villa Roccabruna, del siglo XVIII (1799), que en 1827 compró la soprano Giuditta Pasta y reformó el arquitecto Philip Ferranti. Convirtió la casa en un salón para artistas: por aquí pasaron Donizetti, Bellini, Rossini, Manzoni y Stendhal. La *Penthouse Suite*, en la última planta de la villa, conserva vigas vistas y parquet de marquetería, y la *Panoramic Terrace Suite* tiene una terraza de 270 grados. Antes era el CastaDiva Resort & Spa, que Mandarin Oriental compró en 2018 y reabrió en primavera de 2019."
 glutenFree: ""

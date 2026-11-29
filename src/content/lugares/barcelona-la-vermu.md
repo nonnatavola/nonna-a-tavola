@@ -4,7 +4,7 @@ destino: barcelona
 category: vermut
 order: 1
 zone: ""
-image: ""
+image: "/media/barcelona/la-vermu.jpg"
 address: ""
 curiosity: "las guías la citan como \"el ejemplo icónico\" del vermut de Gràcia, y lo mejor es cómo la encuentra la gente: hay reseñas que empiezan con *\"fuimos rebotados de otros sitios y dimos con este bar\"* , el clásico hallazgo por accidente que acaba siendo el favorito."
 glutenFree: "Vermut, conservas y encurtidos seguros."

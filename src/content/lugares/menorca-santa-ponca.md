@@ -4,7 +4,7 @@ destino: menorca
 category: stays
 order: 6
 zone: ""
-image: ""
+image: "/media/menorca/santa-ponca.jpg"
 address: ""
 curiosity: "el spa tiene tres cabinas, hammam, sauna, baños nórdicos y una piscina subterránea excavada en una cisterna centenaria. Venden Day Passes, así que puedes disfrutar del hotel sin dormir allí."
 glutenFree: ""

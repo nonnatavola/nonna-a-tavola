@@ -4,7 +4,7 @@ destino: lago-di-como
 category: lunch-dinners
 order: 5
 zone: ""
-image: ""
+image: "/media/lago-di-como/helvetia.jpg"
 address: ""
 curiosity: "el nombre es un rastro histórico. \"Helvetia\" es el nombre latino de Suiza, y la Tremezzina fue durante siglos paso obligado de la ruta hacia el Lago de Lugano y el cantón del Ticino, los hoteles y restaurantes decimonónicos del lago se bautizaban con nombres suizos porque su clientela llegaba de allí. Un fósil de cuando el turismo del Como era suizo y alemán, no de Instagram."
 glutenFree: "cocina de autor: pescado de lago, carnes y risotti. Avisa al reservar y se adaptan."

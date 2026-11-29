@@ -4,7 +4,7 @@ destino: lago-di-como
 category: places
 order: 1
 zone: ""
-image: ""
+image: "/media/lago-di-como/alquier-de-lancha-por-el-lago.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""

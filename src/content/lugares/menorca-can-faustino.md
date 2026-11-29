@@ -4,7 +4,7 @@ destino: menorca
 category: stays
 order: 9
 zone: ""
-image: ""
+image: "/media/menorca/can-faustino.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""

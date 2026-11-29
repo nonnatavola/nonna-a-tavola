@@ -4,7 +4,7 @@ destino: barcelona
 category: lunch-dinners
 order: 8
 zone: ""
-image: ""
+image: "/media/barcelona/malparit.jpg"
 address: ""
 curiosity: "el nombre y el tono son el proyecto entero. Su lema es \"Menjars de p*ta mare\" y lo rematan con un refrán catalán clavado en la pared: *\"Qui canta a la taula i xiula al llit... és un malparit\"* (quien canta en la mesa y silba en la cama... es un malparido). Hasta la web avisa con retranca: *\"incluso el Malparit más Malparit avisa antes de venir\"*."
 glutenFree: "Tienen varias opciones sin gluten."

@@ -4,7 +4,7 @@ destino: oporto
 category: lunch-dinners
 order: 6
 zone: ""
-image: ""
+image: "/media/oporto/kefi-greek-bistro.jpg"
 address: ""
 curiosity: "\"kefi\" es una de esas palabras griegas que no se traducen, significa la alegría, el espíritu y el desenfreno gozoso que te da la buena compañía, la música y la comida. No es el nombre de un plato, es el nombre de un estado de ánimo. Pertenece a la familia de \\@neptunecommune."
 glutenFree: "cocina griega: carnes a la parrilla, ensaladas, feta, berenjena, salsas de yogur, legumbres. Evita la pita y el pan."

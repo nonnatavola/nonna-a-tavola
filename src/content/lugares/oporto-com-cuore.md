@@ -4,7 +4,7 @@ destino: oporto
 category: mornings
 order: 5
 zone: ""
-image: ""
+image: "/media/oporto/com-cuore.jpg"
 address: ""
 curiosity: "fueron los primeros de Oporto en obtener la certificación de establecimiento libre de gluten. Lo dicen ellos mismos en su carta, con orgullo explícito: *\"somos los primeros en Oporto en obtener la certificación de establecimiento libre de gluten. Nos preocupamos por la alimentación de los celíacos y nos esforzamos por ofrecer comidas sabrosas y que hagan bien\"*. El nombre mezcla portugués e italiano, *com cuore*, \"con corazón\"."
 glutenFree: ""

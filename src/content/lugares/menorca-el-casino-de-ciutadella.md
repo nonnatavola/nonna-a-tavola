@@ -4,7 +4,7 @@ destino: menorca
 category: mornings
 order: 5
 zone: ""
-image: ""
+image: "/media/menorca/el-casino-de-ciutadella.jpg"
 address: ""
 curiosity: "el nombre es una fecha, y ahí está la historia: 17 de enero es Sant Antoni, el día de la conquista de Menorca por Alfonso III en 1287 y la fiesta grande de la isla. El casino se llama como el día en que Menorca empezó a ser Menorca. Y hoy el edificio sigue programando teatro y espectáculos con venta de entradas, o sea que desayunas en el vestíbulo de un teatro en activo, con agenda cultural propia que fusiona tradición y sabor local."
 glutenFree: "Te acompañan las tapas o bocadillos con pan sin gluten Triticum ¡De los mejores!"

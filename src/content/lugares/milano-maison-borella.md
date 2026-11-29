@@ -4,7 +4,7 @@ destino: milano
 category: stays
 order: 2
 zone: ""
-image: ""
+image: "/media/milano/maison-borella.jpg"
 address: ""
 curiosity: "es una auténtica \"casa de ringhiera\", esas casas populares milanesas de corredor corrido con patio interior donde la vida del vecindario pasaba fuera de las puertas. Dormir aquí es dormir en la Milán más auténtica."
 glutenFree: ""

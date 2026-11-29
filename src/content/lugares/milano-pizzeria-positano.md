@@ -4,7 +4,7 @@ destino: milano
 category: lunch-dinners
 order: 10
 zone: ""
-image: ""
+image: "/media/milano/pizzeria-positano.jpg"
 address: ""
 curiosity: "la casa no es milanesa, nació en Campania (Battipaglia, con sedes también en Paestum y Acciaroli) y el 18 de noviembre de 2021 cruzó por primera vez las fronteras de la región para desembarcar en Milán. Y el detalle que ellos mismos cuentan en su web: detrás de la pizzería hay \"una gran historia de amor\". Además de la pizzería tienen su propia línea de rosticcerías, *Positano Street*."
 glutenFree: "Está en el circuito AIC y, lo más importante, tiene horno dedicado exclusivamente a la pizza sin gluten, lo que elimina el riesgo de contaminación cruzada. Ellos mismos se presentan como \"una de las mejores pizzerías para celíacos\", y las reseñas de celíacos lo confirman: *\"sin duda mi pizza sin gluten favorita* *\"*"
