@@ -1,17 +1,18 @@
 ---
-name: "Can Faustino"
-destino: menorca
+name: Can Faustino
 category: stays
-order: 9
-zone: ""
-image: "/media/menorca/can-faustino.jpg"
-address: ""
-curiosity: ""
-glutenFree: ""
-geoStatus: notfound
+image: /media/menorca/can-faustino.jpg
 gallery:
   - /media/menorca/can-faustino-2.jpg
   - /media/menorca/can-faustino-3.jpg
+curiosity: Su spa está integrado en una antigua cueva, con piscina interior de
+  piedra natural, sauna y baño de vapor. ⁠
+geoStatus: notfound
+order: 9
+hidden: false
 ---
+Hotel 5★ Relais & Châteaux repartido entre cinco casas históricas en el centro de Ciutadella. Tiene desayuno incluido, piscina y el restaurante Casa Faustino, con cocina mediterránea de productores locales. También organiza paseos en barco por la costa. ⁠⁠
 
 
+
+⁠
