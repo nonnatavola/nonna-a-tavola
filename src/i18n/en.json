@@ -1539,6 +1539,16 @@
   "curiosity": "It is located on Isla del Rey, a small islet in the middle of Maó harbour which used to be a British naval hospital and is now home to the Menorcan branch of the Hauser &amp; Wirth gallery. You get there by small boat; the journey itself is part of the experience.",
   "glutenFree": "Incredible rice dishes and a selection of high-quality gluten-free bread."
  },
+ "lugares/menorca-casa-emilio": {
+  "_h": {
+   "description": "afc345492c69",
+   "curiosity": "b7b6143c7ecd",
+   "glutenFree": "141b79f9f15b"
+  },
+  "description": "<p>Right on the seafront, where Menorcan specialities take centre stage: fresh fish, rice dishes and lobster stew, served with rice or with fried eggs and potatoes.</p>\n",
+  "curiosity": "Although it shares its name with the chef, Casa Emilio is also a tribute to his father.",
+  "glutenFree": "When booking, please ask which dishes can be adapted and which rice dishes are suitable."
+ },
  "lugares/menorca-el-casino-de-ciutadella": {
   "_h": {
    "description": "1b040b33a43e",

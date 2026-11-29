@@ -11,5 +11,6 @@ curiosity: Aunque comparte nombre con el chef, Casa Emilio es también un
   homenaje a su padre.
 glutenFree: Consulta al reservar qué platos pueden adaptar, arroces aptos.
 hidden: false
+coords: "39.869306, 4.137827"
 ---
 Primera línea de mar, donde el producto menorquín manda: pescados frescos, arroces y langosta en caldereta, con arroz o con huevos fritos y patatas.

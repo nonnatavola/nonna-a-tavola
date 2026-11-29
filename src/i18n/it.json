@@ -1539,6 +1539,16 @@
   "curiosity": "Si trova sull’Isla del Rey, un isolotto al centro del porto di Maó che un tempo era un ospedale navale britannico e oggi ospita la sede minorchina della galleria Hauser &amp; Wirth. Ci si arriva in barchetta: già il viaggio fa parte del programma.",
   "glutenFree": "Piatti a base di riso da urlo e una selezione di pane senza glutine di qualità."
  },
+ "lugares/menorca-casa-emilio": {
+  "_h": {
+   "description": "afc345492c69",
+   "curiosity": "b7b6143c7ecd",
+   "glutenFree": "141b79f9f15b"
+  },
+  "description": "<p>In prima linea sul mare, dove i prodotti di Minorca la fanno da padrone: pesce fresco, piatti a base di riso e aragosta in umido, con riso o con uova fritte e patate.</p>\n",
+  "curiosity": "Anche se porta lo stesso nome dello chef, Casa Emilio è anche un omaggio a suo padre.",
+  "glutenFree": "Quando prenoti, chiedi quali piatti possono adattare e quali piatti a base di riso sono disponibili."
+ },
  "lugares/menorca-el-casino-de-ciutadella": {
   "_h": {
    "description": "1b040b33a43e",
