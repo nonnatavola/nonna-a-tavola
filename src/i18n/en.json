@@ -68,10 +68,12 @@
  "destinos/madrid": {
   "_h": {
    "title": "5798e15da2ba",
-   "country": "a532bf8da6fb"
+   "country": "a532bf8da6fb",
+   "quote": "a38e74700be4"
   },
   "title": "Madrid",
-  "country": "Spain"
+  "country": "Spain",
+  "quote": "Madrid is the sort of place that doesn’t need much to make you feel at home: it has streets that welcome you with open arms, endless after-dinner chats and a way of life that’s always there for you"
  },
  "destinos/menorca": {
   "_h": {
