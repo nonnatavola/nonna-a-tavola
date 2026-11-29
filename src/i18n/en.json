@@ -60,10 +60,12 @@
  "destinos/londres": {
   "_h": {
    "title": "18687f45ed65",
-   "country": "e27956bf977a"
+   "country": "e27956bf977a",
+   "quote": "6dde878d16bb"
   },
   "title": "London",
-  "country": "United Kingdom"
+  "country": "United Kingdom",
+  "quote": "London is about getting lost at a leisurely pace, finding refuge in a pub and discovering that even grey days have their own magic."
  },
  "destinos/madrid": {
   "_h": {
