@@ -1,6 +1,6 @@
 ---
 title: El origen de todo
-image: /media/acerca-de/tinny.jpg
+image: /media/dscf5493.jpg
 quotes:
   - Siempre hay sitio para uno más
   - Los sitios que sí recomendaría a mis amigas
