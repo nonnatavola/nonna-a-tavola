@@ -970,6 +970,86 @@ content:
         label: Ocultar en la web
         type: boolean
 
+  - name: lugares-bali
+    label: "Lugares · Bali"
+    type: collection
+    path: src/content/lugares/bali
+    filename: "bali-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: category
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: La foto principal. Mejor vertical, en JPG y de menos de 3 MB.
+      - name: gallery
+        label: Más fotos
+        type: image
+        list: true
+        description: Fotos extra que se pasan en la tarjeta (deslizando en el móvil, con flechas en el ordenador). Puedes reordenarlas arrastrando.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
   - name: destinos
     label: Destinos (Tavolas)
     type: collection
