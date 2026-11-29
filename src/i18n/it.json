@@ -1591,6 +1591,16 @@
   "curiosity": "Aperto dagli anni ’40, è ancora oggi il punto di riferimento per la colazione in Plaça des Born. Quello che devi assolutamente provare è il llonguet, il tipico panino minorchino, con sobrasada e miele (un abbinamento leggendario), formaggio, prosciutto o figat.",
   "glutenFree": "Hanno pane senza glutine e si adattano alle tue esigenze."
  },
+ "lugares/menorca-katu": {
+  "_h": {
+   "description": "629d7041f151",
+   "curiosity": "1ad53247b37e",
+   "glutenFree": "8873192f2859"
+  },
+  "description": "<p>Il lato più disinvolto dello chef Miquel Sánchez, dove la cucina messicana incontra i prodotti del Mediterraneo. Da condividere: tostada al ceviche verde, tacos di carnitas e cocktail come il margarita o la paloma. ⁠Fatti consigliare!</p>\n",
+  "curiosity": "Katú significa «gatto» in tzeltal, una lingua del Chiapas, e si ricollega così al suo ristorante gemello, Smoix. ⁠\n",
+  "glutenFree": "Quasi tutti i tacos sono di mais. Ti daranno tutte le informazioni e si adatteranno alle tue esigenze."
+ },
  "lugares/menorca-la-reina": {
   "_h": {
    "description": "98c58cba859e",

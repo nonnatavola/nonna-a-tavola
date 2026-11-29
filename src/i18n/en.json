@@ -1591,6 +1591,16 @@
   "curiosity": "Open since the 1940s, it remains the go-to spot for breakfast in Plaça des Born. You simply must try the llonguet, the traditional Menorcan sandwich, served with sobrasada and honey (a legendary combination), cheese, ham or figat.",
   "glutenFree": "They have gluten-free bread and are happy to accommodate your needs."
  },
+ "lugares/menorca-katu": {
+  "_h": {
+   "description": "629d7041f151",
+   "curiosity": "1ad53247b37e",
+   "glutenFree": "8873192f2859"
+  },
+  "description": "<p>Chef Miquel Sánchez’s more laid-back side, where Mexican cuisine meets Mediterranean produce. To share: green ceviche tostada, carnitas tacos and cocktails such as margaritas or palomas. ⁠Let us advise you!</p>\n",
+  "curiosity": "Katú means ‘cat’ in Tzeltal, a language spoken in Chiapas, and thus ties in with its sister restaurant, Smoix. ⁠\n",
+  "glutenFree": "Almost all tacos are made from maize. They’ll let you know and adapt accordingly."
+ },
  "lugares/menorca-la-reina": {
   "_h": {
    "description": "98c58cba859e",
