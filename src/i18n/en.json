@@ -565,6 +565,14 @@
   "curiosity": "It is the meat-focused counterpart to Parking Pizza, the venture that began at 98 Carrer de Londres with an idea they themselves repeat like a mantra: <em>“Neither a restaurant nor a pizzeria, Parking Pizza is a pizza bar”</em>, featuring long-fermented dough and a wood-fired oven.",
   "glutenFree": "Food cooked over an open fire using wood and charcoal, such as steak and roasted vegetables, is naturally gluten-free."
  },
+ "lugares/barcelona-philosopheat": {
+  "_h": {
+   "description": "f44ac579163d",
+   "glutenFree": "517a56b7ced6"
+  },
+  "description": "<p>A brunch spot in the Eixample district that combines healthy food, speciality coffee and gluten-free pastries. The menu features avocado toast, bowls, sandwiches and sweet treats, as well as vegan options. ⁠⁠⁠⁠</p>\n<p>⁠</p>\n",
+  "glutenFree": "100% GF menu"
+ },
  "lugares/barcelona-quimet-i-quimet": {
   "_h": {
    "description": "113b2bc59fef",

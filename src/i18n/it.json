@@ -565,6 +565,14 @@
   "curiosity": "È il fratello “carnivoro” di Parking Pizza, il progetto nato in Carrer de Londres 98 con un’idea che loro stessi ripetono come un mantra: <em>“né ristorante né pizzeria, Parking Pizza è un bar che serve pizze”</em>, con impasto a lunga lievitazione e forno a legna.",
   "glutenFree": "Carboni ardenti di legna e carbone, bistecche e verdure alla griglia sono naturalmente senza glutine."
  },
+ "lugares/barcelona-philosopheat": {
+  "_h": {
+   "description": "f44ac579163d",
+   "glutenFree": "517a56b7ced6"
+  },
+  "description": "<p>Brunch nell'Eixample che unisce cibo sano, caffè di qualità e dolci senza glutine. Nel menu troverai toast all'avocado, bowl, panini e dolci, oltre a opzioni vegane. ⁠⁠⁠⁠</p>\n<p>⁠</p>\n",
+  "glutenFree": "Menu 100% senza glutine"
+ },
  "lugares/barcelona-quimet-i-quimet": {
   "_h": {
    "description": "113b2bc59fef",
