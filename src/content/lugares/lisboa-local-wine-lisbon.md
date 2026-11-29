@@ -1,0 +1,13 @@
+---
+name: "Local Wine Lisbon"
+destino: lisboa
+category: places
+order: 3
+zone: ""
+image: ""
+address: ""
+curiosity: ""
+glutenFree: ""
+---
+
+From The Vine (Tv. do Fala-Só 15C) se presenta como el primer wine tasting bar de Portugal. Solo con reserva. Su estrella es el "Wine & Cheese Lunch", premiado, con vinos escogidos uno a uno para representar cada región portuguesa.

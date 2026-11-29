@@ -1,0 +1,96 @@
+---
+import { getCollection, render } from 'astro:content';
+import { marked } from 'marked';
+import Base from '../../layouts/Base.astro';
+import Photo from '../../components/Photo.astro';
+import { CATEGORIES, FOOD, refSlug } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const destinos = await getCollection('destinos', (d) => !d.data.hidden);
+  return destinos.map((d) => ({ params: { slug: d.data.slug }, props: { destino: d } }));
+}
+const { destino } = Astro.props;
+const d = destino.data;
+const all = (await getCollection('lugares', (l) => !l.data.hidden && refSlug(l.data.destino) === d.slug))
+  .sort((a, b) => a.data.order - b.data.order || a.data.name.localeCompare(b.data.name));
+
+const groups = await Promise.all(
+  CATEGORIES.map(async (c) => ({
+    ...c,
+    items: await Promise.all(all.filter((l) => l.data.category === c.id).map(async (l) => ({ ...l, Content: (await render(l)).Content }))),
+  })),
+).then((g) => g.filter((x) => x.items.length));
+
+const n = (ids: string[]) => all.filter((l) => ids.includes(l.data.category)).length;
+const counters = [
+  { n: n(FOOD), label: 'TAVOLAS', href: '#' + (groups.find((g) => FOOD.includes(g.id))?.id ?? '') },
+  { n: n(['stays']), label: 'STAYS', href: '#stays' },
+  { n: n(['places']), label: 'PLACES', href: '#places' },
+];
+const inline = (s: string) => marked.parseInline(s) as string;
+const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q || `${name} ${d.title}`);
+---
+<Base title={d.title} active="tavolas" image={d.cover} description={`Dónde comer, dormir y qué hacer en ${d.title}: ${all.length} recomendaciones de Nonna a Tavola.`}>
+  <section class="quote">
+    {d.quote ? (
+      <>
+        <span class="eyebrow">{d.title}</span>
+        <blockquote>“{d.quote}”</blockquote>
+      </>
+    ) : (
+      <h1>{d.title}</h1>
+    )}
+  </section>
+
+  <section class="counters" aria-label="Resumen">
+    {counters.map((c) => (
+      <a href={c.n ? c.href : undefined}><b>{c.n}</b><span>{c.label}</span></a>
+    ))}
+  </section>
+
+  <nav class="cats" aria-label="Categorías">
+    <div>
+      {groups.map((g) => <a href={`#${g.id}`}>{g.label}<sup>{g.items.length}</sup></a>)}
+    </div>
+  </nav>
+
+  {groups.map((g) => (
+    <section class="cat" id={g.id}>
+      <header class="cat-head"><h2>{g.label}</h2><p>{g.sub}</p></header>
+      <div class="grid">
+        {g.items.map((l) => (
+          <article class="place" id={l.id}>
+            <Photo src={l.data.image} alt={l.data.name} label={l.data.name} sub={g.label} />
+            <h3>{l.data.name}</h3>
+            {l.data.zone && <p class="zone">{l.data.zone}</p>}
+            <div class="desc"><l.Content /></div>
+            {l.data.curiosity && (
+              <details>
+                <summary>Dato curioso</summary>
+                <div set:html={inline(l.data.curiosity)} />
+              </details>
+            )}
+            {l.data.glutenFree && (
+              <p class="gf"><b>Sin gluten · </b><Fragment set:html={inline(l.data.glutenFree)} /></p>
+            )}
+            {g.id !== 'places' || l.data.address ? (
+              <a class="addr" href={maps(l.data.address, l.data.name)} target="_blank" rel="noopener">
+                <svg width="16" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                {l.data.address || 'Ver en el mapa'}
+              </a>
+            ) : null}
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+</Base>
+
+<script>
+  {
+    const h = document.querySelector('.site-header') as HTMLElement | null;
+    const set = () => h && document.documentElement.style.setProperty('--header-h', h.offsetHeight - 1 + 'px');
+    set();
+    addEventListener('resize', set);
+  }
+</script>

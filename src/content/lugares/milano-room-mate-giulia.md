@@ -1,0 +1,13 @@
+---
+name: "Room Mate Giulia"
+destino: milano
+category: stays
+order: 3
+zone: ""
+image: ""
+address: ""
+curiosity: "fue el primer hotel que Urquiola diseñó íntegramente, y toma sus claves estéticas directamente de la historia cultural de la ciudad."
+glutenFree: ""
+---
+
+Boutique de 85 habitaciones firmado por Patricia Urquiola con DWA Design Studio. Decoración retro inspirada en la Milán de los años 60, con estampados atrevidos y mucho color: el más divertido y asequible de esta lista, y probablemente el mejor situado de todos.

@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { settings } from '../lib/site';
+const s = settings as typeof settings & { followLabel?: string };
+---
+<Base title="Contacto" active="contacto">
+  <section class="contact">
+    <h1>Contacto</h1>
+    {s.email && <p><a href={`mailto:${s.email}`}>{s.email}</a></p>}
+    {s.contactText && <p>{s.contactText}</p>}
+    {(s.instagram || s.facebook) && (
+      <>
+        <p>{s.followLabel || 'Seguir'}</p>
+        <p class="links">
+          {s.instagram && <a href={s.instagram} target="_blank" rel="noopener">Instagram</a>}
+          {s.facebook && <a href={s.facebook} target="_blank" rel="noopener">Facebook</a>}
+        </p>
+      </>
+    )}
+  </section>
+</Base>

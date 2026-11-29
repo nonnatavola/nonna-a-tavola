@@ -1,0 +1,9 @@
+---
+interface Props { src?: string; alt: string; label?: string; sub?: string; eager?: boolean }
+const { src, alt, label = alt, sub = '', eager = false } = Astro.props;
+---
+{src ? (
+  <div class="ph"><img src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" /></div>
+) : (
+  <div class="ph empty" aria-hidden="true"><div><span>{label}</span>{sub && <small>{sub}</small>}</div></div>
+)}

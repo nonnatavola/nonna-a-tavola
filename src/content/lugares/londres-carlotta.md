@@ -1,0 +1,13 @@
+---
+name: "Carlotta"
+destino: londres
+category: lunch-dinners
+order: 7
+zone: ""
+image: ""
+address: ""
+curiosity: "la casa la define como \"una carta de amor a la tradición italoamericana\", no es italiano de Italia, es italiano de Nueva York trasplantado a Londres."
+glutenFree: ""
+---
+
+Trattoria italoamericana de inspiración retro del grupo Big Mamma, con terraza en pleno Marylebone Village: pasta alla vodka casera, pescado entero asado, tiramisú y una buena carta de cócteles y vinos italianos, en un ambiente mullido y vintage. 4,8/5 con más de 16.000 reseñas.

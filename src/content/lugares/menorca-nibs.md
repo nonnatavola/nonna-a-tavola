@@ -1,0 +1,13 @@
+---
+name: "Nibs"
+destino: menorca
+category: mornings
+order: 4
+zone: ""
+image: ""
+address: ""
+curiosity: "solo walk-in, no aceptan reservas, así que madruga en verano. Reabrió hace poco en un espacio nuevo y más luminoso."
+glutenFree: "Tienen pan sin gluten casero de un horno menorquín 100% GF"
+---
+
+Healthy bar y café de especialidad en espacio renovado: bowls de granola con yogur griego, fruta y semillas (enormes), pancakes, porridge, tostadas, bagels, smoothies, Buddha bowls y opciones veganas.

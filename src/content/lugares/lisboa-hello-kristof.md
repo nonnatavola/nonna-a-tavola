@@ -1,0 +1,13 @@
+---
+name: "Hello Kristof"
+destino: lisboa
+category: mornings
+order: 7
+zone: ""
+image: ""
+address: ""
+curiosity: "es un espacio libre de portátiles la idea es desconectar y estar presente, así que nada de trabajar aquí. Tampoco aceptan reservas (primero que llega, primero que se sienta) Detalle que me encanta: la leche de avena es gratis."
+glutenFree: "tienen pan sin gluten como opción en la carta, así que puedes pedir casi cualquier tosta en versión GF salmón, aguacate, tamago, osso buco. También son aptos el chia pudding (confirma la granola) y el yogur griego con fruta."
+---
+
+Cafetería de especialidad pequeñita e íntima, con solo 16 asientos, y una de las mejores paradas de brunch de Lisboa. Carta casera con opciones veganas y no vegetarianas: tostas de pan de masa madre con salmón ahumado y mousse de cardamomo, aguacate machacado con ricotta de cabra y cebolla crujiente, el tamago (huevo mayo con mostaza de Dijon y alcaparras) o el osso buco desmigado con harissa. Para lo dulce, chia pudding, yogur griego con granola casera y bollería recién hecha.

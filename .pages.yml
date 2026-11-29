@@ -1,0 +1,219 @@
+# Editor de contenidos (Pages CMS · https://app.pagescms.org)
+# Cada cambio que guardes aquí se publica solo en la web en 1-2 minutos.
+
+media:
+  input: public/media
+  output: /media
+  rename: safe
+  categories: [image]
+
+content:
+  - name: lugares
+    label: Lugares (restaurantes, hoteles, planes)
+    type: collection
+    path: src/content/lugares
+    filename: "{destino}-{name}.md"
+    view:
+      fields: [name, destino, category, image]
+      primary: name
+      sort: [destino, name]
+      default:
+        sort: destino
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: destino
+        label: Destino (Tavola)
+        type: reference
+        required: true
+        description: La ciudad o zona donde está. Si no existe, créala antes en «Destinos».
+        options:
+          collection: destinos
+          search: "title"
+          value: "{slug}"
+          label: "{title}"
+      - name: category
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - name: mornings
+              label: Colazione (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: Foto cuadrada o vertical. Mejor en JPG y menos de 1 MB.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: destinos
+    label: Destinos (Tavolas)
+    type: collection
+    path: src/content/destinos
+    filename: "{slug}.md"
+    view:
+      fields: [title, country, order, cover]
+      primary: title
+      sort: [order, title]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: title
+        label: Nombre del destino
+        type: string
+        required: true
+      - name: slug
+        label: Dirección web (sin espacios ni acentos)
+        type: string
+        required: true
+        pattern:
+          regex: "^[a-z0-9-]+$"
+          message: "Solo minúsculas, números y guiones. Ej: lago-di-como"
+        description: Aparece en la URL, ej. nonnaatavola.com/tavolas/roma. No la cambies una vez publicada.
+      - name: country
+        label: País
+        type: string
+        required: true
+        description: En la portada los destinos se agrupan por país. Escríbelo siempre igual (ej. «Italia», «España»).
+      - name: cover
+        label: Foto de portada
+        type: image
+      - name: quote
+        label: Frase de entrada
+        type: text
+        description: La cita grande que abre la página del destino. Opcional.
+      - name: order
+        label: Orden en la portada
+        type: number
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: viajes
+    label: Tinny's trips (diario)
+    type: collection
+    path: src/content/viajes
+    filename: "{year}-{month}-{day}-{title}.md"
+    view:
+      fields: [title, date, draft]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Título
+        type: string
+        required: true
+      - name: date
+        label: Fecha
+        type: date
+        required: true
+      - name: cover
+        label: Foto de portada
+        type: image
+      - name: excerpt
+        label: Resumen corto
+        type: text
+      - name: body
+        label: Texto
+        type: rich-text
+      - name: draft
+        label: Borrador (no publicar todavía)
+        type: boolean
+
+  - name: acerca-de
+    label: Página «Acerca de»
+    type: file
+    path: src/content/paginas/acerca-de.md
+    fields:
+      - name: title
+        label: Título
+        type: string
+      - name: image
+        label: Foto principal
+        type: image
+      - name: body
+        label: Texto
+        type: rich-text
+      - name: quotes
+        label: Frases grandes (debajo del texto)
+        type: string
+        list: true
+      - name: gallery
+        label: Fotos del final
+        type: image
+        list: true
+
+  - name: ajustes
+    label: Ajustes de la web
+    type: file
+    path: src/data/settings.json
+    format: json
+    fields:
+      - name: siteTitle
+        label: Nombre de la web
+        type: string
+      - name: description
+        label: Descripción para Google
+        type: text
+      - name: homeIntro
+        label: Frase de la portada
+        type: string
+      - name: instagram
+        label: Enlace de Instagram
+        type: string
+      - name: facebook
+        label: Enlace de Facebook
+        type: string
+      - name: email
+        label: Email de contacto
+        type: string
+      - name: contactText
+        label: Texto de la página de contacto
+        type: text
+      - name: followLabel
+        label: Texto sobre los enlaces a redes
+        type: string

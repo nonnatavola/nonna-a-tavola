@@ -1,0 +1,13 @@
+---
+name: "Pandelino"
+destino: a-coruna
+category: mornings
+order: 3
+zone: ""
+image: ""
+address: ""
+curiosity: "el modelo es poco habitual y muy bonito de contar: en lugar de hornearlo todo ellos, funcionan como escaparate de obradores pequeños de la zona, vas a Pandelino y pruebas panes de varias casas gallegas en el mismo mostrador."
+glutenFree: "Tienen opciones sin gluten tanto en tienda como en obrador"
+---
+
+Es una bakery shop con dos almas: nada más entrar está la zona comercial con panes artesanales, muchos de ellos de obradores cercanos que les surten, y después la panadería degustación donde te sientas. Variedad amplia de panes de autor, de olivas negras, de olivas verdes, de tomate seco... Además de pan y bollería, venden galletas decoradas, zumos, lácteos, salados y cestas de regalo gourmet, con desayunos y cestas a domicilio.

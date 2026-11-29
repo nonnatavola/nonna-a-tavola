@@ -1,0 +1,13 @@
+---
+name: "Hotel Catalonia Porto"
+destino: oporto
+category: stays
+order: 3
+zone: ""
+image: ""
+address: ""
+curiosity: "tiene al lado dos imprescindibles muy distintos: las bodegas de la Real Companhia Velha (una de las casas de vino de Oporto más antiguas) y el Mercado do Bolhão, además de la catedral."
+glutenFree: ""
+---
+
+Hotel de 4★ muy bien situado junto a la bulliciosa Rua de Santa Catarina, con piscina, terraza, jardín, sauna, jacuzzi y servicio de masajes. Buena base para patear el centro a pie.

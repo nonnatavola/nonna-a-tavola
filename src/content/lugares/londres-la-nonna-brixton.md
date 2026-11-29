@@ -1,0 +1,13 @@
+---
+name: "La Nonna Brixton"
+destino: londres
+category: lunch-dinners
+order: 6
+zone: ""
+image: ""
+address: ""
+curiosity: "su torta de chocolate con una bola de helado de vainilla es lo más, y es casi imposible entrar sin reserva"
+glutenFree: ""
+---
+
+Italiano independiente de barrio dentro del bullicioso Market Row de Brixton, con platos de pasta fresca artesanal, buen precio y mucho ambiente; también take away y delivery.

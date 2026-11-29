@@ -1,0 +1,19 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+export async function getStaticPaths() {
+  const posts = await getCollection('viajes', (p) => !p.data.draft);
+  return posts.map((p) => ({ params: { slug: p.id }, props: { post: p } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+const fmt = (d: Date) => d.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base title={post.data.title} active="trips" image={post.data.cover} description={post.data.excerpt || undefined}>
+  <article class="prose">
+    <h1>{post.data.title}</h1>
+    <p class="meta">{fmt(post.data.date)}</p>
+    {post.data.cover && <img src={post.data.cover} alt="" />}
+    <Content />
+  </article>
+</Base>

@@ -1,0 +1,13 @@
+---
+name: "Breakfast Lovers Graça"
+destino: lisboa
+category: mornings
+order: 2
+zone: ""
+image: ""
+address: ""
+curiosity: "empezaron como un solo local escondido en Misericórdia y hoy tienen sedes repartidas entre Lisboa, Porto y Portimão una de ellas directamente bautizada \"Tram 28\", porque el tranvía pasa por la puerta."
+glutenFree: "de los mejores de la lista para desayunar. Tienen pan sin gluten y figuran con \"opciones sem glúten\" en las guías, así que los Benedict se pueden pedir adaptados."
+---
+
+Mini cadena lisboeta obsesionada con una cosa: el huevo escalfado. Su lema es *"Best Benedict in this crazy world"* y lo defienden con hasta nueve versiones de eggs Benedict, además de una carta larga de tostas abiertas, pancakes, zumos recién hechos y bowls de yogur con açaí y fruta.

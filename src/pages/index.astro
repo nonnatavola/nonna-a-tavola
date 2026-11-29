@@ -1,0 +1,38 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import { settings, link, refSlug } from '../lib/site';
+
+const destinos = (await getCollection('destinos', (d) => !d.data.hidden)).sort((a, b) => a.data.order - b.data.order);
+const lugares = await getCollection('lugares', (l) => !l.data.hidden);
+const count = (slug: string) => lugares.filter((l) => refSlug(l.data.destino) === slug).length;
+
+// Group by country, keeping the order of the first destination of each country.
+const countries: { name: string; items: typeof destinos }[] = [];
+for (const d of destinos) {
+  const name = d.data.country || 'Otros destinos';
+  let g = countries.find((c) => c.name === name);
+  if (!g) countries.push((g = { name, items: [] }));
+  g.items.push(d);
+}
+---
+<Base active="tavolas">
+  <h1 class="sr-only">{settings.siteTitle}</h1>
+  <div class="home">
+    {countries.map((c, ci) => (
+      <section class="country" aria-labelledby={`c-${ci}`}>
+        <h2 class="country-name" id={`c-${ci}`}>{c.name}</h2>
+        <div class="grid">
+          {c.items.map((d, i) => (
+            <a class="city-card" href={link(`/tavolas/${d.data.slug}/`)}>
+              <Photo src={d.data.cover} alt={d.data.title} label={d.data.title} eager={ci === 0 && i < 3} />
+              <h3>{d.data.title}</h3>
+              <span class="count">{count(d.data.slug)} recomendaciones</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>

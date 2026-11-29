@@ -1,0 +1,13 @@
+---
+name: "A Taberna de Cunqueiro"
+destino: a-coruna
+category: lunch-dinners
+order: 6
+zone: ""
+image: ""
+address: ""
+curiosity: "el nombre es un homenaje a Álvaro Cunqueiro, el escritor mindoniense que es, además de uno de los grandes de las letras gallegas, el autor gastronómico más importante de Galicia, firmó *A cociña galega* y *Viaje por los montes y chimeneas de Galicia*, y convirtió la comida gallega en literatura. Ponerle su nombre a una taberna de pulpo y empanada es una declaración de principios: aquí se come lo que él escribió."
+glutenFree: "A favor: pulpo con cachelos, marisco y carnes a la plancha son naturalmente sin gluten y son justo lo que mejor hacen."
+---
+
+En plena Ciudad Vieja, a dos pasos de María Pita. Cocina tradicional gallega, casera y de mercado, con producto de primera calidad y un ambiente cálido que es medio secreto del éxito.Platos estrella: el pulpo (lo señalan todas las reseñas como la firma de la casa, con cachelos), la empanada gallega y el marisco.

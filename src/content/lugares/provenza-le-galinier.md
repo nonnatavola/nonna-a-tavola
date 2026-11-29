@@ -1,0 +1,13 @@
+---
+name: "Le Galinier"
+destino: provenza
+category: stays
+order: 3
+zone: ""
+image: ""
+address: ""
+curiosity: ""
+glutenFree: ""
+---
+
+B&B de Beaumier en una bastide provenzal del siglo XVIII con solo 6 alojamientos individuales en parque privado al pie del Luberon, a las puertas de Lourmarin (uno de los pueblos más bonitos de Francia). Tiene Café-Épicerie propio en la Place du Moulin y la tienda "Les Commissions". Piscina espectacular.

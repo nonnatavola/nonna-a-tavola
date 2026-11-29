@@ -1,0 +1,13 @@
+---
+name: "Sfoorno"
+destino: milano
+category: mornings
+order: 2
+zone: "Lambrate"
+image: "/media/milano/sfoorno.jpg"
+address: ""
+curiosity: "el proyecto nace en 2018 del encuentro con Antonio Giacomini, que venía del mundo de las finanzas y se pasó al pan. Su lema lo resume: \"compartimos nuestra pasión por el pan y por la pizza, la buena pizza\". Van ya por dos direcciones en Milán y siguen expandiéndose."
+glutenFree: "sin información oficial."
+---
+
+Panadería contemporánea con doble vida: por la mañana, viennoiserie y café de especialidad (croissants rellenos, cinnamon rolls, pain suisse, babka, sfogliati); al mediodía y por la noche, pizza alla pala y aperitivo con copa de vino.

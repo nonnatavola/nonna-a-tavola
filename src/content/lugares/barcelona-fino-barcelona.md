@@ -1,0 +1,13 @@
+---
+name: "Fino Barcelona"
+destino: barcelona
+category: lunch-dinners
+order: 3
+zone: ""
+image: ""
+address: ""
+curiosity: "el nombre es un triple juego, \"fino\" por el vino de Jerez, por el buen gusto y por su propia \"gilda Fina\", la versión de la casa del pincho clásico, que han convertido en seña de identidad."
+glutenFree: "Muchas opciones sin gluten"
+---
+
+Bar de tapas y bar de vinos a la vez: ellos mismos lo venden como *"comida, cócteles y buena música"*. La carta arranca con una sección de salazones que es casi su firma: gilda comú, gilda seitó, gilda Fina y anchoa del Cantábrico, más platos especiales y una buena carta de vinos naturales. Las reseñas coinciden en que todo lo que se pide gusta

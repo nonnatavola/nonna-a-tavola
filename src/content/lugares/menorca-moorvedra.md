@@ -1,0 +1,13 @@
+---
+name: "Moorvedra"
+destino: menorca
+category: stays
+order: 1
+zone: ""
+image: ""
+address: ""
+curiosity: "su dirección lo dice todo está en el Camí de Macarella, la carretera que lleva a una de las calas más míticas de la isla, y a solo 10 minutos de Ciutadella. Posición estratégica perfecta para playear por el sur."
+glutenFree: ""
+---
+
+Casa de campo menorquina reformada en medio de un paisaje de olivos y acebuches, con 25-26 habitaciones y suites repartidas en más de 70 hectáreas, piscina exterior, wifi y parking. Solo adultos.
