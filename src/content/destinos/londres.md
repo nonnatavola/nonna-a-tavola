@@ -1,11 +1,8 @@
 ---
-title: "Londres"
+title: Londres
 slug: londres
-country: "Reino Unido"
+country: Reino Unido
+cover: /media/fe5d9c1903b9f778999b8ac49ba617fd.jpg
 order: 11
-cover: "/media/londres/carlotta.jpg"
-quote: ""
-lat: 51.5072
-lng: -0.1276
-radius: 0.3
+hidden: false
 ---
