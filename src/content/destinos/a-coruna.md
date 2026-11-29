@@ -8,6 +8,6 @@ quote: Es una mezcla de ciudad viva y refugio tranquilo. Un café mirando al
   el Orzán cuando todo lo demás se calla. Es hogar, aunque no siempre lo sea
 order: 6
 hidden: false
-lat: 43.345462
-lng: -8.413852
+coords: "43.3623, -8.4115"
+radius: "0.25"
 ---

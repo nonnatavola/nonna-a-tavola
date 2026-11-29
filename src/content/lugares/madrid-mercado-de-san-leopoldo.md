@@ -8,8 +8,7 @@ image: ""
 address: ""
 curiosity: ""
 glutenFree: ""
-lat: 40.469459
-lng: -3.690181
+coords: "40.469459, -3.690181"
 ---
 
 

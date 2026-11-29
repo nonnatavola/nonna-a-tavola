@@ -8,8 +8,7 @@ image: "/media/barcelona/la-papa.jpg"
 address: ""
 curiosity: "su chia pudding con mango, maracuyá y lima es vegano y sin gluten a la vez, y está disponible tanto en Barcelona como en Madrid."
 glutenFree: "opciones GF marcadas en carta."
-lat: 41.389809
-lng: 2.157737
+coords: "41.389809, 2.157737"
 ---
 
 Café de especialidad y brunch en uno de los locales más bonitos de la ciudad, con carta saludable y opciones veganas y vegetarianas.

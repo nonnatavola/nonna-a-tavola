@@ -8,8 +8,7 @@ image: "/media/lago-di-como/hotel-tremezzo.jpg"
 address: ""
 curiosity: "el hotel se construyó entre 1908 y 1910 con proyecto del arquitecto Costantino Ferrario y alojó a la élite del Grand Tour y a divas como Greta Garbo, que lo definió como su refugio favorito. Hoy es Preferred Legend."
 glutenFree: ""
-lat: 45.982553
-lng: 9.217561
+coords: "45.982553, 9.217561"
 ---
 
 El aperitivo de postal del lago. A primera hora de la tarde arranca el "aperitivo buzz": más de 500 velas encendiéndose sobre las mesas. También sirven almuerzos, cócteles y copas durante todo el día.

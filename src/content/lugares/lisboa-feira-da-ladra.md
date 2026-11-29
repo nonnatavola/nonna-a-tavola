@@ -8,8 +8,7 @@ image: "/media/lisboa/feira-da-ladra.jpg"
 address: ""
 curiosity: "es la feria más antigua de la ciudad se remonta a tiempos afonsinos: en 1273 Don Alfonso III ordenó que se celebrara junto a la Alcazaba. Pasó por el Rossio, se movió tras el terremoto de 1755 y acabó en Santa Clara. El nombre, literalmente \"feria de la ladrona\", viene de su fama histórica de mercado de lo perdido y lo robado. Sérgio Godinho le dedicó una canción."
 glutenFree: ""
-lat: 38.715393
-lng: -9.125929
+coords: "38.715393, -9.125929"
 ---
 
 El rastro de Lisboa: antigüedades, vinilos, azulejos sueltos, ropa vintage, artesanía y mucho trasto maravilloso. Solo martes y sábados, de 9:00 a 18:00, y lo bueno se pilla a primera hora. Alrededor tienes terrazas para rematar la mañana.

@@ -4,6 +4,11 @@ import { z } from 'astro/zod';
 
 // Number that may be missing, empty or null (the CMS can save any of these).
 const coord = z.preprocess((v) => (v === '' || v === null || v === undefined ? undefined : Number(v)), z.number().optional());
+// "41.8906, 12.4711" (as copied from Google Maps) -> lat/lng.
+const withCoords = <T extends { coords?: string | null; lat?: number; lng?: number }>(d: T) => {
+  const m = String(d.coords ?? '').match(/(-?\d+(?:\.\d+)?)\s*[,; ]\s*(-?\d+(?:\.\d+)?)/);
+  return m ? { ...d, lat: +m[1], lng: +m[2] } : d;
+};
 
 const destinos = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/destinos' }),
@@ -11,6 +16,7 @@ const destinos = defineCollection({
     title: z.string(),
     slug: z.string(),
     country: z.string().nullish().transform((v) => v ?? ''),
+    coords: z.string().nullish(),
     lat: coord,
     lng: coord,
     radius: coord,
@@ -18,7 +24,7 @@ const destinos = defineCollection({
     cover: z.string().nullish().transform((v) => v ?? ''),
     quote: z.string().nullish().transform((v) => v ?? ''),
     hidden: z.boolean().optional().default(false),
-  }),
+  }).transform(withCoords),
 });
 
 const lugares = defineCollection({
@@ -33,11 +39,12 @@ const lugares = defineCollection({
     address: z.string().nullish().transform((v) => v ?? ''),
     curiosity: z.string().nullish().transform((v) => v ?? ''),
     glutenFree: z.string().nullish().transform((v) => v ?? ''),
+    coords: z.string().nullish(),
     lat: coord,
     lng: coord,
     geoStatus: z.string().optional().nullable(),
     hidden: z.boolean().optional().default(false),
-  }),
+  }).transform(withCoords),
 });
 
 const viajes = defineCollection({

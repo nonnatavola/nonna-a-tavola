@@ -8,6 +8,6 @@ quote: "Milano è una città che non ha bisogno di attirare l’attenzione: ti
   il tempo, la gente, la vita…  è proprio lì che nasce il suo fascino"
 order: 2
 hidden: false
-lat: 45.464194
-lng: 9.189635
+coords: "45.4642, 9.19"
+radius: "0.25"
 ---

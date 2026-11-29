@@ -78,14 +78,10 @@ content:
         label: Dirección
         type: string
         description: Se convierte en un enlace a Google Maps.
-      - name: lat
-        label: Latitud (mapa)
-        type: number
-        description: Se rellena sola al guardar. Si el punto sale mal en el mapa, en Google Maps haz clic derecho sobre el sitio, copia las coordenadas y pega aquí el primer número.
-      - name: lng
-        label: Longitud (mapa)
-        type: number
-        description: El segundo número de las coordenadas de Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
       - name: geoStatus
         type: string
         hidden: true
@@ -137,17 +133,14 @@ content:
       - name: order
         label: Orden en la portada
         type: number
-      - name: lat
-        label: Latitud del centro (mapa)
-        type: number
-        description: Se rellena sola si la dejas vacía.
-      - name: lng
-        label: Longitud del centro (mapa)
-        type: number
+      - name: coords
+        label: Coordenadas del centro (mapa)
+        type: string
+        description: Se rellenan solas si las dejas vacías. Formato de Google Maps (ej. 41.9028, 12.4964).
       - name: radius
         label: Tamaño de la zona (mapa)
-        type: number
-        description: En grados. 0.25 para una ciudad, 0.5 para una isla, 1 para una región.
+        type: string
+        description: En grados. 0.25 para una ciudad, 0.5 para una isla, 1 para una región. Sirve para buscar los sitios nuevos en la zona correcta.
       - name: hidden
         label: Ocultar en la web
         type: boolean

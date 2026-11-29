@@ -43,6 +43,12 @@ const get = (fm, k) => {
   return m[1].trim().replace(/^["']|["']$/g, '');
 };
 const num = (v) => (v === '' || v === 'null' || isNaN(+v) ? null : +v);
+// coords: "41.8906, 12.4711" (el mismo formato que copia Google Maps)
+const coordsOf = (fm) => {
+  const m = get(fm, 'coords').match(/(-?\d+(?:\.\d+)?)\s*[,; ]\s*(-?\d+(?:\.\d+)?)/);
+  return m ? { lat: +m[1], lng: +m[2] } : null;
+};
+const setCoords = (fm, r) => set(fm, 'coords', `"${r.lat}, ${r.lng}"`);
 function set(fm, k, v) {
   const line = `${k}: ${v}`;
   return new RegExp(`^${k}:.*$`, 'm').test(fm) ? fm.replace(new RegExp(`^${k}:.*$`, 'm'), line) : fm + '\n' + line;
@@ -57,10 +63,10 @@ const cities = {};
 for (const file of dir('src/content/destinos')) {
   let { fm, body } = read(file);
   const slug = get(fm, 'slug');
-  let lat = num(get(fm, 'lat')), lng = num(get(fm, 'lng'));
-  if (lat === null || lng === null) {
+  let { lat, lng } = coordsOf(fm) ?? { lat: null, lng: null };
+  if (lat === null) {
     const r = await search({ q: [get(fm, 'title'), get(fm, 'country')].filter(Boolean).join(', ') });
-    if (r) { ({ lat, lng } = r); fm = set(set(fm, 'lat', lat), 'lng', lng); write(file, fm, body); changed++; console.log('destino', slug, r); }
+    if (r) { ({ lat, lng } = r); fm = setCoords(fm, r); write(file, fm, body); changed++; console.log('destino', slug, r); }
   }
   cities[slug] = { lat, lng, radius: num(get(fm, 'radius')) ?? 0.3, title: get(fm, 'title') };
 }
@@ -69,7 +75,7 @@ for (const file of dir('src/content/destinos')) {
 const strip = (n) => n.replace(/^(visitar|desayunar en|merendar en|copa de vino pre cena|hotel)\s+/i, '').replace(/\s*\(.*?\)\s*/g, ' ').replace(/\s+[–-]\s+.*$/, '').trim();
 for (const file of dir('src/content/lugares')) {
   let { fm, body } = read(file);
-  if (num(get(fm, 'lat')) !== null && num(get(fm, 'lng')) !== null) continue;
+  if (coordsOf(fm)) continue;
   if (get(fm, 'geoStatus') === 'notfound') continue;
   const c = cities[(get(fm, 'destino').split('/').pop() || '').replace(/\.md$/, '')];
   if (!c || c.lat === null) continue;
@@ -92,7 +98,7 @@ for (const file of dir('src/content/lugares')) {
     try { r = await photon(q, c); } catch (e) { console.error(e.message); }
     if (r && (Math.abs(r.lat - c.lat) > c.radius * 1.5 || Math.abs(r.lng - c.lng) > c.radius * 1.5)) r = null;
   }
-  if (r) { fm = set(set(fm, 'lat', r.lat), 'lng', r.lng); fm = fm.replace(/^geoStatus:.*\n?/m, ''); console.log('ok', name, r); }
+  if (r) { fm = setCoords(fm, r); fm = fm.replace(/^geoStatus:.*\n?/m, ''); console.log('ok', name, r); }
   else { fm = set(fm, 'geoStatus', 'notfound'); console.log('NO', name); }
   write(file, fm.trimEnd(), body); changed++;
 }

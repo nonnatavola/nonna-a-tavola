@@ -8,8 +8,7 @@ image: "/media/londres/honest-burgers.jpg"
 address: ""
 curiosity: "sus patatas con sal de romero vienen incluidas con la hamburguesa, no se cobran aparte, y son el sello de la casa."
 glutenFree: "de los mejores de Londres, tienen hamburguesas sin gluten, las patatas con romero son naturalmente sin gluten y los aros de cebolla también."
-lat: 51.515444
-lng: -0.204862
+coords: "51.515444, -0.204862"
 ---
 
 Hamburguesería británica nacida en Brixton en 2011, que hace casi todo en casa, tienen carnicería propia, y con menús locales distintos en cada restaurante, con hamburguesas y cervezas específicas de cada barrio.

@@ -8,8 +8,7 @@ image: "/media/roma/forno-conti.jpg"
 address: ""
 curiosity: "detrás está Sergio Conti, panadero de cuarta generación, que abrió este sitio a finales de 2021 y en apenas cuatro años se ha convertido en un local \"ya histórico\" de la hostelería romana, con el debate abierto de si es el mejor forno de la ciudad. El local es tan poco italiano en su diseño que casi parece ajeno al barrio. Y la saga sigue creciendo: en julio de 2026 abrieron Cafè Conti a pocos metros, y la casa tiene ya tres patas (Forno, Bistrot y Magazzino)."
 glutenFree: "La Pasticciera (Via Varese 43) está a diez minutos andando y es 100 % sin gluten"
-lat: 41.892409
-lng: 12.502862
+coords: "41.892409, 12.502862"
 ---
 
 Obrador artesanal + cafetería moderna de *specialty coffee*,a diferencia de los anteriores, clásicos romanos, aquí saltamos a la modernez. En el mostrador: cornetti simples y hojaldrados, brioches, maritozzi (también en versión salada), babka y carrot cake imprescindibles, crostate, quiches, focaccia blanca genovesa, pizzas y bocadillos rellenos como el de alcachofa y pecorino.

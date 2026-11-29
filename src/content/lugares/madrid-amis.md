@@ -8,8 +8,7 @@ image: ""
 address: ""
 curiosity: "\"amis\" es \"amigos\" en francés y el sitio está literalmente construido sobre eso: sus creadores dejaron París para montar este rincón en Madrid, y la sensación que todo el mundo describe es la de estar en casa de unos amigos."
 glutenFree: "vinos naturales, quesos, carnes y verduras de temporada. Carta corta y servicio muy cercano, así que te lo repasan plato a plato si avisas."
-lat: 40.427364
-lng: -3.710065
+coords: "40.427364, -3.710065"
 ---
 
 Wine bar de vino natural abierto por tres parisinos en una calle tranquila entre el bullicio de Conde Duque y el aire castizo del centro de Madrid. La fórmula: cocina de mercado directa y de temporada más muchos vinos naturales por copa. Es un local súper acogedor, servicio atento y cercano y, sobre todo, la recomendación de vinos, que es donde brillan. Ellos lo resumen así: *"la idea de Amis era crear un lugar muy cálido y acogedor donde se puedan compartir buenos momentos entre amigos"*, y Vogue dio el objetivo por "más que cumplido" a los tres meses de abrir.

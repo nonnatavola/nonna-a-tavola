@@ -8,8 +8,7 @@ image: "/media/milano/portrait.jpg"
 address: ""
 curiosity: "el edificio es el antiguo Seminario Arzobispal que mandó construir San Carlos Borromeo en el siglo XVI. Durante más de cuatro siglos la Iglesia mantuvo ese claustro cerrado a la ciudad: solo se abrió al público en diciembre de 2022, cuando los Ferragamo lo convirtieron en hotel. La bautizaron Piazza del Quadrilatero porque el barrio de la moda, con sus 450 marcas, no tenía plaza propia. Hoy es paso peatonal entre Corso Venezia y Via Sant'Andrea, y sede de instalaciones artísticas durante la Design Week."
 glutenFree: ""
-lat: 45.468146
-lng: 9.197861
+coords: "45.468146, 9.197861"
 ---
 
 El bar-restaurante 10_11 del hotel Portrait de la familia Ferragamo (Lungarno Collection) se asoma a una plaza porticada de 2.800 m² con jardín y logia: cócteles de autor a la hora dorada, cocina italiana para compartir y un brunch dominical que se ha vuelto ritual. Premiado además como mejor desayuno de Italia en 2024 y 2025, así que sirve tanto para tu sección de desayunos como para la de copas.

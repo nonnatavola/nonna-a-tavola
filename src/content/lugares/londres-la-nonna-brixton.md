@@ -8,8 +8,7 @@ image: "/media/londres/la-nonna-brixton.jpg"
 address: ""
 curiosity: "su torta de chocolate con una bola de helado de vainilla es lo más, y es casi imposible entrar sin reserva"
 glutenFree: ""
-lat: 51.462011
-lng: -0.113724
+coords: "51.462011, -0.113724"
 ---
 
 Italiano independiente de barrio dentro del bullicioso Market Row de Brixton, con platos de pasta fresca artesanal, buen precio y mucho ambiente; también take away y delivery.

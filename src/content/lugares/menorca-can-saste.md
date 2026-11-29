@@ -8,8 +8,7 @@ image: "/media/menorca/can-saste.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""
-lat: 39.986817
-lng: 4.092563
+coords: "39.986817, 4.092563"
 ---
 
 

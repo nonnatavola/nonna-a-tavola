@@ -8,8 +8,7 @@ image: "/media/londres/sessions-arts-club.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""
-lat: 51.522635
-lng: -0.105959
+coords: "51.522635, -0.105959"
 ---
 
 
