@@ -37,6 +37,7 @@ const lugares = defineCollection({
     order: z.coerce.number().default(99),
     zone: z.string().nullish().transform((v) => v ?? ''),
     image: z.string().nullish().transform((v) => v ?? ''),
+    gallery: z.array(z.string().nullish()).nullish().transform((v) => (v ?? []).filter((x): x is string => !!x)),
     address: z.string().nullish().transform((v) => v ?? ''),
     curiosity: z.string().nullish().transform((v) => v ?? ''),
     glutenFree: z.string().nullish().transform((v) => v ?? ''),

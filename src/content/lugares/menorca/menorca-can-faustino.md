@@ -9,6 +9,9 @@ address: ""
 curiosity: ""
 glutenFree: ""
 geoStatus: notfound
+gallery:
+  - /media/menorca/can-faustino-2.jpg
+  - /media/menorca/can-faustino-3.jpg
 ---
 
 

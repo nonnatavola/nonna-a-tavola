@@ -9,6 +9,9 @@ address: ""
 curiosity: ""
 glutenFree: ""
 coords: "39.986817, 4.092563"
+gallery:
+  - /media/menorca/can-saste-2.jpg
+  - /media/menorca/can-saste-3.jpg
 ---
 
 

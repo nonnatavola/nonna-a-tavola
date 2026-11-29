@@ -9,6 +9,9 @@ address: ""
 curiosity: ""
 glutenFree: ""
 geoStatus: notfound
+gallery:
+  - /media/a-coruna/aperitivo-bonilla-2.jpg
+  - /media/a-coruna/aperitivo-bonilla-3.jpg
 ---
 
 

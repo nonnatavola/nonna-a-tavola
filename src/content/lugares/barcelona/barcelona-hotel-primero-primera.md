@@ -9,6 +9,8 @@ address: ""
 curiosity: "fue la casa de la familia Pérez-Sala, construida en 1955 para ocho hermanos, uno, Luis Pérez-Sala, fue piloto de Fórmula 1, y la madre seguía viviendo con 98 años en el \"primero primera\" del edificio, de donde viene el nombre."
 glutenFree: ""
 coords: "41.400392, 2.129738"
+gallery:
+  - /media/barcelona/hotel-primero-primera-2.jpg
 ---
 
 Boutique íntimo con piscina y jardín, salones de aire club británico y carácter de casa vivida, a 15 min del centro en uno de los barrios más tranquilos y más privilegiados de la ciudad.
