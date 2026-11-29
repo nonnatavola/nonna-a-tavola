@@ -301,6 +301,16 @@
   "description": "<p>Panetteria e ristorante dove iniziare la giornata con prodotti a lievitazione naturale, brunch e caffè di qualità o concluderla con una cena più elaborata. ⁠⁠⁠⁠</p>\n",
   "curiosity": "Cambia carattere nel corso della giornata: dalla panetteria e dal brunch passa a servire piatti cucinati alla piastra, pesce e pasta fatta in casa la sera. ⁠"
  },
+ "lugares/bali-fish-market": {
+  "_h": {
+   "description": "8e3ad0b3fddb",
+   "curiosity": "86d4e3ed57da",
+   "glutenFree": "b805dd3da23f"
+  },
+  "description": "<p>Ristorante di pesce fresco e sushi con influenze giapponesi e peruviane, cocktail e atmosfera tropicale. È importante prenotare, è sempre pieno e l'atmosfera è davvero fantastica.</p>\n",
+  "curiosity": "La sua idea prende spunto dal Paia Fish Market delle Hawaii, fondato nel 1989, e lo combina con la cucina giapponese e peruviana. ⁠",
+  "glutenFree": "Tante opzioni senza glutine e sono davvero attenti a questo aspetto"
+ },
  "lugares/bali-joy-cafe-and-bakery": {
   "_h": {
    "description": "156204dd0b04",

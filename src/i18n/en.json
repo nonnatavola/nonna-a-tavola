@@ -301,6 +301,16 @@
   "description": "<p>A bakery and restaurant where you can start the day with sourdough, brunch and speciality coffee, or round it off with a more elaborate dinner. ⁠⁠⁠⁠</p>\n",
   "curiosity": "It changes character throughout the day: from a bakery and brunch spot, it transforms into a place serving grilled dishes, fish and homemade pasta in the evening. ⁠"
  },
+ "lugares/bali-fish-market": {
+  "_h": {
+   "description": "8e3ad0b3fddb",
+   "curiosity": "86d4e3ed57da",
+   "glutenFree": "b805dd3da23f"
+  },
+  "description": "<p>A restaurant serving fresh fish and sushi with Japanese and Peruvian influences, cocktails and a tropical atmosphere. It’s essential to book – it’s always packed and has a great atmosphere.</p>\n",
+  "curiosity": "His concept draws inspiration from the Paia Fish Market in Hawaii, founded in 1989, and combines it with Japanese and Peruvian cuisine. ⁠",
+  "glutenFree": "Plenty of gluten-free options and they’re very attentive to this sort of thing"
+ },
  "lugares/bali-joy-cafe-and-bakery": {
   "_h": {
    "description": "156204dd0b04",
