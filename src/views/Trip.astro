@@ -1,0 +1,109 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import { catLabel, fmtMonth, href, langFromPath, placeCity, refSlug, t, tr } from '../lib/i18n';
+
+interface Props { post: CollectionEntry<'viajes'> }
+const lang = langFromPath(Astro.url.pathname);
+const { post } = Astro.props;
+const d = post.data;
+const k = `viajes/${post.id}`;
+const { Content } = await render(post);
+const city = (await getCollection('destinos')).find((x) => x.data.slug === refSlug(d.destino));
+const cityTitle = city ? (tr(lang, `destinos/${city.data.slug}`, 'title') ?? city.data.title) : '';
+const all = await getCollection('lugares', (l) => !l.data.hidden);
+
+// Places are written by name in the editor; match them (first inside the trip's city).
+const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const findPlace = (v: string) => {
+  const n = norm(v);
+  if (!n) return undefined;
+  const pool = [...all.filter((l) => city && placeCity(l) === city.data.slug), ...all];
+  return (
+    pool.find((l) => l.id === refSlug(v)) ??
+    pool.find((l) => norm(l.data.name) === n) ??
+    pool.find((l) => norm(l.data.name).includes(n) || n.includes(norm(l.data.name)))
+  );
+};
+const places = [...new Set(d.lugares.map(findPlace).filter((l): l is NonNullable<typeof l> => !!l))];
+
+const title = tr(lang, k, 'title') ?? d.title;
+const excerpt = tr(lang, k, 'excerpt') ?? d.excerpt;
+const when = tr(lang, k, 'when') ?? (d.when || fmtMonth(lang, d.date));
+const body = tr(lang, k, 'body');
+const captions = tr<string[]>(lang, k, 'captions');
+const photos = d.photos.map((p, i) => ({ ...p, caption: captions?.[i] || p.caption }));
+---
+<Base title={title} active="trips" image={d.cover} description={excerpt || undefined}>
+  <article class="trip">
+    <header class="trip-hero">
+      <span class="eyebrow">{[cityTitle, when].filter(Boolean).join(' · ')}</span>
+      <h1>{title}</h1>
+      {excerpt && <p class="lead">{excerpt}</p>}
+    </header>
+
+    {d.cover && <div class="trip-cover"><img src={d.cover} alt="" /></div>}
+
+    <div class="trip-text">{body ? <Fragment set:html={body} /> : <Content />}</div>
+
+    {photos.length > 0 && (
+      <section class="strip" aria-label={t(lang, 'photosLabel')}>
+        <div class="strip-head">
+          <h2>{t(lang, 'tripPhotos')}</h2>
+          <div class="strip-nav">
+            <button type="button" data-dir="-1" aria-label={t(lang, 'prev')}>←</button>
+            <button type="button" data-dir="1" aria-label={t(lang, 'next')}>→</button>
+          </div>
+        </div>
+        <div class="strip-track" tabindex="0">
+          {photos.map((p) => (
+            <figure>
+              <img src={p.image} alt={p.caption || ''} loading="lazy" />
+              {p.caption && <figcaption>{p.caption}</figcaption>}
+            </figure>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {places.length > 0 && (
+      <section class="trip-places">
+        <h2>{t(lang, 'whereIAte')}</h2>
+        <div class="grid">
+          {places.map((l) => (
+            <a class="city-card" href={href(lang, `/tavolas/${placeCity(l)}/`) + '#' + l.id}>
+              <Photo src={l.data.image} alt={l.data.name} label={l.data.name} sub={catLabel(l.data.category)} />
+              <h3>{l.data.name}</h3>
+              <span class="count">{catLabel(l.data.category)}{l.data.zone ? ` · ${l.data.zone}` : ''}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {city && (
+      <p class="trip-links">
+        <a class="map-link" href={href(lang, `/tavolas/${city.data.slug}/`)}>{t(lang, 'fullGuide', { city: cityTitle })}</a>
+        <a class="map-link" href={href(lang, '/mapa/') + '#' + city.data.slug}>{t(lang, 'seeOnMap')}</a>
+      </p>
+    )}
+  </article>
+
+  <script>
+    {
+      const track = document.querySelector('.strip-track') as HTMLElement | null;
+      document.querySelectorAll('.strip-nav button').forEach((b) =>
+        b.addEventListener('click', () => {
+          if (!track) return;
+          const step = (track.querySelector('figure') as HTMLElement | null)?.offsetWidth ?? 400;
+          track.scrollBy({ left: Number((b as HTMLElement).dataset.dir) * (step + 16), behavior: 'smooth' });
+        }),
+      );
+      track?.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') track.scrollBy({ left: 400, behavior: 'smooth' });
+        if (e.key === 'ArrowLeft') track.scrollBy({ left: -400, behavior: 'smooth' });
+      });
+    }
+  </script>
+</Base>

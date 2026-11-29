@@ -1,5 +1,7 @@
 # Editor de contenidos (Pages CMS · https://app.pagescms.org)
-# Cada cambio que guardes aquí se publica solo en la web en 1-2 minutos.
+# Cada cambio que guardes aquí se publica solo en la web en 2-3 minutos,
+# traducido al inglés y al italiano.
+# Para una ciudad nueva: crea el destino y pide que se añada su sección «Lugares · Ciudad».
 
 media:
   input: public/media
@@ -8,33 +10,848 @@ media:
   categories: [image]
 
 content:
-  - name: lugares
-    label: Lugares (restaurantes, hoteles, planes)
+  - name: lugares-roma
+    label: "Lugares · Roma"
     type: collection
-    path: src/content/lugares
-    filename: "{destino}-{name}.md"
+    path: src/content/lugares/roma
+    filename: "roma-{name}.md"
     view:
-      fields: [name, destino, category, image]
+      fields: [name, category, image]
       primary: name
-      sort: [destino, name]
+      sort: [name, category]
       default:
-        sort: destino
+        sort: name
         order: asc
     fields:
       - name: name
         label: Nombre del sitio
         type: string
         required: true
-      - name: destino
-        label: Destino (Tavola)
-        type: reference
+      - name: category
+        label: Categoría
+        type: select
         required: true
-        description: La ciudad o zona donde está. Si no existe, créala antes en «Destinos».
         options:
-          collection: destinos
-          search: "title"
-          value: "{slug}"
-          label: "{title}"
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: Foto cuadrada o vertical. Mejor en JPG y menos de 1 MB.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-milano
+    label: "Lugares · Milano"
+    type: collection
+    path: src/content/lugares/milano
+    filename: "milano-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: category
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: Foto cuadrada o vertical. Mejor en JPG y menos de 1 MB.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-lago-di-como
+    label: "Lugares · Lago di Como"
+    type: collection
+    path: src/content/lugares/lago-di-como
+    filename: "lago-di-como-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: category
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: Foto cuadrada o vertical. Mejor en JPG y menos de 1 MB.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-barcelona
+    label: "Lugares · Barcelona"
+    type: collection
+    path: src/content/lugares/barcelona
+    filename: "barcelona-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: category
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: Foto cuadrada o vertical. Mejor en JPG y menos de 1 MB.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-madrid
+    label: "Lugares · Madrid"
+    type: collection
+    path: src/content/lugares/madrid
+    filename: "madrid-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: category
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: Foto cuadrada o vertical. Mejor en JPG y menos de 1 MB.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-a-coruna
+    label: "Lugares · A Coruña"
+    type: collection
+    path: src/content/lugares/a-coruna
+    filename: "a-coruna-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: category
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: Foto cuadrada o vertical. Mejor en JPG y menos de 1 MB.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-menorca
+    label: "Lugares · Menorca"
+    type: collection
+    path: src/content/lugares/menorca
+    filename: "menorca-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: category
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: Foto cuadrada o vertical. Mejor en JPG y menos de 1 MB.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-lisboa
+    label: "Lugares · Lisboa"
+    type: collection
+    path: src/content/lugares/lisboa
+    filename: "lisboa-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: category
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: Foto cuadrada o vertical. Mejor en JPG y menos de 1 MB.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-oporto
+    label: "Lugares · Oporto"
+    type: collection
+    path: src/content/lugares/oporto
+    filename: "oporto-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: category
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: Foto cuadrada o vertical. Mejor en JPG y menos de 1 MB.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-provenza
+    label: "Lugares · Provenza"
+    type: collection
+    path: src/content/lugares/provenza
+    filename: "provenza-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: category
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: Foto cuadrada o vertical. Mejor en JPG y menos de 1 MB.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-londres
+    label: "Lugares · Londres"
+    type: collection
+    path: src/content/lugares/londres
+    filename: "londres-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: category
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: Foto cuadrada o vertical. Mejor en JPG y menos de 1 MB.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-estambul
+    label: "Lugares · Estambul"
+    type: collection
+    path: src/content/lugares/estambul
+    filename: "estambul-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
       - name: category
         label: Categoría
         type: select
@@ -205,14 +1022,10 @@ content:
             label: Pie de foto
             type: string
       - name: lugares
-        label: Dónde comí y dormí (sitios de la guía)
-        type: reference
-        description: Elige los sitios de la guía que aparecen en este viaje. Salen al final con enlace a su ficha.
-        options:
-          collection: lugares
-          multiple: true
-          search: "name"
-          label: "{name}"
+        label: Dónde comí y dormí
+        type: string
+        list: true
+        description: Escribe el nombre de cada sitio tal como está en la guía (ej. «Es Moix»). Salen al final del viaje con su foto y enlace a su ficha.
       - name: draft
         label: Borrador (no publicar todavía)
         type: boolean

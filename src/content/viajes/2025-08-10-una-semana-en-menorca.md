@@ -17,11 +17,11 @@ photos:
   - image: /media/menorca/son-vell.jpg
     caption: Cena en Son Vell
 lugares:
-  - menorca-ulisses
-  - menorca-es-moix-st-ignasi
-  - menorca-mercat-del-peix
-  - menorca-alcaufar-vell
-  - menorca-illa-del-rei
+  - Ulisses
+  - Es Moix
+  - Mercat del Peix
+  - Alcaufar Vell
+  - Illa del Rei
 draft: true
 ---
 TEXTO DE EJEMPLO. Aquí cuentas el viaje con tus palabras: con quién fuiste, cómo os movisteis, qué os sorprendió y qué repetiríais.

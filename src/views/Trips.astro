@@ -1,0 +1,46 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import { fmtMonth, href, langFromPath, refSlug, t, tr } from '../lib/i18n';
+
+const lang = langFromPath(Astro.url.pathname);
+const showDrafts = process.env.SHOW_DRAFTS === '1';
+const posts = (await getCollection('viajes', (p) => showDrafts || !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+const destinos = await getCollection('destinos');
+const cityOf = (v: string) => {
+  const d = destinos.find((x) => x.data.slug === refSlug(v));
+  return d ? (tr(lang, `destinos/${d.data.slug}`, 'title') ?? d.data.title) : '';
+};
+---
+<Base title={t(lang, 'trips')} active="trips" description={t(lang, 'tripsDescription')}>
+  <section class="trips-head">
+    <h1>Tinny's trips</h1>
+    <p>{t(lang, 'tripsIntro')}</p>
+  </section>
+  <section class="wrap">
+    {posts.length ? (
+      <div class="trips-list">
+        {posts.map((p, i) => {
+          const k = `viajes/${p.id}`;
+          const title = tr(lang, k, 'title') ?? p.data.title;
+          const excerpt = tr(lang, k, 'excerpt') ?? p.data.excerpt;
+          const when = tr(lang, k, 'when') ?? (p.data.when || fmtMonth(lang, p.data.date));
+          return (
+            <a class="trip-row" href={href(lang, `/trips/${p.id}/`)}>
+              <Photo src={p.data.cover} alt={title} label={title} eager={i < 2} />
+              <div class="trip-meta">
+                <span class="eyebrow">{[cityOf(p.data.destino), when].filter(Boolean).join(' · ')}</span>
+                <h2>{title}</h2>
+                {excerpt && <p>{excerpt}</p>}
+                <span class="more">{t(lang, 'seeTrip')}</span>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    ) : (
+      <p class="empty-state">{t(lang, 'tripsSoon')}</p>
+    )}
+  </section>
+</Base>

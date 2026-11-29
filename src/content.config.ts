@@ -28,10 +28,11 @@ const destinos = defineCollection({
 });
 
 const lugares = defineCollection({
-  loader: glob({ pattern: '*.md', base: './src/content/lugares' }),
+  // One folder per city: src/content/lugares/<city>/<city>-<name>.md
+  loader: glob({ pattern: '**/*.md', base: './src/content/lugares', generateId: ({ entry }) => entry.split('/').pop()!.replace(/\.md$/, '') }),
   schema: z.object({
     name: z.string(),
-    destino: z.string(),
+    destino: z.string().nullish().transform((v) => v ?? ''),
     category: z.string(),
     order: z.coerce.number().default(99),
     zone: z.string().nullish().transform((v) => v ?? ''),

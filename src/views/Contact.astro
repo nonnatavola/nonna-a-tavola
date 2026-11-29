@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import { langFromPath, setting, settings, t } from '../lib/i18n';
+const lang = langFromPath(Astro.url.pathname);
+const s = settings as typeof settings & { followLabel?: string };
+const text = setting(lang, 'contactText');
+const follow = (lang === 'es' ? s.followLabel : undefined) || t(lang, 'follow');
+---
+<Base title={t(lang, 'contact')} active="contacto">
+  <section class="contact">
+    <h1>{t(lang, 'contact')}</h1>
+    {s.email && <p><a href={`mailto:${s.email}`}>{s.email}</a></p>}
+    {text && <p>{text}</p>}
+    {(s.instagram || s.facebook) && (
+      <>
+        <p>{follow}</p>
+        <p class="links">
+          {s.instagram && <a href={s.instagram} target="_blank" rel="noopener">Instagram</a>}
+          {s.facebook && <a href={s.facebook} target="_blank" rel="noopener">Facebook</a>}
+        </p>
+      </>
+    )}
+  </section>
+</Base>

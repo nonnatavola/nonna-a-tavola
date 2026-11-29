@@ -277,3 +277,10 @@ a:hover .ph img { transform: scale(1.03); }
 
 /* Trips on a city page */
 .city-trips { padding: clamp(56px, 6vw, 110px) var(--pad) 0; }
+
+/* Language switcher */
+.langs { display: flex; gap: 8px; align-items: center; margin-top: 28px; font: 400 13px/1 var(--head); letter-spacing: .14em; color: var(--muted); }
+.langs a { text-decoration: none; padding: 8px 2px; color: var(--muted); }
+.langs a:hover, .langs a.is-active { color: var(--ink); }
+.langs a.is-active { border-bottom: 1px solid currentColor; }
+@media (max-width: 860px) { .langs { margin-top: 20px; font-size: 15px; } }

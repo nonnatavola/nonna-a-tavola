@@ -7,7 +7,7 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_run:
-    workflows: ["Coordenadas del mapa"]
+    workflows: ["Coordenadas y traducciones"]
     types: [completed]
 
 permissions:

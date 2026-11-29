@@ -1,0 +1,127 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import { marked } from 'marked';
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import { CATEGORIES, FOOD, fmtMonth, href, langFromPath, placeCity, refSlug, t, tr } from '../lib/i18n';
+
+interface Props { destino: CollectionEntry<'destinos'> }
+const lang = langFromPath(Astro.url.pathname);
+const { destino } = Astro.props;
+const d = destino.data;
+const key = `destinos/${d.slug}`;
+const cityTitle = tr(lang, key, 'title') ?? d.title;
+const quote = tr(lang, key, 'quote') ?? d.quote;
+const all = (await getCollection('lugares', (l) => !l.data.hidden && placeCity(l) === d.slug))
+  .sort((a, b) => a.data.order - b.data.order || a.data.name.localeCompare(b.data.name));
+
+const inline = (s: string) => marked.parseInline(s) as string;
+const groups = await Promise.all(
+  CATEGORIES.map(async (c) => ({
+    ...c,
+    items: await Promise.all(
+      all.filter((l) => l.data.category === c.id).map(async (l) => {
+        const k = `lugares/${l.id}`;
+        return {
+          ...l,
+          Content: (await render(l)).Content,
+          html: tr(lang, k, 'description'),
+          curiosity: tr(lang, k, 'curiosity') ?? (l.data.curiosity ? inline(l.data.curiosity) : ''),
+          glutenFree: tr(lang, k, 'glutenFree') ?? (l.data.glutenFree ? inline(l.data.glutenFree) : ''),
+        };
+      }),
+    ),
+  })),
+).then((g) => g.filter((x) => x.items.length));
+
+const n = (ids: string[]) => all.filter((l) => ids.includes(l.data.category)).length;
+const counters = [
+  { n: n(FOOD), label: 'TAVOLAS', href: '#' + (groups.find((g) => FOOD.includes(g.id))?.id ?? '') },
+  { n: n(['stays']), label: 'STAYS', href: '#stays' },
+  { n: n(['places']), label: 'PLACES', href: '#places' },
+];
+const trips = (await getCollection('viajes', (p) => !p.data.draft && refSlug(p.data.destino) === d.slug)).sort((a, b) => +b.data.date - +a.data.date);
+const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q || `${name} ${d.title}`);
+---
+<Base title={cityTitle} active="tavolas" image={d.cover} description={t(lang, 'cityDescription', { city: cityTitle, n: all.length })}>
+  <section class="quote">
+    {quote ? (
+      <>
+        <span class="eyebrow">{cityTitle}</span>
+        <blockquote>“{quote}”</blockquote>
+      </>
+    ) : (
+      <h1>{cityTitle}</h1>
+    )}
+    {all.some((l) => typeof l.data.lat === 'number') && <a class="map-link" href={href(lang, '/mapa/') + '#' + d.slug}>{t(lang, 'seeOnMap')}</a>}
+  </section>
+
+  <section class="counters" aria-label={t(lang, 'summary')}>
+    {counters.map((c) => (
+      <a href={c.n ? c.href : undefined}><b>{c.n}</b><span>{c.label}</span></a>
+    ))}
+  </section>
+
+  <nav class="cats" aria-label={t(lang, 'categories')}>
+    <div>
+      {groups.map((g) => <a href={`#${g.id}`}>{g.label}<sup>{g.items.length}</sup></a>)}
+    </div>
+  </nav>
+
+  {groups.map((g) => (
+    <section class="cat" id={g.id}>
+      <header class="cat-head"><h2>{g.label}</h2><p>{g.sub[lang]}</p></header>
+      <div class="grid">
+        {g.items.map((l) => (
+          <article class="place" id={l.id}>
+            <Photo src={l.data.image} alt={l.data.name} label={l.data.name} sub={g.label} />
+            <h3>{l.data.name}</h3>
+            {l.data.zone && <p class="zone">{l.data.zone}</p>}
+            <div class="desc">{l.html ? <Fragment set:html={l.html} /> : <l.Content />}</div>
+            {l.curiosity && (
+              <details>
+                <summary>{t(lang, 'curiosity')}</summary>
+                <div set:html={l.curiosity} />
+              </details>
+            )}
+            {l.glutenFree && (
+              <p class="gf"><b>{t(lang, 'glutenFree')} · </b><Fragment set:html={l.glutenFree} /></p>
+            )}
+            {g.id !== 'places' || l.data.address ? (
+              <a class="addr" href={maps(l.data.address, l.data.name)} target="_blank" rel="noopener">
+                <svg width="16" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                {l.data.address || t(lang, 'seeOnMap')}
+              </a>
+            ) : null}
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+  {trips.length > 0 && (
+    <section class="city-trips">
+      <header class="cat-head"><h2>Tinny's trips</h2><p>{t(lang, 'myTripsTo', { city: cityTitle })}</p></header>
+      <div class="grid">
+        {trips.map((p) => {
+          const ttl = tr(lang, `viajes/${p.id}`, 'title') ?? p.data.title;
+          return (
+            <a class="city-card" href={href(lang, `/trips/${p.id}/`)}>
+              <Photo src={p.data.cover} alt={ttl} label={ttl} />
+              <h3>{ttl}</h3>
+              <span class="count">{tr(lang, `viajes/${p.id}`, 'when') ?? (p.data.when || fmtMonth(lang, p.data.date))}</span>
+            </a>
+          );
+        })}
+      </div>
+    </section>
+  )}
+</Base>
+
+<script>
+  {
+    const h = document.querySelector('.site-header') as HTMLElement | null;
+    const set = () => h && document.documentElement.style.setProperty('--header-h', h.offsetHeight - 1 + 'px');
+    set();
+    addEventListener('resize', set);
+  }
+</script>

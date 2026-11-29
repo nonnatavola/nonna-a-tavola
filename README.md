@@ -43,3 +43,15 @@ npm install
 npm run dev      # http://localhost:4321
 npm run build    # genera /dist
 ```
+
+## Idiomas
+
+La web está en castellano (`/`), inglés (`/en/`) e italiano (`/it/`). Se escribe siempre en castellano en el editor;
+la GitHub Action «Coordenadas y traducciones» traduce con DeepL lo nuevo o lo que cambia y lo guarda en
+`src/i18n/en.json` e `src/i18n/it.json`. Necesita el secreto `DEEPL_API_KEY` en el repositorio.
+Los textos fijos de la interfaz (menú, botones) están en `src/lib/i18n.ts`.
+
+## Lugares por ciudad
+
+Cada ciudad tiene su carpeta en `src/content/lugares/<ciudad>/` y su sección «Lugares · Ciudad» en el editor
+(`.pages.yml`). Para una ciudad nueva hay que crear el destino y añadir su sección en `.pages.yml`.

@@ -1,0 +1,44 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { langFromPath, t, tr } from '../lib/i18n';
+const lang = langFromPath(Astro.url.pathname);
+const page = (await getEntry('paginas', 'acerca-de'))!;
+const { Content } = await render(page);
+const { image, gallery } = page.data;
+const title = tr(lang, 'paginas/acerca-de', 'title') ?? page.data.title;
+const body = tr(lang, 'paginas/acerca-de', 'body');
+const quotes = tr<string[]>(lang, 'paginas/acerca-de', 'quotes') ?? page.data.quotes;
+---
+<Base title={t(lang, 'about')} active="about" image={image}>
+  <section class="about">
+    {image && <div class="about-img"><img src={image} alt={t(lang, 'aboutAlt')} /></div>}
+    <div class="about-text">
+      <h1>{title}</h1>
+      {body ? <Fragment set:html={body} /> : <Content />}
+    </div>
+  </section>
+
+  {quotes.length > 0 && (
+    <section class="marquees" aria-label={t(lang, 'quotes')}>
+      <p class="sr-only">{quotes.map((q) => `“${q}”`).join(' ')}</p>
+      {[quotes, [...quotes].reverse()].map((row, i) => (
+        <div class={`marquee${i % 2 ? ' rev' : ''}`} aria-hidden="true">
+          <div class="track">
+            {[0, 1].map(() => (
+              <div class="group">
+                {row.map((q) => <span>“{q}”<i>·</i></span>)}
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+    </section>
+  )}
+
+  {gallery.length > 0 && (
+    <section class="about-gallery">
+      {gallery.map((g) => <div class="ag"><img src={g} alt="" loading="lazy" /></div>)}
+    </section>
+  )}
+</Base>

@@ -1,0 +1,121 @@
+import settings from '../data/settings.json';
+
+export const LANGS = ['es', 'en', 'it'] as const;
+export type Lang = (typeof LANGS)[number];
+export const DEFAULT_LANG: Lang = 'es';
+export const LANG_NAMES: Record<Lang, string> = { es: 'ES', en: 'EN', it: 'IT' };
+export const LOCALES: Record<Lang, string> = { es: 'es-ES', en: 'en-GB', it: 'it-IT' };
+
+/** Interface texts. Content (places, trips…) is translated automatically into src/i18n/*.json. */
+const UI = {
+  es: {
+    about: 'Acerca de', tavolas: 'Tavolas', trips: "Tinny's trips", map: 'Mapa', contact: 'Contacto',
+    openMenu: 'Abrir menú', language: 'Idioma', otherDestinations: 'Otros destinos',
+    fine: 'Recomendaciones personales, sin publicidad.',
+    seeOnMap: 'Ver en el mapa', curiosity: 'Dato curioso', glutenFree: 'Sin gluten', summary: 'Resumen', categories: 'Categorías',
+    cityDescription: 'Dónde comer, dormir y qué hacer en {city}: {n} recomendaciones de Nonna a Tavola.',
+    myTripsTo: 'Mis viajes a {city}',
+    allDestinations: 'Todos los destinos', all: 'Todo', destination: 'Destino', category: 'Categoría',
+    mapNote: '{n} sitios en el mapa. Toca un punto para ver su ficha.', seePlace: 'Ver ficha →', mapLabel: 'Mapa de recomendaciones',
+    mapDescription: 'Todos los restaurantes, hoteles y planes de Nonna a Tavola en un mapa.',
+    tripsIntro: 'Mis viajes, con fotos, planes y las mesas donde me senté.', tripsSoon: 'Muy pronto, los diarios de viaje.',
+    tripsDescription: 'Diarios de viaje de Tinny: fotos, planes y los sitios donde comió en cada ciudad.',
+    seeTrip: 'Ver viaje', tripPhotos: 'El viaje en fotos', whereIAte: 'Dónde comí y dormí', fullGuide: 'Guía completa de {city}',
+    prev: 'Anterior', next: 'Siguiente', photosLabel: 'Fotos del viaje',
+    quotes: 'Frases', aboutAlt: 'Tinny, autora de Nonna a Tavola', follow: 'Seguir',
+    notFound: 'Página no encontrada', notFoundText: 'Esta mesa no existe… pero hay muchas otras esperándote.', backHome: 'Volver a las Tavolas',
+  },
+  en: {
+    about: 'About', tavolas: 'Tavolas', trips: "Tinny's trips", map: 'Map', contact: 'Contact',
+    openMenu: 'Open menu', language: 'Language', otherDestinations: 'Other destinations',
+    fine: 'Personal recommendations, no advertising.',
+    seeOnMap: 'See on the map', curiosity: 'Did you know?', glutenFree: 'Gluten-free', summary: 'Summary', categories: 'Categories',
+    cityDescription: 'Where to eat, stay and what to do in {city}: {n} recommendations by Nonna a Tavola.',
+    myTripsTo: 'My trips to {city}',
+    allDestinations: 'All destinations', all: 'All', destination: 'Destination', category: 'Category',
+    mapNote: '{n} places on the map. Tap a point to see its card.', seePlace: 'See details →', mapLabel: 'Map of recommendations',
+    mapDescription: 'Every restaurant, hotel and plan from Nonna a Tavola on one map.',
+    tripsIntro: 'My trips, with photos, plans and the tables I sat at.', tripsSoon: 'Travel diaries coming soon.',
+    tripsDescription: "Tinny's travel diaries: photos, plans and the places she ate in each city.",
+    seeTrip: 'See the trip', tripPhotos: 'The trip in photos', whereIAte: 'Where I ate and stayed', fullGuide: 'Full guide to {city}',
+    prev: 'Previous', next: 'Next', photosLabel: 'Trip photos',
+    quotes: 'Quotes', aboutAlt: 'Tinny, author of Nonna a Tavola', follow: 'Follow',
+    notFound: 'Page not found', notFoundText: "This table doesn't exist… but plenty of others are waiting for you.", backHome: 'Back to the Tavolas',
+  },
+  it: {
+    about: 'Chi sono', tavolas: 'Tavolas', trips: "Tinny's trips", map: 'Mappa', contact: 'Contatti',
+    openMenu: 'Apri il menu', language: 'Lingua', otherDestinations: 'Altre destinazioni',
+    fine: 'Consigli personali, senza pubblicità.',
+    seeOnMap: 'Vedi sulla mappa', curiosity: 'Curiosità', glutenFree: 'Senza glutine', summary: 'Riepilogo', categories: 'Categorie',
+    cityDescription: 'Dove mangiare, dormire e cosa fare a {city}: {n} consigli di Nonna a Tavola.',
+    myTripsTo: 'I miei viaggi a {city}',
+    allDestinations: 'Tutte le destinazioni', all: 'Tutto', destination: 'Destinazione', category: 'Categoria',
+    mapNote: '{n} posti sulla mappa. Tocca un punto per vedere la scheda.', seePlace: 'Vedi la scheda →', mapLabel: 'Mappa dei consigli',
+    mapDescription: 'Tutti i ristoranti, gli hotel e i piani di Nonna a Tavola su una mappa.',
+    tripsIntro: 'I miei viaggi, con foto, piani e le tavole a cui mi sono seduta.', tripsSoon: 'Presto i diari di viaggio.',
+    tripsDescription: 'I diari di viaggio di Tinny: foto, piani e i posti dove ha mangiato in ogni città.',
+    seeTrip: 'Vedi il viaggio', tripPhotos: 'Il viaggio in foto', whereIAte: 'Dove ho mangiato e dormito', fullGuide: 'Guida completa di {city}',
+    prev: 'Precedente', next: 'Successiva', photosLabel: 'Foto del viaggio',
+    quotes: 'Frasi', aboutAlt: 'Tinny, autrice di Nonna a Tavola', follow: 'Segui',
+    notFound: 'Pagina non trovata', notFoundText: 'Questa tavola non esiste… ma ce ne sono tante altre che ti aspettano.', backHome: 'Torna alle Tavolas',
+  },
+} as const;
+export type UIKey = keyof (typeof UI)['es'];
+
+export function t(lang: Lang, key: UIKey, vars: Record<string, string | number> = {}) {
+  let s: string = (UI[lang] as Record<string, string>)[key] ?? UI.es[key];
+  for (const [k, v] of Object.entries(vars)) s = s.replaceAll(`{${k}}`, String(v));
+  return s;
+}
+
+/** Category titles stay the same in every language; the small subtitle is translated. */
+export const CATEGORIES = [
+  { id: 'mornings', label: 'Mornings', sub: { es: 'Desayunos y brunch', en: 'Breakfast & brunch', it: 'Colazioni e brunch' } },
+  { id: 'gelato', label: 'Gelato', sub: { es: 'Heladerías', en: 'Ice cream', it: 'Gelaterie' } },
+  { id: 'lunch-dinners', label: 'Lunch & Dinners', sub: { es: 'Comidas y cenas', en: 'Lunch and dinner', it: 'Pranzi e cene' } },
+  { id: 'aperitivo', label: 'Aperitivo', sub: { es: 'Copas y aperitivo', en: 'Drinks & aperitivo', it: 'Drink e aperitivo' } },
+  { id: 'vermut', label: 'Vermut', sub: { es: 'La hora del vermut', en: 'Vermouth hour', it: "L'ora del vermut" } },
+  { id: 'stays', label: 'Stays', sub: { es: 'Dónde dormir', en: 'Where to stay', it: 'Dove dormire' } },
+  { id: 'places', label: 'Places & Plans', sub: { es: 'Qué ver y qué hacer', en: 'What to see and do', it: 'Cosa vedere e fare' } },
+] as const;
+export const FOOD = ['mornings', 'gelato', 'lunch-dinners', 'aperitivo', 'vermut'];
+export const catLabel = (id: string) => CATEGORIES.find((c) => c.id === id)?.label ?? id;
+
+/** Internal link in a given language: /mapa/ -> /en/mapa/ */
+export function href(lang: Lang, path: string) {
+  return lang === DEFAULT_LANG ? path : `/${lang}${path}`;
+}
+/** Same page in another language, from the current pathname. */
+export function switchLang(pathname: string, to: Lang) {
+  const bare = pathname.replace(/^\/(en|it)(?=\/|$)/, '') || '/';
+  return href(to, bare);
+}
+export const langFromPath = (pathname: string): Lang => (pathname.match(/^\/(en|it)(\/|$)/)?.[1] as Lang) ?? DEFAULT_LANG;
+
+export const fmtMonth = (lang: Lang, d: Date) => d.toLocaleDateString(LOCALES[lang], { month: 'long', year: 'numeric' });
+
+/** The CMS may store a reference as a slug or a file path: normalise it. */
+export const refSlug = (v: string) => (v || '').split('/').pop()!.replace(/\.(md|json)$/, '').trim().toLowerCase();
+
+/** A place's city is the folder it lives in (src/content/lugares/<city>/...). */
+export const placeCity = (entry: { filePath?: string; data: { destino?: string } }) =>
+  entry.filePath?.match(/lugares\/([^/]+)\//)?.[1] ?? refSlug(entry.data.destino ?? '');
+
+// ---------- automatic content translations ----------
+type Tr = Record<string, Record<string, unknown>>;
+const files = import.meta.glob<{ default: Tr }>('../i18n/*.json', { eager: true });
+const TR: Partial<Record<Lang, Tr>> = {};
+for (const [p, m] of Object.entries(files)) TR[p.match(/(\w+)\.json$/)![1] as Lang] = m.default;
+
+/** Translated value for a content field, or undefined (then the Spanish original is shown). */
+export function tr<T = string>(lang: Lang, key: string, field: string): T | undefined {
+  if (lang === DEFAULT_LANG) return undefined;
+  const v = TR[lang]?.[key]?.[field];
+  return (v === '' || v == null ? undefined : v) as T | undefined;
+}
+
+/** Settings text (homeIntro, contactText…) in the current language. */
+export function setting(lang: Lang, key: keyof typeof settings) {
+  return tr(lang, 'settings', key) ?? (settings[key] as string);
+}
+export { settings };

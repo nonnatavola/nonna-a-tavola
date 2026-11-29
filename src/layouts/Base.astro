@@ -7,21 +7,24 @@ import '@fontsource/poppins/latin-300.css';
 import '@fontsource/poppins/latin-600.css';
 import '@fontsource/poppins/latin-700.css';
 import '../styles/global.css';
-import { settings, link } from '../lib/site';
+import { LANGS, LANG_NAMES, href, langFromPath, setting, settings, switchLang, t, type Lang } from '../lib/i18n';
 
 interface Props { title?: string; description?: string; active?: string; image?: string }
-const { title, description = settings.description, active = '', image = '' } = Astro.props;
-const pageTitle = title ? `${title} — ${settings.siteTitle}` : settings.siteTitle;
+const lang: Lang = langFromPath(Astro.url.pathname);
+const { title, description = setting(lang, 'description'), active = '', image = '' } = Astro.props;
+const siteTitle = settings.siteTitle;
+const pageTitle = title ? `${title} — ${siteTitle}` : siteTitle;
 const nav = [
-  { href: '/acerca-de/', label: 'Acerca de', id: 'about' },
-  { href: '/', label: 'Tavolas', id: 'tavolas' },
-  { href: '/trips/', label: "Tinny's trips", id: 'trips' },
-  { href: '/mapa/', label: 'Mapa', id: 'mapa' },
-  { href: '/contacto/', label: 'Contacto', id: 'contacto' },
+  { path: '/acerca-de/', label: t(lang, 'about'), id: 'about' },
+  { path: '/', label: t(lang, 'tavolas'), id: 'tavolas' },
+  { path: '/trips/', label: t(lang, 'trips'), id: 'trips' },
+  { path: '/mapa/', label: t(lang, 'map'), id: 'mapa' },
+  { path: '/contacto/', label: t(lang, 'contact'), id: 'contacto' },
 ];
+const here = Astro.url.pathname;
 ---
 <!DOCTYPE html>
-<html lang="es">
+<html lang={lang}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -30,19 +33,21 @@ const nav = [
   <meta property="og:title" content={pageTitle} />
   <meta property="og:description" content={description} />
   {image && <meta property="og:image" content={new URL(image, Astro.site).href} />}
+  {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(switchLang(here, l), Astro.site).href} />)}
+  <link rel="alternate" hreflang="x-default" href={new URL(switchLang(here, 'es'), Astro.site).href} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 </head>
 <body>
   <header class="site-header">
     <div class="bar">
-      <a class="logo" href={link('/')}>NONNA A TAVOLA</a>
-      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+      <a class="logo" href={href(lang, '/')}>NONNA A TAVOLA</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label={t(lang, 'openMenu')}>
         <span></span><span></span>
       </button>
       <nav id="menu" class="menu">
         <ul>
           {nav.map((n) => (
-            <li><a href={link(n.href)} class={active === n.id ? 'is-active' : ''} aria-current={active === n.id ? 'page' : undefined}>{n.label}</a></li>
+            <li><a href={href(lang, n.path)} class={active === n.id ? 'is-active' : ''} aria-current={active === n.id ? 'page' : undefined}>{n.label}</a></li>
           ))}
         </ul>
         <div class="social">
@@ -57,6 +62,14 @@ const nav = [
             </a>
           )}
         </div>
+        <div class="langs" aria-label={t(lang, 'language')}>
+          {LANGS.map((l, i) => (
+            <>
+              {i > 0 && <span aria-hidden="true">·</span>}
+              <a href={switchLang(here, l)} hreflang={l} lang={l} class={l === lang ? 'is-active' : ''} aria-current={l === lang ? 'true' : undefined}>{LANG_NAMES[l]}</a>
+            </>
+          ))}
+        </div>
       </nav>
     </div>
   </header>
@@ -66,8 +79,8 @@ const nav = [
       <slot />
     </main>
     <footer class="site-footer">
-      <p>{settings.homeIntro}</p>
-      <p class="fine">© {new Date().getFullYear()} Nonna a Tavola · Recomendaciones personales, sin publicidad.</p>
+      <p>{setting(lang, 'homeIntro')}</p>
+      <p class="fine">© {new Date().getFullYear()} Nonna a Tavola · {t(lang, 'fine')}</p>
     </footer>
   </div>
 

@@ -1,0 +1,9 @@
+---
+import { getCollection } from 'astro:content';
+import View from '../../../views/Trip.astro';
+export async function getStaticPaths() {
+  const posts = await getCollection('viajes', (p) => process.env.SHOW_DRAFTS === '1' || !p.data.draft);
+  return ['en', 'it'].flatMap((lang) => posts.map((p) => ({ params: { lang, slug: p.id }, props: { post: p } })));
+}
+---
+<View post={Astro.props.post} />

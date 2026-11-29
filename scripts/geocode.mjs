@@ -55,7 +55,7 @@ function set(fm, k, v) {
 }
 const write = (file, fm, body) => fs.writeFileSync(file, `---\n${fm}\n---\n${body}`);
 
-const dir = (d) => fs.readdirSync(d).filter((f) => f.endsWith('.md')).map((f) => path.join(d, f));
+const dir = (d) => fs.readdirSync(d, { recursive: true }).filter((f) => f.endsWith('.md')).map((f) => path.join(d, f));
 let changed = 0;
 
 // 1) Destinos
@@ -77,7 +77,8 @@ for (const file of dir('src/content/lugares')) {
   let { fm, body } = read(file);
   if (coordsOf(fm)) continue;
   if (get(fm, 'geoStatus') === 'notfound') continue;
-  const c = cities[(get(fm, 'destino').split('/').pop() || '').replace(/\.md$/, '')];
+  // la ciudad es la carpeta del archivo: src/content/lugares/<ciudad>/...
+  const c = cities[path.basename(path.dirname(file))] ?? cities[(get(fm, 'destino').split('/').pop() || '').replace(/\.md$/, '')];
   if (!c || c.lat === null) continue;
   const name = get(fm, 'name'), addr = get(fm, 'address');
   const vb = { viewbox: [c.lng - c.radius, c.lat + c.radius, c.lng + c.radius, c.lat - c.radius].join(','), bounded: '1' };

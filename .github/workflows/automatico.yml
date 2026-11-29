@@ -1,0 +1,48 @@
+name: Coordenadas y traducciones
+
+# Cada vez que se guarda algo en el editor:
+#  1) busca las coordenadas del mapa de los sitios nuevos
+#  2) traduce al inglés y al italiano lo nuevo o lo que ha cambiado (DeepL)
+# y lo guarda todo en un solo cambio. Después se publica la web.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/content/**'
+      - 'src/data/settings.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: automatico
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Coordenadas del mapa
+        run: node scripts/geocode.mjs
+      - name: Traducciones
+        env:
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+        run: node scripts/translate.mjs
+      - name: Guardar
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "nonna-a-tavola-bot"
+            git config user.email "nonnatavola@users.noreply.github.com"
+            git add src/content src/i18n
+            git commit -m "Coordenadas y traducciones (automático)"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
