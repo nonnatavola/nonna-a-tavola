@@ -12,10 +12,10 @@ export function link(path: string) {
 }
 
 export const CATEGORIES = [
-  { id: 'mornings', label: 'Colazione', sub: 'Desayunos y brunch' },
+  { id: 'mornings', label: 'Mornings', sub: 'Desayunos y brunch' },
   { id: 'gelato', label: 'Gelato', sub: 'Heladerías' },
   { id: 'lunch-dinners', label: 'Lunch & Dinners', sub: 'Comidas y cenas' },
-  { id: 'aperitivo', label: 'Aperitivo', sub: 'Copas y aperitivo' },
+  { id: 'aperitivo', label: 'Drinks', sub: 'Copas y aperitivo' },
   { id: 'vermut', label: 'Vermut', sub: 'La hora del vermut' },
   { id: 'stays', label: 'Stays', sub: 'Dónde dormir' },
   { id: 'places', label: 'Places & Plans', sub: 'Qué ver y qué hacer' },

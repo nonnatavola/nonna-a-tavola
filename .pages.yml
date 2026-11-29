@@ -42,13 +42,13 @@ content:
         options:
           values:
             - name: mornings
-              label: Colazione (desayunos)
+              label: Mornings (desayunos)
             - name: gelato
               label: Gelato
             - name: lunch-dinners
               label: Lunch & Dinners
             - name: aperitivo
-              label: Aperitivo
+              label: Drinks (aperitivo, copas)
             - name: vermut
               label: Vermut
             - name: stays
