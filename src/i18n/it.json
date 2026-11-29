@@ -1591,6 +1591,16 @@
   "curiosity": "Il contrasto perfetto con il locale accanto: nella stessa piazza trovi un bar degli anni ’40 e una moderna caffetteria specializzata, a dieci metri l’uno dall’altro. Di giorno è una caffetteria, mentre di notte si trasforma in un cocktail bar.",
   "glutenFree": "Hanno pane senza glutine fatto in casa da un panificio di Minorca, 100% senza glutine"
  },
+ "lugares/menorca-lluis-febrer": {
+  "_h": {
+   "description": "05badd3aae92",
+   "curiosity": "5dfbbd40c4b6",
+   "glutenFree": "a7ba20348ee3"
+  },
+  "description": "<p>Pasticceria a conduzione familiare che unisce la pasticceria tradizionale minorchina alla produzione artigianale. Tra le sue specialità ci sono le ensaimadas, i dolci tipici dell’isola e i biscotti; effettuano anche spedizioni alle Baleari e sulla penisola!</p>\n",
+  "curiosity": "Lluís ha iniziato a sperimentare la pasticceria senza glutine quando a suo figlio piccolo è stata diagnosticata la celiachia. Dopo anni di tentativi, ha messo a punto le sue ricette.",
+  "glutenFree": "Dal 2024 producono solo prodotti senza glutine"
+ },
  "lugares/menorca-mercat-del-peix": {
   "_h": {
    "description": "1cc83371d21c",

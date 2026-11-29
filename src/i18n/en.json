@@ -1591,6 +1591,16 @@
   "curiosity": "The perfect contrast to its neighbour in the same square: a 1940s-style bar and a modern speciality coffee shop, just ten metres apart. By day it’s a café; by night it transforms into a cocktail bar.",
   "glutenFree": "They have homemade gluten-free bread from a Menorcan bakery – 100% GF"
  },
+ "lugares/menorca-lluis-febrer": {
+  "_h": {
+   "description": "05badd3aae92",
+   "curiosity": "5dfbbd40c4b6",
+   "glutenFree": "a7ba20348ee3"
+  },
+  "description": "<p>A family-run bakery that combines traditional Menorcan pastries with artisanal baking. Their specialities include ensaimadas, the island’s traditional sweets, and pastries; they also deliver to the Balearic Islands and the mainland!</p>\n",
+  "curiosity": "Lluís began researching gluten-free baking when his youngest son was diagnosed with coeliac disease. After years of experimentation, he developed his own recipes.",
+  "glutenFree": "Since 2024, they have been producing only gluten-free products"
+ },
  "lugares/menorca-mercat-del-peix": {
   "_h": {
    "description": "1cc83371d21c",
