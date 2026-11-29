@@ -48,7 +48,7 @@ content:
             - name: lunch-dinners
               label: Lunch & Dinners
             - name: aperitivo
-              label: Drinks (aperitivo, copas)
+              label: Aperitivo
             - name: vermut
               label: Vermut
             - name: stays
