@@ -8,4 +8,6 @@ quote: Lisboa é doce e intensa ao mesmo tempo, uma cidade que acolhe e deixa
   mesmo depois de partires
 order: 8
 hidden: false
+lat: 38.707751
+lng: -9.136592
 ---
