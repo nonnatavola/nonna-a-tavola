@@ -8,6 +8,8 @@ image: "/media/menorca/la-reina.jpg"
 address: ""
 curiosity: "el contraste perfecto con su vecino en la misma plaza tienes el bar de los años 40 y el café de especialidad moderno, a diez metros uno del otro. De día es cafetería y de noche se pasa a la coctelería."
 glutenFree: "Tienen pan sin gluten casero de un horno menorquín 100% GF"
+lat: 40.000647
+lng: 3.836887
 ---
 
 Specialty coffee y cocktails en un rincón con mucho encanto, justo al lado del Imperi: desayunos completos, meriendas caseras, sándwiches, zumos, matcha y café de verdad.

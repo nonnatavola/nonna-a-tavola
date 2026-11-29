@@ -8,6 +8,7 @@ image: "/media/menorca/s-amarrador.jpg"
 address: ""
 curiosity: "nació con la vocación expresa de preservar la cocina tradicional de la isla, y está tanto en Michelin como en la Guía Repsol."
 glutenFree: "Adaptan los fritos a GF con harina de garbanzo!!!"
+geoStatus: notfound
 ---
 
 Marisquería clásica junto al puente del puerto de Ciutadella, con una terraza legendaria y las mejores vistas del puerto y del atardecer. Especialidad en arroces con marisco, caldereta de marisco y de langosta, muy recomendado el pescado local con huevos y patatas fritas.

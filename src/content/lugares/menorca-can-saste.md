@@ -8,6 +8,7 @@ image: "/media/menorca/can-saste.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""
+geoStatus: notfound
 ---
 
 

@@ -8,6 +8,8 @@ image: "/media/londres/manna-dew.jpg"
 address: ""
 curiosity: "ganaron el Triple Gold de los FFFA 2025 y envían su bollería sin gluten de Londres a Estados Unidos."
 glutenFree: "obrador 100 % GF; publican hasta artículos sobre hábitos de seguridad para celíacos."
+lat: 51.470546
+lng: -0.171921
 ---
 
 Panadería 100 % sin gluten famosa por sus croissants y bollería premiados; también envían pedidos online y las reseñas dicen que llegan *"frescos, perfectamente empaquetados y con instrucciones para recalentarlos"*.

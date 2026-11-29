@@ -8,6 +8,8 @@ image: "/media/milano/veramente.jpg"
 address: ""
 curiosity: "detrás están los fundadores de Il Mannarino junto a los hermanos que lanzaron Miscusi, con la consultoría del chef estrellado Andrea Berton. Y es muy de su filosofía anti-postureo: \"somos para quien se olvida de fotografiar el plato porque ya tiene el tenedor dentro\". Travellers' Choice 2025."
 glutenFree: "opciones sin gluten."
+lat: 45.475274
+lng: 9.184974
 ---
 
 Cocina regional de toda la península, sin florituras ni reinvenciones, pensada para compartir y alargar la sobremesa. *"hoy salgo, tengo ganas de comer VERAMENTE"*. Platos estrella: la arancina alla milanese (su invento, homenaje a la vez al Duomo y a Sicilia), la pizza scrocchiarella, el risotto alla milanese, el pulpo con patatas y los spaghetti alla Nerano. Carta de vinos 100% italiana.

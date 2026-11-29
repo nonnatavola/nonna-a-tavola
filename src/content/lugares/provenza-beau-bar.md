@@ -8,6 +8,8 @@ image: ""
 address: ""
 curiosity: "tiene 60 plazas de terraza en una de las plazas más bonitas del centro histórico, justo frente a la mairie."
 glutenFree: ""
+lat: 43.788433
+lng: 4.831917
 ---
 
 La terraza a la sombra más apetecible de Saint-Rémy: abre todo el día, desde el desayuno hasta la cena, con cocina sencilla y bien hecha. Es ese sitio donde acabas sentada tres horas viendo pasar el pueblo y vuelves tanto por la comida como por el entusiasmo contagioso del equipo de sala.

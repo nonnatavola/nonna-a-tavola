@@ -8,6 +8,8 @@ image: "/media/menorca/son-vell-stays.jpg"
 address: ""
 curiosity: "Condé Nast Traveller le dedicó un \"First in\" nada más abrir, y pertenece a Vestige Collection, el grupo que rehabilita casas históricas menorquinas (los mismos de Son Ermità y Binidufà)."
 glutenFree: ""
+lat: 39.938058
+lng: 3.876547
 ---
 
 Finca señorial reconvertida en hotel 5★ de 34 habitaciones, con jardines, varias piscinas, bares junto al agua y dos restaurantes. Elegancia mediterránea y mucho verde.

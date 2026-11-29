@@ -8,6 +8,7 @@ image: ""
 address: ""
 curiosity: ""
 glutenFree: ""
+geoStatus: notfound
 ---
 
 

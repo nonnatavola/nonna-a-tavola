@@ -8,6 +8,8 @@ image: "/media/a-coruna/terreo.jpg"
 address: ""
 curiosity: "está en la Guía Michelin, que destaca que se puede pedir casi todo en media ración, plan perfecto para picotear muchas cosas."
 glutenFree: "Arroces, pescados y carnes a la brasa son tu terreno seguro"
+lat: 43.293896
+lng: -8.251672
 ---
 
 Cocina de producto con punto informal y una de las mesas más queridas de la ciudad: arroces, pescado de lonja, carnes, steak tartar con un toque picante y focaccia de anchoa sobre queso de Arzúa. Postres caseros y bodega muy cuidada.

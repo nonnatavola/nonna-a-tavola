@@ -8,6 +8,8 @@ image: "/media/londres/ugly-dumpling.jpg"
 address: ""
 curiosity: ""
 glutenFree: "tienen dumplings sin gluten y, según las reseñas, *\"se toman el sin gluten en serio: sirven la comida en platos de otro color\"* para evitar confusiones."
+lat: 51.517746
+lng: -0.134507
 ---
 
 Dumplings que fusionan ingredientes de temporada occidentales con recetas caseras asiáticas, pasando el dumpling de snack callejero a plato de restaurante.

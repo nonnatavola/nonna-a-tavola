@@ -8,6 +8,8 @@ image: "/media/milano/camparino.jpg"
 address: ""
 curiosity: "lo abrió Davide Campari, que literalmente nació dentro de la Galleria, como \"hermano pequeño\" del Caffè Campari de su padre Gaspare. Su gran invento no fue una receta sino una tubería: un sistema que subía agua de seltz desde las bodegas, de modo que el Campari con soda salía siempre a la temperatura exacta. De ahí nació el ritual del aperitivo tal y como lo conocemos."
 glutenFree: ""
+lat: 45.46492
+lng: 9.189878
 ---
 
 El aperitivo milanés en su forma original, desde 1915. Decoración liberty, mosaicos, hierro forjado y barra de pie donde se pide de toda la vida el Campari Seltz, perfectamente frío, rojo y burbujeante. También está el Campari Shakerato, el único cóctel de un solo ingrediente. Tres espacios: el Bar di Passo y su terraza en la planta baja (desayuno, comida, aperitivo y cena), la Sala Spiritello en el primero, y la Sala Gaspare Campari en los antiguos almacenes del sótano, solo con reserva.
