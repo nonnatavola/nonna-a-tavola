@@ -32,10 +32,12 @@
  "destinos/estambul": {
   "_h": {
    "title": "60cb0f02d33e",
-   "country": "45534453af9b"
+   "country": "45534453af9b",
+   "quote": "b62fdb90a100"
   },
   "title": "Istanbul",
-  "country": "Turchia"
+  "country": "Turchia",
+  "quote": "A Istanbul, il Bosforo separa due continenti, ma la città trova mille modi per unirli."
  },
  "destinos/lago-di-como": {
   "_h": {
