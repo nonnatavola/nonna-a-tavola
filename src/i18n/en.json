@@ -1639,6 +1639,16 @@
   "description": "<p>A small, arcaded square right in the heart of the historic centre, with the fresh fish kiosk in the centre and, beneath the arcades, small stalls selling the best produce from Menorca’s orchards and vegetable gardens: cheeses, olive oil and vegetables. All around, the tapas terraces have turned it into one of the liveliest and most atmospheric spots in the city – the place to have breakfast or enjoy a vermouth whilst the locals do their shopping.</p>\n<p><em>Opening hours:</em> fresh fish from Tuesday to Saturday, 7.30 am to 1.30 pm (some stalls open from 9.00 am); the Mercat Agrari is open only on Wednesdays and Saturdays, from 8.00 am to 1.30 pm.</p>\n",
   "curiosity": "The central metal structure was built in 1895 specifically to protect the fish stalls. And the best bit: in bars such as S’Aguait (Plaça de sa Llibertat 3, inside the market itself), they’ll cook the fish you’ve just bought from the stall next door."
  },
+ "lugares/menorca-mon": {
+  "_h": {
+   "description": "10c0cfec9866",
+   "curiosity": "de6f27103a50",
+   "glutenFree": "8aeccbf8c5b0"
+  },
+  "description": "<p>The project by Menorcan chef Felip Llufriu combines Balearic tradition with avant-garde cuisine, using locally sourced vegetables, fish of the day and local produce. As well as the restaurant, it features a small guesthouse in the centre of Ciutadella. ⁠⁠⁠⁠</p>\n",
+  "curiosity": "The restaurant is housed in an Art Deco-style building constructed in 1935. Before opening Mon, Llufriu trained at El Celler de Can Roca and was head chef at Roca Moo in Barcelona. ⁠⁠",
+  "glutenFree": "Please enquire when booking to tailor the menu"
+ },
  "lugares/menorca-moorvedra": {
   "_h": {
    "description": "f8a85a960956",

@@ -1639,6 +1639,16 @@
   "description": "<p>Una piazzetta porticata nel cuore del centro storico, con il chiosco del pesce fresco al centro e, sotto i portici, piccole bancarelle con il meglio dell’orto minorchino: formaggi, olio, verdure. Intorno, le terrazze dove si mangiano tapas l’hanno trasformata in uno degli angoli più vivaci e suggestivi della città: il posto perfetto per fare colazione o bere un vermouth mentre la gente del quartiere fa la spesa.</p>\n<p><em>Orari:</em> pesce fresco dal martedì al sabato, dalle 7:30 alle 13:30 (alcune bancarelle aprono già alle 9:00); il Mercat Agrari solo il mercoledì e il sabato, dalle 8:00 alle 13:30.</p>\n",
   "curiosity": "La struttura metallica centrale è stata costruita nel 1895 proprio per proteggere i banchi di vendita del pesce. E la cosa più bella di tutto: in locali come S'Aguait (Plaça de sa Llibertat 3, proprio all’interno del mercato) ti cucinano il pesce che hai appena comprato al banco accanto."
  },
+ "lugares/menorca-mon": {
+  "_h": {
+   "description": "10c0cfec9866",
+   "curiosity": "de6f27103a50",
+   "glutenFree": "8aeccbf8c5b0"
+  },
+  "description": "<p>Il progetto dello chef minorchino Felip Llufriu unisce la tradizione delle Baleari alla cucina d’avanguardia, con verdure a chilometro zero, pesce fresco di giornata e prodotti locali. Oltre al ristorante, c’è anche una piccola pensione dove puoi pernottare nel centro di Ciutadella. ⁠⁠⁠⁠</p>\n",
+  "curiosity": "Il ristorante si trova in un edificio in stile art déco costruito nel 1935. Prima di aprire Mon, Llufriu ha fatto esperienza presso El Celler de Can Roca ed è stato capo chef del Roca Moo, a Barcellona. ⁠⁠",
+  "glutenFree": "Chiedi al momento della prenotazione per adattare il menu"
+ },
  "lugares/menorca-moorvedra": {
   "_h": {
    "description": "f8a85a960956",
