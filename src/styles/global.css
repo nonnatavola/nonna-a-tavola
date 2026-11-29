@@ -224,3 +224,16 @@ a:hover .ph img { transform: scale(1.03); }
 .map-link { display: inline-block; margin-top: 28px; font: 400 14px/1 var(--head); letter-spacing: .14em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 4px; }
 @media (max-width: 860px) { .map { height: 70vh; } }
 .leaflet-tile-pane { filter: grayscale(1) contrast(.92) brightness(1.06); }
+
+/* Moving quotes (About) */
+.marquees { padding: clamp(72px, 9vw, 160px) 0 clamp(48px, 6vw, 100px); overflow: hidden; display: grid; gap: clamp(8px, 1.5vw, 24px); }
+.marquee { overflow: hidden; }
+.marquee .track { display: flex; width: max-content; animation: marquee 60s linear infinite; }
+.marquee.rev .track { animation-direction: reverse; animation-duration: 70s; }
+.marquee:hover .track { animation-play-state: paused; }
+.marquee .group { display: flex; flex: none; }
+.marquee span { flex: none; white-space: nowrap; font: 300 clamp(28px, 3.4vw, 60px)/1.25 var(--head); padding-right: .6em; }
+.marquee i { font-style: normal; padding-left: .6em; color: var(--muted); }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee .track { animation: none; } .marquee { overflow-x: auto; } }
+@media (min-width: 861px) { .marquees { margin-right: calc(-1 * clamp(20px, 6vw, 160px)); } }

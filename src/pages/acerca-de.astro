@@ -15,8 +15,19 @@ const { title, image, quotes, gallery } = page.data;
   </section>
 
   {quotes.length > 0 && (
-    <section class="quotes" aria-label="Frases">
-      {quotes.map((q) => <p>“{q}”</p>)}
+    <section class="marquees" aria-label="Frases">
+      <p class="sr-only">{quotes.map((q) => `“${q}”`).join(' ')}</p>
+      {[quotes, [...quotes].reverse()].map((row, i) => (
+        <div class={`marquee${i % 2 ? ' rev' : ''}`} aria-hidden="true">
+          <div class="track">
+            {[0, 1].map(() => (
+              <div class="group">
+                {row.map((q) => <span>“{q}”<i>·</i></span>)}
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
     </section>
   )}
 
