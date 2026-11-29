@@ -2,21 +2,31 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Photo from '../../components/Photo.astro';
-import { link } from '../../lib/site';
-const posts = (await getCollection('viajes', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
-const fmt = (d: Date) => d.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+import { link, refSlug } from '../../lib/site';
+
+const showDrafts = import.meta.env.SHOW_DRAFTS === '1' || process.env.SHOW_DRAFTS === '1';
+const posts = (await getCollection('viajes', (p) => showDrafts || !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+const destinos = await getCollection('destinos');
+const cityOf = (v: string) => destinos.find((d) => d.data.slug === refSlug(v))?.data.title ?? '';
+const fmt = (d: Date) => d.toLocaleDateString('es-ES', { month: 'long', year: 'numeric' });
 ---
-<Base title="Tinny's trips" active="trips">
-  <section class="quote"><h1>Tinny's trips</h1></section>
+<Base title="Tinny's trips" active="trips" description="Diarios de viaje de Tinny: fotos, planes y los sitios donde comió en cada ciudad.">
+  <section class="trips-head">
+    <h1>Tinny's trips</h1>
+    <p>Mis viajes, con fotos, planes y las mesas donde me senté.</p>
+  </section>
   <section class="wrap">
     {posts.length ? (
-      <div class="grid">
-        {posts.map((p) => (
-          <a class="trip-card" href={link(`/trips/${p.id}/`)}>
-            <Photo src={p.data.cover} alt={p.data.title} label={p.data.title} />
-            <h2>{p.data.title}</h2>
-            <time datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time>
-            {p.data.excerpt && <p>{p.data.excerpt}</p>}
+      <div class="trips-list">
+        {posts.map((p, i) => (
+          <a class="trip-row" href={link(`/trips/${p.id}/`)}>
+            <Photo src={p.data.cover} alt={p.data.title} label={p.data.title} eager={i < 2} />
+            <div class="trip-meta">
+              <span class="eyebrow">{[cityOf(p.data.destino), p.data.when || fmt(p.data.date)].filter(Boolean).join(' · ')}</span>
+              <h2>{p.data.title}</h2>
+              {p.data.excerpt && <p>{p.data.excerpt}</p>}
+              <span class="more">Ver viaje</span>
+            </div>
           </a>
         ))}
       </div>

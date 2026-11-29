@@ -51,10 +51,17 @@ const viajes = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/viajes' }),
   schema: z.object({
     title: z.string(),
+    destino: z.string().nullish().transform((v) => v ?? ''),
     date: z.coerce.date(),
+    when: z.string().nullish().transform((v) => v ?? ''),
     cover: z.string().nullish().transform((v) => v ?? ''),
     excerpt: z.string().nullish().transform((v) => v ?? ''),
-    draft: z.boolean().optional().default(false),
+    photos: z
+      .array(z.union([z.string(), z.object({ image: z.string().nullish(), caption: z.string().nullish() })]))
+      .nullish()
+      .transform((v) => (v ?? []).map((p) => (typeof p === 'string' ? { image: p, caption: '' } : { image: p.image ?? '', caption: p.caption ?? '' })).filter((p) => p.image)),
+    lugares: z.array(z.string()).nullish().transform((v) => v ?? []),
+    draft: z.boolean().nullish().transform((v) => !!v),
   }),
 });
 

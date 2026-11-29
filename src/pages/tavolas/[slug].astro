@@ -27,6 +27,7 @@ const counters = [
   { n: n(['stays']), label: 'STAYS', href: '#stays' },
   { n: n(['places']), label: 'PLACES', href: '#places' },
 ];
+const trips = (await getCollection('viajes', (p) => !p.data.draft && refSlug(p.data.destino) === d.slug)).sort((a, b) => +b.data.date - +a.data.date);
 const inline = (s: string) => marked.parseInline(s) as string;
 const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q || `${name} ${d.title}`);
 ---
@@ -85,6 +86,20 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
       </div>
     </section>
   ))}
+  {trips.length > 0 && (
+    <section class="city-trips">
+      <header class="cat-head"><h2>Tinny's trips</h2><p>Mis viajes a {d.title}</p></header>
+      <div class="grid">
+        {trips.map((t) => (
+          <a class="city-card" href={link(`/trips/${t.id}/`)}>
+            <Photo src={t.data.cover} alt={t.data.title} label={t.data.title} />
+            <h3>{t.data.title}</h3>
+            <span class="count">{t.data.when || t.data.date.toLocaleDateString('es-ES', { month: 'long', year: 'numeric' })}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
 </Base>
 
 <script>

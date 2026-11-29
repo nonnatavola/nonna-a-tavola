@@ -146,12 +146,12 @@ content:
         type: boolean
 
   - name: viajes
-    label: Tinny's trips (diario)
+    label: Tinny's trips (mis viajes)
     type: collection
     path: src/content/viajes
     filename: "{year}-{month}-{day}-{title}.md"
     view:
-      fields: [title, date, draft]
+      fields: [title, destino, when, draft]
       primary: title
       sort: [date, title]
       default:
@@ -159,22 +159,60 @@ content:
         order: desc
     fields:
       - name: title
-        label: Título
+        label: Título del viaje
         type: string
         required: true
+        description: Ej. «Una semana en Menorca».
+      - name: destino
+        label: Destino
+        type: reference
+        description: La ciudad de la guía a la que corresponde el viaje.
+        options:
+          collection: destinos
+          search: "title"
+          value: "{slug}"
+          label: "{title}"
       - name: date
-        label: Fecha
+        label: Fecha (para ordenar)
         type: date
         required: true
+      - name: when
+        label: Cuándo (texto visible)
+        type: string
+        description: Lo que se ve en la web, ej. «Agosto 2025» o «Puente de mayo». Si lo dejas vacío, se pone el mes y el año.
       - name: cover
         label: Foto de portada
         type: image
       - name: excerpt
-        label: Resumen corto
+        label: Frase corta
         type: text
+        description: Una o dos líneas que salen en la lista de viajes y bajo el título.
       - name: body
-        label: Texto
+        label: El viaje (texto)
         type: rich-text
+      - name: photos
+        label: Fotos del viaje
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{caption}"
+        fields:
+          - name: image
+            label: Foto
+            type: image
+          - name: caption
+            label: Pie de foto
+            type: string
+      - name: lugares
+        label: Dónde comí y dormí (sitios de la guía)
+        type: reference
+        description: Elige los sitios de la guía que aparecen en este viaje. Salen al final con enlace a su ficha.
+        options:
+          collection: lugares
+          multiple: true
+          search: "name"
+          label: "{name}"
       - name: draft
         label: Borrador (no publicar todavía)
         type: boolean
