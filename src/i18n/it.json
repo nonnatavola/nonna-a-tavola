@@ -301,6 +301,16 @@
   "description": "<p>Panetteria e ristorante dove iniziare la giornata con prodotti a lievitazione naturale, brunch e caffè di qualità o concluderla con una cena più elaborata. ⁠⁠⁠⁠</p>\n",
   "curiosity": "Cambia carattere nel corso della giornata: dalla panetteria e dal brunch passa a servire piatti cucinati alla piastra, pesce e pasta fatta in casa la sera. ⁠"
  },
+ "lugares/bali-joy-cafe-and-bakery": {
+  "_h": {
+   "description": "156204dd0b04",
+   "curiosity": "fd5aedb5d57a",
+   "glutenFree": "1b399fd0cb1b"
+  },
+  "description": "<p>Una caffetteria accogliente per una colazione tranquilla, con caffè, pasticcini appena sfornati e proposte per il brunch. ⁠⁠</p>\n",
+  "curiosity": "Joy non è solo il suo nome: il team lo presenta come la propria filosofia, un invito a godersi i piccoli momenti della giornata. ⁠",
+  "glutenFree": "Vedi le opzioni"
+ },
  "lugares/barcelona-arraval": {
   "_h": {
    "description": "268367f9fce5",

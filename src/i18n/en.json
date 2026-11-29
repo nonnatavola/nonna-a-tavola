@@ -301,6 +301,16 @@
   "description": "<p>A bakery and restaurant where you can start the day with sourdough, brunch and speciality coffee, or round it off with a more elaborate dinner. ⁠⁠⁠⁠</p>\n",
   "curiosity": "It changes character throughout the day: from a bakery and brunch spot, it transforms into a place serving grilled dishes, fish and homemade pasta in the evening. ⁠"
  },
+ "lugares/bali-joy-cafe-and-bakery": {
+  "_h": {
+   "description": "156204dd0b04",
+   "curiosity": "fd5aedb5d57a",
+   "glutenFree": "1b399fd0cb1b"
+  },
+  "description": "<p>A cosy café for a leisurely breakfast, serving coffee, freshly baked pastries and brunch options. ⁠⁠</p>\n",
+  "curiosity": "Joy isn’t just a name: the team presents it as their philosophy, an invitation to enjoy the little moments of the day. ⁠",
+  "glutenFree": "View options"
+ },
  "lugares/barcelona-arraval": {
   "_h": {
    "description": "268367f9fce5",
