@@ -8,7 +8,6 @@ image: "/media/menorca/can-faustino.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""
-geoStatus: notfound
 ---
 
 

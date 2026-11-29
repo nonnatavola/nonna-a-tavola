@@ -8,7 +8,6 @@ image: "/media/londres/sessions-arts-club.jpg"
 address: ""
 curiosity: ""
 glutenFree: ""
-geoStatus: notfound
 ---
 
 

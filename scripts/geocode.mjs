@@ -19,6 +19,19 @@ async function search(params) {
   return j[0] ? { lat: +(+j[0].lat).toFixed(6), lng: +(+j[0].lon).toFixed(6) } : null;
 }
 
+// Segundo intento: Photon (también OpenStreetMap), mejor con nombres de locales.
+async function photon(q, c) {
+  const wait = 1100 - (Date.now() - last);
+  if (wait > 0) await sleep(wait);
+  last = Date.now();
+  const r = c.radius;
+  const url = 'https://photon.komoot.io/api/?' + new URLSearchParams({ q, limit: '1', lat: c.lat, lon: c.lng, bbox: [c.lng - r, c.lat - r, c.lng + r, c.lat + r].join(',') });
+  const res = await fetch(url, { headers: { 'User-Agent': UA } });
+  if (!res.ok) throw new Error(`Photon ${res.status}`);
+  const f = (await res.json()).features?.[0];
+  return f ? { lat: +f.geometry.coordinates[1].toFixed(6), lng: +f.geometry.coordinates[0].toFixed(6) } : null;
+}
+
 function read(file) {
   const t = fs.readFileSync(file, 'utf8');
   const m = t.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
@@ -73,6 +86,11 @@ for (const file of dir('src/content/lugares')) {
     // descarta resultados lejos de su destino
     if (r && (Math.abs(r.lat - c.lat) > c.radius * 1.5 || Math.abs(r.lng - c.lng) > c.radius * 1.5)) r = null;
     if (r) break;
+  }
+  for (const q of [...new Set([name, strip(name)])]) {
+    if (r) break;
+    try { r = await photon(q, c); } catch (e) { console.error(e.message); }
+    if (r && (Math.abs(r.lat - c.lat) > c.radius * 1.5 || Math.abs(r.lng - c.lng) > c.radius * 1.5)) r = null;
   }
   if (r) { fm = set(set(fm, 'lat', r.lat), 'lng', r.lng); fm = fm.replace(/^geoStatus:.*\n?/m, ''); console.log('ok', name, r); }
   else { fm = set(fm, 'geoStatus', 'notfound'); console.log('NO', name); }
