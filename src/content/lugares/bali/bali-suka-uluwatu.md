@@ -8,6 +8,7 @@ curiosity: Además de sus desayunos, organiza noches temáticas que incluyen tac
   y margaritas. ⁠
 glutenFree: Tienen varias opciones GF en carta
 hidden: false
+coords: "-8.812882, 115.107151"
 ---
 Local desenfadado perfecto para cenas informales.
 
