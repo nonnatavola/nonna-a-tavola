@@ -7,4 +7,6 @@ quote: O Porto é feito de contrastes simples, tradição, carácter e uma belez
   que se sente mais do que se explica, simples, genuíno e impossível de esquecer
 order: 9
 hidden: false
+lat: 41.150219
+lng: -8.61035
 ---
