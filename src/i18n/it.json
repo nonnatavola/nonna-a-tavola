@@ -1529,6 +1529,14 @@
   "description": "<p>La cantina più antica di Minorca, attiva sull’isola dal 2004 e oggi il punto di riferimento assoluto per il vino minorchino. Puoi passeggiare tra i vigneti da solo o prenotare una visita guidata di un’ora che si conclude con una degustazione di tre vini della casa accompagnati da formaggio di capra minorchino. E poi, pranzo sulla terrazza con vista sul vigneto.</p>\n",
   "curiosity": "Producono sia vini fermi che spumanti, cosa piuttosto rara alle Baleari, e Lonely Planet la indica come “top choice” dell’isola. La degustazione guidata costa circa 25 €."
  },
+ "lugares/menorca-can-saste": {
+  "_h": {
+   "description": "4e3645c57da8",
+   "curiosity": "cbf268f6f409"
+  },
+  "description": "<p>Hotel boutique a conduzione familiare nel cuore del centro storico di Ciutadella, ospitato in una dimora del XVII secolo. Offre camere con vista sulle stradine antiche, una suite con terrazza e una colazione a base di prodotti artigianali e locali. *Solo per chi ha più di 14 anni. ⁠</p>\n<p> </p>\n",
+  "curiosity": "La casa ha ospitato per quattro generazioni la pasticceria “La Sin Nombre”, fondata nel 1862. Il suo vecchio bancone è oggi la reception dell’hotel."
+ },
  "lugares/menorca-cantina": {
   "_h": {
    "description": "e87ef67e1a6b",
