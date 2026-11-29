@@ -1,11 +1,10 @@
 ---
-title: "Lago di Como"
+title: Lago di Como
 slug: lago-di-como
-country: "Italia"
+country: Italia
+cover: /media/destinos/lago-di-como.jpg
+quote: Il Lago di Como è fatto di luce, riflessi e momenti che sembrano durare
+  un po’ di più. È quel luogo dove non serve fare molto, basta esserci
 order: 3
-cover: "/media/destinos/lago-di-como.jpg"
-quote: ""
-lat: 45.99
-lng: 9.2
-radius: 0.4
+hidden: false
 ---
