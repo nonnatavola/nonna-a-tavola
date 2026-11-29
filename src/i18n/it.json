@@ -1691,6 +1691,16 @@
   "curiosity": "Ha aperto nel 1962 grazie a Elide e Marco, coppia sia nel lavoro che nella vita, e ai suoi tavoli si è ritrovata la Milano degli artisti, dei giornalisti e dei politici in piena espansione. Negli anni ’80 è stato la sede dei famosi «pranzi del lunedì» di Bettino Craxi e c’è chi sostiene che proprio su questi tavoli si decidessero cose che poi finivano sui giornali. È raccomandato dall’Accademia Italiana della Cucina.",
   "glutenFree": "La buona notizia è che il loro menu offre piatti naturalmente senza glutine: l’ossobuco con risotto (che conferma che non usano la farina per addensare), per esempio, il loro piatto forte."
  },
+ "lugares/milano-amici-miei": {
+  "_h": {
+   "description": "bb40f1e4b577",
+   "curiosity": "b1b0c6746107",
+   "glutenFree": "1908706de15a"
+  },
+  "description": "<p>Una trattoria dall'atmosfera familiare dove scoprire la cucina tradizionale milanese: ossobuco con risotto allo zafferano, cotoletta alla milanese e ricette lombarde accompagnate da vini italiani. ⁠</p>\n",
+  "curiosity": "Ha una seconda sede a Milano che si chiama Amici Miei – Atto II, come se fosse il secondo atto della trattoria.",
+  "glutenFree": "La classica cotoletta alla milanese senza glutine! Tante varianti possibili."
+ },
  "lugares/milano-atelier-prato": {
   "_h": {
    "description": "2b6d1e4aa616",

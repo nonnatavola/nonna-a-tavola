@@ -1691,6 +1691,16 @@
   "curiosity": "It opened in 1962, run by Elide and Marco, partners both in business and in life, and its tables were frequented by Milan’s burgeoning artistic, journalistic and political circles. In the 1980s, it was the venue for Bettino Craxi’s famous ‘Monday lunches’, and some claim that decisions made at these tables later made their way into the newspapers. It is recommended by the Accademia Italiana della Cucina.",
   "glutenFree": "The good news is that their menu features naturally gluten-free dishes: the ossobuco with risotto (which confirms that they don’t thicken it with flour), for example – their signature dish."
  },
+ "lugares/milano-amici-miei": {
+  "_h": {
+   "description": "bb40f1e4b577",
+   "curiosity": "b1b0c6746107",
+   "glutenFree": "1908706de15a"
+  },
+  "description": "<p>A cosy, family-run trattoria where you can discover traditional Milanese cuisine: ossobuco with saffron risotto, cotoletta alla milanese and Lombard specialities, accompanied by Italian wines. ⁠</p>\n",
+  "curiosity": "It has a second branch in Milan called Amici Miei – Atto II, as if it were the second act of the trattoria.",
+  "glutenFree": "The classic gluten-free Milanese cutlet! Lots of ways to adapt it."
+ },
  "lugares/milano-atelier-prato": {
   "_h": {
    "description": "2b6d1e4aa616",
