@@ -1559,6 +1559,16 @@
   "curiosity": "Il nome è una data, ed ecco la storia: il 17 gennaio è Sant Antoni, il giorno della conquista di Minorca da parte di Alfonso III nel 1287 e la festa più importante dell’isola. Il casino prende il nome dal giorno in cui Minorca ha iniziato a essere Minorca. E oggi l’edificio continua a proporre spettacoli teatrali e altri eventi a pagamento, quindi fai colazione nell’atrio di un teatro ancora in attività, con un programma culturale tutto suo che unisce tradizione e atmosfera locale.",
   "glutenFree": "Ad accompagnarti ci sono le tapas o i panini con il pane senza glutine Triticum. Sono tra i migliori!"
  },
+ "lugares/menorca-es-cranc": {
+  "_h": {
+   "description": "b9857195c5ae",
+   "curiosity": "4d65b3a2bec2",
+   "glutenFree": "ca24a59cca81"
+  },
+  "description": "<p>È un classico della cucina di mare di Minorca, dove il piatto forte è lo stufato di aragosta. Ti consiglio di non perderti le cozze alla tramontana, la frittata di gamberetti e l’aragosta con uova e patatine fritte.</p>\n",
+  "curiosity": "Ha dei propri allevamenti per il pesce e i frutti di mare, e puoi visitarli durante la cena",
+  "glutenFree": "Tutti i pesci alla griglia, lo stufato di aragosta e lo stesso piatto con uova fritte e patate"
+ },
  "lugares/menorca-es-moix-st-ignasi": {
   "_h": {
    "description": "204a310c01e8"
