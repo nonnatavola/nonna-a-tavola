@@ -4,7 +4,6 @@ category: lunch-dinners
 image: /media/igexport-ddmcjujia-s.jpg
 gallery:
   - /media/igexport-duqsizkcelj-3.jpg
-zone: Barcelona Born
 curiosity: es la hermana marinera de Bar Pimentel y conserva la barra original
   del antiguo bar La Parrilla; su nombre homenajea a la madre de su fundador,
   Martín Pimentel. ⁠
