@@ -293,6 +293,14 @@
   "curiosity": "Molti dei suoi piatti sono crudi: non vengono né cotti né riscaldati oltre i 43 °C. ⁠\n",
   "glutenFree": "Tutto il loro menu è senza glutine"
  },
+ "lugares/bali-artisan": {
+  "_h": {
+   "description": "52e9de6497f4",
+   "curiosity": "c6ae3381ab26"
+  },
+  "description": "<p>Panetteria e ristorante dove iniziare la giornata con prodotti a lievitazione naturale, brunch e caffè di qualità o concluderla con una cena più elaborata. ⁠⁠⁠⁠</p>\n",
+  "curiosity": "Cambia carattere nel corso della giornata: dalla panetteria e dal brunch passa a servire piatti cucinati alla piastra, pesce e pasta fatta in casa la sera. ⁠"
+ },
  "lugares/barcelona-arraval": {
   "_h": {
    "description": "268367f9fce5",
