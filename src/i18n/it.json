@@ -321,6 +321,16 @@
   "curiosity": "Dal 1916 conquista i palati. E la storia che c'è dietro è da film: una coppia ha lasciato tutto in Perù ed è tornata per salvare la Bodega Marín, una cantina con oltre 120 anni di storia che stava per scomparire. È conosciuta come il «patrimonio del vermouth di Gràcia».",
   "glutenFree": "formato da cantina classica. Vino sfuso, vermouth e conserve."
  },
+ "lugares/barcelona-bodega-nardi": {
+  "_h": {
+   "description": "ccac920c6b1a",
+   "curiosity": "eabba21651d4",
+   "glutenFree": "f48773011e42"
+  },
+  "description": "<p>Un ristorante informale specializzato in pesce nel cuore del Born, con un lungo bancone, <strong>pesce e frutti di mare freschi dal mercato</strong> e piatti da condividere. Tra i piatti da non perdere: <strong>capesante alla griglia con pomodoro, aglio e prezzemolo</strong>, uova strapazzate con gamberi rossi e pesce del giorno alla robata, accompagnati da incredibili vini orange: fatti consigliare.</p>\n",
+  "curiosity": "È la gemella sul mare del Bar Pimentel e conserva il bancone originale del vecchio bar La Parrilla; il suo nome rende omaggio alla madre del suo fondatore, Martín Pimentel. ⁠",
+  "glutenFree": "Molti piatti si possono preparare alla griglia. Chiedi sempre al bancone."
+ },
  "lugares/barcelona-bodega-neus": {
   "_h": {
    "description": "8ce46105ae51",
