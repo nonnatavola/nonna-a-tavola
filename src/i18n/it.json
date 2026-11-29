@@ -283,6 +283,16 @@
   },
   "description": "<p>Negozio di moda vintage con articoli scelti con cura, accessori e vestiti pieni di personalità. Ha aperto nel 2011 ed è stato uno dei primi negozi specializzati in vintage della città. ⁠</p>\n"
  },
+ "lugares/bali-alchemy": {
+  "_h": {
+   "description": "7934f4717ec9",
+   "curiosity": "825197e78a98",
+   "glutenFree": "f15305aa99d4"
+  },
+  "description": "<p>Caffetteria 100% vegetale con bowls, insalate e piatti salutari in un locale dedicato anche al benessere e allo yoga.</p>\n",
+  "curiosity": "Molti dei suoi piatti sono crudi: non vengono né cotti né riscaldati oltre i 43 °C. ⁠\n",
+  "glutenFree": "Tutto il loro menu è senza glutine"
+ },
  "lugares/barcelona-arraval": {
   "_h": {
    "description": "268367f9fce5",

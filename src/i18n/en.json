@@ -283,6 +283,16 @@
   },
   "description": "<p>A shop specialising in carefully selected vintage fashion, accessories and clothing with plenty of character. It opened in 2011 and was one of the city’s first shops specialising in vintage items. ⁠</p>\n"
  },
+ "lugares/bali-alchemy": {
+  "_h": {
+   "description": "7934f4717ec9",
+   "curiosity": "825197e78a98",
+   "glutenFree": "f15305aa99d4"
+  },
+  "description": "<p>A 100% plant-based café serving bowls, salads and healthy dishes in a space that’s also dedicated to wellbeing and yoga.</p>\n",
+  "curiosity": "Many of their dishes are raw: they are neither cooked nor heated to above 43 °C. ⁠\n",
+  "glutenFree": "The entire menu is gluten-free"
+ },
  "lugares/barcelona-arraval": {
   "_h": {
    "description": "268367f9fce5",
