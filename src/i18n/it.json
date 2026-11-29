@@ -1745,6 +1745,16 @@
   "curiosity": "Appartiene a LMDV Hospitality, il gruppo di Leonardo Maria Del Vecchio (erede di Luxottica), lo stesso che gestisce Twiga, Vesta e Trattoria del Ciumbia. E ha delle filiali stagionali in due delle località più chic d’Italia: Marina di Pietrasanta (Versilia) e Porto Cervo (Sardegna).",
   "glutenFree": "ci sono piatti naturalmente senza glutine (piatti a base di pesce crudo, carne, verdure, risotti)"
  },
+ "lugares/milano-chihuahua-tacos": {
+  "_h": {
+   "description": "3d33d08071e3",
+   "curiosity": "6a51b512b66d",
+   "glutenFree": "da9244e325db"
+  },
+  "description": "<p>Un bar messicano informale dove i protagonisti sono i tacos con tortillas di mais fatte a mano. Tra le proposte ci sono il taco del Pastore con maiale e guacamole e il California con rib eye, oltre a margarita, paloma e una selezione di tequila e mezcal!</p>\n",
+  "curiosity": "Le tortillas arrivano ogni giorno da un laboratorio artigianale di una famiglia messicana in Umbria, che lavora il mais italiano con la tecnica tradizionale della nixtamalizzazione.",
+  "glutenFree": "I tacos sono di mais, vanno bene.\n⁠"
+ },
  "lugares/milano-copa-de-vino-pre-cena-ombra-de-vin": {
   "_h": {
    "description": "3ea7bf898097",

@@ -13,5 +13,6 @@ glutenFree: |-
   Los tacos son de maíz, aptos.
   ⁠
 hidden: false
+geoStatus: notfound
 ---
 Mexican bar informal donde los protagonistas son los tacos con tortillas artesanales de maíz. Entre sus propuestas están el taco del Pastore con cerdo y guacamole y el California con rib eye, además de margaritas, palomas y una selección de tequila y mezcal!
