@@ -3,7 +3,7 @@ import { getCollection, render } from 'astro:content';
 import { marked } from 'marked';
 import Base from '../../layouts/Base.astro';
 import Photo from '../../components/Photo.astro';
-import { CATEGORIES, FOOD, refSlug } from '../../lib/site';
+import { CATEGORIES, FOOD, refSlug, link } from '../../lib/site';
 
 export async function getStaticPaths() {
   const destinos = await getCollection('destinos', (d) => !d.data.hidden);
@@ -40,6 +40,7 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
     ) : (
       <h1>{d.title}</h1>
     )}
+    {all.some((l) => typeof l.data.lat === 'number') && <a class="map-link" href={link('/mapa/') + '#' + d.slug}>Ver en el mapa</a>}
   </section>
 
   <section class="counters" aria-label="Resumen">

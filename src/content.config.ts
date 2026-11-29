@@ -2,15 +2,21 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
+// Number that may be missing, empty or null (the CMS can save any of these).
+const coord = z.preprocess((v) => (v === '' || v === null || v === undefined ? undefined : Number(v)), z.number().optional());
+
 const destinos = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/destinos' }),
   schema: z.object({
     title: z.string(),
     slug: z.string(),
-    country: z.string().optional().default(''),
+    country: z.string().nullish().transform((v) => v ?? ''),
+    lat: coord,
+    lng: coord,
+    radius: coord,
     order: z.coerce.number().default(99),
-    cover: z.string().optional().default(''),
-    quote: z.string().optional().default(''),
+    cover: z.string().nullish().transform((v) => v ?? ''),
+    quote: z.string().nullish().transform((v) => v ?? ''),
     hidden: z.boolean().optional().default(false),
   }),
 });
@@ -22,11 +28,14 @@ const lugares = defineCollection({
     destino: z.string(),
     category: z.string(),
     order: z.coerce.number().default(99),
-    zone: z.string().optional().default(''),
-    image: z.string().optional().default(''),
-    address: z.string().optional().default(''),
-    curiosity: z.string().optional().default(''),
-    glutenFree: z.string().optional().default(''),
+    zone: z.string().nullish().transform((v) => v ?? ''),
+    image: z.string().nullish().transform((v) => v ?? ''),
+    address: z.string().nullish().transform((v) => v ?? ''),
+    curiosity: z.string().nullish().transform((v) => v ?? ''),
+    glutenFree: z.string().nullish().transform((v) => v ?? ''),
+    lat: coord,
+    lng: coord,
+    geoStatus: z.string().optional().nullable(),
     hidden: z.boolean().optional().default(false),
   }),
 });
@@ -36,8 +45,8 @@ const viajes = defineCollection({
   schema: z.object({
     title: z.string(),
     date: z.coerce.date(),
-    cover: z.string().optional().default(''),
-    excerpt: z.string().optional().default(''),
+    cover: z.string().nullish().transform((v) => v ?? ''),
+    excerpt: z.string().nullish().transform((v) => v ?? ''),
     draft: z.boolean().optional().default(false),
   }),
 });
@@ -46,7 +55,7 @@ const paginas = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/paginas' }),
   schema: z.object({
     title: z.string(),
-    image: z.string().optional().default(''),
+    image: z.string().nullish().transform((v) => v ?? ''),
     quotes: z.array(z.string()).optional().default([]),
     gallery: z.array(z.string()).optional().default([]),
   }),
