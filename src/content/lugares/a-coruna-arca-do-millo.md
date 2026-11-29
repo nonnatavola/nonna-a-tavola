@@ -8,6 +8,8 @@ image: "/media/a-coruna/arca-do-millo.jpg"
 address: ""
 curiosity: "el nombre y la dirección son un chiste gallego \"Arca do millo\" es el hórreo, la construcción tradicional gallega donde se guardaba el maíz, elevada sobre pilares. Y el maíz es, precisamente, el cereal sin gluten de toda la vida en Galicia, la base del pan de millo. O sea: un obrador sin gluten que se llama \"hórreo\"... ubicado en la Rúa Panaderas, la calle de los panaderos."
 glutenFree: ""
+lat: 43.458709
+lng: -8.176843
 ---
 
 Obrador artesanal de panadería y pastelería 100 % sin gluten, en la Ciudad Vieja. Lo que vas a encontrar: pan recién horneado, bollería esponjosa, empanadas caseras y galletas crujientes, además de productos veganos y sin lactosa. Sus bollitos de leche son lo más!

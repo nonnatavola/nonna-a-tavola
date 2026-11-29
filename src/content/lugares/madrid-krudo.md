@@ -8,6 +8,8 @@ image: ""
 address: ""
 curiosity: "el nombre es un juego ortográfico deliberado \"Krudo\" con K, grafía imposible en castellano, para dejar claro que no es un restaurante al uso sino una *raw bar* a la nórdica/neoyorquina. Y el sitio importa tanto como el nombre: el Mercado de Vallehermoso era un mercado municipal de barrio en decadencia que se ha reconvertido en el mercado gastronómico de culto de Chamberí sin caer en el formato turístico del San Miguel, sigue siendo mercado de verdad, con puestos de pescado y verdura junto a las barras."
 glutenFree: "ostras, pescado crudo, tartar y ceviche no llevan harina en ninguna parte, tienen carta de alérgenos descargable en su web, lo cual es rarísimo en un puesto de mercado."
+lat: 40.462768
+lng: -3.803127
 ---
 
 barra de crudos (ostras, pescado crudo, tartares, ceviches) con una pata de brasa. Tiene crítica propia en Gastroactitud, aparece en Culinary Backstreets entre los imprescindibles de Madrid y acaba de renovar la carta.
