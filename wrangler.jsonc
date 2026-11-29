@@ -1,0 +1,13 @@
+{
+  // Configuración para Cloudflare Workers (sitio estático).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nonna-a-tavola",
+  "compatibility_date": "2026-11-01",
+  "build": {
+    "command": "npm run build"
+  },
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
