@@ -7,8 +7,7 @@ quotes:
   - Donde cada mesa cuenta una historia
   - Guardar. Ir. Repetir
 gallery:
-  - /media/acerca-de/mesa.jpg
-  - /media/acerca-de/puerta.jpg
+  - /media/c72fc0d4-aae4-4d80-8c56-4be56efd0e81.jpeg
 ---
 Nonna a Tavola nace del amor por la comida y, sobre todo, por compartirla. Crecí en una familia donde sentarse a la mesa no era comer y disfrutar de la comida, era un auténtico ritual. Mi abuela, **la nonna,** nos enseñó que la gastronomía no solo alimenta el cuerpo, sino también los vínculos. Para ella, cada plato era una excusa para reunirnos, alargar las sobremesas y celebrar lo cotidiano.
 
