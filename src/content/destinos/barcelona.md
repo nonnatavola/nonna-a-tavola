@@ -1,8 +1,8 @@
 ---
-title: "Barcelona"
+title: Barcelona
 slug: barcelona
-country: "España"
+country: España
+cover: /media/ab38b14a61c3a91eddc84b414ba6b5c7.jpg
 order: 4
-cover: "/media/barcelona/bar-el-pollo.jpg"
-quote: ""
+hidden: false
 ---
