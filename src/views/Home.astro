@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
-import { href, langFromPath, settings, t, tr } from '../lib/i18n';
+import { href, langFromPath, settings, slugify, t, tr } from '../lib/i18n';
 
 const lang = langFromPath(Astro.url.pathname);
 const destinos = (await getCollection('destinos', (d) => !d.data.hidden)).sort((a, b) => a.data.order - b.data.order);
@@ -21,7 +21,7 @@ for (const d of destinos) {
   <h1 class="sr-only">{settings.siteTitle}</h1>
   <div class="home">
     {countries.map((c, ci) => (
-      <section class="country" aria-labelledby={`c-${ci}`}>
+      <section class="country" id={slugify(c.key) || 'otros'} aria-labelledby={`c-${ci}`}>
         <h2 class="country-name" id={`c-${ci}`}>{c.name}</h2>
         <div class="grid">
           {c.items.map((d, i) => (

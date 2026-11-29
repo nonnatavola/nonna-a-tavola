@@ -90,6 +90,7 @@ export function switchLang(pathname: string, to: Lang) {
   const bare = pathname.replace(/^\/(en|it)(?=\/|$)/, '') || '/';
   return href(to, bare);
 }
+export const slugify = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export const langFromPath = (pathname: string): Lang => (pathname.match(/^\/(en|it)(\/|$)/)?.[1] as Lang) ?? DEFAULT_LANG;
 
 export const fmtMonth = (lang: Lang, d: Date) => d.toLocaleDateString(LOCALES[lang], { month: 'long', year: 'numeric' });

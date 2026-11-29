@@ -3,7 +3,8 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 import { marked } from 'marked';
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
-import { CATEGORIES, FOOD, fmtMonth, href, langFromPath, placeCity, refSlug, t, tr } from '../lib/i18n';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { CATEGORIES, FOOD, fmtMonth, href, langFromPath, placeCity, refSlug, slugify, t, tr } from '../lib/i18n';
 
 interface Props { destino: CollectionEntry<'destinos'> }
 const lang = langFromPath(Astro.url.pathname);
@@ -12,6 +13,7 @@ const d = destino.data;
 const key = `destinos/${d.slug}`;
 const cityTitle = tr(lang, key, 'title') ?? d.title;
 const quote = tr(lang, key, 'quote') ?? d.quote;
+const country = tr(lang, key, 'country') ?? d.country;
 const all = (await getCollection('lugares', (l) => !l.data.hidden && placeCity(l) === d.slug))
   .sort((a, b) => a.data.order - b.data.order || a.data.name.localeCompare(b.data.name));
 
@@ -44,6 +46,11 @@ const trips = (await getCollection('viajes', (p) => !p.data.draft && refSlug(p.d
 const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q || `${name} ${d.title}`);
 ---
 <Base title={cityTitle} active="tavolas" image={d.cover} description={t(lang, 'cityDescription', { city: cityTitle, n: all.length })}>
+  <Breadcrumbs items={[
+    { label: t(lang, 'tavolas'), href: href(lang, '/') },
+    ...(country ? [{ label: country, href: href(lang, '/') + '#' + slugify(d.country) }] : []),
+    { label: cityTitle },
+  ]} />
   <section class="quote">
     {quote ? (
       <>
@@ -64,7 +71,7 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
 
   <nav class="cats" aria-label={t(lang, 'categories')}>
     <div>
-      {groups.map((g) => <a href={`#${g.id}`}>{g.label}<sup>{g.items.length}</sup></a>)}
+      {groups.map((g) => <a href={`#${g.id}`}>{g.label}</a>)}
     </div>
   </nav>
 

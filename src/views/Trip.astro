@@ -2,6 +2,7 @@
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { catLabel, fmtMonth, href, langFromPath, placeCity, refSlug, t, tr } from '../lib/i18n';
 
 interface Props { post: CollectionEntry<'viajes'> }
@@ -36,6 +37,11 @@ const captions = tr<string[]>(lang, k, 'captions');
 const photos = d.photos.map((p, i) => ({ ...p, caption: captions?.[i] || p.caption }));
 ---
 <Base title={title} active="trips" image={d.cover} description={excerpt || undefined}>
+  <Breadcrumbs items={[
+    { label: t(lang, 'trips'), href: href(lang, '/trips/') },
+    ...(city ? [{ label: cityTitle, href: href(lang, `/tavolas/${city.data.slug}/`) }] : []),
+    { label: title },
+  ]} />
   <article class="trip">
     <header class="trip-hero">
       <span class="eyebrow">{[cityTitle, when].filter(Boolean).join(' · ')}</span>
