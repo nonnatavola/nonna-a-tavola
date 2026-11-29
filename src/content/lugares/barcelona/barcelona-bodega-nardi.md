@@ -1,6 +1,9 @@
 ---
 name: Bodega Nardi
 category: lunch-dinners
-hidden: false
+image: /media/igexport-ddmcjujia-s.jpg
+gallery:
+  - /media/igexport-duqsizkcelj-3.jpg
 geoStatus: notfound
+hidden: false
 ---
