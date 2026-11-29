@@ -4,6 +4,8 @@ category: mornings
 image: /media/imgdownloader-9220ca2a.jpeg
 gallery:
   - /media/barcelona/coliaki-2.jpg
+  - /media/imgdownloader-0ec82dc1.jpeg
+  - /media/imgdownloader-63498e5c.jpeg
 curiosity: lo montó David, el fundador, porque sus hijos son celíacos y quería
   que pudieran entrar en una panadería como cualquier otro niño.
 glutenFree: obrador 100 % GF y listado en Celicidad, Gluto y Find Me Gluten
