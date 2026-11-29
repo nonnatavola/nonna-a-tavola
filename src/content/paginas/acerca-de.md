@@ -1,17 +1,15 @@
 ---
-title: "El origen de todo"
-image: "/media/acerca-de/tinny.jpg"
+title: El origen de todo
 quotes:
-  - "Siempre hay sitio para uno más"
-  - "Los sitios que sí recomendaría a mis amigas"
-  - "Donde cada mesa cuenta una historia"
-  - "Guardar. Ir. Repetir"
+  - Siempre hay sitio para uno más
+  - Los sitios que sí recomendaría a mis amigas
+  - Donde cada mesa cuenta una historia
+  - Guardar. Ir. Repetir
 gallery:
-  - "/media/acerca-de/mesa.jpg"
-  - "/media/acerca-de/puerta.jpg"
+  - /media/acerca-de/mesa.jpg
+  - /media/acerca-de/puerta.jpg
 ---
-
-Nonna a Tavola nace del amor por la comida y, sobre todo, por compartirla. Crecí en una familia donde sentarse a la mesa no era comer y disfrutar de la comida, era un auténtico ritual. Mi abuela —**la nonna**— nos enseñó que la gastronomía no solo alimenta el cuerpo, sino también los vínculos. Para ella, cada plato era una excusa para reunirnos, alargar las sobremesas y celebrar lo cotidiano.
+Nonna a Tavola nace del amor por la comida y, sobre todo, por compartirla. Crecí en una familia donde sentarse a la mesa no era comer y disfrutar de la comida, era un auténtico ritual. Mi abuela, **la nonna,** nos enseñó que la gastronomía no solo alimenta el cuerpo, sino también los vínculos. Para ella, cada plato era una excusa para reunirnos, alargar las sobremesas y celebrar lo cotidiano.
 
 Con el tiempo, ese amor se convirtió en algo más: la necesidad de encontrar lugares donde todos pudiéramos disfrutar sin preocupaciones. Como persona celíaca, sé lo que implica viajar o salir a comer cuando eres la única del grupo con restricciones. Por eso este proyecto también nace desde ahí: descubrir y compartir sitios donde ir con pareja, amigos o familia, sin renunciar a nada.
 
@@ -25,5 +23,6 @@ Porque al final, todo vuelve a lo mismo:
 
 **viajar, descubrir y reencontrarnos siempre en la mesa.**
 
-Un beso,<br>
+Un beso,  
+
 Tinny
