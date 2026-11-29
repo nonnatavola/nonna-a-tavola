@@ -1313,6 +1313,16 @@
   "description": "<p>A speciality coffee shop in the form of a small, cosy espresso bar, centred around coffee and matcha, with homemade treats. It’s one of those places that serves as a neighbourhood meeting point; one review sums it up perfectly: <em>“Lately, whenever I’m out and about in Madrid, whether I’m meeting friends or simply…”</em>,</p>\n",
   "curiosity": "The name is as honest as it gets: COFI. With a full stop, spelled as it sounds, because there’s nothing there but coffee. They’re expanding rapidly."
  },
+ "lugares/madrid-cuore": {
+  "_h": {
+   "description": "159d5ab07490",
+   "curiosity": "99a0c5537163",
+   "glutenFree": "7b14f1bfda99"
+  },
+  "description": "<p>A little gem in Chamberí offering artisan ice cream made fresh every day, speciality coffee, pastries and brunch. </p>\n<p>Must Nonna's: Ham and cheese platter with gluten-free bread and gluten-free chocolate panettone</p>\n",
+  "curiosity": "Its founders, Meli and Iari, are Argentine and met whilst studying for a master’s degree in Madrid. One dreamt of opening a café and the other, an ice-cream parlour.",
+  "glutenFree": "90 per cent of their ice creams are gluten-free, and they also offer a wide range of pastries. What’s more, their gluten-free bread is spectacular. "
+ },
  "lugares/madrid-el-bruto": {
   "_h": {
    "description": "1dd9e8628da2",

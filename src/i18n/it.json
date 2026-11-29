@@ -1313,6 +1313,16 @@
   "description": "<p>Caffè di specialità in un piccolo e accogliente bar espresso, con caffè e matcha come protagonisti e dolci fatti in casa. È uno di quei posti che fungono da punto di ritrovo di quartiere; una recensione lo riassume perfettamente: <em>«Ultimamente, ogni volta che mi sposto da un quartiere all’altro a Madrid, quando mi vedo con gli amici o semplicemente...»</em>,</p>\n",
   "curiosity": "Il nome è la cosa più sincera che ci sia: COFI. Con il punto, scritto proprio come si pronuncia, perché lì non c’è nient’altro che caffè. Stanno crescendo a vista d’occhio."
  },
+ "lugares/madrid-cuore": {
+  "_h": {
+   "description": "159d5ab07490",
+   "curiosity": "99a0c5537163",
+   "glutenFree": "7b14f1bfda99"
+  },
+  "description": "<p>Un posticino a Chamberí che unisce gelato artigianale preparato ogni giorno, caffè di qualità, pasticcini e brunch. </p>\n<p>Da non perdere da Nonna's: tagliere misto di prosciutto e formaggio con pane senza glutine e panettone al cioccolato senza glutine</p>\n",
+  "curiosity": "Le fondatrici, Meli e Iari, sono argentine e si sono conosciute mentre frequentavano un master a Madrid. Una sognava di aprire una caffetteria e l’altra, una gelateria.",
+  "glutenFree": "Il 90% dei loro gelati è senza glutine e offrono anche tante opzioni di pasticceria. Inoltre, il loro pane senza glutine è fantastico. "
+ },
  "lugares/madrid-el-bruto": {
   "_h": {
    "description": "1dd9e8628da2",
