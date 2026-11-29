@@ -1,11 +1,8 @@
 ---
-title: "Roma"
+title: Roma
 slug: roma
-country: "Italia"
+country: Italia
+cover: /media/a162356afa159e7ddc545ded833bbe69.jpg
 order: 1
-cover: "/media/destinos/roma.jpg"
-quote: ""
-lat: 41.9028
-lng: 12.4964
-radius: 0.25
+hidden: false
 ---
