@@ -1,6 +1,7 @@
 ---
-name: Visitar el Agroturismo encima de Varenna
+name: Visitar el Agroturismo encima de Varenna - Castello di Vezio
 category: places
+image: /media/varenna-scaled-e1732195504485.jpg
 curiosity: 'Bellagio tiene 27 estructuras de agroturismo registradas en su
   entorno y aun así casi ningún visitante sube: el 99 % se queda en el "pueblo"
   de la punta, el famoso "pearl of the lake". Subir al agriturismo es,
