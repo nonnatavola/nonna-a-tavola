@@ -110,7 +110,7 @@ content:
         pattern:
           regex: "^[a-z0-9-]+$"
           message: "Solo minúsculas, números y guiones. Ej: lago-di-como"
-        description: Aparece en la URL, ej. nonnaatavola.com/tavolas/roma. No la cambies una vez publicada.
+        description: Aparece en la URL, ej. nonnatavola.com/tavolas/roma. No la cambies una vez publicada.
       - name: country
         label: País
         type: string
