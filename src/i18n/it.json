@@ -301,6 +301,16 @@
   "description": "<p>Panetteria e ristorante dove iniziare la giornata con prodotti a lievitazione naturale, brunch e caffè di qualità o concluderla con una cena più elaborata. ⁠⁠⁠⁠</p>\n",
   "curiosity": "Cambia carattere nel corso della giornata: dalla panetteria e dal brunch passa a servire piatti cucinati alla piastra, pesce e pasta fatta in casa la sera. ⁠"
  },
+ "lugares/bali-bartolo": {
+  "_h": {
+   "description": "f10972df136d",
+   "curiosity": "7f4191b3dda4",
+   "glutenFree": "767bcdd4a880"
+  },
+  "description": "<p>Bistrot e cocktail bar di ispirazione francese e italiana, perfetto per una cena con del vino, piatti da condividere e cocktail. ⁠⁠Vi consiglio di provare le gildas e lo steak tartare.</p>\n",
+  "curiosity": "Il vermouth è il protagonista del menu dei cocktail; inoltre, Bartolo ha un ristorante gemello a Canggu, il Lulu Bistrot. ⁠",
+  "glutenFree": "C'è un menu senza glutine. Controlla quali piatti sono disponibili."
+ },
  "lugares/bali-fish-market": {
   "_h": {
    "description": "8e3ad0b3fddb",

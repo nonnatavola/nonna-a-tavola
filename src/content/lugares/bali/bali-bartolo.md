@@ -11,5 +11,6 @@ curiosity: >-
   tiene un restaurante hermano en Canggu, Lulu Bistrot. ⁠
 glutenFree: Incluye una carta sin gluten. Confirma los platos disponibles.
 hidden: false
+coords: "-8.813617, 115.109971"
 ---
 Bistró y coctelería de inspiración francesa e italiana, ideal para una cena con vino, platos para compartir y cócteles. ⁠⁠Recomiendo que probéis las gildas y el steak tartar.

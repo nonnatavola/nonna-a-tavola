@@ -301,6 +301,16 @@
   "description": "<p>A bakery and restaurant where you can start the day with sourdough, brunch and speciality coffee, or round it off with a more elaborate dinner. ⁠⁠⁠⁠</p>\n",
   "curiosity": "It changes character throughout the day: from a bakery and brunch spot, it transforms into a place serving grilled dishes, fish and homemade pasta in the evening. ⁠"
  },
+ "lugares/bali-bartolo": {
+  "_h": {
+   "description": "f10972df136d",
+   "curiosity": "7f4191b3dda4",
+   "glutenFree": "767bcdd4a880"
+  },
+  "description": "<p>A French and Italian-inspired bistro and cocktail bar, ideal for dinner with wine, dishes to share and cocktails. ⁠⁠I recommend you try the gildas and the steak tartare.</p>\n",
+  "curiosity": "Vermouth plays a starring role on their cocktail menu; Bartolo also has a sister restaurant in Canggu, Lulu Bistrot. ⁠",
+  "glutenFree": "It includes a gluten-free menu. Please check which dishes are available."
+ },
  "lugares/bali-fish-market": {
   "_h": {
    "description": "8e3ad0b3fddb",
