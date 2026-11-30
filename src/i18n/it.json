@@ -2839,6 +2839,14 @@
   "curiosity": "Il loro motto dice tutto: <em>\"prima della cucina... c'è la materia prima\"</em>. Hanno più di 150 salumi e 350 formaggi selezionati uno per uno, e la famiglia Roscioli è arrivata a Roma negli anni ’50 da un paesino delle Marche: undici fratelli e cugini che sono finiti tutti a fare i panettieri nella capitale.",
   "glutenFree": "Hanno un menu senza glutine con pasta, pane e dolci senza glutine, e possono preparare quasi tutti i piatti di pasta in versione senza glutine (l'unica eccezione sono i ravioli). Inoltre, quasi tutto il menu di salumi, formaggi e la burrata con le acciughe è naturalmente adatto a chi segue una dieta senza glutine."
  },
+ "lugares/roma-sant-eustachio": {
+  "_h": {
+   "description": "6d88a386098a",
+   "curiosity": "27031a289e5c"
+  },
+  "description": "<p>Una tappa imperdibile tra il Pantheon e Piazza Navona per provare uno dei caffè più famosi di Roma. Ordina un <em>Gran Caffè</em>, bevilo al bancone come un vero romano e poi continua a perderti per le strade del centro. ⁠⁠</p>\n",
+  "curiosity": "Tostano il caffè a legna dal 1938 e la miscela del Gran Caffè è segreta. Lo servono leggermente cremoso e già zuccherato, quindi se lo preferisci senza zucchero, fallo sapere quando lo ordini!"
+ },
  "lugares/roma-schostal": {
   "_h": {
    "description": "9b3e6daec501",
