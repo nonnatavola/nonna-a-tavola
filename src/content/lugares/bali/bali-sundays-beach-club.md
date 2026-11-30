@@ -12,6 +12,7 @@ curiosity: >
   pase de día para adultos cuesta 800.000 IDR e incluye 500.000 IDR de crédito
   para comida y bebida; la entrada general es por orden de llegada. ⁠
 hidden: false
+coords: "-8.16397, 115.021065"
 ---
 Un planazo para pasar el día sin multitud de gente: aguas cristalinas, tumbonas en la arena y comida con vistas al mar. Puedes hacer kayak, paddle surf o snorkel  según la marea y quedarte hasta el atardecer cuando montan las hogueras en la playa.
 
