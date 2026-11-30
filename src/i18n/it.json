@@ -371,13 +371,13 @@
  },
  "lugares/bali-the-hut-hut": {
   "_h": {
-   "description": "ed7e8a7f273b",
+   "description": "87162e2c8034",
    "curiosity": "a428c66073ec",
    "glutenFree": "6f7d7def7bf6"
   },
-  "description": "<p>Un piccolo hotel boutique perfetto per staccare la spina in coppia. I suoi bungalow hanno un patio privato con vista sulla piscina e sul giardino. Prenota in anticipo⁠ e, se possibile, chiedi la suite: Bungalow Room</p>\n",
   "curiosity": "Ha solo sei camere e offre caffè e tè gratis tutto il giorno, così puoi prolungare la colazione o gustarla a bordo piscina. ⁠",
-  "glutenFree": "Ti consiglio di provare diversi tipi di locali per la colazione o il brunch a Uluwatu"
+  "glutenFree": "Ti consiglio di provare diversi tipi di locali per la colazione o il brunch a Uluwatu",
+  "description": "<p>Un piccolo hotel boutique perfetto per staccare la spina in coppia. I suoi bungalow hanno un patio privato con vista sulla piscina e sul giardino. Prenota in anticipo⁠ e, se possibile, chiedi la suite: Bungalow Room. Sei vicinissimo al centro di Uluwatu (in moto)</p>\n"
  },
  "lugares/bali-the-loft": {
   "_h": {
