@@ -1,15 +1,16 @@
 ---
 name: Mamma Eat
 category: lunch-dinners
-image: /media/unnamed.jpg
+image: /media/pasta-e-patate-napoletana.jpg
 gallery:
   - /media/g.jpg
   - /media/1.jpg
-curiosity: funcionan con dos cocinas, dos hornos de pizza, dos chefs y dos
-  equipos completamente separados, y los platos sin gluten se sirven siempre en
-  vajilla transparente o de color para no confundirlos. El proyecto es de
-  Marcella Navarro, y todos sus locales están certificados por la AIC
-  (Asociación Italiana de Celiaquía).
+curiosity: >-
+  funcionan con dos cocinas, dos hornos de pizza, dos chefs y dos equipos
+  completamente separados, y los platos sin gluten se sirven siempre en vajilla
+  transparente o de color para no confundirlos. El proyecto es de Marcella
+  Navarro, y todos sus locales están certificados por la AIC (Asociación
+  Italiana de Celiaquía).
 geoStatus: notfound
 order: 3
 hidden: false
