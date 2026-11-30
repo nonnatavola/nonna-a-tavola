@@ -1,0 +1,15 @@
+---
+name: Bartolo
+category: lunch-dinners
+image: /media/mjr-6480-jpg.webp
+gallery:
+  - /media/000047630016-1-jpg.webp
+  - /media/mjr-5857-jpg.webp
+  - /media/mjr-6198-jpg.webp
+curiosity: >-
+  El vermut tiene un papel protagonista en su carta de cócteles; además, Bartolo
+  tiene un restaurante hermano en Canggu, Lulu Bistrot. ⁠
+glutenFree: Incluye una carta sin gluten. Confirma los platos disponibles.
+hidden: false
+---
+Bistró y coctelería de inspiración francesa e italiana, ideal para una cena con vino, platos para compartir y cócteles. ⁠⁠Recomiendo que probéis las gildas y el steak tartar.
