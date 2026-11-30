@@ -329,6 +329,16 @@
   "description": "<p>If you fancy a break from Mediterranean cuisine and brunch-style dining, Kala is the place for you. A Greek-inspired restaurant where you can share meze, charcoal-grilled octopus and dishes cooked over an open fire, accompanied by wine and spectacular cocktails.</p>\n<p>⁠⁠</p>\n",
   "curiosity": "It was set up by a group of friends who wanted a neighbourhood restaurant with a Greek feel, where meals would stretch out over conversation and dishes to share. ⁠"
  },
+ "lugares/bali-la-terraza": {
+  "_h": {
+   "description": "037689f47105",
+   "curiosity": "b9b35c64256e",
+   "glutenFree": "849dc41bedc2"
+  },
+  "description": "<p>An Italian restaurant perched on a cliff, with two terraces overlooking the sea, serving pizza, homemade pasta and cocktails: the perfect spot for dinner whilst watching the sunset. ⁠⁠Their bowls are a must-try, alongside the pizzas (not gluten-free)</p>\n",
+  "curiosity": "Its founders are two Italians who met in Bali and discovered that they had grown up just a few kilometres apart, near Pisa. ⁠",
+  "glutenFree": "There are several gluten-free options – please ask the staff; they’re lovely."
+ },
  "lugares/bali-single-fin": {
   "_h": {
    "description": "be648706f972",
