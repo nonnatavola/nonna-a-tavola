@@ -11,5 +11,6 @@ curiosity: >
   Aquí no entras directamente a una recepción: lo primero que encuentras es la
   pastelería, mientras que el check-in está en la primera planta. 
 hidden: false
+coords: "40.420111, -3.700115"
 ---
 Un hotel de esos que te hacen olvidar que estás en plena Gran Vía. Diseñado por Philippe Starck, tiene 57 habitaciones, spa y un restaurante de cocina mediterránea donde apetece alargar la sobremesa. ⁠
