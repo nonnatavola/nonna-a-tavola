@@ -349,6 +349,14 @@
   "curiosity": "I fondatori sono due italiani che si sono conosciuti a Bali e hanno scoperto di essere cresciuti a pochi chilometri l'uno dall'altro, vicino a Pisa. ⁠",
   "glutenFree": "Ci sono diverse opzioni senza glutine, chiedi al personale: sono davvero gentili."
  },
+ "lugares/bali-orama-bali": {
+  "_h": {
+   "description": "434321546a09",
+   "curiosity": "4f79ac6cae2d"
+  },
+  "description": "<p>Un intimo hotel boutique con sole cinque camere, nascosto sulla costa di Uluwatu, dal design minimalista, con tanta luce naturale e un ritmo rilassato. Si trova a due minuti a piedi da Suluban Beach e vicinissimo all’atmosfera da surfisti di Single Fin. ⁠</p>\n",
+  "curiosity": "Le sue camere hanno nomi ispirati alla natura: Helios significa sole, Kyma onda e Thalassa mare. Inoltre, l'hotel espone opere di diversi artisti nei suoi spazi."
+ },
  "lugares/bali-single-fin": {
   "_h": {
    "description": "be648706f972",
@@ -375,9 +383,9 @@
    "curiosity": "a428c66073ec",
    "glutenFree": "6f7d7def7bf6"
   },
+  "description": "<p>Un piccolo hotel boutique perfetto per staccare la spina in coppia. I suoi bungalow hanno un patio privato con vista sulla piscina e sul giardino. Prenota in anticipo⁠ e, se possibile, chiedi la suite: Bungalow Room. Sei vicinissimo al centro di Uluwatu (in moto)</p>\n",
   "curiosity": "Ha solo sei camere e offre caffè e tè gratis tutto il giorno, così puoi prolungare la colazione o gustarla a bordo piscina. ⁠",
-  "glutenFree": "Ti consiglio di provare diversi tipi di locali per la colazione o il brunch a Uluwatu",
-  "description": "<p>Un piccolo hotel boutique perfetto per staccare la spina in coppia. I suoi bungalow hanno un patio privato con vista sulla piscina e sul giardino. Prenota in anticipo⁠ e, se possibile, chiedi la suite: Bungalow Room. Sei vicinissimo al centro di Uluwatu (in moto)</p>\n"
+  "glutenFree": "Ti consiglio di provare diversi tipi di locali per la colazione o il brunch a Uluwatu"
  },
  "lugares/bali-the-loft": {
   "_h": {

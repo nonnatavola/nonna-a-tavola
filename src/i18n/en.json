@@ -349,6 +349,14 @@
   "curiosity": "Its founders are two Italians who met in Bali and discovered that they had grown up just a few kilometres apart, near Pisa. ⁠",
   "glutenFree": "There are several gluten-free options – please ask the staff; they’re lovely."
  },
+ "lugares/bali-orama-bali": {
+  "_h": {
+   "description": "434321546a09",
+   "curiosity": "4f79ac6cae2d"
+  },
+  "description": "<p>An intimate boutique hotel with just five rooms, tucked away on the Uluwatu coast, featuring minimalist design, plenty of natural light and a laid-back atmosphere. It’s a two-minute walk from Suluban Beach and very close to the surfer scene at Single Fin. ⁠</p>\n",
+  "curiosity": "The rooms are named after elements of nature: Helios means ‘sun’, Kyma means ‘wave’ and Thalassa means ‘sea’. The hotel also features works by various artists throughout its spaces."
+ },
  "lugares/bali-single-fin": {
   "_h": {
    "description": "be648706f972",
@@ -375,9 +383,9 @@
    "curiosity": "a428c66073ec",
    "glutenFree": "6f7d7def7bf6"
   },
+  "description": "<p>A small boutique hotel, perfect for a relaxing break for two. Its bungalows have private patios overlooking the pool and garden. Book in advance⁠ and, if possible, ask for the suite: the Bungalow Room. It’s very close to the centre of Uluwatu (by motorbike)</p>\n",
   "curiosity": "It has just six rooms and offers free coffee and tea all day long, so you can make breakfast last a little longer or enjoy it by the pool. ⁠",
-  "glutenFree": "I recommend trying out different types of breakfast/brunch spots in Uluwatu",
-  "description": "<p>A small boutique hotel, perfect for a relaxing break for two. Its bungalows have private patios overlooking the pool and garden. Book in advance⁠ and, if possible, ask for the suite: the Bungalow Room. It’s very close to the centre of Uluwatu (by motorbike)</p>\n"
+  "glutenFree": "I recommend trying out different types of breakfast/brunch spots in Uluwatu"
  },
  "lugares/bali-the-loft": {
   "_h": {
