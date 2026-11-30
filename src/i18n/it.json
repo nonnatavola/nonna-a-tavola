@@ -1723,6 +1723,16 @@
   "description": "<p>La cantina più antica di Minorca, attiva sull’isola dal 2004 e oggi il punto di riferimento assoluto per il vino minorchino. Puoi passeggiare tra i vigneti da solo o prenotare una visita guidata di un’ora che si conclude con una degustazione di tre vini della casa accompagnati da formaggio di capra minorchino. E poi, pranzo sulla terrazza con vista sul vigneto.</p>\n",
   "curiosity": "Producono sia vini fermi che spumanti, cosa piuttosto rara alle Baleari, e Lonely Planet la indica come “top choice” dell’isola. La degustazione guidata costa circa 25 €."
  },
+ "lugares/menorca-cafeteria-anima": {
+  "_h": {
+   "description": "3ed439aea641",
+   "curiosity": "4662438a55fb",
+   "glutenFree": "36615bb37f55"
+  },
+  "description": "<p>Una caffetteria davvero incantevole dove rifugiarsi per un po’ dal trambusto di Ciutadella. ⁠Ti consiglio di non andartene senza aver provato i succhi fatti in casa (quello al mandarino è il mio preferito) e la torta all’arancia.</p>\n",
+  "curiosity": "Si trova nascosta in una stradina tranquilla del centro storico, vicinissima al monastero di Santa Chiara; vista dall’esterno, potrebbe quasi passare inosservata. Oltre a poter fare colazione lì, vendono marmellate, mieli e altri oggetti legati ai chiostri italiani.",
+  "glutenFree": "Tutte le sue torte fatte in casa sono senza glutine."
+ },
  "lugares/menorca-can-faustino": {
   "_h": {
    "description": "fe79117a4379",

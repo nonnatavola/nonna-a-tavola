@@ -1723,6 +1723,16 @@
   "description": "<p>Menorca’s oldest winery, producing wine on the island since 2004 and now the undisputed benchmark for Menorcan wine. You can wander through the vineyards at your leisure or book a one-hour guided tour, which ends with a tasting of three of the winery’s wines, accompanied by Menorcan goat’s cheese. Afterwards, enjoy lunch on their terrace overlooking the vineyard.</p>\n",
   "curiosity": "They produce both still and sparkling wines, which is quite unusual in the Balearic Islands, and Lonely Planet describes it as the island’s ‘top choice’. The guided wine tasting costs around €25."
  },
+ "lugares/menorca-cafeteria-anima": {
+  "_h": {
+   "description": "3ed439aea641",
+   "curiosity": "4662438a55fb",
+   "glutenFree": "36615bb37f55"
+  },
+  "description": "<p>A charming little café where you can escape the hustle and bustle of Ciutadella for a little while. ⁠I’d recommend not leaving without trying the homemade juices (the mandarin one is my favourite) and the orange cake.</p>\n",
+  "curiosity": "It’s tucked away on a quiet street in the old town, very close to the Monastery of Santa Clara; from the outside, it can almost go unnoticed. As well as serving breakfast, they sell jams, honeys and other items associated with Italian monasteries.",
+  "glutenFree": "All their homemade cakes are gluten-free."
+ },
  "lugares/menorca-can-faustino": {
   "_h": {
    "description": "fe79117a4379",
