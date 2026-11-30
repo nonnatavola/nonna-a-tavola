@@ -321,6 +321,14 @@
   "curiosity": "La sua idea prende spunto dal Paia Fish Market delle Hawaii, fondato nel 1989, e lo combina con la cucina giapponese e peruviana. ⁠",
   "glutenFree": "Tante opzioni senza glutine e sono davvero attenti a questo aspetto"
  },
+ "lugares/bali-fitzroy-resort-uluwatu": {
+  "_h": {
+   "description": "cff86d1c10e0",
+   "curiosity": "54b954f526d3"
+  },
+  "description": "<p>Uno dei resort più spettacolari sulle scogliere di Uluwatu, con ville dotate di piscina privata e vista sull’Oceano Indiano. Pietra, legno e giardini tropicali.</p>\n<p>⁠</p>\n<p>⁠</p>\n",
+  "curiosity": "Le Tropical Villas misurano 90 m² e dalla camera da letto si accede direttamente alla piscina e al giardino privato"
+ },
  "lugares/bali-joy-cafe-and-bakery": {
   "_h": {
    "description": "156204dd0b04",

@@ -10,6 +10,7 @@ curiosity: >-
   Sus Tropical Villas tienen 90 m² y se abren directamente desde el dormitorio a
   la piscina y al jardín privado
 hidden: false
+coords: "-8.812978, 115.144883"
 ---
 Uno de los resort más espectaculares de los acantilados de Uluwatu, con villas de piscina privada y vistas hacia el océano Índico. Piedra, madera y jardines tropicales.
 
