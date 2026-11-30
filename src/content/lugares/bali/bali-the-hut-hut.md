@@ -10,5 +10,6 @@ curiosity: >-
   para alargar el desayuno o disfrutarlo junto a la piscina. ⁠
 glutenFree: Recomiendo probar diferentes tipos de locales de desayuno/brunch en Uluwatu
 hidden: false
+coords: "-8.688022, 115.158308"
 ---
 Pequeño hotel boutique perfecto para desconectar en pareja. Sus bungalows tienen patio privado con vistas a la piscina y al jardín. Reservad con antelación⁠ y si es posible, pedid la suite: Bungalow Room

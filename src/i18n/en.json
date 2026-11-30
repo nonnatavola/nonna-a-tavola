@@ -15,9 +15,9 @@
    "country": "b609db89f09d",
    "quote": "50425b4ed4f9"
   },
+  "title": "Bali – Uluwatu ",
   "country": "Indonesia",
-  "quote": "Bali it’s a place to slow down, reconnect with yourself and feel a little closer to paradise. ",
-  "title": "Bali – Uluwatu "
+  "quote": "Bali it’s a place to slow down, reconnect with yourself and feel a little closer to paradise. "
  },
  "destinos/barcelona": {
   "_h": {
@@ -368,6 +368,16 @@
   "description": "<p>A relaxed spot, perfect for casual dinners.</p>\n<p>⁠</p>\n",
   "curiosity": "As well as serving breakfast, it organises themed evenings featuring tacos and margaritas. ⁠",
   "glutenFree": "There are several gluten-free options on the menu"
+ },
+ "lugares/bali-the-hut-hut": {
+  "_h": {
+   "description": "ed7e8a7f273b",
+   "curiosity": "a428c66073ec",
+   "glutenFree": "6f7d7def7bf6"
+  },
+  "description": "<p>A small boutique hotel, perfect for a relaxing break for two. Its bungalows have private patios overlooking the pool and garden. Book in advance⁠ and, if possible, ask for the suite: Bungalow Room</p>\n",
+  "curiosity": "It has just six rooms and offers free coffee and tea all day long, so you can make breakfast last a little longer or enjoy it by the pool. ⁠",
+  "glutenFree": "I recommend trying out different types of breakfast/brunch spots in Uluwatu"
  },
  "lugares/bali-the-loft": {
   "_h": {
