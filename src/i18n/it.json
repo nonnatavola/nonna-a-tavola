@@ -365,6 +365,16 @@
   "description": "<p>Un intimo hotel boutique con sole cinque camere, nascosto sulla costa di Uluwatu, dal design minimalista, con tanta luce naturale e un ritmo rilassato. Si trova a due minuti a piedi da Suluban Beach e vicinissimo all’atmosfera da surfisti di Single Fin. ⁠</p>\n",
   "curiosity": "Le sue camere hanno nomi ispirati alla natura: Helios significa sole, Kyma onda e Thalassa mare. Inoltre, l'hotel espone opere di diversi artisti nei suoi spazi."
  },
+ "lugares/bali-ours": {
+  "_h": {
+   "description": "bf4ba6317177",
+   "curiosity": "0256d60c1afa",
+   "glutenFree": "9f5647f102e8"
+  },
+  "description": "<p>Da Ours ci sono brunch, burrata, pasta e cocktail, quindi è perfetto sia per iniziare la giornata senza fretta che per tornare dopo la spiaggia. ⁠Se ci andate a colazione, ti consiglio di provare le uova strapazzate con parmigiano e avocado; se invece ci andate a pranzo, da non perdere sono la pasta alla carbonara con tartufo (c’è anche l’opzione senza glutine) o l’hamburger di wagyu.</p>\n<p>⁠</p>\n",
+  "curiosity": "L'ambiente unisce il design scandinavo all'artigianato balinese: legni caldi, rattan e piante ovunque. ⁠",
+  "glutenFree": "Hanno pane e pasta senza glutine davvero ottimi. Nel locale ti spiegano quali piatti possono essere adattati."
+ },
  "lugares/bali-savaya-bali": {
   "_h": {
    "description": "d951e5452045",
