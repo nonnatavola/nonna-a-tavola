@@ -321,6 +321,14 @@
   "curiosity": "Joy non è solo il suo nome: il team lo presenta come la propria filosofia, un invito a godersi i piccoli momenti della giornata. ⁠",
   "glutenFree": "Vedi le opzioni"
  },
+ "lugares/bali-kala": {
+  "_h": {
+   "description": "df05f52d8b60",
+   "curiosity": "d4553793afff"
+  },
+  "description": "<p>Se hai voglia di staccare un po’ dalla cucina mediterranea e dallo stile brunch, Kala è il posto giusto per te. Un ristorante di ispirazione greca dove condividere meze, polpo alla griglia e piatti cotti alla brace, accompagnati da vino e cocktail spettacolari.</p>\n<p>⁠⁠</p>\n",
+  "curiosity": "È stato creato da un gruppo di amici che volevano un locale di quartiere dallo spirito greco, dove i pasti si protrassero tra chiacchiere e piatti da condividere. ⁠"
+ },
  "lugares/bali-single-fin": {
   "_h": {
    "description": "be648706f972",
