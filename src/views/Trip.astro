@@ -3,6 +3,7 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { abs, inLang, plain, publisher } from '../lib/seo';
 import { catLabel, fmtMonth, href, langFromPath, placeCity, refSlug, t, tr } from '../lib/i18n';
 
 interface Props { post: CollectionEntry<'viajes'> }
@@ -36,7 +37,14 @@ const body = tr(lang, k, 'body');
 const captions = tr<string[]>(lang, k, 'captions');
 const photos = d.photos.map((p, i) => ({ ...p, caption: captions?.[i] || p.caption }));
 ---
-<Base title={title} active="trips" image={d.cover} description={excerpt || undefined}>
+<Base title={title} active="trips" image={d.cover} description={excerpt || plain(body ?? post.body ?? '', 160) || undefined} ogType="article" jsonld={[{
+  '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title, inLanguage: inLang(lang),
+  url: abs(href(lang, `/trips/${post.id}/`)), datePublished: d.date.toISOString().slice(0, 10),
+  ...(d.cover ? { image: [d.cover, ...photos.map((p) => p.image)].map(abs) } : {}),
+  description: excerpt || plain(body ?? post.body ?? '', 200),
+  author: { '@type': 'Person', name: 'Tinny' }, publisher: publisher(),
+  ...(city ? { about: { '@type': 'TouristDestination', name: cityTitle } } : {}),
+}]}>
   <Breadcrumbs items={[
     { label: t(lang, 'trips'), href: href(lang, '/trips/') },
     ...(city ? [{ label: cityTitle, href: href(lang, `/tavolas/${city.data.slug}/`) }] : []),

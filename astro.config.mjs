@@ -1,10 +1,17 @@
 import { defineConfig } from 'astro/config';
-
-// PREVIEW=1 builds flat .html files (used for the shareable preview).
-const preview = process.env.PREVIEW === '1';
+import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://nonnatavola.com',
-  build: { format: preview ? 'file' : 'directory', assets: preview ? 'assets' : '_astro' },
-  trailingSlash: preview ? 'ignore' : 'always',
+  trailingSlash: 'always',
+  integrations: [
+    sitemap({
+      // Una URL por idioma, enlazadas entre sí (hreflang) para Google.
+      i18n: { defaultLocale: 'es', locales: { es: 'es-ES', en: 'en-GB', it: 'it-IT' } },
+      // Páginas que no deben aparecer en Google.
+      filter: (page) => !/\/(guardados|404)\/?$/.test(new URL(page).pathname.replace(/^\/(en|it)/, '')),
+      changefreq: 'weekly',
+      lastmod: new Date(),
+    }),
+  ],
 });

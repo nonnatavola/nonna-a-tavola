@@ -7,13 +7,22 @@ import '@fontsource/poppins/latin-300.css';
 import '@fontsource/poppins/latin-600.css';
 import '@fontsource/poppins/latin-700.css';
 import '../styles/global.css';
-import { LANGS, LANG_NAMES, href, langFromPath, setting, settings, switchLang, t, type Lang } from '../lib/i18n';
+import { getCollection } from 'astro:content';
+import { LANGS, LANG_NAMES, LOCALES, href, langFromPath, setting, settings, switchLang, t, type Lang } from '../lib/i18n';
 
-interface Props { title?: string; description?: string; active?: string; image?: string }
+interface Props {
+  title?: string; description?: string; active?: string; image?: string;
+  noindex?: boolean; ogType?: string; jsonld?: Record<string, unknown>[];
+}
 const lang: Lang = langFromPath(Astro.url.pathname);
-const { title, description = setting(lang, 'description'), active = '', image = '' } = Astro.props;
+const { title, description = setting(lang, 'description'), active = '', noindex = false, ogType = 'website', jsonld = [] } = Astro.props;
 const siteTitle = settings.siteTitle;
-const pageTitle = title ? `${title} — ${siteTitle}` : siteTitle;
+const pageTitle = title ? `${title} — ${siteTitle}` : `${siteTitle} — ${t(lang, 'siteTagline')}`;
+// Imagen para redes y Google: la de la página o, si no tiene, la portada del primer destino.
+const firstCover = (await getCollection('destinos', (d) => !d.data.hidden && !!d.data.cover)).sort((a, b) => a.data.order - b.data.order)[0]?.data.cover;
+const image = Astro.props.image || firstCover || '';
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogLocale = (l: Lang) => LOCALES[l].replace('-', '_');
 const nav = [
   { path: '/acerca-de/', label: t(lang, 'about'), id: 'about' },
   { path: '/', label: t(lang, 'tavolas'), id: 'tavolas' },
@@ -31,9 +40,19 @@ const here = Astro.url.pathname;
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{pageTitle}</title>
   <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  {noindex && <meta name="robots" content="noindex, follow" />}
+  <meta property="og:site_name" content={siteTitle} />
+  <meta property="og:type" content={ogType} />
+  <meta property="og:url" content={canonical} />
   <meta property="og:title" content={pageTitle} />
   <meta property="og:description" content={description} />
+  <meta property="og:locale" content={ogLocale(lang)} />
+  {LANGS.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={ogLocale(l)} />)}
   {image && <meta property="og:image" content={new URL(image, Astro.site).href} />}
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+  {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
   {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(switchLang(here, l), Astro.site).href} />)}
   <link rel="alternate" hreflang="x-default" href={new URL(switchLang(here, 'es'), Astro.site).href} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

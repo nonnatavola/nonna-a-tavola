@@ -1,7 +1,8 @@
 ---
 import { getEntry, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { langFromPath, t, tr } from '../lib/i18n';
+import { href, langFromPath, t, tr } from '../lib/i18n';
+import { abs, inLang, plain, publisher } from '../lib/seo';
 const lang = langFromPath(Astro.url.pathname);
 const page = (await getEntry('paginas', 'acerca-de'))!;
 const { Content } = await render(page);
@@ -10,7 +11,10 @@ const title = tr(lang, 'paginas/acerca-de', 'title') ?? page.data.title;
 const body = tr(lang, 'paginas/acerca-de', 'body');
 const quotes = tr<string[]>(lang, 'paginas/acerca-de', 'quotes') ?? page.data.quotes;
 ---
-<Base title={t(lang, 'about')} active="about" image={image}>
+<Base title={t(lang, 'about')} active="about" image={image} description={plain(body ?? page.body ?? '', 160)} jsonld={[{
+  '@context': 'https://schema.org', '@type': 'AboutPage', name: title, url: abs(href(lang, '/acerca-de/')), inLanguage: inLang(lang),
+  mainEntity: { '@type': 'Person', name: 'Tinny', ...(image ? { image: abs(image) } : {}), worksFor: publisher() },
+}]}>
   <section class="about">
     {image && <div class="about-img"><img src={image} alt={t(lang, 'aboutAlt')} /></div>}
     <div class="about-text">

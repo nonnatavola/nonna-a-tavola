@@ -6,6 +6,7 @@ import Photo from '../components/Photo.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Gallery from '../components/Gallery.astro';
 import SaveButton from '../components/SaveButton.astro';
+import { abs, inLang, plain, publisher, schemaType } from '../lib/seo';
 import { CATEGORIES, FOOD, fmtMonth, href, langFromPath, placeCity, refSlug, slugify, t, tr } from '../lib/i18n';
 
 interface Props { destino: CollectionEntry<'destinos'> }
@@ -45,9 +46,39 @@ const counters = [
   { n: n(['places']), label: 'PLACES', href: '#places' },
 ];
 const trips = (await getCollection('viajes', (p) => !p.data.draft && refSlug(p.data.destino) === d.slug)).sort((a, b) => +b.data.date - +a.data.date);
+const pageUrl = href(lang, `/tavolas/${d.slug}/`);
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: t(lang, 'cityTitle', { city: cityTitle }),
+    url: abs(pageUrl),
+    inLanguage: inLang(lang),
+    about: { '@type': 'TouristDestination', name: cityTitle, ...(d.country ? { containedInPlace: { '@type': 'Country', name: d.country } } : {}), ...(typeof d.lat === 'number' ? { geo: { '@type': 'GeoCoordinates', latitude: d.lat, longitude: d.lng } } : {}) },
+    publisher: publisher(),
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: all.length,
+      itemListElement: groups.flatMap((g) => g.items).map((l, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: {
+          '@type': schemaType(l.data.category),
+          name: l.data.name,
+          url: abs(pageUrl) + '#' + l.id,
+          ...(l.data.image ? { image: [l.data.image, ...l.data.gallery].map(abs) } : {}),
+          description: plain(l.html ?? l.body ?? ''),
+          ...(l.data.address ? { address: { '@type': 'PostalAddress', streetAddress: l.data.address, addressLocality: d.title, ...(d.country ? { addressCountry: d.country } : {}) } } : {}),
+          ...(typeof l.data.lat === 'number' ? { geo: { '@type': 'GeoCoordinates', latitude: l.data.lat, longitude: l.data.lng } } : {}),
+          ...(l.data.glutenFree ? { amenityFeature: { '@type': 'LocationFeatureSpecification', name: t(lang, 'glutenFree'), value: true } } : {}),
+        },
+      })),
+    },
+  },
+];
 const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q || `${name} ${d.title}`);
 ---
-<Base title={cityTitle} active="tavolas" image={d.cover} description={t(lang, 'cityDescription', { city: cityTitle, n: all.length })}>
+<Base title={t(lang, 'cityTitle', { city: cityTitle })} active="tavolas" image={d.cover} description={t(lang, 'cityDescriptionGf', { city: cityTitle, n: all.length })} jsonld={jsonld}>
   <Breadcrumbs items={[
     { label: t(lang, 'tavolas'), href: href(lang, '/') },
     ...(country ? [{ label: country, href: href(lang, '/') + '#' + slugify(d.country) }] : []),

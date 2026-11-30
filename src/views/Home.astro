@@ -2,7 +2,8 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
-import { href, langFromPath, settings, slugify, t, tr } from '../lib/i18n';
+import { href, langFromPath, setting, settings, slugify, t, tr } from '../lib/i18n';
+import { abs, inLang, publisher } from '../lib/seo';
 
 const lang = langFromPath(Astro.url.pathname);
 const destinos = (await getCollection('destinos', (d) => !d.data.hidden)).sort((a, b) => a.data.order - b.data.order);
@@ -17,7 +18,11 @@ for (const d of destinos) {
   g.items.push(d);
 }
 ---
-<Base active="tavolas">
+<Base active="tavolas" jsonld={[
+  { '@context': 'https://schema.org', '@type': 'WebSite', '@id': abs('/#website'), name: settings.siteTitle, url: abs(href(lang, '/')), inLanguage: inLang(lang), description: setting(lang, 'description'), publisher: { '@id': abs('/#org') } },
+  { '@context': 'https://schema.org', ...publisher() },
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: t(lang, 'tavolas'), itemListElement: destinos.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: title(d), url: abs(href(lang, `/tavolas/${d.data.slug}/`)) })) },
+]}>
   <h1 class="sr-only">{settings.siteTitle}</h1>
   <div class="home">
     {countries.map((c, ci) => (

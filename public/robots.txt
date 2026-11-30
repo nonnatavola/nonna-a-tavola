@@ -1,0 +1,9 @@
+# Nonna a Tavola — todos los buscadores y asistentes de IA son bienvenidos.
+User-agent: *
+Allow: /
+Disallow: /guardados/
+Disallow: /en/guardados/
+Disallow: /it/guardados/
+
+# Resumen para asistentes de IA: https://nonnatavola.com/llms.txt
+Sitemap: https://nonnatavola.com/sitemap-index.xml
