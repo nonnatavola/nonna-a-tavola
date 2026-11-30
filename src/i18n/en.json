@@ -1749,6 +1749,16 @@
   "curiosity": "It is located on Isla del Rey, a small islet in the middle of Maó harbour which used to be a British naval hospital and is now home to the Menorcan branch of the Hauser &amp; Wirth gallery. You get there by small boat; the journey itself is part of the experience.",
   "glutenFree": "Incredible rice dishes and a selection of high-quality gluten-free bread."
  },
+ "lugares/menorca-cas-sucrer": {
+  "_h": {
+   "description": "70cb79ae3923",
+   "curiosity": "8880286da1c2",
+   "glutenFree": "9e91709049ce"
+  },
+  "description": "<p>One of the best places to buy ensaimadas and take them home – or, better still, sit down right there and enjoy them fresh from the oven.</p>\n",
+  "curiosity": "They have been sweetening Menorca since 1884, using recipes that have been passed down through the generations in the Villalonga family. As well as ensaimadas, they make carquinyols, amargos and pastissets.",
+  "glutenFree": "There are no gluten-free ensaimadas. Lluis Febrer is the only person on the island who makes them."
+ },
  "lugares/menorca-casa-emilio": {
   "_h": {
    "description": "afc345492c69",

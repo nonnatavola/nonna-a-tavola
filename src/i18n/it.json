@@ -1749,6 +1749,16 @@
   "curiosity": "Si trova sull’Isla del Rey, un isolotto al centro del porto di Maó che un tempo era un ospedale navale britannico e oggi ospita la sede minorchina della galleria Hauser &amp; Wirth. Ci si arriva in barchetta: già il viaggio fa parte del programma.",
   "glutenFree": "Piatti a base di riso da urlo e una selezione di pane senza glutine di qualità."
  },
+ "lugares/menorca-cas-sucrer": {
+  "_h": {
+   "description": "70cb79ae3923",
+   "curiosity": "8880286da1c2",
+   "glutenFree": "9e91709049ce"
+  },
+  "description": "<p>Uno dei posti migliori dove comprare le ensaimadas e portarle a casa o, meglio ancora, sederti lì e gustarle appena sfornate.</p>\n",
+  "curiosity": "Dal 1884 addolciscono Minorca con ricette tramandate di generazione in generazione nella famiglia Villalonga. Oltre alle ensaimadas, preparano anche carquinyols, amargos e pastissets.",
+  "glutenFree": "Non ci sono ensaimadas senza glutine. Lluis Febrer è l'unico sull'isola a prepararle."
+ },
  "lugares/menorca-casa-emilio": {
   "_h": {
    "description": "afc345492c69",
