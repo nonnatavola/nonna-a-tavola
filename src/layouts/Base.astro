@@ -20,6 +20,7 @@ const nav = [
   { path: '/trips/', label: t(lang, 'trips'), id: 'trips' },
   { path: '/mapa/', label: t(lang, 'map'), id: 'mapa' },
   { path: '/contacto/', label: t(lang, 'contact'), id: 'contacto' },
+  { path: '/guardados/', label: t(lang, 'saved'), id: 'guardados' },
 ];
 const here = Astro.url.pathname;
 ---
@@ -36,6 +37,13 @@ const here = Astro.url.pathname;
   {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(switchLang(here, l), Astro.site).href} />)}
   <link rel="alternate" hreflang="x-default" href={new URL(switchLang(here, 'es'), Astro.site).href} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script is:inline>
+    // Guardados: lista de sitios con corazón, solo en este navegador.
+    window.ntSaved = {
+      read: function () { try { return JSON.parse(localStorage.getItem('nt-saved') || '[]'); } catch (e) { return []; } },
+      write: function (ids) { try { localStorage.setItem('nt-saved', JSON.stringify(ids)); } catch (e) {} document.dispatchEvent(new CustomEvent('nt-saved-change')); },
+    };
+  </script>
   {(settings as { analyticsToken?: string }).analyticsToken && (
     <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: (settings as { analyticsToken?: string }).analyticsToken })}></script>
   )}
@@ -50,7 +58,7 @@ const here = Astro.url.pathname;
       <nav id="menu" class="menu">
         <ul>
           {nav.map((n) => (
-            <li><a href={href(lang, n.path)} class={active === n.id ? 'is-active' : ''} aria-current={active === n.id ? 'page' : undefined}>{n.label}</a></li>
+            <li><a href={href(lang, n.path)} class={active === n.id ? 'is-active' : ''} aria-current={active === n.id ? 'page' : undefined}>{n.label}{n.id === 'guardados' && <span class="saved-count" data-saved-count hidden></span>}</a></li>
           ))}
         </ul>
         <div class="social">
@@ -89,6 +97,33 @@ const here = Astro.url.pathname;
 
   <script>
     {
+      // ---- Guardados (corazones). Se guarda solo en este navegador. ----
+      const { read, write } = (window as any).ntSaved as { read: () => string[]; write: (ids: string[]) => void };
+      const paint = () => {
+        const ids = new Set(read());
+        document.querySelectorAll<HTMLButtonElement>('[data-save]').forEach((b) => {
+          const on = ids.has(b.dataset.save!);
+          b.classList.toggle('on', on);
+          b.setAttribute('aria-pressed', String(on));
+          b.setAttribute('aria-label', (on ? b.dataset.labelOn : b.dataset.labelOff) || '');
+        });
+        document.querySelectorAll<HTMLElement>('[data-saved-count]').forEach((c) => { c.textContent = String(ids.size); c.hidden = ids.size === 0; });
+      };
+      document.addEventListener('click', (e) => {
+        const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-save]');
+        if (!b) return;
+        e.preventDefault();
+        const id = b.dataset.save!;
+        const ids = read();
+        const i = ids.indexOf(id);
+        if (i >= 0) ids.splice(i, 1); else ids.push(id);
+        write(ids);
+        b.classList.add('pop'); setTimeout(() => b.classList.remove('pop'), 300);
+      });
+      document.addEventListener('nt-saved-change', paint);
+      addEventListener('storage', paint);
+      paint();
+
       const btn = document.querySelector('.menu-btn');
       const header = document.querySelector('.site-header');
       btn?.addEventListener('click', () => {

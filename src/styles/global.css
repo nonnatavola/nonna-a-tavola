@@ -314,3 +314,26 @@ a:hover .gal img { transform: none; }
 .gal-dots { position: absolute; left: 0; right: 0; bottom: 12px; display: flex; justify-content: center; gap: 6px; pointer-events: none; }
 .gal-dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,.55); box-shadow: 0 0 2px rgba(0,0,0,.3); transition: background .2s, width .2s; }
 .gal-dots i.on { background: #fff; width: 16px; border-radius: 3px; }
+
+/* Saved places (hearts) */
+.media { position: relative; }
+.save-btn {
+  position: absolute; top: 12px; right: 12px; z-index: 2; width: 44px; height: 44px; border-radius: 50%; border: 0;
+  display: grid; place-items: center; cursor: pointer; background: rgba(255,255,255,.9); box-shadow: 0 2px 10px rgba(0,0,0,.12);
+}
+.save-btn svg { fill: none; stroke: #111; stroke-width: 1.7; transition: fill .2s, stroke .2s; }
+.save-btn:hover svg { stroke: #b0413e; }
+.save-btn.on svg { fill: #b0413e; stroke: #b0413e; }
+.save-btn.pop { animation: heart-pop .3s ease; }
+@keyframes heart-pop { 50% { transform: scale(1.2); } }
+@media (prefers-reduced-motion: reduce) { .save-btn.pop { animation: none; } }
+.saved-count { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; margin-left: 8px; border-radius: 10px; background: #111; color: #fff; font: 600 11px/1 'Poppins', sans-serif; letter-spacing: 0; vertical-align: 2px; }
+.saved-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 28px; }
+.pill { font: 400 14px/1 var(--head); letter-spacing: .1em; text-transform: uppercase; padding: 14px 20px; min-height: 44px; border: 1px solid var(--ink); border-radius: 999px; background: var(--ink); color: var(--paper); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+.pill.ghost { background: var(--paper); color: var(--ink); }
+.pill:hover { opacity: .85; }
+.saved-msg { font-size: 15px; color: var(--muted); }
+.saved-msg input { font: inherit; padding: 8px 10px; border: 1px solid var(--line); width: min(420px, 80vw); margin-top: 8px; }
+.saved-city + .saved-city { margin-top: clamp(48px, 5vw, 90px); }
+.saved-tools[hidden] { display: none; }
+.saved-link { text-decoration: none; display: block; }

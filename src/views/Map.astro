@@ -14,6 +14,7 @@ const places = lugares
   .map((l) => {
     const city = destinos.find((d) => d.data.slug === placeCity(l));
     return city && {
+      id: l.id,
       n: l.data.name,
       c: l.data.category,
       cl: label[l.data.category] ?? l.data.category,
@@ -69,7 +70,9 @@ const cats = CATEGORIES.filter((c) => places.some((p) => p!.c === c.id));
       const cityLayer = L.layerGroup().addTo(map);
       const placeLayer = L.layerGroup().addTo(map);
 
-      const visible = () => places.filter((p) => (!cat || p.c === cat) && (!city || p.city === city));
+      let onlySaved = location.hash === '#guardados';
+      const savedSet = () => new Set((window.ntSaved && window.ntSaved.read()) || []);
+      const visible = () => { const sv = savedSet(); return places.filter((p) => (!cat || p.c === cat) && (!city || p.city === city) && (!onlySaved || sv.has(p.id))); };
 
       function popup(p) {
         return `<a class="pop" href="${esc(p.url)}">${p.img ? `<img src="${esc(p.img)}" alt="">` : ''}<b>${esc(p.n)}</b><span>${esc(p.cl)} · ${esc(p.ct)}</span><em>${esc(seePlace)}</em></a>`;
@@ -79,7 +82,7 @@ const cats = CATEGORIES.filter((c) => places.some((p) => p!.c === c.id));
         cityLayer.clearLayers();
         placeLayer.clearLayers();
         const pts = visible();
-        if (map.getZoom() < CITY_ZOOM && !city) {
+        if (map.getZoom() < CITY_ZOOM && !city && !onlySaved) {
           for (const c of cities) {
             const n = pts.filter((p) => p.city === c.s).length;
             if (!n) continue;
@@ -108,6 +111,7 @@ const cats = CATEGORIES.filter((c) => places.some((p) => p!.c === c.id));
       const sel = document.getElementById('city');
       function selectCity(s) {
         city = s;
+        onlySaved = false;
         sel.value = s;
         try { history.replaceState(null, '', s ? '#' + s : location.pathname); } catch (e) {}
         fit();
@@ -124,7 +128,12 @@ const cats = CATEGORIES.filter((c) => places.some((p) => p!.c === c.id));
       map.on('zoomend', draw);
 
       const start = location.hash.slice(1);
-      fit();
+      if (onlySaved) {
+        const pts = visible();
+        if (pts.length) map.fitBounds(L.latLngBounds(pts.map((p) => [p.lat, p.lng])).pad(0.2), { maxZoom: 15 });
+        else fit();
+        map.once('moveend', draw);
+      } else fit();
       if (cities.some((c) => c.s === start)) selectCity(start);
       else draw();
     }

@@ -5,6 +5,7 @@ import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Gallery from '../components/Gallery.astro';
+import SaveButton from '../components/SaveButton.astro';
 import { CATEGORIES, FOOD, fmtMonth, href, langFromPath, placeCity, refSlug, slugify, t, tr } from '../lib/i18n';
 
 interface Props { destino: CollectionEntry<'destinos'> }
@@ -82,7 +83,10 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
       <div class="grid">
         {g.items.map((l) => (
           <article class="place" id={l.id}>
-            <Gallery images={[l.data.image, ...l.data.gallery]} alt={l.data.name} label={l.data.name} sub={g.label} prev={t(lang, 'prev')} next={t(lang, 'next')} />
+            <div class="media">
+              <Gallery images={[l.data.image, ...l.data.gallery]} alt={l.data.name} label={l.data.name} sub={g.label} prev={t(lang, 'prev')} next={t(lang, 'next')} />
+              <SaveButton id={l.id} name={l.data.name} />
+            </div>
             <h3>{l.data.name}</h3>
             {l.data.zone && <p class="zone">{l.data.zone}</p>}
             <div class="desc">{l.html ? <Fragment set:html={l.html} /> : <l.Content />}</div>

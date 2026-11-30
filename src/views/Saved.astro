@@ -1,0 +1,113 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { catLabel, href, langFromPath, placeCity, t, tr } from '../lib/i18n';
+
+const lang = langFromPath(Astro.url.pathname);
+const destinos = (await getCollection('destinos', (d) => !d.data.hidden)).sort((a, b) => a.data.order - b.data.order);
+const order = Object.fromEntries(destinos.map((d, i) => [d.data.slug, i]));
+const places = (await getCollection('lugares', (l) => !l.data.hidden))
+  .filter((l) => placeCity(l) in order)
+  .map((l) => {
+    const city = placeCity(l);
+    const d = destinos[order[city]];
+    return {
+      id: l.id,
+      n: l.data.name,
+      c: catLabel(l.data.category),
+      city,
+      o: order[city],
+      ct: tr(lang, `destinos/${city}`, 'title') ?? d.data.title,
+      img: l.data.image,
+      url: href(lang, `/tavolas/${city}/`) + '#' + l.id,
+    };
+  });
+const ui = {
+  empty: t(lang, 'savedEmpty'), shared: t(lang, 'sharedIntro'), saveAll: t(lang, 'saveAll'), mine: t(lang, 'viewMine'),
+  copied: t(lang, 'linkCopied'), unsave: t(lang, 'unsave'), confirm: t(lang, 'confirmClear'), clear: t(lang, 'clearList'), fallback: t(lang, 'copyFallback'),
+};
+---
+<Base title={t(lang, 'saved')} active="guardados" description={t(lang, 'savedIntro')}>
+  <section class="trips-head">
+    <h1>{t(lang, 'saved')}</h1>
+    <p id="saved-intro">{t(lang, 'savedIntro')}</p>
+    <div class="saved-tools" id="saved-tools" hidden>
+      <button type="button" class="pill" id="share">{t(lang, 'shareList')}</button>
+      <a class="pill" href={href(lang, '/mapa/') + '#guardados'}>{t(lang, 'seeSavedOnMap')}</a>
+      <button type="button" class="pill ghost" id="clear">{t(lang, 'clearList')}</button>
+      <span class="saved-msg" id="msg" role="status"></span>
+    </div>
+    <div class="saved-tools" id="shared-tools" hidden>
+      <button type="button" class="pill" id="save-all">{t(lang, 'saveAll')}</button>
+      <a class="pill ghost" href={href(lang, '/guardados/')} id="mine">{t(lang, 'viewMine')}</a>
+    </div>
+  </section>
+  <section class="wrap" id="saved-list" aria-live="polite"></section>
+
+  <script is:inline define:vars={{ places, ui }}>
+    {
+      const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+      const byId = new Map(places.map((p) => [p.id, p]));
+      const list = document.getElementById('saved-list');
+      const $ = (id) => document.getElementById(id);
+      const sharedIds = () => {
+        const m = location.hash.match(/^#l=(.*)$/);
+        return m ? decodeURIComponent(m[1]).split(',').filter((id) => byId.has(id)) : null;
+      };
+
+      function render() {
+        const shared = sharedIds();
+        const ids = shared ?? window.ntSaved.read().filter((id) => byId.has(id));
+        $('saved-tools').hidden = !!shared || !ids.length;
+        $('shared-tools').hidden = !shared;
+        if (shared) $('saved-intro').textContent = ui.shared;
+        if (!ids.length) { list.innerHTML = `<p class="empty-state">${esc(ui.empty)}</p>`; return; }
+        const items = ids.map((id) => byId.get(id)).sort((a, b) => a.o - b.o);
+        const groups = [];
+        for (const p of items) {
+          let g = groups.find((x) => x.city === p.city);
+          if (!g) groups.push((g = { city: p.city, ct: p.ct, items: [] }));
+          g.items.push(p);
+        }
+        list.innerHTML = groups.map((g) => `
+          <section class="saved-city">
+            <header class="cat-head"><h2>${esc(g.ct)}</h2><p>${g.items.length}</p></header>
+            <div class="grid">${g.items.map((p) => `
+              <article class="place">
+                <div class="media">
+                  <a href="${esc(p.url)}" class="ph${p.img ? '' : ' empty'}">${p.img ? `<img src="${esc(p.img)}" alt="${esc(p.n)}" loading="lazy">` : `<div><span>${esc(p.n)}</span><small>${esc(p.c)}</small></div>`}</a>
+                  ${shared ? '' : `<button type="button" class="save-btn on" data-save="${esc(p.id)}" aria-pressed="true" aria-label="${esc(ui.unsave)}: ${esc(p.n)}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.3 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3.1 1.6-1.9 3.1-3.1 5.2-3.1 3.5 0 5.4 3.5 4.1 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg></button>`}
+                </div>
+                <a class="saved-link" href="${esc(p.url)}"><h3>${esc(p.n)}</h3><p class="zone">${esc(p.c)}</p></a>
+              </article>`).join('')}
+            </div>
+          </section>`).join('');
+      }
+
+      $('share').addEventListener('click', async () => {
+        const url = location.origin + location.pathname + '#l=' + encodeURIComponent(window.ntSaved.read().join(','));
+        try {
+          if (navigator.share) { await navigator.share({ title: document.title, url }); return; }
+          await navigator.clipboard.writeText(url);
+          $('msg').textContent = ui.copied;
+        } catch (e) {
+          if (e && e.name === 'AbortError') return;
+          $('msg').innerHTML = `${esc(ui.fallback)} <input readonly value="${esc(url)}" onfocus="this.select()">`;
+        }
+      });
+      let armed = false;
+      $('clear').addEventListener('click', () => {
+        if (!armed) { armed = true; $('clear').textContent = ui.confirm; setTimeout(() => { armed = false; $('clear').textContent = ui.clear; }, 4000); return; }
+        window.ntSaved.write([]);
+      });
+      $('save-all').addEventListener('click', () => {
+        const mine = window.ntSaved.read();
+        window.ntSaved.write([...new Set([...mine, ...(sharedIds() || [])])]);
+        location.hash = '';
+      });
+      document.addEventListener('nt-saved-change', render);
+      addEventListener('hashchange', render);
+      render();
+    }
+  </script>
+</Base>
