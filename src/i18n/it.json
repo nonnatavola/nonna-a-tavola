@@ -587,13 +587,13 @@
  },
  "lugares/barcelona-desayunar-en-planta-baja": {
   "_h": {
-   "description": "b112d903f731",
+   "description": "0357e65625cd",
    "curiosity": "64235bb4d5e1",
    "glutenFree": "d34834ad4181"
   },
-  "description": "<p>È il bar-ristorante dell’Hotel Primero Primera, l’hotel-casa di famiglia che hai già aggiunto ai preferiti su STAYS. Insomma, fai colazione al piano terra della casa dei Pérez-Sala, con il giardino e la piscina proprio lì accanto, in una zona tranquillissima di Tres Torres dove non mette piede nemmeno un turista. Con un’atmosfera da club britannico e un arredamento che sembra proprio quello di una casa vera, lo inserirei in qualsiasi guida dei <em>“ristoranti dove ti senti come a casa”</em>, ed è proprio questo il bello: non sembra un hotel, sembra che ti abbiano invitato a fare colazione.</p>\n",
   "curiosity": "L'hotel si chiama \"Primero Primera\" perché la mamma degli otto fratelli Pérez-Sala ha continuato a vivere al \"primo piano, primo appartamento\" della casa fino a 98 anni, mentre il resto dell'edificio veniva trasformato in hotel. Quindi il ristorante, ovviamente, si trova al piano terra: l’intera casa suddivisa per piani.",
-  "glutenFree": "Un piccolo hotel, con cucina propria e un servizio davvero personalizzato. Offrono pane senza glutine Triticum e puoi abbinarlo a qualsiasi piatto a base di uova, pancetta, ecc."
+  "glutenFree": "Un piccolo hotel, con cucina propria e un servizio davvero personalizzato. Offrono pane senza glutine Triticum e puoi abbinarlo a qualsiasi piatto a base di uova, pancetta, ecc.",
+  "description": "<p>È il bar-ristorante dell’Hotel Primero Primera, l’hotel-casa di famiglia che hai già aggiunto ai preferiti su STAYS. Insomma, fai colazione al piano terra della casa dei Pérez-Sala, con il giardino e la piscina proprio lì accanto, in una zona tranquillissima di Tres Torres dove non mette piede nemmeno un turista. Con la sua atmosfera da club britannico e l’arredamento che ti fa sentire davvero a casa, lo inserirei in qualsiasi guida dei <em>“ristoranti dove ti senti come a casa</em>”. A casa mia, abbiamo l’abitudine di fare colazione lì il 24 dicembre!</p>\n"
  },
  "lugares/barcelona-en-ville": {
   "_h": {
