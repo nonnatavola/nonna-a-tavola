@@ -24,6 +24,7 @@ const destinos = defineCollection({
     cover: z.string().nullish().transform((v) => v ?? ''),
     quote: z.string().nullish().transform((v) => v ?? ''),
     hidden: z.boolean().optional().default(false),
+  // un sitio sin foto es un borrador: no se publica hasta que tenga foto
   }).transform(withCoords),
 });
 
@@ -33,7 +34,7 @@ const lugares = defineCollection({
   schema: z.object({
     name: z.string(),
     destino: z.string().nullish().transform((v) => v ?? ''),
-    category: z.string(),
+    category: z.string().nullish().transform((v) => v || 'lunch-dinners'),
     order: z.coerce.number().default(99),
     zone: z.string().nullish().transform((v) => v ?? ''),
     image: z.string().nullish().transform((v) => v ?? ''),
@@ -50,7 +51,8 @@ const lugares = defineCollection({
     lng: coord,
     geoStatus: z.string().optional().nullable(),
     hidden: z.boolean().optional().default(false),
-  }).transform(withCoords),
+  // un sitio sin foto es un borrador: no se publica hasta que tenga foto
+  }).transform((d) => withCoords({ ...d, hidden: d.hidden || !d.image })),
 });
 
 const viajes = defineCollection({

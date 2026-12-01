@@ -14,6 +14,7 @@ cuisine: ["francesa", "pasteleria"]
 coords: "43.788343, 4.830323"
 geoStatus: osm
 seating: ["terraza"]
+autofill: "-"
 ---
 
 Bistró auténtico y la institución del pueblo. Abren todos los días, lo cual lo convierte en el comodín absoluto: café de la mañana, comida, cena y copa. Platos hechos en casa con producto fresco y local, y una pastelería con especial buena pinta.

@@ -15,6 +15,7 @@ cuisine: ["griega", "vegetariana", "cafe"]
 coords: "40.000010, 3.839537"
 geoStatus: osm
 seating: ["terraza"]
+autofill: "-"
 ---
 
 Healthy bar y café de especialidad en espacio renovado: bowls de granola con yogur griego, fruta y semillas (enormes), pancakes, porridge, tostadas, bagels, smoothies, Buddha bowls y opciones veganas.

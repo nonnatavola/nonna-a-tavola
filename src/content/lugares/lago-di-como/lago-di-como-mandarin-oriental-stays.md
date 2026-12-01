@@ -10,6 +10,7 @@ curiosity: "el corazón del resort es la Villa Roccabruna, del siglo XVIII (1799
 glutenFree: ""
 coords: "45.848961, 9.10849"
 geoStatus: revisar
+autofill: "-"
 ---
 
 75 habitaciones, suites y villas privadas repartidas en nueve edificios distintos, lo que le da una privacidad poco habitual (24 habitaciones, 49 suites y dos villas privadas; muchas con balcón o terraza propios).Jardín botánico con 54 especies de plantas y flores, spa con baño turco, piscina interior y la célebre piscina flotante. El restaurante gastronómico L'Aria lo dirige el chef Massimiliano Blasone.

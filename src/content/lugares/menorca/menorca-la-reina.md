@@ -14,6 +14,7 @@ gallery:
 cuisine: ["cafe", "cocteles"]
 coords: "40.000647, 3.836887"
 geoStatus: osm
+autofill: "-"
 ---
 
 Specialty coffee y cocktails en un rincón con mucho encanto, justo al lado del Imperi: desayunos completos, meriendas caseras, sándwiches, zumos, matcha y café de verdad.

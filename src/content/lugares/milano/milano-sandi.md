@@ -13,6 +13,7 @@ gallery:
 cuisine: ["italiana", "autor", "pasteleria"]
 coords: "45.460979, 9.207946"
 geoStatus: osm
+autofill: "-"
 ---
 
 Bistrot de cocina moderna con contaminación francesa sobre una base muy concreta de cocina italiana. La carta es corta: 5-6 entrantes, otros tantos entre primeros y segundos, y una carta de postres breve con un par de quesos y tres dulces.

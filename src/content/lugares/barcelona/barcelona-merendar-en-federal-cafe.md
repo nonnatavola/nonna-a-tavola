@@ -10,6 +10,7 @@ curiosity: "fue uno de los locales que trajo la cultura del café australiano a 
 glutenFree: "suelen tener pan sin gluten y opciones de huevos, bowls y fruta."
 coords: "41.376898, 2.162888"
 geoStatus: osm
+autofill: "-"
 ---
 
 El sitio de merienda por excelencia de Sant Antoni: café australiano de jornada completa, con brunch, café de especialidad y bollería casera.

@@ -14,6 +14,7 @@ cuisine: ["italiana", "cocteles"]
 seating: ["terraza"]
 coords: "51.520956, -0.152104"
 geoStatus: osm
+autofill: "-"
 ---
 
 Trattoria italoamericana de inspiración retro del grupo Big Mamma, con terraza en pleno Marylebone Village: pasta alla vodka casera, pescado entero asado, tiramisú y una buena carta de cócteles y vinos italianos, en un ambiente mullido y vintage. 4,8/5 con más de 16.000 reseñas.

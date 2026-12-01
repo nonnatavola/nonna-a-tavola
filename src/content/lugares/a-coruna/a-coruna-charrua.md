@@ -15,6 +15,7 @@ cuisine: ["gallega", "latina", "brasa"]
 seating: ["terraza"]
 coords: "43.369063, -8.403169"
 geoStatus: osm
+autofill: "-"
 ---
 
 Parrilla uruguaya, cortes de carne de distintas partes del mundo pasados por brasa, provolone fundido, verduras a la parrilla, corazones de lechuga asados con César y parmesano, y una tabla de quesos gallegos (Da Josefa, Xirós, Galmesán...) que merece parada.

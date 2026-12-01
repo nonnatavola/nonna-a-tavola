@@ -10,6 +10,7 @@ curiosity: "es la casa italiana del grupo Leitmotiv Hotels y juega mucho con el 
 glutenFree: ""
 coords: "42.01277, 12.739188"
 geoStatus: revisar
+autofill: "-"
 ---
 
 Cinco estrellas abierto a finales de 2023 en el barrio más bohemio de Roma, el de los ateliers y el aperitivo. Estética maximalista y muy artística se define como "la residencia del artista reinventada", con bar en la azotea, restaurante en terraza y spa. A quince minutos a pie de Via Nazionale y de la Fontana di Trevi.

@@ -15,5 +15,6 @@ hidden: false
 cuisine: ["vegetariana", "vinos"]
 coords: "38.718764, -9.151811"
 geoStatus: osm
+autofill: "-"
 ---
 Concepto de comida, vinos naturales y sidras, con producto local, de temporada y ecológico. Platos contemporáneos pensados para compartir, con opciones vegetarianas. Ambiente informal pero refinado.

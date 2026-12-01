@@ -13,6 +13,7 @@ gallery:
   - /media/menorca/hotel-sant-patrici-3.jpg
 coords: "39.995274, 4.020635"
 geoStatus: osm
+autofill: "-"
 ---
 
 Es un hotel con encanto, adults only, de solo ocho habitaciones, montado sobre un palacete construido en 1919 y restaurado en 2005. Trato familiar, habitaciones muy cuidadas, camas muy cómodas, sitio muy tranquilo y desayuno increíble, Una finca señorial donde historia, paisaje y gastronomía se dan la mano.

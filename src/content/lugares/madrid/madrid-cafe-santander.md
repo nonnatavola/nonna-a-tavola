@@ -16,5 +16,6 @@ hidden: false
 coords: "40.427614, -3.696289"
 geoStatus: osm
 seating: ["terraza"]
+autofill: "-"
 ---
 Cocina cántabra, de producto de calidad y con platos muy representativos de Cantabria. Recomiendo el pincho de tortilla (de los mejores de Madrid), el steak tartar y el plato de patatas y morcilla.

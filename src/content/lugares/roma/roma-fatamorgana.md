@@ -11,5 +11,6 @@ hidden: false
 coords: "41.905989, 12.478966"
 cuisine: ["helado"]
 geoStatus: revisar
+autofill: "-"
 ---
 La heladería de los sabores imposibles. Tiene más de trescientas recetas que van rotando, construidas con leche, azúcar, especias, flores, fruta, cacao y hasta quesos. Combinaciones raras pero equilibradas que no encontrarás en otro sitio.

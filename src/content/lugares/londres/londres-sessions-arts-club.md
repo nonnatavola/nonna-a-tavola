@@ -17,6 +17,7 @@ order: 8
 hidden: false
 cuisine: ["mediterranea"]
 geoStatus: revisar
+autofill: "-"
 ---
 Para una de esas cenas en las que el sitio es casi tan especial como la comida: velas, paredes con historia y un comedor que parece sacado de una película. La cocina tiene inspiración mediterránea y la carta cambia con las temporadas. ⁠Recomiendo ir a cenar, el local de noche es realmente mágico.
 

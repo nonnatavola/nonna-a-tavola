@@ -13,6 +13,7 @@ coords: "39.839115, 4.260445"
 geoStatus: osm
 instagram: "@sapedrerapujol"
 cuisine: ["menorquina", "mediterranea", "espanola"]
+autofill: "-"
 ---
 Una casa de campo donde el chef Daniel Mora reinterpreta la cocina menorquina. Entre sus especialidades están el oliaigua con higos, la raya a la manteca negra y los arroces; cuenta con un Sol Guía Repsol. ⁠⁠
 

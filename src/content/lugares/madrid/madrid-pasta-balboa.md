@@ -14,5 +14,6 @@ hidden: false
 cuisine: ["italiana"]
 coords: "40.430229, -3.701630"
 geoStatus: osm
+autofill: "-"
 ---
 Local pequeño y acogedor, de ambiente informal y muy agradable, con pasta fresca hecha a diario en variedades sin trigo: maíz, garbanzo y lenteja, además de pseudocereales. Cocina italiana del centro de Italia.

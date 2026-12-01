@@ -13,6 +13,7 @@ gallery:
 cuisine: ["britanica", "marisco"]
 coords: "51.516428, -0.187793"
 geoStatus: osm
+autofill: "-"
 ---
 
 Fish and chips tradicional con pescado fresco solo de origen sostenible; las reseñas lo llaman *"uno de los mejores sitios de Londres para comer el plato más típico de la ciudad"*.

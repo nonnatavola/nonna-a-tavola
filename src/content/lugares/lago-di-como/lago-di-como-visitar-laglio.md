@@ -10,6 +10,7 @@ curiosity: "la compra de Clooney cambió el pueblo entero: Laglio pasó de ser u
 glutenFree: ""
 coords: "45.880967, 9.138031"
 geoStatus: revisar
+autofill: "-"
 ---
 
 Pueblo diminuto a pie de agua, de calles estrechas y casas colgadas sobre el lago, cuya fama tiene un solo nombre: Villa Oleandra, la casa de George Clooney. Es una villa ocre del siglo XVIII-XIX a pie de agua, que Clooney compró en 2002 y que convirtió el pueblo en peregrinación. Se ve perfectamente desde el agua, de hecho, el mejor plan es combinarlo con la lancha, porque desde la carretera apenas se intuye.

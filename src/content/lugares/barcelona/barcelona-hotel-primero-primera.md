@@ -12,6 +12,7 @@ gallery:
   - /media/barcelona/hotel-primero-primera-2.jpg
 coords: "41.400392, 2.129738"
 geoStatus: osm
+autofill: "-"
 ---
 
 Boutique íntimo con piscina y jardín, salones de aire club británico y carácter de casa vivida, a 15 min del centro en uno de los barrios más tranquilos y más privilegiados de la ciudad.

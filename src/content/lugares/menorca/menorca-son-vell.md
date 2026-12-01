@@ -16,6 +16,7 @@ gallery:
 cuisine: ["menorquina"]
 seating: ["aire-libre"]
 geoStatus: revisar
+autofill: "-"
 ---
 
 Hotel boutique 5★ dentro de una finca de 180 hectáreas, a pie de costa. La casa es una casa señorial del siglo XVIII de color miel, restaurada con mimo junto a sus dependencias agrícolas, más una serie de garden suites construidas con sensibilidad: en total 33 suites.

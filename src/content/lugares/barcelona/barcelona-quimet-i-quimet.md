@@ -14,6 +14,7 @@ cuisine: ["tapas", "vinos"]
 seating: ["barra"]
 coords: "41.373994, 2.165569"
 geoStatus: osm
+autofill: "-"
 ---
 
 La bodega-taberna más icónica de Barcelona para el vermut: un local diminuto, de pie y pidiendo en la barra, con las paredes forradas de botellas del suelo al techo. Especialistas en conservas, tapas y montaditos, sus montaditos de conservas son la institución, montados al momento sobre la barra.

@@ -14,6 +14,7 @@ cuisine: ["espanola", "vinos"]
 coords: "41.382172, 2.164071"
 geoStatus: osm
 instagram: "@barelpollo"
+autofill: "-"
 ---
 
 Cocina tradicional vasca con influencias de la Península Ibérica en un ambiente moderno y divertido: escabeches, curados, ensaladas y pintxos vascos, cocina fría a precios accesibles, pensada exactamente para vermut y tardeo. El imprescindible es su tortilla de patatas, de textura muy melosa y el interior jugoso o la normal o la de chistorra!

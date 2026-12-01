@@ -14,6 +14,7 @@ coords: "41.389809, 2.157737"
 geoStatus: osm
 cuisine: ["vegetariana", "brunch", "cafe", "tapas"]
 seating: ["terraza"]
+autofill: "-"
 ---
 
 Café de especialidad y brunch en uno de los locales más bonitos de la ciudad, con carta saludable y opciones veganas y vegetarianas.

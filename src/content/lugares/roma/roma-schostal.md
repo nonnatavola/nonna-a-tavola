@@ -10,6 +10,7 @@ curiosity: "abrió en 1870, cuando Italia acababa de unificarse y la gente aún 
 glutenFree: ""
 coords: "41.925254, 12.365908"
 geoStatus: revisar
+autofill: "-"
 ---
 
 una histórica *boutique* romana especializada en pijamas, camisones, calcetines, bóxers y ropa interior de algodón finísimo, todo a rayas clásicas y sin un solo logo a la vista. Pijamas en torno a los 205-225 €. Está a dos pasos de Via dei Condotti y la Plaza de España, así que encaja perfecto en una mañana de paseo por el centro.

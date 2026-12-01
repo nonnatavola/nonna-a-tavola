@@ -12,6 +12,7 @@ cuisine: ["italiana", "mexicana", "vinos"]
 seating: ["barra"]
 coords: "45.452351, 9.208903"
 geoStatus: osm
+autofill: "-"
 ---
 
 Aperitivo de culto en Porta Romana: a medio camino entre osteria de nueva generación y wine bar de vanguardia, con estilo retro años 60 y una carta de vinos raros traídos de todo el mundo. Lo que se come acompaña a la altura: productos artesanales seleccionados entre las Marcas, Lombardía y Sicilia, speck recién cortado y *panini* de scamorza.

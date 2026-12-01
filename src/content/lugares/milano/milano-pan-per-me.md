@@ -13,6 +13,7 @@ geoStatus: osm
 instagram: "@panperme"
 cuisine: ["pizza", "italiana", "brunch", "pasteleria", "cafe"]
 seating: ["terraza"]
+autofill: "-"
 ---
 
 Forno y pastelería completamente sin gluten con la oferta más amplia de la ciudad: pizza, focaccia, pan, galletas, tartas, pastelitos, bocadillos y comida completa con primeros y segundos. Tienen dos menús de mediodía que cambian cada semana y, los domingos, brunch de 11:00 a 15:00. También reparten a domicilio.

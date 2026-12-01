@@ -13,5 +13,6 @@ glutenFree: No hay ensaimadas GF. Lluis Febrer es el único de la isla que las h
 hidden: false
 coords: "39.988581, 4.092933"
 geoStatus: revisar
+autofill: "-"
 ---
 De los mejores sitios para comprar ensaimadas y llevártelas a casa o, mejor aún, sentarte allí mismo y disfrutarlas recién hechas.

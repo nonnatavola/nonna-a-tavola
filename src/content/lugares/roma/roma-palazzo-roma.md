@@ -10,6 +10,7 @@ curiosity: "pertenece al grupo Shedir Collection, el mismo de Vilon, Maalot, Umi
 glutenFree: ""
 coords: "42.051704, 12.616646"
 geoStatus: revisar
+autofill: "-"
 ---
 
 Cinco estrellas de lujo en un palacio noble de Via del Corso, con el registro de "hospitalidad italiana auténtica": habitaciones amplias y muy decoradas, servicio a la antigua usanza. Miembro de The Leading Hotels of the World.

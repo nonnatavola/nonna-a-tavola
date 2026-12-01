@@ -14,6 +14,7 @@ cuisine: ["tapas", "catalana"]
 seating: ["barra"]
 coords: "41.397853, 2.162784"
 geoStatus: osm
+autofill: "-"
 ---
 
 Bar de tapas clásico, modernizado sin perder la esencia: cocina tradicional catalana y tapas para compartir, con mucha luz y aire de barra de siempre.

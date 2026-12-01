@@ -15,5 +15,6 @@ order: 1
 hidden: false
 cuisine: ["pasteleria"]
 geoStatus: revisar
+autofill: "-"
 ---
 Obrador 100 % sin gluten: pan, pasteles, bollería y café horneados a diario, croissants, baguettes, sándwiches y tartas. Recomiendo el croissant de chocolate, el donut y las croquetas!

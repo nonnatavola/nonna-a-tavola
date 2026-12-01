@@ -13,6 +13,7 @@ gallery:
   - /media/menorca/son-vell-stays-2.jpg
   - /media/menorca/son-vell-stays-3.jpg
 geoStatus: revisar
+autofill: "-"
 ---
 
 Finca señorial reconvertida en hotel 5★ de 34 habitaciones, con jardines, varias piscinas, bares junto al agua y dos restaurantes. Elegancia mediterránea y mucho verde.

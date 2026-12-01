@@ -14,5 +14,6 @@ coords: 41.024486, 29.091285
 order: 1
 hidden: false
 geoStatus: revisar
+autofill: "-"
 ---
 Rooftop bar de atardeceres. Terraza en la azotea con vista panorámica al Cuerno de Oro, la península histórica y el mar, cócteles de puesta de sol y sets de house muy groovy todo el verano. Llevan funcionando con la misma receta desde que abrieron: vistas, música y diversión.

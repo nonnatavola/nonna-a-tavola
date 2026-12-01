@@ -10,6 +10,7 @@ curiosity: "el residence está construido dentro de un antiguo jardín de limone
 glutenFree: ""
 coords: "45.986960, 9.261533"
 geoStatus: osm
+autofill: "-"
 ---
 
 La opción con alma y presupuesto sensato. 11 apartamentos con cocina americana, en pleno centro histórico de Bellagio y a solo 100 metros de la orilla, junto a tiendas, cafés y restaurantes. Edificio de tres plantas con ascensor, jardín grande, aire acondicionado. Admite mascotas y funciona muy bien para familias con niños.

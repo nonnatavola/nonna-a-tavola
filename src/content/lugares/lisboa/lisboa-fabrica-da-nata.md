@@ -10,6 +10,7 @@ curiosity: "la receta nació en el **Monasterio de los Jerónimos de Belém**, d
 glutenFree: "No tienen pasteles GF pero en: Balidocais si!"
 coords: "38.712668, -9.138559"
 geoStatus: revisar
+autofill: "-"
 ---
 
 Pastel de nata recién salido del horno, con masa dorada y crujiente, en un edificio centenario y con el obrador a la vista: puedes ver cómo los montan y los hornean. Toda la oferta gira alrededor del pastel.

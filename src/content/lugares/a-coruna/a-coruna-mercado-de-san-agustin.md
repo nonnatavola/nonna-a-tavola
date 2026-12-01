@@ -10,6 +10,7 @@ curiosity: "su espectacular cubierta parabólica lo convirtió en símbolo de la
 glutenFree: ""
 coords: "43.372065, -8.397954"
 geoStatus: osm
+autofill: "-"
 ---
 
 Mercado de abastos tradicional y a la vez el sitio más divertido para comer en Coruña: puestos de pescado y marisco de lonja, quesos, panaderías históricas y zona gastronómica para tapear y tomar vino con producto comprado al lado.

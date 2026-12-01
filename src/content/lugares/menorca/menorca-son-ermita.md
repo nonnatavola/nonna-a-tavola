@@ -16,6 +16,7 @@ gallery:
 cuisine: ["autor"]
 seating: ["terraza", "vistas"]
 geoStatus: revisar
+autofill: "-"
 ---
 
 El restaurante del Vestige Son Ermità (5★) "brisa" hace honor a su nombre con un ambiente fresco, ligero y acogedor. Tiene terraza orientada al sur y una decoración interior relajante diseñada para complementar las vistas, de modo que lo de dentro y lo de fuera fluyen sin costura. La propia carta se presenta así: *"nuestro restaurante es una ventana al Mediterráneo, a la agreste costa norte de nuestra isla"*.

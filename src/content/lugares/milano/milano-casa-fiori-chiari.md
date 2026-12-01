@@ -11,6 +11,7 @@ glutenFree: "hay platos naturalmente sin gluten (crudos de pescado, carnes, verd
 cuisine: ["pizza", "italiana", "japonesa"]
 coords: "45.472265, 9.186980"
 geoStatus: osm
+autofill: "-"
 ---
 
 Uno de los sitios de moda de Brera: ambiente elegante pero casual, luz cálida y clientela bastante mundana (algún vip incluido). Cocina italiana clásica muy cuidada con acento napolitano: pizza baja, fina y de las mejores de la zona según los clientes, fiori di zucca rellenos de ricotta con anchoas del Cantábrico y limón, tempura de calamares con salsa tártara, tortelli de calabaza y parmesano y bastante producto de mar.

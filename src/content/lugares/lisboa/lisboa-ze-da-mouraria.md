@@ -11,6 +11,7 @@ glutenFree: "el tipo de cocina juega a favor bacalao asado con patatas y garbanz
 cuisine: ["portuguesa", "brasa"]
 coords: "38.716104, -9.134939"
 geoStatus: osm
+autofill: "-"
 ---
 
 La tasca portuguesa de manual: comedor sencillo, carta solo en portugués, cola de lisboetas en la puerta y raciones gigantescas pensadas para compartir. El plato estrella indiscutible es el bacalhau assado en aceite de oliva con patatas y garbanzos, seguido del bife de alho (filete al ajo) y las sardinas a la parrilla.

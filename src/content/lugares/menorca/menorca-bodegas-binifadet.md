@@ -11,6 +11,7 @@ glutenFree: ""
 gallery:
   - /media/menorca/bodegas-binifadet-2.jpg
 geoStatus: notfound
+autofill: "-"
 ---
 
 La bodega de vino más antigua de Menorca, elaborando en la isla desde 2004 y hoy la referencia absoluta del vino menorquín. Puedes pasear entre viñas por libre o reservar una visita guiada de una hora que termina con cata de tres vinos de la casa acompañados de queso de cabra menorquín. Y luego, comida en su terraza con vistas al viñedo.

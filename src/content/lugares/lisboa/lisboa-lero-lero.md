@@ -10,6 +10,7 @@ curiosity: "\"lero-lero\" en portugués de Brasil significa charla vacía, palab
 glutenFree: "no he encontrado masa sin gluten."
 coords: "38.724306, -9.131202"
 geoStatus: osm
+autofill: "-"
 ---
 
 Pizzería + wine bar + música, y en ese orden de importancia discutible. Pizza bien hecha, vinos naturales y un ambiente de tugurio acogedor que la guía *A Mensagem* colocó en su lista de los 101 mejores restaurantes de Lisboa describiéndolo como uno de los mejores sitios de la ciudad para una cena de pareja. Martes a sábado, 19:00-00:00.

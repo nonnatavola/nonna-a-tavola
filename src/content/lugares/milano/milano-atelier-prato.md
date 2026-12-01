@@ -12,6 +12,7 @@ gallery:
   - /media/milano/atelier-prato-2.jpg
 cuisine: ["brunch", "cafe", "cocteles"]
 geoStatus: notfound
+autofill: "-"
 ---
 
 Cafetería specialty, brunch all day, aperitivos de tarde y... floristería de verdad, todo en el mismo espacio minimalista y muy contemporáneo. Café de especialidad, chai latte muy celebrado, platos de brunch cuidados y cócteles al caer la tarde.

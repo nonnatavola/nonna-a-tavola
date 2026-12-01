@@ -11,5 +11,6 @@ curiosity: el edificio se construyó entre 1890 y 1900 como un apart-hotel
 order: 3
 hidden: false
 geoStatus: notfound
+autofill: "-"
 ---
 Apertura reciente y el más bonito de los tres en términos de diseño. Miembro de Design Hotels (grupo Marriott), a 10 minutos andando de la Avenida Istiklal y la Torre de Gálata. Conservaron los elementos arquitectónicos neoclásicos originales del edificio de los años 1900. Tiene la Minoa Library en la planta baja para el café de media tarde y un Terrace Bar en la azotea con buenos martinis y vistas a la Torre de Gálata por un lado y al Bósforo por el otro.

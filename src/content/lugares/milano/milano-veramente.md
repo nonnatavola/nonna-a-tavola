@@ -14,6 +14,7 @@ cuisine: ["pizza", "italiana"]
 coords: "45.475274, 9.184974"
 geoStatus: osm
 seating: ["terraza"]
+autofill: "-"
 ---
 
 Cocina regional de toda la península, sin florituras ni reinvenciones, pensada para compartir y alargar la sobremesa. *"hoy salgo, tengo ganas de comer VERAMENTE"*. Platos estrella: la arancina alla milanese (su invento, homenaje a la vez al Duomo y a Sicilia), la pizza scrocchiarella, el risotto alla milanese, el pulpo con patatas y los spaghetti alla Nerano. Carta de vinos 100% italiana.

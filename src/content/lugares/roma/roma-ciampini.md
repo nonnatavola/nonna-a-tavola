@@ -12,6 +12,7 @@ cuisine: ["helado"]
 coords: "41.907728, 12.482510"
 geoStatus: osm
 seating: ["terraza"]
+autofill: "-"
 ---
 
 El imprescindible es el Tartufo al Cioccolato, elaborado con la receta original de 1945. El resto de la carta se hace con control continuo de materia prima: leche, azúcar, huevos frescos y fruta, mucho de ello ecológico, siguiendo las recetas de los abuelos. La textura es sedosa y cremosa de verdad.

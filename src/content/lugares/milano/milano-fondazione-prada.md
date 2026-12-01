@@ -10,6 +10,7 @@ curiosity: "el Bar Luce lo diseñó Wes Anderson, recreando un café milanés cl
 glutenFree: ""
 coords: "45.443922, 9.204322"
 geoStatus: osm
+autofill: "-"
 ---
 
 Antigua destilería de los años 10 reconvertida por Rem Koolhaas/OMA en campus de arte contemporáneo, con la célebre Haunted House forrada en pan de oro y la Torre con su restaurante y su terraza panorámica. Abre de miércoles a lunes, 10:00-19:00; cerrado los martes.

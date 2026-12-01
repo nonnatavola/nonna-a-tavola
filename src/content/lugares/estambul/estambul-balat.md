@@ -10,5 +10,6 @@ order: 3
 hidden: false
 coords: "41.031642, 28.946479"
 geoStatus: osm
+autofill: "-"
 ---
 El barrio de las casas de colores, el más fotografiado de Estambul. Kiremit Street es la calle estrella: casas pintadas en tonos suaves con miradores (*bay windows*) subiendo por escalones empinados. "Balat es el barrio que Estambul más fotografía y menos entiende", detrás de la pintura hay cinco siglos de historia en capas: la sinagoga más antigua de la ciudad, iglesias armenias y griegas, escuelas ortodoxas griegas, y en el Fener de al lado el Patriarcado Ortodoxo Griego, corazón de la ortodoxia mundial.

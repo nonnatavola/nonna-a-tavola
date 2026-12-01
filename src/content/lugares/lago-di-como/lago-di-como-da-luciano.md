@@ -14,6 +14,7 @@ gallery:
 seating: ["vistas"]
 coords: "45.883794, 9.140402"
 geoStatus: osm
+autofill: "-"
 ---
 
 Es una carnicería. Literalmente: una macelleria moderna de gusto retro convertida en bottega familiar, con mesitas con vistas al lago donde te sientas, pides el spritz y te lo traen con una bandeja preciosa de quesos y embutidos, los mismos que venden en la tienda. Tiene paredes escamoteables que en verano se abren del todo para que entre la brisa del lago. Se entra igual a tomar un espresso, un aperitivo, o a montarte un picnic para llevar a la orilla.

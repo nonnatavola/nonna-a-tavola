@@ -13,6 +13,7 @@ gallery:
   - /media/a-coruna/by-cometta-3.jpg
 cuisine: ["pizza", "italiana", "vinos"]
 geoStatus: notfound
+autofill: "-"
 ---
 
 Cocina italiana con pizza, y acaba de empezar una etapa nueva: La Voz de Galicia tituló en abril de 2026 que "el nuevo Cometta de A Coruña" inicia una fase marcada por la evolución y el movimiento, fiel a su esencia, con *"una cocina que cuida"*. Catalogado oficialmente como restaurante de 1 tenedor.

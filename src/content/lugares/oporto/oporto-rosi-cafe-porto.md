@@ -12,6 +12,7 @@ coords: "41.151081, -8.621223"
 cuisine: ["brunch", "cafe"]
 seating: ["aire-libre"]
 geoStatus: revisar
+autofill: "-"
 ---
 
 Tostadores de café de especialidad: tuestan en casa, preparan al momento. Desayuno, brunch y almuerzo. Tiene un patio-jardín trasero muy mono.

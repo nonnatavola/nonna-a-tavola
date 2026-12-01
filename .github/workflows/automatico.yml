@@ -1,7 +1,7 @@
 name: Coordenadas y traducciones
 
 # Cada vez que se guarda algo en el editor:
-#  1) busca las coordenadas del mapa de los sitios nuevos
+#  1) rellena los sitios nuevos (Maps/OpenStreetMap) y busca coordenadas que falten
 #  2) traduce al inglés y al italiano lo nuevo o lo que ha cambiado (DeepL)
 # y lo guarda todo en un solo cambio. Después se publica la web.
 on:
@@ -31,6 +31,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Autorrelleno de sitios nuevos
+        run: node scripts/enrich.mjs --new
       - name: Coordenadas del mapa
         run: node scripts/geocode.mjs
       - name: Traducciones

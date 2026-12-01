@@ -12,6 +12,7 @@ gallery:
   - /media/londres/ceru-2.jpg
 coords: "51.510808, -0.187323"
 geoStatus: osm
+autofill: "-"
 ---
 
 Cocina levantina (mediterráneo oriental) en platos para compartir, desde bandejas ligeras de mediodía hasta cenas largas, con ambiente muy acogedor y muy buena relación calidad-precio.

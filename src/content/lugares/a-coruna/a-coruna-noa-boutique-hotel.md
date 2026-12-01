@@ -12,6 +12,7 @@ gallery:
   - /media/a-coruna/noa-boutique-hotel-2.jpg
 coords: "43.348794, -8.346357"
 geoStatus: osm
+autofill: "-"
 ---
 
 Está a 11 km de A Coruña y a 8 km del aeropuerto, a 5 minutos andando del castillo de Santa Cruz (siglo XVI), con vistas a la ría. Está en la Guía Michelin y tiene Travellers' Choice de Tripadvisor 2025. El posicionamiento es explícito: "desconecta y disfruta de la filosofía slow en una reserva natural".

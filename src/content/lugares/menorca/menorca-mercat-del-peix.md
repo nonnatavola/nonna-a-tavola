@@ -10,6 +10,7 @@ curiosity: "la estructura metálica central se construyó en 1895 precisamente p
 glutenFree: ""
 coords: "39.888941, 4.265473"
 geoStatus: osm
+autofill: "-"
 ---
 
 Una placita porticada en pleno casco histórico con el quiosco del pescado fresco en el centro y, bajo las arcadas, pequeños puestos con lo mejor de la huerta menorquina: quesos, aceite, verdura. Alrededor, las terrazas de tapeo lo han convertido en uno de los espacios con más vida y ambiente de la ciudad el sitio para desayunar o tomar el vermut mientras compra el vecindario.

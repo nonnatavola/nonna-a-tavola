@@ -12,6 +12,7 @@ coords: "43.228366, 5.366676"
 cuisine: ["pizza", "autor", "cocteles"]
 seating: ["terraza"]
 geoStatus: revisar
+autofill: "-"
 ---
 
 Es el restaurante provenzal del Capelongue, el hotel 5★ de Bonnieux. Cocina al fuego de leña hecha delante de ti, con especialidades provenzales y piezas grandes de carne asadas a la vista, es de la definición perfecta de "comer como un local" La carta incluye pizza de trufa, cócteles, vinos locales y postres. Imprescindible el entrante de queso caliente y los platos de cerdo y cordero.

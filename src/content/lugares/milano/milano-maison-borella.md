@@ -13,6 +13,7 @@ gallery:
 coords: "45.452124, 9.175762"
 geoStatus: osm
 instagram: "@maison_borella"
+autofill: "-"
 ---
 
 El único hotel asomado directamente a Navigli. Ocupa un edificio del siglo XVIII restaurado y protegido por la Superintendencia de Milán: techos con vigas vistas, boiserie, mobiliario escogido y un patio interior donde el tiempo se detiene. A pocos metros del precioso Vicolo dei Lavandai.

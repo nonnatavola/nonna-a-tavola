@@ -11,6 +11,7 @@ glutenFree: ""
 coords: "45.465486, 9.180653"
 geoStatus: osm
 instagram: "@marchesi1824"
+autofill: "-"
 ---
 
 El plan es sencillo y muy milanés: desayunar de pie en la barra de la pastelería más antigua de la ciudad, abierta desde 1824. Un café y un pasticcino entre techos artesonados y mobiliario original de principios del siglo XX, o el mismo ritual en la sede de la Galleria, donde se mira el mosaico desde arriba. También funciona como aperitivo a la vieja usanza. Su gran especialidad es el panettone artesanal, que se puede encargar por adelantado y llevarse a casa buen souvenir comestible.

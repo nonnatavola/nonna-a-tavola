@@ -27,10 +27,14 @@ content:
         label: Nombre del sitio
         type: string
         required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
       - name: category
         label: Categoría
         type: select
-        required: true
+        description: Si la dejas vacía, se elige sola al guardar.
         options:
           values:
             - name: mornings
@@ -190,6 +194,9 @@ content:
         type: string
         description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
       - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
         type: string
         hidden: true
       - name: order
@@ -217,10 +224,14 @@ content:
         label: Nombre del sitio
         type: string
         required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
       - name: category
         label: Categoría
         type: select
-        required: true
+        description: Si la dejas vacía, se elige sola al guardar.
         options:
           values:
             - name: mornings
@@ -380,6 +391,9 @@ content:
         type: string
         description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
       - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
         type: string
         hidden: true
       - name: order
@@ -407,10 +421,14 @@ content:
         label: Nombre del sitio
         type: string
         required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
       - name: category
         label: Categoría
         type: select
-        required: true
+        description: Si la dejas vacía, se elige sola al guardar.
         options:
           values:
             - name: mornings
@@ -570,6 +588,9 @@ content:
         type: string
         description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
       - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
         type: string
         hidden: true
       - name: order
@@ -597,10 +618,14 @@ content:
         label: Nombre del sitio
         type: string
         required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
       - name: category
         label: Categoría
         type: select
-        required: true
+        description: Si la dejas vacía, se elige sola al guardar.
         options:
           values:
             - name: mornings
@@ -760,6 +785,9 @@ content:
         type: string
         description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
       - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
         type: string
         hidden: true
       - name: order
@@ -787,10 +815,14 @@ content:
         label: Nombre del sitio
         type: string
         required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
       - name: category
         label: Categoría
         type: select
-        required: true
+        description: Si la dejas vacía, se elige sola al guardar.
         options:
           values:
             - name: mornings
@@ -950,6 +982,9 @@ content:
         type: string
         description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
       - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
         type: string
         hidden: true
       - name: order
@@ -977,10 +1012,14 @@ content:
         label: Nombre del sitio
         type: string
         required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
       - name: category
         label: Categoría
         type: select
-        required: true
+        description: Si la dejas vacía, se elige sola al guardar.
         options:
           values:
             - name: mornings
@@ -1140,6 +1179,9 @@ content:
         type: string
         description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
       - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
         type: string
         hidden: true
       - name: order
@@ -1167,10 +1209,14 @@ content:
         label: Nombre del sitio
         type: string
         required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
       - name: category
         label: Categoría
         type: select
-        required: true
+        description: Si la dejas vacía, se elige sola al guardar.
         options:
           values:
             - name: mornings
@@ -1330,6 +1376,9 @@ content:
         type: string
         description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
       - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
         type: string
         hidden: true
       - name: order
@@ -1357,10 +1406,14 @@ content:
         label: Nombre del sitio
         type: string
         required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
       - name: category
         label: Categoría
         type: select
-        required: true
+        description: Si la dejas vacía, se elige sola al guardar.
         options:
           values:
             - name: mornings
@@ -1520,6 +1573,9 @@ content:
         type: string
         description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
       - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
         type: string
         hidden: true
       - name: order
@@ -1547,10 +1603,14 @@ content:
         label: Nombre del sitio
         type: string
         required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
       - name: category
         label: Categoría
         type: select
-        required: true
+        description: Si la dejas vacía, se elige sola al guardar.
         options:
           values:
             - name: mornings
@@ -1710,6 +1770,9 @@ content:
         type: string
         description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
       - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
         type: string
         hidden: true
       - name: order
@@ -1737,10 +1800,14 @@ content:
         label: Nombre del sitio
         type: string
         required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
       - name: category
         label: Categoría
         type: select
-        required: true
+        description: Si la dejas vacía, se elige sola al guardar.
         options:
           values:
             - name: mornings
@@ -1900,6 +1967,9 @@ content:
         type: string
         description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
       - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
         type: string
         hidden: true
       - name: order
@@ -1927,10 +1997,14 @@ content:
         label: Nombre del sitio
         type: string
         required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
       - name: category
         label: Categoría
         type: select
-        required: true
+        description: Si la dejas vacía, se elige sola al guardar.
         options:
           values:
             - name: mornings
@@ -2090,6 +2164,9 @@ content:
         type: string
         description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
       - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
         type: string
         hidden: true
       - name: order
@@ -2117,10 +2194,14 @@ content:
         label: Nombre del sitio
         type: string
         required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
       - name: category
         label: Categoría
         type: select
-        required: true
+        description: Si la dejas vacía, se elige sola al guardar.
         options:
           values:
             - name: mornings
@@ -2282,6 +2363,9 @@ content:
       - name: geoStatus
         type: string
         hidden: true
+      - name: autofill
+        type: string
+        hidden: true
       - name: order
         label: Orden dentro de su categoría
         type: number
@@ -2307,10 +2391,14 @@ content:
         label: Nombre del sitio
         type: string
         required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
       - name: category
         label: Categoría
         type: select
-        required: true
+        description: Si la dejas vacía, se elige sola al guardar.
         options:
           values:
             - name: mornings
@@ -2470,6 +2558,9 @@ content:
         type: string
         description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
       - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
         type: string
         hidden: true
       - name: order

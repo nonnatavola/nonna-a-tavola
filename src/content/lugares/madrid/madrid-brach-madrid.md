@@ -13,5 +13,6 @@ curiosity: >
 hidden: false
 coords: "40.420111, -3.700115"
 geoStatus: osm
+autofill: "-"
 ---
 Un hotel de esos que te hacen olvidar que estás en plena Gran Vía. Diseñado por Philippe Starck, tiene 57 habitaciones, spa y un restaurante de cocina mediterránea donde apetece alargar la sobremesa. ⁠

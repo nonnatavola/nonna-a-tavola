@@ -10,6 +10,7 @@ curiosity: "el primer Apartamento del mundo se inauguró precisamente aquí, en 
 glutenFree: ""
 coords: "43.485774, -8.236396"
 geoStatus: revisar
+autofill: "-"
 ---
 
 El concepto más exclusivo de Zara: un espacio que no parece una tienda, sino una casa, ambientado como un apartamento, con una selección de moda premium muy cuidada. Plan de tarde perfecto aunque no compres nada, solo por ver cómo Inditex entiende el retail.

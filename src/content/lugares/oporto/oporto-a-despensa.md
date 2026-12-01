@@ -13,6 +13,7 @@ gallery:
 cuisine: ["italiana"]
 coords: "41.147289, -8.613546"
 geoStatus: osm
+autofill: "-"
 ---
 
 Italiano de barrio con toque español, abierto desde 2016. Pasta fresca, risottos e ingredientes escogidos uno a uno, con influencias ligures y del norte de Italia.

@@ -12,6 +12,7 @@ cuisine: ["italiana", "brunch", "helado", "cocteles"]
 seating: ["terraza", "aire-libre", "vistas"]
 coords: "45.895331, 9.334118"
 geoStatus: osm
+autofill: "-"
 ---
 
 Terraza panorámica y jardín a la italiana asomados al nuevo paseo del lago, con mesas entre setos y vistas abiertas al agua. Funciona de mediodía hasta la noche: comidas al aire libre, chocolate caliente, helado artesano, cócteles de autor al atardecer y noches con música bajo las estrellas. Su Sunday Brunch se ha vuelto un clásico de domingo en Como.

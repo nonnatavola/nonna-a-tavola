@@ -16,6 +16,7 @@ cuisine: ["italiana", "fusion"]
 coords: "41.144875, -8.618574"
 geoStatus: osm
 seating: ["aire-libre", "terraza"]
+autofill: "-"
 ---
 
 No es solo un restaurante: se presenta como "un restaurante, un bar, un jardín, un bosque cultural", un espacio de fusión que te invita a apreciar el arte y la vida. Carta de temporada que cambia con las estaciones.

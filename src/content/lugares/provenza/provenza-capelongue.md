@@ -15,6 +15,7 @@ gallery:
   - /media/provenza/capelongue-5.jpg
 coords: "43.821951, 5.318486"
 geoStatus: osm
+autofill: "-"
 ---
 
 Hotel 5★ con 57 habitaciones y suites, piscina, jardines, spa y dos restaurantes gastronómicos. Provenza reinterpretada con diseño contemporáneo que respeta el patrimonio: espacios tranquilos y acogedores. Alquiler de bicicletas. Elegantemente rústico, una bonita casa señorial en lo alto de la ladera.

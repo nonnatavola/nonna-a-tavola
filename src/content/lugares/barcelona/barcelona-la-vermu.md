@@ -13,6 +13,7 @@ gallery:
 cuisine: ["tapas", "vinos"]
 coords: "41.400093, 2.156835"
 geoStatus: osm
+autofill: "-"
 ---
 
 Taberna clásica de vermut en una de las plazas más bonitas de Gràcia, pensada para irte de aperitivo de fin de semana antes de comer. Tapas frías y calientes a buen precio y de buena calidad, y un vermut muy rico. Ambiente acogedor y muy de barrio.

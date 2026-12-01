@@ -12,6 +12,7 @@ gallery:
   - /media/oporto/hotel-vincci-porto-2.jpg
 coords: "41.147073, -8.632099"
 geoStatus: osm
+autofill: "-"
 ---
 
 Hotel boutique de 4★ con 182 habitaciones, varias con vistas al río, restaurante a la carta y rooftop bar. Zona muy viva, de cafés estudiantiles y vida local, lejos del agobio turístico de la Ribeira.

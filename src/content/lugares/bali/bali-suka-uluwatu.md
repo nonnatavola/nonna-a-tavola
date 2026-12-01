@@ -11,6 +11,7 @@ hidden: false
 coords: "-8.812882, 115.107151"
 cuisine: ["mexicana"]
 geoStatus: revisar
+autofill: "-"
 ---
 Local desenfadado perfecto para cenas informales.
 

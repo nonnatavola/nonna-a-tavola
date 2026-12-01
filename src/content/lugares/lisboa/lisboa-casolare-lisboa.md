@@ -14,6 +14,7 @@ gallery:
 cuisine: ["brunch", "vinos"]
 seating: ["terraza"]
 geoStatus: notfound
+autofill: "-"
 ---
 
 Casa de inspiración nórdica que funciona en dos vidas: desayunos y brunch de día, y wine bar con platos pequeños a partir de las 17:00. Lo que más se celebra son sus huevos revueltos hechos a fuego lento en sartén jugosos y mantecosos, no secos, el bikini de mortadela y la tostada de chèvre con miel trufada. Café de Buna y carta de vinos seleccionada por Michael, uno de los socios, que es sommelier.

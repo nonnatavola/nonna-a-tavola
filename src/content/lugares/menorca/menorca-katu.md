@@ -13,5 +13,6 @@ hidden: false
 cuisine: ["mexicana", "latina", "cocteles"]
 coords: "40.001015, 3.840863"
 geoStatus: osm
+autofill: "-"
 ---
 El lado más desenfadado del chef Miquel Sánchez, donde la cocina mexicana se encuentra con el producto mediterráneo. Para compartir: tostada de ceviche verde, tacos de carnitas y cócteles como margarita o la paloma. ⁠Déjate aconsejar!

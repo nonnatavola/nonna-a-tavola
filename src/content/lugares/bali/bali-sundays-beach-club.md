@@ -14,6 +14,7 @@ curiosity: >
 hidden: false
 coords: "-8.16397, 115.021065"
 geoStatus: revisar
+autofill: "-"
 ---
 Un planazo para pasar el día sin multitud de gente: aguas cristalinas, tumbonas en la arena y comida con vistas al mar. Puedes hacer kayak, paddle surf o snorkel  según la marea y quedarte hasta el atardecer cuando montan las hogueras en la playa.
 

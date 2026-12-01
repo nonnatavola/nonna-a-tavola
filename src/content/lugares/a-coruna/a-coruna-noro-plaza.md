@@ -13,6 +13,7 @@ gallery:
 coords: "43.372271, -8.397289"
 geoStatus: osm
 instagram: "@noro_travel_home"
+autofill: "-"
 ---
 
 apartotel boutique de 12 apartamentos.La localización es inmejorable, a pocos metros de la Plaza de María Pita, en pleno centro, con los principales museos y restaurantes de la ciudad andando. Los apartamentos tienen cocina completa con isla, nevera, microondas y lavandería.

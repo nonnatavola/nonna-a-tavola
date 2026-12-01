@@ -19,5 +19,6 @@ cuisine: ["turca"]
 seating: ["vistas"]
 coords: "41.030289, 28.972993"
 geoStatus: osm
+autofill: "-"
 ---
 club privado y hotel con habitaciones, restaurantes, gym, spa, hammam propio y vistas al Bósforo. Es solo para socios, pero su café Allis está abierto al público, así que es la vía de entrada para quien no sea miembro.

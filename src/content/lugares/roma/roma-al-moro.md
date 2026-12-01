@@ -11,6 +11,7 @@ glutenFree: "la carta está llena de platos naturalmente sin gluten anchoas del 
 cuisine: ["italiana"]
 coords: "41.900591, 12.482561"
 geoStatus: osm
+autofill: "-"
 ---
 
 Casi un siglo de cocina romana en un callejón a dos pasos de la Fontana de Trevi ¡Mi bisabuelo ya lo frecuentaba!: el dueño sigue eligiendo el producto personalmente cada mañana. El plato estrella son los spaghetti alla Moro (receta secreta), su versión de la carbonara más ligera, con salsa de huevo, panceta y un toque de guindilla, y junto a ellos la coda alla vaccinara, el abbacchio alla cacciatora, la trippa alla romana y las puntarelle con salsa de anchoa.

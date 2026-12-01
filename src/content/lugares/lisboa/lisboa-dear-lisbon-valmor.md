@@ -12,6 +12,7 @@ gallery:
   - /media/lisboa/dear-lisbon-valmor-2.jpg
 coords: "38.738515, -9.145518"
 geoStatus: osm
+autofill: "-"
 ---
 
 Guest house de 4 estrellas instalada en el Palacete Valmor, una casa noble que ellos presentan así: *"esta casa noble es un hito en Lisboa, fácilmente reconocible por todos los lisboetas"*. Es la opción menos turística de las tres, en el Lisboa de verdad de las Avenidas Novas, con metro en la puerta.

@@ -14,6 +14,7 @@ cuisine: ["italiana", "vinos"]
 seating: ["vistas"]
 coords: "41.908581, 12.498155"
 geoStatus: osm
+autofill: "-"
 ---
 
 Osteria romana de las de verdad, con ambiente cálido e informal de taberna casera. La carbonara es el plato por el que va la gente, pero también triunfan las polpette (albóndigas), la *amatriciana* en rigatoni, la parmigiana de berenjena y las tartas caseras, todo acompañado de vinos naturales.

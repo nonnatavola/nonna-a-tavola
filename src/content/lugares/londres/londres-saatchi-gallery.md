@@ -11,5 +11,6 @@ hidden: false
 coords: "51.490648, -0.158794"
 geoStatus: osm
 instagram: "@saatchi_gallery"
+autofill: "-"
 ---
 Arte contemporáneo en la King's Road, todos los días de 10:00 a 18:00 (ojo a las últimas entradas de cada exposición, que cierran antes). Entradas solo por su web.

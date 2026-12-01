@@ -9,6 +9,7 @@ curiosity: entre las rarezas del mostrador de quesos está un gruyère exclusivo
 order: 3
 hidden: false
 geoStatus: notfound
+autofill: "-"
 ---
 Vas directa al Fresh Market Hall, la más bulliciosa: mostradores de quesos artesanos, charcutería, marisco del día, trufas, fruta de temporada y pasta fresca, picando de parada en parada.
 

@@ -10,6 +10,7 @@ curiosity: "el precio cambia según la ciudad, así que no hay tarifa única, el
 glutenFree: ""
 coords: "51.397477, 0.045555"
 geoStatus: revisar
+autofill: "-"
 ---
 
 Te descargas la app gratis, creas cuenta y escaneas el QR de la bici o patinete que tengas al lado; solo pagas cuando usas el vehículo.

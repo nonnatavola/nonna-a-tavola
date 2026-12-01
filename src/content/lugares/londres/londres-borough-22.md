@@ -14,6 +14,7 @@ cuisine: ["vegetariana", "cafe"]
 coords: "51.514828, -0.153911"
 geoStatus: osm
 instagram: "@borough22doughnuts"
+autofill: "-"
 ---
 
 Donuts sin gluten y veganos, horneados y fritos, premiados, con envío a todo Reino Unido.

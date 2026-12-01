@@ -13,6 +13,7 @@ gallery:
   - /media/menorca/amagatay-2.jpg
   - /media/menorca/amagatay-3.jpg
 geoStatus: revisar
+autofill: "-"
 ---
 
 Agroturismo 5★ solo adultos en una finca de más de 30 hectáreas entre olivos y acebuches: piscina con vistas, desayuno incluido, gimnasio, sala de yoga y restaurante.

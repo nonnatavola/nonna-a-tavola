@@ -14,6 +14,7 @@ cuisine: ["catalana", "cocteles", "vinos"]
 seating: ["terraza", "aire-libre", "vistas"]
 coords: "41.367809, 2.157604"
 geoStatus: osm
+autofill: "-"
 ---
 
 Vermut con una de las mejores vistas y el mejor marco de la ciudad: un edificio modernista dentro de los Jardins de Laribal, con 99 m² de local cubierto y una terraza de unos 240 m² entre fuentes, escalinatas y jardines. Música en directo todos los días y vocación de *"gastronomía y cultura"*, con eventos propios llamados "Fontades".

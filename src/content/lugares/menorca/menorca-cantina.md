@@ -17,6 +17,7 @@ cuisine: ["tapas", "menorquina"]
 seating: ["aire-libre", "vistas", "mar"]
 coords: "39.886621, 4.287503"
 geoStatus: osm
+autofill: "-"
 ---
 
 Restaurante y bar al aire libre entre un olivar con vistas al mar, con menús que celebran el patrimonio culinario menorquín: aperitivos, tapas y producto local. Plan redondo de medio día: arte + comida.

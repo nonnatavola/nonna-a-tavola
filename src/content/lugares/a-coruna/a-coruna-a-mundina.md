@@ -14,6 +14,7 @@ cuisine: ["gallega", "japonesa", "marisco"]
 seating: ["barra"]
 coords: "43.369143, -8.401515"
 geoStatus: osm
+autofill: "-"
 ---
 
 Cocina gallega honesta y de producto diario comprado directamente a los productores, en un espacio de dos alturas con barra para tapear y copa de vino. Imprescindibles: salpicón de bogavante, calderada de pescados y torrija con toffee, además de su carro de quesos.

@@ -11,6 +11,7 @@ glutenFree: "mala noticia aquí no tienen opciones sin gluten ni masa GF, pero e
 cuisine: ["pizza", "italiana"]
 coords: "41.906867, 12.501753"
 geoStatus: osm
+autofill: "-"
 ---
 
 Pizzería romana de las de verdad desde 1986: ruidosa, rápida, sin pretensiones y con mesas desbordando el callejón. Aquí se viene por la pizza romana finísima y crujiente, y por los fritti de rigor supplì, fiori di zucca y baccalà .

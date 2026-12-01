@@ -10,6 +10,7 @@ curiosity: "la Fundación Marta Ortega Pérez se constituyó en 2022 y ya ha tra
 glutenFree: ""
 coords: "43.365554, -8.402176"
 geoStatus: osm
+autofill: "-"
 ---
 
 La parada cultural imprescindible de la ciudad: una antigua nave industrial recuperada por la arquitecta Elsa Urquijo, convertida en sala de exposiciones de primerísimo nivel. Su proyecto gira sobre tres pilares: A Coruña, la fotografía y la moda.

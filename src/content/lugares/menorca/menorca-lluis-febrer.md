@@ -12,5 +12,6 @@ hidden: false
 cuisine: ["menorquina", "pasteleria"]
 coords: "39.981781, 4.010687"
 geoStatus: osm
+autofill: "-"
 ---
 Pastelería familiar que combina repostería tradicional menorquina y elaboración artesanal. Entre sus especialidades están las ensaimadas, los dulces típicos de la isla y las pastas; también hacen envíos a Baleares y la península!

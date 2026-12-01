@@ -12,6 +12,7 @@ curiosity: >-
 hidden: false
 coords: "-8.8213, 115.109619"
 geoStatus: revisar
+autofill: "-"
 ---
 Un refugio tranquilo en una colina de Uluwatu, con villas rodeadas de jardines y piscina privada para vivir Bali a tu ritmo. Hay opciones de uno, dos y tres dormitorios, con salón y cocina o pequeña zona de cocina. ⁠⁠
 

@@ -11,6 +11,7 @@ glutenFree: "Su carta está llena de platos naturalmente sin gluten: el risotto 
 cuisine: ["italiana"]
 coords: "45.456395, 9.217185"
 geoStatus: osm
+autofill: "-"
 ---
 
 Institución milanesa absoluta. Los piatti storici son la razón de venir: risotto alla milanese con pistilos de azafrán, ossobuco de ternera al horno con risotto de azafrán, la costoletta alla milanese que las reseñas llaman *"oreja de elefante"* por su tamaño, y los mundeghili, las albóndigas milanesas tradicionales. Tienen carta de vinos propia y de destilados y licores.

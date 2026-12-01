@@ -18,5 +18,6 @@ cuisine: ["latina"]
 coords: "40.428008, -3.709994"
 geoStatus: osm
 instagram: "@nacha.madrid"
+autofill: "-"
 ---
 Platitos. Carne. Vino. Cocina argentina en un ambiente intimista, con platos pequeños para compartir y la carne como eje, en el barrio de Conde Duque.

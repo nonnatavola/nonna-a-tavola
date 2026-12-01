@@ -15,6 +15,7 @@ seating: ["barra"]
 coords: "41.379140, 2.173138"
 geoStatus: osm
 cuisine: ["catalana", "tapas"]
+autofill: "-"
 ---
 
 Tapeo de alto nivel y fritura elegante en el Raval, con dos ambientes muy diferenciados que ellos resumen como *"Barra y Mantel"*: la barra, cañas, platillos y jolgorio, sin reserva, con cocina enteramente a la vista y barra de postres en la entrada y el comedor del fondo, más íntimo y tradicional, este sí con reserva. Cocina catalana y mediterránea de producto: croquetas de bogavante, canelón de pularda, cap i pota y el famoso bikini de calamar.

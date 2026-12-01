@@ -13,6 +13,7 @@ gallery:
 cuisine: ["pizza", "italiana", "pasteleria"]
 coords: "41.905903, 12.459018"
 geoStatus: osm
+autofill: "-"
 ---
 
 Cocina romana y abruzzesa más pizzería napolitana, a dos pasos de la Ciudad del Vaticano: una casa de familia con cuatro generaciones detrás. Imprescindibles su pizza napolitana de cornicione alto y masa madre, la gricia, la trippa alla romana, el ossobuco con puré y el cartoccio de calamarcitos y calabacín fritos. La pastelería es propia, hecha por su pastelero.

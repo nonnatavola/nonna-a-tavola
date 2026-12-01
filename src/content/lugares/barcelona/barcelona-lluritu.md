@@ -13,6 +13,7 @@ gallery:
 cuisine: ["marisco", "brasa"]
 coords: "41.397146, 2.173076"
 geoStatus: osm
+autofill: "-"
 ---
 
 Marisquería desenfadada especializada en brasa y plancha, con carta inspirada en las tradiciones marineras de toda la costa española, imprescindibles: ensaladilla de txangurro, navajas, tortilla de patata con salsa de cabeza de gambas, bocadillo de sepia en pan de Viena y cualquier pescado del día!

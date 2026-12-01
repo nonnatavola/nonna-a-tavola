@@ -13,6 +13,7 @@ gallery:
   - /media/lisboa/lupita-pizzaria-2.jpg
 cuisine: ["pizza", "vinos"]
 geoStatus: revisar
+autofill: "-"
 ---
 
 Pizzería diminuta y desenfadada que se ha convertido en una de las mejores de Lisboa: masa de fermentación natural, estilo napolitano pero a su manera, y producto local de primera. Clásicos infalibles: la marinara y la margherita, además de versiones creativas de temporada. Buena carta de vinos naturales y cerveza artesanal de MUSA.

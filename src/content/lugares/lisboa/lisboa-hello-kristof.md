@@ -11,6 +11,7 @@ glutenFree: "tienen pan sin gluten como opción en la carta, así que puedes ped
 cuisine: ["griega", "vegetariana", "brunch", "cafe", "pasteleria"]
 coords: "38.709911, -9.151317"
 geoStatus: osm
+autofill: "-"
 ---
 
 Cafetería de especialidad pequeñita e íntima, con solo 16 asientos, y una de las mejores paradas de brunch de Lisboa. Carta casera con opciones veganas y no vegetarianas: tostas de pan de masa madre con salmón ahumado y mousse de cardamomo, aguacate machacado con ricotta de cabra y cebolla crujiente, el tamago (huevo mayo con mostaza de Dijon y alcaparras) o el osso buco desmigado con harissa. Para lo dulce, chia pudding, yogur griego con granola casera y bollería recién hecha.

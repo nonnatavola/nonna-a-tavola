@@ -11,6 +11,7 @@ glutenFree: ""
 cuisine: ["italiana", "portuguesa", "cafe", "pasteleria"]
 coords: "41.145265, -8.611485"
 geoStatus: osm
+autofill: "-"
 ---
 
 Pastelería, salón de té y cafetería 100 % sin gluten, localizado en la Praça das Cardosas, justo enfrente de la Estación de São Bento, es decir, en el punto más céntrico y fotografiado de Oporto.

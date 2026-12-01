@@ -14,6 +14,7 @@ gallery:
 cuisine: ["italiana", "espanola", "turca"]
 seating: ["aire-libre", "vistas"]
 geoStatus: revisar
+autofill: "-"
 ---
 
 *"Un oasis de sabor en el Lago di Como"*: bistrot de cocina creativa dentro del Castello di Vezio, en la orilla de Varenna. Ellos lo cuentan así: *"La Serra nació para ofrecer una experiencia culinaria única, inmersa en el encanto atemporal del Castello di Vezio. Rodeado de vegetación exuberante y asomado a las aguas azules del lago, cada plato cuenta una historia de sabores auténticos e ingredientes de alta calidad"*. Es a la vez restaurante y agriturismo y desde el jardín hay una vista bestial sobre el centro del lago. Dos avisos: algunas mesas cobran un suplemento de 20 € (las de vistas), y llegar tiene truco: al llegar a la piazzetta Belvedere de Vezio no sigas las indicaciones del Castillo, sino sube a tu izquierda por la carretera; la entrada de la propiedad queda a la derecha.

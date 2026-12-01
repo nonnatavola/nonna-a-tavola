@@ -11,6 +11,7 @@ glutenFree: ""
 cuisine: ["cocteles"]
 coords: "45.984893, 9.228438"
 geoStatus: osm
+autofill: "-"
 ---
 
 El aperitivo de postal del lago. A primera hora de la tarde arranca el "aperitivo buzz": más de 500 velas encendiéndose sobre las mesas. También sirven almuerzos, cócteles y copas durante todo el día.

@@ -12,6 +12,7 @@ gallery:
   - /media/lisboa/hotel-das-amoreiras-2.jpg
 coords: "38.722665, -9.156423"
 geoStatus: osm
+autofill: "-"
 ---
 
 Boutique de lujo discreto asomado a una de las plazas más bonitas y menos turísticas de Lisboa, el Jardim das Amoreiras. Ellos se definen como *"una dirección de iniciados en el corazón de Lisboa, para el verdadero esteta"*, y SLH lo describe como *"un lugar privilegiado vigilando una plaza de postal llena de moreras"*. Los dos detalles que lo hacen distinto según Condé Nast Traveler: un jardín vertical suspendido y carrito de bar en cada habitación. Tiene bar propio y una sección entera de la web dedicada al barrio.

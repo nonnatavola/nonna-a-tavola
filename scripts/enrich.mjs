@@ -10,7 +10,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const OFFLINE = process.argv.includes('--offline');
-const ALL = process.argv.includes('--all'); // también los ya encontrados
+const ALL = process.argv.includes('--all');
+const NEW = process.argv.includes('--new'); // solo sitios nuevos o con enlace de Maps cambiado (al guardar) // también los ya encontrados
 const ONLY = (process.argv.find((a) => a.startsWith('--only=')) || '').slice(7);
 const UA = 'nonnatavola.com enrich (nonnatavola11@gmail.com)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -138,6 +139,7 @@ const FOOD_SHOP = ['bakery', 'pastry', 'confectionery', 'ice_cream', 'coffee', '
 const STAY = ['hotel', 'guest_house', 'apartment', 'hostel', 'motel', 'chalet', 'resort'];
 function okType(cat, k, v) {
   if (BAD.has(k)) return false;
+  if (!cat) return okType('lunch-dinners', k, v) || okType('stays', k, v) || ['tourism', 'historic', 'leisure'].includes(k);
   if (cat === 'places') return true;
   if (cat === 'stays') return (k === 'tourism' && STAY.includes(v)) || (k === 'leisure' && v === 'resort') || (k === 'building' && v === 'hotel');
   return (k === 'amenity' && FOOD_AMENITY.includes(v)) || (k === 'shop' && FOOD_SHOP.includes(v)) || (k === 'tourism' && v === 'hotel');
@@ -159,7 +161,7 @@ const igOf = (x = {}) => {
 
 async function nominatim(q, c) {
   const vb = [c.lng - c.radius, c.lat + c.radius, c.lng + c.radius, c.lat - c.radius].join(',');
-  const url = 'https://nominatim.openstreetmap.org/search?' + new URLSearchParams({ q, format: 'jsonv2', limit: '8', viewbox: vb, bounded: '1', extratags: '1', namedetails: '1' });
+  const url = 'https://nominatim.openstreetmap.org/search?' + new URLSearchParams({ q, format: 'jsonv2', limit: '8', viewbox: vb, bounded: '1', extratags: '1', namedetails: '1', addressdetails: '1' });
   return (await get_(url)) || [];
 }
 async function photon(q, c) {
@@ -168,7 +170,7 @@ async function photon(q, c) {
   return (await get_(url))?.features || [];
 }
 async function lookup(type, id) {
-  const url = 'https://nominatim.openstreetmap.org/lookup?' + new URLSearchParams({ osm_ids: type[0].toUpperCase() + id, format: 'jsonv2', extratags: '1', namedetails: '1' });
+  const url = 'https://nominatim.openstreetmap.org/lookup?' + new URLSearchParams({ osm_ids: type[0].toUpperCase() + id, format: 'jsonv2', extratags: '1', namedetails: '1', addressdetails: '1' });
   return (await get_(url))?.[0] || null;
 }
 const names = (r) => [r.name, ...Object.values(r.namedetails || {})].filter(Boolean);
@@ -202,6 +204,10 @@ const seen = {};
 for (const f of files) { const co = coordsOf(read(f).fm); if (co) (seen[`${co.lat},${co.lng}`] ??= []).push(f); }
 
 const report = { ok: [], revisar: [], ig: 0, kw: 0 };
+if (NEW) {
+  for (const file of files) await autofill(file);
+  process.exit(0);
+}
 for (const file of files) {
   let { fm, body } = read(file);
   const city = path.basename(path.dirname(file));
@@ -259,3 +265,94 @@ fs.mkdirSync('scripts/out', { recursive: true });
 fs.writeFileSync('scripts/out/revisar.json', JSON.stringify(report.revisar, null, 1));
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
 console.log(lines.slice(0, 2).join('\n'));
+
+// ---------- Autorrelleno al guardar un sitio nuevo ----------
+// Se ejecuta en cada guardado (acción «Coordenadas y traducciones»), solo para
+// sitios sin la marca `autofill` o cuyo enlace de Google Maps ha cambiado.
+// Nunca pisa un campo que ya tenga valor, salvo el punto del mapa si pegas un enlace nuevo.
+async function resolveMaps(url) {
+  if (!/^https?:\/\//.test(url)) return '';
+  if (!/goo\.gl|g\.co\//.test(url)) return url;
+  let u = url;
+  for (let i = 0; i < 5; i++) {
+    try {
+      const res = await fetch(u, { redirect: 'manual', headers: { 'User-Agent': 'Mozilla/5.0' } });
+      const loc = res.headers.get('location');
+      if (!loc) break;
+      u = new URL(loc, u).href;
+      if (/google\.[a-z.]+\/maps|maps\.google/.test(u)) break;
+    } catch { break; }
+  }
+  return u;
+}
+function parseMaps(u) {
+  const out = {};
+  const d = decodeURIComponent(u);
+  const pin = d.match(/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/); // el pin exacto del sitio
+  const at = d.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/); // centro de la vista (menos exacto)
+  const q = d.match(/[?&](?:q|query|ll|destination)=(-?\d+\.\d+),\s*(-?\d+\.\d+)/);
+  const m = pin || q || at;
+  if (m) out.coords = { lat: +(+m[1]).toFixed(6), lng: +(+m[2]).toFixed(6) };
+  const place = d.match(/\/maps\/place\/([^/@?]+)/);
+  const qn = d.match(/[?&](?:q|query)=([^&]+)/);
+  const nm = place?.[1] || (qn && !/^-?\d/.test(qn[1]) ? qn[1] : '');
+  if (nm) out.name = nm.replace(/\+/g, ' ').split(',')[0].trim();
+  return out;
+}
+const CAT_OF = (k, v) =>
+  k === 'tourism' && STAY.includes(v) ? 'stays'
+  : k === 'amenity' && ['cafe'].includes(v) ? 'mornings'
+  : k === 'shop' && ['bakery', 'pastry', 'confectionery', 'coffee'].includes(v) ? 'mornings'
+  : (k === 'amenity' || k === 'shop') && v === 'ice_cream' ? 'gelato'
+  : k === 'amenity' && ['bar', 'pub', 'biergarten', 'nightclub'].includes(v) ? 'aperitivo'
+  : k === 'shop' && ['wine', 'alcohol', 'beverages'].includes(v) ? 'vermut'
+  : k === 'amenity' && ['restaurant', 'fast_food', 'food_court'].includes(v) ? 'lunch-dinners'
+  : ['tourism', 'historic', 'leisure'].includes(k) ? 'places' : '';
+const q = (v) => JSON.stringify(v);
+const arr = (fm, k) => (get(fm, k).match(/"([^"]+)"/g) || []).map((x) => x.slice(1, -1));
+
+async function autofill(file) {
+  let { fm, body } = read(file);
+  const mapsUrl = get(fm, 'mapsUrl');
+  const mark = get(fm, 'autofill');
+  if (has(fm, 'autofill') && (!mapsUrl || mark === mapsUrl)) return;
+  const city = path.basename(path.dirname(file));
+  const c = cities[city];
+  let name = get(fm, 'name');
+
+  // 1) enlace de Google Maps: punto exacto y nombre
+  let fromMaps = {};
+  if (mapsUrl) {
+    fromMaps = parseMaps(await resolveMaps(mapsUrl));
+    if (!name && fromMaps.name) { name = fromMaps.name; fm = set(fm, 'name', q(name)); }
+  }
+  // 2) OpenStreetMap: alrededor del punto de Maps si lo hay; si no, en la ciudad
+  const area = fromMaps.coords ? { ...fromMaps.coords, radius: 0.004 } : c;
+  let cat = get(fm, 'category');
+  const r = name && area ? await findOSM(name, area, cat) : null;
+  const x = r?.extratags || {}, a = r?.address || {};
+  const co = fromMaps.coords || (r && { lat: +(+r.lat).toFixed(6), lng: +(+r.lon).toFixed(6) });
+  if (fromMaps.coords || (co && !coordsOf(fm))) {
+    fm = set(fm, 'coords', q(`${co.lat}, ${co.lng}`));
+    fm = set(fm, 'geoStatus', fromMaps.coords ? 'maps' : 'osm');
+  } else if (!coordsOf(fm)) fm = set(fm, 'geoStatus', 'revisar');
+  if (r) {
+    if (!cat) { cat = CAT_OF(r.category, r.type) || 'lunch-dinners'; fm = set(fm, 'category', cat); }
+    const street = [a.road || a.pedestrian || a.square, a.house_number].filter(Boolean).join(' ');
+    if (!get(fm, 'address') && street) fm = set(fm, 'address', q(street + (a.postcode ? `, ${a.postcode}` : '')));
+    const zone = a.neighbourhood || a.quarter || a.suburb || a.city_district || a.village || '';
+    if (!get(fm, 'zone') && zone) fm = set(fm, 'zone', q(zone));
+    if (!get(fm, 'instagram') && igOf(x)) fm = set(fm, 'instagram', q(igOf(x)));
+  } else if (!cat) { cat = 'lunch-dinners'; fm = set(fm, 'category', cat); }
+  // 3) cocina y mesa: OpenStreetMap + palabras de tu descripción (se suman a lo que ya hubiera)
+  if (!['stays', 'places'].includes(cat)) {
+    const kw = keywords(set(fm, 'category', cat), body, city);
+    const cuis = [...new Set([...arr(fm, 'cuisine'), ...kw.cuisine, ...(x.cuisine || '').split(/[;,]/).map((s) => OSM_CUISINE[s.trim()]).filter(Boolean)])];
+    const seat = [...new Set([...arr(fm, 'seating'), ...kw.seating, ...(x.outdoor_seating === 'yes' ? ['terraza'] : [])])];
+    if (cuis.length) fm = set(fm, 'cuisine', list(cuis));
+    if (seat.length) fm = set(fm, 'seating', list(seat));
+  }
+  fm = set(fm, 'autofill', q(mapsUrl || '-'));
+  write(file, fm, body);
+  console.log('autorrelleno', city, '·', name, r ? '(OSM ✓)' : '(OSM ✗)', fromMaps.coords ? '(Maps ✓)' : '');
+}

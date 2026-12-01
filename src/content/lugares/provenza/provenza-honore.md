@@ -14,6 +14,7 @@ cuisine: ["brunch"]
 seating: ["terraza"]
 coords: "43.788570, 4.832886"
 geoStatus: osm
+autofill: "-"
 ---
 
 El templo del brunch en Provenza: avocado toast, pancakes esponjosos, ensaladas, latte, matcha... Carta generosa en continuo, 7 días a la semana, así que puedes desayunar a las tres de la tarde sin que nadie te juzgue.

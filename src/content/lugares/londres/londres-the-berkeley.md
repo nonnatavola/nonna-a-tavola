@@ -13,6 +13,7 @@ gallery:
   - /media/londres/the-berkeley-3.jpg
 coords: "51.501983, -0.155788"
 geoStatus: osm
+autofill: "-"
 ---
 
 5★ de Maybourne entre Knightsbridge y Belgravia, con suites de terraza privada y piscina en la azotea con vistas a Hyde Park. Cédric Grolet de pastelero residente, abc kitchens de Jean-Georges y La Môme con sabores de la Riviera.

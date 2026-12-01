@@ -14,6 +14,7 @@ cuisine: ["italiana"]
 coords: "45.452461, 9.160078"
 geoStatus: osm
 instagram: "@lalatteriadiviastendhal"
+autofill: "-"
 ---
 
 Institución milanesa en estado puro: siete u ocho mesas, mantel sencillo y una carta que cambia a diario con cocina casera lombarda. Pasta fresca hecha allí, riso al salto, zucchine trombetta, involtini di verza, albóndigas al limón y algún plato "fuera de moda" a propósito, como las cervella. Nada de tendencias: producto, sartén y punto.

@@ -12,6 +12,7 @@ gallery:
   - /media/menorca/santa-ponca-2.jpg
   - /media/menorca/santa-ponca-3.jpg
 geoStatus: notfound
+autofill: "-"
 ---
 
 Finca tradicional en lo alto de una colina con 22 habitaciones y suites que mezclan encanto antiguo y pureza contemporánea: baldosa hidráulica, vigas vistas, cortinas de lino. Tiene restaurante y uno de los mejores spas de la isla.

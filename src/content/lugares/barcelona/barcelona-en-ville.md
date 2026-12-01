@@ -14,6 +14,7 @@ gallery:
 cuisine: ["catalana", "francesa"]
 coords: "41.382891, 2.168630"
 geoStatus: osm
+autofill: "-"
 ---
 
 Restaurante 100 % sin gluten de cocina catalana y mediterránea con ingredientes del mundo y estética de bistrot francés. Carta muy extensa; mis preferidos son: calamares, canelones sin gluten, alcachofa a la brasa croquetas, y 'pa amb tomàquet' sin gluten.

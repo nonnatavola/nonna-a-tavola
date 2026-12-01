@@ -15,6 +15,7 @@ cuisine: ["italiana"]
 seating: ["terraza", "aire-libre"]
 coords: "45.448155, 9.164733"
 geoStatus: osm
+autofill: "-"
 ---
 
 Cocina tradicional emiliana a dos pasos del Duomo. La palabra clave es tradición: pastas frescas hechas en casa, carnes y embutidos seleccionados, y las recetas familiares más representativas de Emilia: tortellini cerrados uno a uno y tagliatelle al ragù. El plato que lo distingue de verdad: el raro y tan querido carrello dei bolliti, el carro de carnes cocidas que ya casi nadie mantiene.

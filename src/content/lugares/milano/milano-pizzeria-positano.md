@@ -12,6 +12,7 @@ cuisine: ["pizza", "brasa", "italiana"]
 coords: "45.459645, 9.182409"
 geoStatus: osm
 seating: ["terraza"]
+autofill: "-"
 ---
 
 Pizza campana por excelencia, en horno de leña, con esa masa napoletana ligera y perfumada. La sede de Carrobbio está en una esquina privilegiada: Via Torino a diez metros, las Colonne di San Lorenzo al lado y el Duomo a solo 700 metros. Tiene Travellers' Choice de Tripadvisor.

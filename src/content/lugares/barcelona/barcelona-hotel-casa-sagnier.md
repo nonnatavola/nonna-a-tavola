@@ -12,6 +12,7 @@ coords: "41.402128, 2.143945"
 gallery:
   - /media/barcelona/hotel-casa-sagnier-2.jpg
 geoStatus: revisar
+autofill: "-"
 ---
 
 en pleno Eixample con 51 habitaciones y suites, gimnasio, sauna, terraza de verano, solárium y lounge bar, restaurante a la carta del chef Jorge Aranda y ventanas insonorizadas. A 650 m de la Casa Batlló y al lado del metro Provença-Diagonal.

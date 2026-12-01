@@ -11,6 +11,7 @@ glutenFree: "sin información oficial."
 coords: "45.459879, 9.182869"
 geoStatus: osm
 cuisine: ["pasteleria", "italiana", "cafe"]
+autofill: "-"
 ---
 
 Bistró-panadería de barrio que por la noche se convierte en bar à vin. El día empieza con pan de masa madre caliente y mantequilla casera, y acaba con cocina estacional y una carta de vinos muy trabajada; *The Infatuation* lo describe como neo-bistrot con alma escandinava. Tienen menú con pan de masa madre, dos platos a elegir, postre y agua, con maridaje opcional del sommelier.

@@ -10,6 +10,7 @@ curiosity: "no es solo pastelería, se definen como panetteria + pizzeria + past
 glutenFree: ""
 cuisine: ["pizza", "pasteleria"]
 geoStatus: notfound
+autofill: "-"
 ---
 
 Obrador que hornea a diario pan, pizza, galletas, dulces y pastelería salada: cornetti, fagottini, trecce de hojaldre, crostate, muffins, brownies y pizza al taglio. Muy de barrio, muy de "pan de verdad".

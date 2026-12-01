@@ -11,6 +11,7 @@ glutenFree: "el local es 100 % sin gluten, toda la carta. Es probablemente la me
 cuisine: ["italiana"]
 coords: "41.899982, 12.469997"
 geoStatus: osm
+autofill: "-"
 ---
 
 Cocina veronesa a base de arroz en pleno centro de Roma. Los risottos son la casa entera: el clásico all'Isolana, el *cacio e pepe* en versión risotto, el de Amarone della Valpolicella, el de vieiras, el de crema de calabacín con guanciale y pecorino... Trabajan con su propio arroz Vialone Nano y Lillà.

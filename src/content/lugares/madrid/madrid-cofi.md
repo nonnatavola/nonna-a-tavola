@@ -13,5 +13,6 @@ hidden: false
 cuisine: ["cafe"]
 coords: "40.419659, -3.703118"
 geoStatus: osm
+autofill: "-"
 ---
 Café de especialidad en formato espresso bar pequeño y acogedor, con café y matcha como eje y dulces caseros. Es de los sitios que funcionan como punto de encuentro de barrio, una reseña lo resume perfecto: *"últimamente, siempre que me muevo de barrio en Madrid, cuando quedo con amigos o simplemente..."*,

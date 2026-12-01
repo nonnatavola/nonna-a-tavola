@@ -14,6 +14,7 @@ gallery:
   - /media/menorca/moorvedra-3.jpg
   - /media/menorca/moorvedra-4.jpg
 geoStatus: revisar
+autofill: "-"
 ---
 
 Casa de campo menorquina reformada en medio de un paisaje de olivos y acebuches, con 25-26 habitaciones y suites repartidas en más de 70 hectáreas, piscina exterior, wifi y parking. Solo adultos.

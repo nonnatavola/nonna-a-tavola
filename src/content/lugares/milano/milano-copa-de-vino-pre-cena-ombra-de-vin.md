@@ -10,6 +10,7 @@ curiosity: "el local era el refectorio de los frailes agustinos en el siglo XVI,
 glutenFree: ""
 coords: "45.473459, 9.187994"
 geoStatus: osm
+autofill: "-"
 ---
 
 El plan de copa pre-cena perfecto en Milán: enoteca histórica y wine bar con una selección de vinos de todo el mundo cuidadosamente escogida y también buenos destilados. Like a Local lo define como "el wine bar más querido de Milán para el aperitivo". El espacio es una gran bodega abovedada con columnas macizas, suelos de piedra y armarios de vino de madera, literalmente apuntalada por los muros de la Basílica de San Marco. Servicio cortés, ambientes muy bien decorados. Es el plan por excelencia de todos los milaneses para ir 'dopo lavoro'.

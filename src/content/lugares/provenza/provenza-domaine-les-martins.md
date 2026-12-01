@@ -14,6 +14,7 @@ gallery:
   - /media/provenza/domaine-les-martins-3.jpg
   - /media/provenza/domaine-les-martins-4.jpg
 geoStatus: revisar
+autofill: "-"
 ---
 
 Maison d'hôtes con alma de boutique-hotel a los pies de Gordes, con piscina exterior, sala de masajes y vistas de postal. Lo lleva un matrimonio que dejó su vida anterior para cumplir el sueño de tener una casa de huéspedes en Provenza y se nota en el nivel de mimo de cada habitación.

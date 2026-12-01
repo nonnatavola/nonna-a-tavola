@@ -11,6 +11,7 @@ glutenFree: ""
 cuisine: ["portuguesa", "vegetariana", "brunch", "pasteleria"]
 coords: "41.148762, -8.604127"
 geoStatus: osm
+autofill: "-"
 ---
 
 Café-restaurante 100 % sin gluten, y además vegano y vegetariano. Está catalogado como "dedicated gluten-free" en Find Me Gluten Free, con más de 220 valoraciones, es el sitio GF mejor valorado de la ciudad en la categoría de pastelería y cafés. Carta amplia: tortitas, bollería, panes y bollos, tostada de aguacate, smoothies y postres. El brunch incluye tortitas, granola con yogur, huevos, tostada, zumo y café.Plato estrella: el "pancake sweet stack".

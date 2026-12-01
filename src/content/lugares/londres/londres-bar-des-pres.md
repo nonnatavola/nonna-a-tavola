@@ -13,6 +13,7 @@ gallery:
   - /media/londres/bar-des-pres-2.jpg
 cuisine: ["francesa", "japonesa", "asiatica", "cocteles"]
 geoStatus: revisar
+autofill: "-"
 ---
 
 La primera aventura internacional del chef Cyril Lignac fuera de Francia, versión evolucionada del original de Saint-Germain. Concepto chic y cosmopolita que combina el savoir-faire parisino con la energía londinense y un toque de individualidad japonesa: cocina franco-asiática con producto de temporada excepcional, carta de vinos franceses muy amplia y cócteles. Platos destacados: el millefeuille con praliné de pecana, la galette de cangrejo, el sushi y la carne. Lignac es famosísimo por sus postres, así que no te saltes el final.

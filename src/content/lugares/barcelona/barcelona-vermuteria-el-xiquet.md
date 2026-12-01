@@ -13,6 +13,7 @@ gallery:
   - /media/barcelona/vermuteria-el-xiquet-2.jpg
 cuisine: ["vinos"]
 geoStatus: revisar
+autofill: "-"
 ---
 
 Vermutería pura y dura: vermut de la casa buenísimo, mucha variedad de gildas y ambiente para quedarte un rato con amigos o en familia; personal muy amable.

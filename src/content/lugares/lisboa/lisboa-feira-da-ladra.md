@@ -10,6 +10,7 @@ curiosity: "es la feria más antigua de la ciudad se remonta a tiempos afonsinos
 glutenFree: ""
 coords: "38.715393, -9.125929"
 geoStatus: osm
+autofill: "-"
 ---
 
 El rastro de Lisboa: antigüedades, vinilos, azulejos sueltos, ropa vintage, artesanía y mucho trasto maravilloso. Solo martes y sábados, de 9:00 a 18:00, y lo bueno se pilla a primera hora. Alrededor tienes terrazas para rematar la mañana.

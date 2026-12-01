@@ -13,6 +13,7 @@ gallery:
 cuisine: ["portuguesa", "autor"]
 coords: "38.710139, -9.143587"
 geoStatus: osm
+autofill: "-"
 ---
 
 Una tasca minúscula en Chiado que se ha convertido en peregrinaje gastronómico: carta escrita a diario en una pizarra según lo que llegue fresco del mercado, en formato petiscos para compartir. Recomiendo el picadinho de carapau, el braseado de atún, las navajas y las vieiras, con recetas regionales portuguesas.

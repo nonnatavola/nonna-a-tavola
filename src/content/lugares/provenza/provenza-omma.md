@@ -11,6 +11,7 @@ glutenFree: "Al ser gastronómico con menús cortos y reserva previa, avisando l
 cuisine: ["francesa", "autor"]
 seating: ["terraza"]
 coords: "43.788333, 5.028157"
+autofill: "-"
 ---
 
 Restaurante gastronómico de cocina francesa, provenzal y moderna, en la Guía Michelin y con 12/20 "Table Gourmande" en Gault&Millau 2026. Terraza, menú infantil, admite animales y tiene alojamiento. Gault&Millau lo clasifica de estilo romántico.

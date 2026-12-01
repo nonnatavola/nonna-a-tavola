@@ -13,6 +13,7 @@ gallery:
 cuisine: ["pasteleria"]
 coords: "45.456324, 9.215351"
 geoStatus: osm
+autofill: "-"
 ---
 
 Pequeña *bakery* de masa madre dedicada al arte de la fermentación lenta, y para mucha gente el mejor desayuno de Milán ahora mismo. El mostrador va lleno de cornetti y lievitati muy esponjosos, con novedades constantes, y lo que de verdad la hace distinta es la pastelería de corte nordeuropeo junto al pan de sourdough y el café. Sus *sfogliati* (hojaldres) son de los más celebrados de la ciudad. También pan artesano y focacce rellenas.

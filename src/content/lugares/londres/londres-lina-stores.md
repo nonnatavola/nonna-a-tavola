@@ -14,6 +14,7 @@ gallery:
 cuisine: ["italiana"]
 coords: "51.516269, -0.150299"
 geoStatus: osm
+autofill: "-"
 ---
 
 Delicatessen italiana desde 1944 con pasta fresca hecha a mano, panini y dolci; abre para desayuno, comida y cena, y tiene Bar Lina en Shoreditch, Soho y Manchester.
