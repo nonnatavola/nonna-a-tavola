@@ -12,7 +12,6 @@ coords: "45.45938, 9.191916"
 gallery:
   - /media/milano/sfoorno-2.jpg
 cuisine: ["pizza", "cafe", "pasteleria"]
-geoStatus: revisar
 ---
 
 Panadería contemporánea con doble vida: por la mañana, viennoiserie y café de especialidad (croissants rellenos, cinnamon rolls, pain suisse, babka, sfogliati); al mediodía y por la noche, pizza alla pala y aperitivo con copa de vino.

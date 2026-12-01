@@ -13,10 +13,9 @@ curiosity: el Cağaloğlu Hamamı se construyó en 1741 y es el último hammam q
   puerta hay una inscripción de 7 líneas y 28 versos; la arquitectura de esa
   portada rompe deliberadamente con el estilo turco ecléctico. El *külhan* (el
   horno) sigue corriendo por detrás de los muros de ambas salas calientes.
+coords: 40.961791, 29.092025
 order: 2
 hidden: false
 cuisine: ["turca"]
-coords: "40.961791, 29.092025"
-geoStatus: osm
 ---
 la localización es el plato fuerte: el restaurante está entre las dos cúpulas del Cağaloğlu Hamamı, dentro de un hammam en funcionamiento. Cocina turca contemporánea en un marco que no tiene equivalente en la ciudad.

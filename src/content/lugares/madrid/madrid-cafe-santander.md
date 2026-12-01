@@ -11,10 +11,8 @@ curiosity: el apellido no es decorativo. Es la resurrección de un "icónico" ca
   Salesas. De ahí que funcione a la vez como cafetería de barrio a las ocho de
   la mañana y como restaurante de cocido a las dos de la tarde.
 glutenFree: Muchas opciones sin gluten, incluso macarrones de bonito, brutales!
+coords: 40.427614, -3.696289
 order: 1
 hidden: false
-coords: "40.427614, -3.696289"
-geoStatus: osm
-seating: ["terraza"]
 ---
 Cocina cántabra, de producto de calidad y con platos muy representativos de Cantabria. Recomiendo el pincho de tortilla (de los mejores de Madrid), el steak tartar y el plato de patatas y morcilla.

@@ -17,6 +17,5 @@ order: 10
 hidden: false
 cuisine: ["autor"]
 seating: ["cocina-vista"]
-geoStatus: revisar
 ---
 Una estrella Michelin y un Sol Repsol. Restaurante contemporáneo con cocina vista, dos barras y alma nipona, con una propuesta que Michelin describe como cambiante y mimada, llena de personalidad. Abrió en noviembre de 2021.

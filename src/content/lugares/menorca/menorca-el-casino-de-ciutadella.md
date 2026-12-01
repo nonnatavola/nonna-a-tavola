@@ -15,7 +15,6 @@ gallery:
   - /media/menorca/el-casino-de-ciutadella-4.jpg
 cuisine: ["tapas", "menorquina", "brunch"]
 seating: ["cocina-vista"]
-geoStatus: revisar
 ---
 
 Es el bar del emblemático Teatro y Casino 17 de Gener, y es el sitio perfecto para desayunar: abre de 6:00 a 23:00, todos los días del año. Un café-club grande y espacioso, con ambiente art déco y una gran cocina abierta, las sillas y mesas de época están impecablemente mantenidas. Funciona como centro social y cultural de la ciudad. Carta: desayunos típicos, brunch, vermuts, tapas menorquinas, bocadillos y especialidades tradicionales con producto de calidad. Recomiendo los huevos revueltos con sobrasada, uno de los bocadillos clásicos de la isla o las tostadas con aguacate y salmón. También es un buen plan venir a hacer el vermut aquí!

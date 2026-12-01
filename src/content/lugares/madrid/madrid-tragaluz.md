@@ -13,11 +13,10 @@ curiosity: 'es la llegada a Madrid de un clásico de Barcelona: el Grupo
   dentro de un hotel en pleno Salamanca es el tipo de terraza escondida que casi
   nadie conoce.'
 glutenFree: Muchas opciones sin gluten, incluida la pasta.
+coords: 40.351812, -3.903483
 order: 2
 hidden: false
 cuisine: ["italiana"]
 seating: ["aire-libre"]
-coords: "40.351812, -3.903483"
-geoStatus: osm
 ---
 Italiano mediterráneo con tres espacios: bar, restaurante y jardín. Tipico restaurante que sirve tanto para comer y cenar como para una copa o un cóctel a última hora. Tiene crítica en Gastroactitud y reseña en Elle. Para mi son un must los tagliatelle de ragú y el vitello tonnato.

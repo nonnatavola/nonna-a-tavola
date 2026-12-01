@@ -10,10 +10,9 @@ curiosity: lo fundaron los restauradores ucranianos Hanna y Misha Lytvynenko, y
   portugués. Hay una pequeña ola ucraniana en la hostelería portuguesa y eso es,
   en sí mismo, un tema de entrada.
 glutenFree: platos de compartir con producto de temporada, fácil de adaptar preguntando.
+coords: 38.718764, -9.151811
 order: 11
 hidden: false
 cuisine: ["vegetariana", "vinos"]
-coords: "38.718764, -9.151811"
-geoStatus: osm
 ---
 Concepto de comida, vinos naturales y sidras, con producto local, de temporada y ecológico. Platos contemporáneos pensados para compartir, con opciones vegetarianas. Ambiente informal pero refinado.

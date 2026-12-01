@@ -12,11 +12,9 @@ curiosity: 'se presentan como "primo de Casa Roque", no "hermano", primo, que es
   los edificios civiles más grandes de Madrid, hoy centro cultural, cenar carne
   y vino en la calle de un cuartel del XVIII.'
 glutenFree: carne a la brasa, verduras...
+coords: 40.428008, -3.709994
 order: 8
 hidden: false
 cuisine: ["latina"]
-coords: "40.428008, -3.709994"
-geoStatus: osm
-instagram: "@nacha.madrid"
 ---
 Platitos. Carne. Vino. Cocina argentina en un ambiente intimista, con platos pequeños para compartir y la carne como eje, en el barrio de Conde Duque.

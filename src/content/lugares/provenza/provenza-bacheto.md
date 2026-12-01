@@ -13,7 +13,6 @@ gallery:
   - /media/provenza/bacheto-2.jpg
   - /media/provenza/bacheto-3.jpg
 seating: ["vistas"]
-geoStatus: revisar
 ---
 
 Restaurante bistronómico provenzal que celebra el producto local y de temporada con una cocina provenzal y mediterránea, cálida y generosa.

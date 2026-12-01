@@ -13,7 +13,6 @@ gallery:
   - /media/menorca/son-blanc-farmhouse-2.jpg
   - /media/menorca/son-blanc-farmhouse-3.jpg
   - /media/menorca/son-blanc-farmhouse-4.jpg
-geoStatus: revisar
 ---
 
 Finca del siglo XIX restaurada por arquitectos y artesanos y convertida en un retiro de 14 habitaciones, todas con terraza y diseño único, dentro de una reserva natural de 130 hectáreas junto al mar. Tiene restaurante propio (Son Blanc Kitchen) y agricultura regenerativa.

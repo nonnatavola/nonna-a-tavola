@@ -7,9 +7,9 @@ gallery:
 curiosity: >+
   Dato curioso: sus habitaciones no tienen televisión: el hotel decidió
   prescindir de ella para favorecer el descanso y el silencio. ⁠
+
+coords: 39.999922, 3.837618
 order: 10
 hidden: false
-coords: "39.999922, 3.837618"
-geoStatus: osm
 ---
 Pequeño hotel solo para adultos en el corazón de Ciutadella, en un edificio de piedra renovado respetando la tradición menorquina. A pocos pasos de la iglesia de San Francisco. ⁠

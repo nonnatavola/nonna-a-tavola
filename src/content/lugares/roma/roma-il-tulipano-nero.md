@@ -11,10 +11,9 @@ curiosity: nació como una pequeña osteria de barrio y presumen de haber sido d
 glutenFree: todo el menú está disponible en versión sin gluten incluida la pizza
   al horno de leña y las pastas romanas, preparado según ellos en un entorno
   dedicado y seguro.
+coords: 41.886655, 12.469181
 order: 2
 hidden: false
 cuisine: ["pizza", "italiana", "brasa"]
-coords: "41.886655, 12.469181"
-geoStatus: osm
 ---
 Trattoria-pizzería romana justo en la plaza de San Cosimato, con recetas de la abuela y horno de leña: los clásicos de siempre carbonara, amatriciana, cacio e pepe más su pizza romana fina y crujiente al horno de leña.

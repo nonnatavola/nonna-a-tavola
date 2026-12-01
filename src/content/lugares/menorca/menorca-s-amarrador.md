@@ -15,7 +15,6 @@ gallery:
   - /media/menorca/s-amarrador-4.jpg
 cuisine: ["menorquina", "marisco", "autor"]
 seating: ["terraza", "vistas"]
-geoStatus: revisar
 ---
 
 Marisquería clásica junto al puente del puerto de Ciutadella, con una terraza legendaria y las mejores vistas del puerto y del atardecer. Especialidad en arroces con marisco, caldereta de marisco y de langosta, muy recomendado el pescado local con huevos y patatas fritas.

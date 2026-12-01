@@ -11,10 +11,9 @@ curiosity: "el nombre es una descripción literal del tamaño. Una caja de
   la Guía Michelin."
 glutenFree: "Por tamaño y carta corta, es de los sitios donde el cocinero te
   atiende personalmente: llama al reservar y te lo resuelven plato a plato."
+coords: 40.436172, -3.70547
 order: 15
 hidden: false
 cuisine: ["espanola"]
-coords: "40.436172, -3.705470"
-geoStatus: osm
 ---
 Local de dimensiones reducidas, con apenas ocho mesas elegantemente vestidas y decorado con mucho gusto: *"todo invita a repetir"*. Cocina española, con casquería como una de sus señas, mesas redondas y ese perfil de sitio donde comen los locales y de joya por descubrir.

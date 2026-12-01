@@ -7,8 +7,7 @@ curiosity: >
   °C. ⁠
 glutenFree: Toda su carta es sin gluten
 hidden: false
-cuisine: ["cafe"]
 coords: "-8.506269, 115.251621"
-geoStatus: osm
+cuisine: ["cafe"]
 ---
 Café 100 % vegetal con bowls, ensaladas y platos saludables en un espacio dedicado también al bienestar y al yoga. 

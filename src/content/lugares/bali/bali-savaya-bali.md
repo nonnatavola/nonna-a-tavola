@@ -9,6 +9,5 @@ curiosity: >-
   acantilado, a unos 100 metros sobre el océano. ⁠
 hidden: false
 coords: "-8.846413, 115.140652"
-geoStatus: revisar
 ---
 Un club espectacular sobre los acantilados de Uluwatu, ideal para ir a ver el atardecer o simplemente conocer el local. No lo recomiendo como Beach club de día pero sí recomiendo chequear los Dj's residentes de esas noches para irse a tomar unos cócteles después de cenar.

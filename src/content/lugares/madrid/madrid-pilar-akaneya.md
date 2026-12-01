@@ -13,10 +13,9 @@ curiosity: 'es una acumulación de "primeros" difícil de batir. Abrió el 17 de
   socia Chiho Murata, que ya habían abierto el primer sumibiyaki de Europa en
   2011: el mítico Carlota Akaneya de Barcelona.'
 glutenFree: la base es carne a la brasa que te asas tú, sin rebozados ni salsas espesas.
+coords: 40.440589, -3.694954
 order: 11
 hidden: false
 cuisine: ["japonesa", "brasa"]
-coords: "40.440589, -3.694954"
-geoStatus: osm
 ---
 barbacoa japonesa al carbón, especializado en wagyu y ternera de Kobe, con cocina popular japonesa de producto premium. El espacio es el concepto: once mesas-barbacoa de fabricación propia repartidas en dos salas contiguas, donde tú mismo asas sobre el carbón. Son tajantes con la prensa: *"agradecemos todas las solicitudes, pero no hacemos este tipo de colaboraciones"*.

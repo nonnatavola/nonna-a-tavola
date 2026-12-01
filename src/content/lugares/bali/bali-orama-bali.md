@@ -10,6 +10,6 @@ curiosity: >-
   sol, Kyma ola y Thalassa mar. Además, el hotel incorpora obras de distintos
   artistas en sus espacios.
 hidden: false
-geoStatus: revisar
+geoStatus: notfound
 ---
 Un íntimo hotel boutique de solo cinco habitaciones, escondido sobre la costa de Uluwatu, diseño minimalista, mucha luz natural y ritmo lento. Está a dos minutos andando de Suluban Beach y muy cerca del ambiente surfero de Single Fin. ⁠

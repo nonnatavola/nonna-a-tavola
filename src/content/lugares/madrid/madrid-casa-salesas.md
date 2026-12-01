@@ -12,9 +12,9 @@ curiosity: 'el nombre viene del barrio, y el barrio viene de un convento: las
   de una reina y "Casa Salesas" se apropia del nombre entero del barrio, que es
   la jugada más ambiciosa posible.'
 glutenFree: verduras, entrantes y carnes a la parrilla... hay varias opciones sin gluten.
+geoStatus: notfound
 order: 4
 hidden: false
 cuisine: ["espanola"]
-geoStatus: revisar
 ---
 cocina española acogedora y bien hecha. La carta se organiza en entrantes y verduras, pastas, carnes a la parrilla y postres caseros, formato sencillo, ejecución cuidada.

@@ -11,8 +11,7 @@ curiosity: 'la casa nació en 1983 en Ponte Milvio con una idea muy concreta: qu
 glutenFree: Un día a la semana, traen productos de newfood Roma GF como pizza, galletas...
 order: 2
 hidden: false
-cuisine: ["pizza", "cafe", "pasteleria"]
 coords: "41.928996, 12.485777"
-geoStatus: osm
+cuisine: ["pizza", "cafe", "pasteleria"]
 ---
 Panadería-cafetería abierta de la mañana a la noche: desayuno con cornetti (simples, de crema, de chocolate), galletas, tartas, crostate, rosquillas y muffins, más pizza al taglio crujiente a cualquier hora, comida rápida, merienda y aperitivo.

@@ -10,8 +10,7 @@ curiosity: >
   restaurante hermano, Smoix. ⁠
 glutenFree: Casi todos los tacos son de Maiz. Te informarán y se adaptarán.
 hidden: false
-cuisine: ["mexicana", "latina", "cocteles"]
 coords: "40.001015, 3.840863"
-geoStatus: osm
+cuisine: ["mexicana", "latina", "cocteles"]
 ---
 El lado más desenfadado del chef Miquel Sánchez, donde la cocina mexicana se encuentra con el producto mediterráneo. Para compartir: tostada de ceviche verde, tacos de carnitas y cócteles como margarita o la paloma. ⁠Déjate aconsejar!

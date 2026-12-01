@@ -14,7 +14,6 @@ gallery:
   - /media/menorca/pintarroja-3.jpg
   - /media/menorca/pintarroja-4.jpg
 cuisine: ["marisco"]
-geoStatus: revisar
 ---
 
 Marisquería-chiringuito de puerto con un concepto muy fresco, abierta de martes a domingo de 19:00 a 00:00 (cocina cierra a las 22:45). Piden puntualidad: la mesa se guarda solo 15 minutos.
