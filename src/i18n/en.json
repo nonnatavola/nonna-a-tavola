@@ -591,9 +591,9 @@
    "curiosity": "64235bb4d5e1",
    "glutenFree": "d34834ad4181"
   },
+  "description": "<p>It’s the bar-restaurant at the Hotel Primero Primera, the family-run hotel you’ve already bookmarked on STAYS. In other words, you have breakfast on the ground floor of the Pérez-Sala family home, with the garden and swimming pool right next door, in an incredibly peaceful part of Tres Torres where you won’t find a single tourist. With its British club atmosphere and authentic homely décor, I’d include it in any guide to <em>‘restaurants where you feel right at home</em>’. In my family, we make a point of having breakfast there on 24 December!</p>\n",
   "curiosity": "The hotel is called ‘Primero Primera’ because the mother of the eight Pérez-Sala siblings continued to live on the ‘first floor, flat one’ of the house until she was 98, whilst the rest of the building was converted into a hotel. So, naturally, the restaurant is on the ground floor: the whole house, organised by floor.",
-  "glutenFree": "A small hotel with its own kitchen and very personalised service. They serve Triticum gluten-free bread, which you can have with any dish featuring eggs, bacon, etc.",
-  "description": "<p>It’s the bar-restaurant at the Hotel Primero Primera, the family-run hotel you’ve already bookmarked on STAYS. In other words, you have breakfast on the ground floor of the Pérez-Sala family home, with the garden and swimming pool right next door, in an incredibly peaceful part of Tres Torres where you won’t find a single tourist. With its British club atmosphere and authentic homely décor, I’d include it in any guide to <em>‘restaurants where you feel right at home</em>’. In my family, we make a point of having breakfast there on 24 December!</p>\n"
+  "glutenFree": "A small hotel with its own kitchen and very personalised service. They serve Triticum gluten-free bread, which you can have with any dish featuring eggs, bacon, etc."
  },
  "lugares/barcelona-en-ville": {
   "_h": {
@@ -2908,17 +2908,17 @@
  "paginas/acerca-de": {
   "_h": {
    "title": "1c9501d9f7f1",
-   "body": "86dc86b504af",
+   "body": "1fdea1ef4ad6",
    "quotes": "e453dc4f523d"
   },
   "title": "The origin of everything",
-  "body": "<p>Nonna a Tavola was born out of a love of food and, above all, of sharing it. I grew up in a family where sitting down at the table wasn’t just about eating and enjoying a meal – it was a genuine ritual. My grandmother, <strong>nonna,</strong> taught us that food not only nourishes the body, but also strengthens bonds. For her, every meal was an excuse to get together, linger over after-dinner conversation and celebrate the everyday.</p>\n<p>Over time, that love evolved into something more: the need to find places where we could all enjoy ourselves without a care in the world. I know what it’s like to travel or go out for a meal in a group when you have dietary restrictions. That’s why this project also stems from that: discovering and sharing places to go with a partner, friends or family, without having to compromise on anything.</p>\n<p>But Nonna a Tavola is also growing thanks to something very lovely and very special: my friends (and friends of friends) and my family, who, every time they travel, write to me asking for recommendations. That “where shall we eat?” question, which comes up trip after trip, has – almost without me realising it – turned my lists and tips into something shared.</p>\n<p>Today, this space brings all of that together. Real travel guides, designed to help you discover cities through their cuisine, their hidden gems and those places that make all the difference. Carefully curated, thoughtfully chosen recommendations, so that all you have to worry about is enjoying yourself.</p>\n<p>Nonna a Tavola is, at its heart, a tribute: to my <strong>roots</strong>, to my grandmother and to all those tables that await us at every destination.</p>\n<p>Because, in the end, it all comes down to the same thing:</p>\n<p><strong>travelling, discovering and always coming together around the table.</strong></p>\n<p>Love,  </p>\n<p>Tinny</p>\n",
   "quotes": [
    "There’s always room for one more",
    "The sites I would recommend to my friends",
    "Where every table tells a story",
    "Save. Go. Repeat"
-  ]
+  ],
+  "body": "<p>Nonna a Tavola was born out of a love of food and, above all, of sharing it. I grew up in an Italian family where sitting down at the table wasn’t just about eating and enjoying a meal – it was a genuine ritual. My grandmother, <strong>nonna,</strong> taught us that food not only nourishes the body, but also strengthens bonds. For her, every meal was an excuse to get together, linger over after-dinner chats and celebrate the everyday.</p>\n<p>Over time, that love evolved into something more: the need to find places where we could all enjoy ourselves without a care in the world. I know what it’s like to travel or go out for a meal in a group when you have dietary restrictions. That’s why this project also stems from that: discovering and sharing places to go with your partner, friends or family, without having to compromise on anything.</p>\n<p>But Nonna a Tavola is also growing thanks to something very lovely and very special: my friends (and friends of friends) and my family, who, every time they travel, write to me asking for recommendations. That “where shall we eat?” question, which comes up trip after trip, has – almost without me realising it – turned my lists and tips into something shared.</p>\n<p>Today, this space brings all of that together. Real travel guides, designed to help you discover cities through their cuisine, their hidden gems and those places that make all the difference. Carefully curated, thoughtfully chosen recommendations, so that all you have to worry about is enjoying yourself.</p>\n<p>Nonna a Tavola is, at its heart, a tribute: to my <strong>roots</strong>, to my grandmother and to all those tables that await us at every destination.</p>\n<p>Because in the end, it all comes down to the same thing:</p>\n<p><strong>travelling, discovering and always coming together around the table.</strong></p>\n<p>Love,  </p>\n<p>Tinny</p>\n"
  },
  "settings": {
   "_h": {

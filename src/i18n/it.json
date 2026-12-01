@@ -591,9 +591,9 @@
    "curiosity": "64235bb4d5e1",
    "glutenFree": "d34834ad4181"
   },
+  "description": "<p>È il bar-ristorante dell’Hotel Primero Primera, l’hotel-casa di famiglia che hai già aggiunto ai preferiti su STAYS. Insomma, fai colazione al piano terra della casa dei Pérez-Sala, con il giardino e la piscina proprio lì accanto, in una zona tranquillissima di Tres Torres dove non mette piede nemmeno un turista. Con la sua atmosfera da club britannico e l’arredamento che ti fa sentire davvero a casa, lo inserirei in qualsiasi guida dei <em>“ristoranti dove ti senti come a casa</em>”. A casa mia, abbiamo l’abitudine di fare colazione lì il 24 dicembre!</p>\n",
   "curiosity": "L'hotel si chiama \"Primero Primera\" perché la mamma degli otto fratelli Pérez-Sala ha continuato a vivere al \"primo piano, primo appartamento\" della casa fino a 98 anni, mentre il resto dell'edificio veniva trasformato in hotel. Quindi il ristorante, ovviamente, si trova al piano terra: l’intera casa suddivisa per piani.",
-  "glutenFree": "Un piccolo hotel, con cucina propria e un servizio davvero personalizzato. Offrono pane senza glutine Triticum e puoi abbinarlo a qualsiasi piatto a base di uova, pancetta, ecc.",
-  "description": "<p>È il bar-ristorante dell’Hotel Primero Primera, l’hotel-casa di famiglia che hai già aggiunto ai preferiti su STAYS. Insomma, fai colazione al piano terra della casa dei Pérez-Sala, con il giardino e la piscina proprio lì accanto, in una zona tranquillissima di Tres Torres dove non mette piede nemmeno un turista. Con la sua atmosfera da club britannico e l’arredamento che ti fa sentire davvero a casa, lo inserirei in qualsiasi guida dei <em>“ristoranti dove ti senti come a casa</em>”. A casa mia, abbiamo l’abitudine di fare colazione lì il 24 dicembre!</p>\n"
+  "glutenFree": "Un piccolo hotel, con cucina propria e un servizio davvero personalizzato. Offrono pane senza glutine Triticum e puoi abbinarlo a qualsiasi piatto a base di uova, pancetta, ecc."
  },
  "lugares/barcelona-en-ville": {
   "_h": {
@@ -2908,17 +2908,17 @@
  "paginas/acerca-de": {
   "_h": {
    "title": "1c9501d9f7f1",
-   "body": "86dc86b504af",
+   "body": "1fdea1ef4ad6",
    "quotes": "e453dc4f523d"
   },
   "title": "L'origine di tutto",
-  "body": "<p>Nonna a Tavola nasce dall’amore per il cibo e, soprattutto, dal desiderio di condividerlo. Sono cresciuta in una famiglia in cui sedersi a tavola non significava solo mangiare e godersi il cibo, ma era un vero e proprio rituale. Mia <strong>nonna</strong> ci ha insegnato che la gastronomia non nutre solo il corpo, ma rafforza anche i legami. Per lei, ogni piatto era un pretesto per stare insieme, prolungare le chiacchierate dopo cena e celebrare la vita di tutti i giorni.</p>\n<p>Col tempo, quell’amore si è trasformato in qualcosa di più: il bisogno di trovare posti dove tutti potessimo goderci il momento senza preoccupazioni. So bene cosa significa viaggiare o andare a mangiare fuori in gruppo quando hai delle restrizioni alimentari. Ecco perché anche questo progetto nasce proprio da lì: scoprire e condividere posti dove andare con il partner, gli amici o la famiglia, senza rinunciare a nulla.</p>\n<p>Ma Nonna a Tavola cresce anche grazie a qualcosa di molto bello e speciale: le mie amiche (e le amiche delle mie amiche) e la mia famiglia, che ogni volta che viaggiano mi scrivono per chiedermi consigli. Quel “dove mangiamo?” che si ripete viaggio dopo viaggio e che, quasi senza che me ne rendessi conto, ha trasformato le mie liste e i miei consigli in qualcosa di condiviso.</p>\n<p>Oggi, questo spazio raccoglie tutto questo. Vere e proprie guide di viaggio, pensate per scoprire le città attraverso la loro gastronomia, i loro angoli nascosti e quei luoghi che fanno la differenza. Consigli curati con attenzione e con un intento preciso, così che tu debba preoccuparti solo di godertela.</p>\n<p>Nonna a Tavola è, in fondo, un omaggio: alle mie <strong>radici</strong>, a mia nonna e a tutte quelle tavole che ci aspettano in ogni destinazione.</p>\n<p>Perché alla fine, tutto torna sempre allo stesso punto:</p>\n<p><strong>viaggiare, scoprire e ritrovarci sempre a tavola.</strong></p>\n<p>Un bacio,  </p>\n<p>Tinny</p>\n",
   "quotes": [
    "C'è sempre posto per uno in più",
    "I siti che consiglierei alle mie amiche",
    "Dove ogni tavolo racconta una storia",
    "Salva. Vai. Ripeti"
-  ]
+  ],
+  "body": "<p>Nonna a Tavola nasce dall’amore per il cibo e, soprattutto, dalla voglia di condividerlo. Sono cresciuta in una famiglia italiana dove sedersi a tavola non significava solo mangiare e godersi il cibo, ma era un vero e proprio rituale. Mia <strong>nonna</strong> ci ha insegnato che la cucina non nutre solo il corpo, ma rafforza anche i legami. Per lei, ogni piatto era un pretesto per stare insieme, prolungare le chiacchierate dopo cena e celebrare la vita di tutti i giorni.</p>\n<p>Col tempo, quell’amore si è trasformato in qualcosa di più: il bisogno di trovare posti dove tutti potessimo goderci il momento senza preoccupazioni. So bene cosa significa viaggiare o andare a mangiare fuori in gruppo quando hai delle restrizioni alimentari. Ecco perché anche questo progetto nasce proprio da lì: scoprire e condividere posti dove andare con il partner, gli amici o la famiglia, senza rinunciare a nulla.</p>\n<p>Ma Nonna a Tavola cresce anche grazie a qualcosa di molto bello e speciale: le mie amiche (e le amiche delle mie amiche) e la mia famiglia, che ogni volta che viaggiano mi scrivono per chiedermi consigli. Quel «dove mangiamo?» che si ripete viaggio dopo viaggio e che, quasi senza che me ne rendessi conto, ha trasformato le mie liste e i miei consigli in qualcosa di condiviso.</p>\n<p>Oggi, questo spazio raccoglie tutto questo. Vere e proprie guide di viaggio, pensate per scoprire le città attraverso la loro gastronomia, i loro angoli nascosti e quei luoghi che fanno la differenza. Consigli curati con attenzione e con un intento preciso, così che tu debba solo preoccuparti di godertela.</p>\n<p>Nonna a Tavola è, in fondo, un omaggio: alle mie <strong>radici</strong>, a mia nonna e a tutte quelle tavole che ci aspettano in ogni destinazione.</p>\n<p>Perché alla fine, tutto torna sempre allo stesso punto:</p>\n<p><strong>viaggiare, scoprire e ritrovarci sempre a tavola.</strong></p>\n<p>Un bacio,  </p>\n<p>Tinny</p>\n"
  },
  "settings": {
   "_h": {
