@@ -9,6 +9,7 @@ curiosity: >-
   sirven ligeramente cremoso y ya endulzado, así que avisa al pedirlo si lo
   prefieres sin azúcar!
 hidden: false
-coords: "41.897609, 12.475242"
+coords: "41.898252, 12.475427"
+geoStatus: osm
 ---
 Una parada obligatoria entre el Panteón y Piazza Navona para probar uno de los cafés más famosos de Roma. Pide un *Gran Caffè*, tómatelo en barra como un buen romano y después sigue perdiéndote por las calles del centro. ⁠⁠

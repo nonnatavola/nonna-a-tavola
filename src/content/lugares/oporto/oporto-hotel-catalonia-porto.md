@@ -11,6 +11,7 @@ glutenFree: ""
 coords: "41.153694, -8.60823"
 gallery:
   - /media/oporto/hotel-catalonia-porto-2.jpg
+geoStatus: revisar
 ---
 
 Hotel de 4★ muy bien situado junto a la bulliciosa Rua de Santa Catarina, con piscina, terraza, jardín, sauna, jacuzzi y servicio de masajes. Buena base para patear el centro a pie.

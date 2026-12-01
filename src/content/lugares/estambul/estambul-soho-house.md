@@ -13,10 +13,11 @@ curiosity: el Palazzo Corpi se construyó en 1873 por encargo de Ignazio Corpi,
   la mayoría de los elementos originales, incluidos los frescos del siglo XVIII,
   y lo amuebló con piezas vintage.
 glutenFree: Tienen opciones sin gluten
-coords: 41.030289, 28.972993
 order: 4
 hidden: false
 cuisine: ["turca"]
 seating: ["vistas"]
+coords: "41.030289, 28.972993"
+geoStatus: osm
 ---
 club privado y hotel con habitaciones, restaurantes, gym, spa, hammam propio y vistas al Bósforo. Es solo para socios, pero su café Allis está abierto al público, así que es la vía de entrada para quien no sea miembro.

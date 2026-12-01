@@ -10,10 +10,11 @@ curiosity: Sus fundadoras, Meli e Iari, son argentinas y se conocieron
   una heladería.
 glutenFree: "El 90 % de sus helados son sin gluten y también ofrecen muchas
   opciones de repostería. Además, su pan sin gluten es espectacular. "
-coords: 40.479186, -3.703775
 order: 2
 hidden: false
 cuisine: ["brunch", "cafe", "pasteleria", "helado"]
+coords: "40.385247, -3.753591"
+geoStatus: osm
 ---
 Un rincón de Chamberí que combina helado artesanal hecho cada día, café de especialidad, bollería y brunch. 
 

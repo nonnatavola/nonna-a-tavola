@@ -12,6 +12,7 @@ coords: "41.391531, 2.198562"
 gallery:
   - /media/barcelona/cafe-de-l-arquitecte-2.jpg
 cuisine: ["mediterranea", "cafe", "cocteles"]
+geoStatus: revisar
 ---
 
 Es el bar-restaurante del Hotel Casa Sagnier. Funciona todo el día en cuatro registros: restaurante, cafetería, bar y coctelería, con un aire declaradamente cosmopolita. Cocina mediterránea de producto de temporada y de alta calidad, firmada por el chef Jorge Aranda. Recomiendo los guisantes del Maresme, los arroces, las setas... pero antes de empezar... patatas bonilla y quesito curado en aceite de oliva!

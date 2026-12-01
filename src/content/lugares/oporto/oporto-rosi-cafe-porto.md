@@ -11,6 +11,7 @@ glutenFree: "Los syrnyky son de queso y llevan a veces sémola, se podría adapt
 coords: "41.151081, -8.621223"
 cuisine: ["brunch", "cafe"]
 seating: ["aire-libre"]
+geoStatus: revisar
 ---
 
 Tostadores de café de especialidad: tuestan en casa, preparan al momento. Desayuno, brunch y almuerzo. Tiene un patio-jardín trasero muy mono.

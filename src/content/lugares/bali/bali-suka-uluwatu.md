@@ -10,6 +10,7 @@ glutenFree: Tienen varias opciones GF en carta
 hidden: false
 coords: "-8.812882, 115.107151"
 cuisine: ["mexicana"]
+geoStatus: revisar
 ---
 Local desenfadado perfecto para cenas informales.
 

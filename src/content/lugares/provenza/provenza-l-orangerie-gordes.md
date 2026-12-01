@@ -13,6 +13,7 @@ gallery:
   - /media/provenza/l-orangerie-gordes-2.jpg
 cuisine: ["pizza", "italiana", "mediterranea", "autor"]
 seating: ["terraza", "vistas"]
+geoStatus: revisar
 ---
 
 Está dentro de Airelles Gordes, La Bastide, el palacio-hotel a la entrada del casco antiguo. Comida/cena provenzal con selección de productos mediterráneos, servido en la terraza bajo los plátanos y las moreras con vista panorámica al valle. Por la noche cambia de registro: cena a la luz de las velas con dos menús degustación, opción de carta. Cocina mediterránea y francesa.

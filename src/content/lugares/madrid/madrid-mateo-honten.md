@@ -12,10 +12,10 @@ curiosity: 'está firmada por Edo Kobayashi, el grupo que ha metido la izakaya
   que usan las casas japonesas centenarias para distinguir el local original de
   sus sucursales.'
 glutenFree: Hay muchas opciones sin gluten y se adaptan.
-geoStatus: notfound
 order: 6
 hidden: false
 cuisine: ["japonesa"]
 seating: ["barra"]
+geoStatus: revisar
 ---
 Taberna japonesa "de amigos para amigos", así se presentan ellos. Es una izakaya de las de verdad: cocina japonesa de barra, informal, ruidosa y de picoteo, para ir sin plan y sentarte donde pilles.

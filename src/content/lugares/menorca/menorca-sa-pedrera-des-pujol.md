@@ -10,7 +10,9 @@ curiosity: Nació como merendero en los años 60 y, antes de su etapa actual,
 glutenFree: El restaurante pide avisar de las intolerancias con antelación
 hidden: false
 coords: "39.839115, 4.260445"
-cuisine: ["menorquina"]
+geoStatus: osm
+instagram: "@sapedrerapujol"
+cuisine: ["menorquina", "mediterranea", "espanola"]
 ---
 Una casa de campo donde el chef Daniel Mora reinterpreta la cocina menorquina. Entre sus especialidades están el oliaigua con higos, la raya a la manteca negra y los arroces; cuenta con un Sol Guía Repsol. ⁠⁠
 

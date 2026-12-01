@@ -11,6 +11,7 @@ curiosity: >-
   la piscina y al jardín privado
 hidden: false
 coords: "-8.812978, 115.144883"
+geoStatus: revisar
 ---
 Uno de los resort más espectaculares de los acantilados de Uluwatu, con villas de piscina privada y vistas hacia el océano Índico. Piedra, madera y jardines tropicales.
 

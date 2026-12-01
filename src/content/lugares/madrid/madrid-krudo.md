@@ -20,5 +20,6 @@ order: 14
 hidden: false
 cuisine: ["marisco", "brasa"]
 seating: ["barra"]
+geoStatus: revisar
 ---
 barra de crudos (ostras, pescado crudo, tartares, ceviches) con una pata de brasa. Tiene crítica propia en Gastroactitud, aparece en Culinary Backstreets entre los imprescindibles de Madrid y acaba de renovar la carta.

@@ -13,6 +13,7 @@ gallery:
   - /media/barcelona/arraval-2.jpg
   - /media/barcelona/arraval-3.jpg
 cuisine: ["catalana"]
+geoStatus: revisar
 ---
 
 Nova cuina catalana especiada, dentro del Hotel Casa Teva: comedor luminoso de 50 plazas con un rincón privado para 25. Lo llevan tres chefs jóvenes, con Àlex López, ex Alkimia, con Jordi Vilà al frente, y la casa lo define así: *"una cocina nacida fuera de las murallas, marcada por el fuego, el sofrito, las especias y la memoria de siempre"*. Platos clave: paté de escudella, pilota d'escudella y bikini de sopa de cebolla, tradición catalana releída con acentos multiculturales del barrio.

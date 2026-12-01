@@ -12,6 +12,7 @@ coords: "38.707586, -9.144027"
 gallery:
   - /media/lisboa/by-the-wine-2.jpg
 cuisine: ["portuguesa", "vinos"]
+geoStatus: revisar
 ---
 
 Wine bar desenfadado y muy animado en plena Rua das Flores, con unas 80 referencias de vino y petiscos pensados para acompañarlas. Para picar: pan casero algarvio, tabla de jamón ibérico de bellota, ceviche de salmón, carpaccio de ternera, prego do lombo y carrillera de vitela.

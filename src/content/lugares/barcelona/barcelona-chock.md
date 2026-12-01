@@ -13,6 +13,7 @@ gallery:
   - /media/barcelona/chock-2.jpg
   - /media/barcelona/chock-3.jpg
 cuisine: ["vegetariana", "pasteleria"]
+geoStatus: revisar
 ---
 
 Pastelería 100 % sin gluten, famosa por sus chökdonuts y la chocolatería; se definen como pastelería *"casual e hípster"*, con opciones veganas. Recomiendo las focaccias calientes, los cinnamon Rolls de cualquier sabor y las brookie.

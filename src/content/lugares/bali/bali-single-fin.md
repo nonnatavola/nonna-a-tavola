@@ -11,6 +11,7 @@ curiosity: Abrió en 2008 y pasó de ser un pequeño punto de encuentro para
 glutenFree: Platos aptos, te informarán de todo en el local
 hidden: false
 coords: "-8.815008, 115.088921"
+geoStatus: osm
 ---
 Bar y restaurante sobre el acantilado, famoso por sus **vistas al surf y al atardecer**, con comida, cócteles, música y ambiente. Recomiendo ir a ver el atardecer, no tanto a comer o a cenar.
 

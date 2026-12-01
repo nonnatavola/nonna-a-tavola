@@ -10,8 +10,8 @@ curiosity: >-
   habían crecido a pocos kilómetros el uno del otro, cerca de Pisa. ⁠
 glutenFree: Varias opciones sin gluten, consultar al personal, son encantadores.
 hidden: false
-geoStatus: notfound
 cuisine: ["pizza", "italiana", "cocteles"]
 seating: ["terraza"]
+geoStatus: revisar
 ---
 Italiano sobre el acantilado, con dos terrazas vista al mar, pizza, pasta casera y cócteles: un plan para cenar viendo la puesta de sol. ⁠⁠Sus Bowls son uno de sus must junto a las pizzas (no GF)

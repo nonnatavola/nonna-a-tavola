@@ -9,6 +9,7 @@ curiosity: >-
 coords: 39.885649, 4.270924
 order: 4
 hidden: false
+geoStatus: revisar
 ---
 En la costa este de Menorca, junto a la bocana del puerto de Mahón, y con un título que ya es titular: es el municipio más oriental de España, o sea donde amanece primero en todo el país. Lo fundaron los británicos en 1771, obra del coronel Patrick Mackellar, y se llamó Georgetown en honor al rey Jorge III.Es el pueblo que conserva el mayor legado británico y militar de la isla, sobre todo en lo arquitectónico: durante la ocupación inglesa, Georgetown fue un puesto militar y puerto estratégico de primer orden. Qué ver: Fort Marlborough, el Castillo de San Felipe, el Museo Militar de Menorca y s'Esplanada.
 
