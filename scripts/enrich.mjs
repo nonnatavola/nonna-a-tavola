@@ -125,13 +125,23 @@ const strip = (n) => n.replace(/^(visitar|desayunar en|merendar en|copa de vino 
 function sameName(a, b) {
   const A = tokens(a), B = tokens(b);
   if (!A.length || !B.length) return norm(a) === norm(b);
-  const jA = A.join(' '), jB = B.join(' ');
-  if (jA === jB) return true;
-  if ((jA.includes(jB) || jB.includes(jA)) && Math.min(jA.length, jB.length) >= 4) return true;
-  const inter = A.filter((w) => B.includes(w)).length;
-  return inter / new Set([...A, ...B]).size >= 0.6;
+  if (A.join(' ') === B.join(' ')) return true;
+  // todas las palabras del nombre corto están en el largo, y el largo tiene como mucho 1-2 palabras más
+  const [S, L] = A.length <= B.length ? [A, B] : [B, A];
+  if (!S.every((w) => L.includes(w)) || !S.some((w) => w.length >= 4)) return false;
+  return L.length - S.length <= (S.length === 1 ? 1 : 2);
 }
 const BAD = new Set(['highway', 'boundary', 'place', 'landuse', 'railway', 'waterway', 'route']);
+// el tipo de sitio en OpenStreetMap tiene que encajar con la categoría de la web
+const FOOD_AMENITY = ['restaurant', 'cafe', 'bar', 'pub', 'ice_cream', 'fast_food', 'biergarten', 'food_court', 'nightclub'];
+const FOOD_SHOP = ['bakery', 'pastry', 'confectionery', 'ice_cream', 'coffee', 'wine', 'deli', 'alcohol', 'beverages', 'chocolate'];
+const STAY = ['hotel', 'guest_house', 'apartment', 'hostel', 'motel', 'chalet', 'resort'];
+function okType(cat, k, v) {
+  if (BAD.has(k)) return false;
+  if (cat === 'places') return true;
+  if (cat === 'stays') return (k === 'tourism' && STAY.includes(v)) || (k === 'leisure' && v === 'resort') || (k === 'building' && v === 'hotel');
+  return (k === 'amenity' && FOOD_AMENITY.includes(v)) || (k === 'shop' && FOOD_SHOP.includes(v)) || (k === 'tourism' && v === 'hotel');
+}
 const OSM_CUISINE = {
   italian: 'italiana', pizza: 'pizza', tapas: 'tapas', spanish: 'espanola', catalan: 'catalana', galician: 'gallega',
   portuguese: 'portuguesa', french: 'francesa', mediterranean: 'mediterranea', greek: 'griega', turkish: 'turca', kebab: 'turca',
@@ -162,14 +172,14 @@ async function lookup(type, id) {
   return (await get_(url))?.[0] || null;
 }
 const names = (r) => [r.name, ...Object.values(r.namedetails || {})].filter(Boolean);
-async function findOSM(name, c) {
+async function findOSM(name, c, cat) {
   const qs = [...new Set([name, strip(name)])];
   for (const q of qs) {
-    const hit = (await nominatim(q, c)).find((r) => !BAD.has(r.category) && names(r).some((n) => sameName(n, q)));
+    const hit = (await nominatim(q, c)).find((r) => okType(cat, r.category, r.type) && names(r).some((n) => sameName(n, q)));
     if (hit) return hit;
   }
   for (const q of qs) {
-    const f = (await photon(q, c)).find((f) => !BAD.has(f.properties.osm_key) && f.properties.name && sameName(f.properties.name, q));
+    const f = (await photon(q, c)).find((f) => okType(cat, f.properties.osm_key, f.properties.osm_value) && f.properties.name && sameName(f.properties.name, q));
     if (f) {
       const r = await lookup(f.properties.osm_type, f.properties.osm_id);
       if (r) return r;
@@ -206,7 +216,11 @@ for (const file of files) {
   // 2) OpenStreetMap
   const c = cities[city];
   if (!OFFLINE && c && get(fm, 'geoStatus') !== 'manual' && (ALL || get(fm, 'geoStatus') !== 'osm')) {
-    const r = await findOSM(name, c);
+    const r0 = await findOSM(name, c, get(fm, 'category'));
+    // si ya tenía un punto (no repetido) y OSM dice otro a más de 2 km, mejor que lo mires tú
+    const prev = coordsOf(fm), isDup = prev && seen[`${prev.lat},${prev.lng}`]?.length > 1;
+    const far = !!(r0 && prev && !isDup && Math.hypot((prev.lat - r0.lat) * 111, (prev.lng - r0.lon) * 111 * Math.cos(prev.lat * Math.PI / 180)) > 2);
+    const r = far ? null : r0;
     const x = r?.extratags || {};
     if (r) {
       fm = set(fm, 'coords', `"${(+r.lat).toFixed(6)}, ${(+r.lon).toFixed(6)}"`);
@@ -227,8 +241,8 @@ for (const file of files) {
       const co = coordsOf(fm);
       const dup = co && seen[`${co.lat},${co.lng}`]?.length > 1;
       fm = set(fm, 'geoStatus', 'revisar');
-      report.revisar.push({ city, name, file, dup: !!dup, missing: !co });
-      console.log('?? ', city, '·', name);
+      report.revisar.push({ city, name, file, dup: !!dup, missing: !co, far });
+      console.log('?? ', city, '·', name, far ? '(OSM lo pone a más de 2 km)' : '');
     }
   }
   if (fm !== before) { write(file, fm, body); report.kw++; }
@@ -239,7 +253,7 @@ const lines = [
   `Encontrados en OpenStreetMap: ${report.ok.length} · Instagram añadidos: ${report.ig} · Fichas cambiadas: ${report.kw}`,
   '',
   `### Para revisar a mano (${report.revisar.length})`,
-  ...report.revisar.map((r) => `- **${r.name}** (${r.city})${r.missing ? ' — sin punto en el mapa' : r.dup ? ' — punto repetido con otro sitio' : ''} · [Google Maps](https://www.google.com/maps/search/${encodeURIComponent(r.name + ' ' + (cities[r.city]?.title || r.city))})`),
+  ...report.revisar.map((r) => `- **${r.name}** (${r.city})${r.missing ? ' — sin punto en el mapa' : r.far ? ' — OpenStreetMap lo pone en otro sitio' : r.dup ? ' — punto repetido con otro sitio' : ''} · [Google Maps](https://www.google.com/maps/search/${encodeURIComponent(r.name + ' ' + (cities[r.city]?.title || r.city))})`),
 ];
 fs.mkdirSync('scripts/out', { recursive: true });
 fs.writeFileSync('scripts/out/revisar.json', JSON.stringify(report.revisar, null, 1));
