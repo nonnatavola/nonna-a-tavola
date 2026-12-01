@@ -33,3 +33,5 @@ Porque al final, todo vuelve a lo mismo:
 Un beso,  
 
 Tinny
+
+\* Ten en cuenta que no todos los locales son iguales: algunos son obradores o restaurantes 100 % sin gluten (solo cocinan sin gluten), mientras que otros ofrecen opciones sin gluten en una cocina donde también hay gluten y, por tanto, puede haber contaminación cruzada. En cada recomendación indico de qué tipo de sitio se trata, pero confirma siempre con el local según tu nivel de sensibilidad.
