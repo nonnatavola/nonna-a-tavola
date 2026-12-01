@@ -12,6 +12,6 @@ curiosity: "aquí está el Museo de la Inocencia de Orhan Pamuk, el premio Nobel
   está en Çukurcuma Caddesi 43."
 order: 2
 hidden: false
-geoStatus: revisar
+geoStatus: notfound
 ---
 El barrio de los anticuarios de Estambul. Calles estrechas y en cuesta llenas de decenas de tiendas de antigüedades y vintage, galerías independientes, cafés y restaurantes pequeños. Se recorre sin plan: entrar, mirar, regatear. Es el plan de tarde perfecto y el contrapunto exacto al Gran Bazar, el *New York Times* lo definió como "un Gran Bazar más íntimo", y tanto el *Guardian* como *The Times* le han dedicado guías propias.

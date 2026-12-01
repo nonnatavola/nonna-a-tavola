@@ -10,7 +10,7 @@ curiosity: "lo que lo hace inolvidable es la vista. Michelin la describe con una
 glutenFree: "Al ser gastronómico con menús cortos y reserva previa, avisando lo adaptan sin problema."
 cuisine: ["francesa", "autor"]
 seating: ["terraza"]
-geoStatus: revisar
+coords: "43.788333, 5.028157"
 ---
 
 Restaurante gastronómico de cocina francesa, provenzal y moderna, en la Guía Michelin y con 12/20 "Table Gourmande" en Gault&Millau 2026. Terraza, menú infantil, admite animales y tiene alojamiento. Gault&Millau lo clasifica de estilo romántico.

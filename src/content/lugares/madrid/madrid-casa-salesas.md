@@ -15,6 +15,6 @@ glutenFree: verduras, entrantes y carnes a la parrilla... hay varias opciones si
 order: 4
 hidden: false
 cuisine: ["espanola"]
-geoStatus: revisar
+geoStatus: notfound
 ---
 cocina española acogedora y bien hecha. La carta se organiza en entrantes y verduras, pastas, carnes a la parrilla y postres caseros, formato sencillo, ejecución cuidada.

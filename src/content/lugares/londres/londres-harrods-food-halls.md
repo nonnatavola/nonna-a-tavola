@@ -8,7 +8,7 @@ curiosity: entre las rarezas del mostrador de quesos está un gruyère exclusivo
   de 36 meses de maduración, y tienen caviar propio de Harrods.
 order: 3
 hidden: false
-geoStatus: revisar
+geoStatus: notfound
 ---
 Vas directa al Fresh Market Hall, la más bulliciosa: mostradores de quesos artesanos, charcutería, marisco del día, trufas, fruta de temporada y pasta fresca, picando de parada en parada.
 

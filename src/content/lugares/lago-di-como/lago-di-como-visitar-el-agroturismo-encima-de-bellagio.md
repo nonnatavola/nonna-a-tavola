@@ -9,6 +9,6 @@ curiosity: 'Bellagio tiene 27 estructuras de agroturismo registradas en su
   de dónde sale la comida del lago.'
 order: 2
 hidden: false
-geoStatus: revisar
+geoStatus: notfound
 ---
 se llega subiendo desde el pueblo y es de los sitios donde comes lo que se produce ahí mismo, con las vistas del lago desde arriba en lugar de desde el paseo. Es la antítesis perfecta del Bellagio de postal: arriba hay establos, cocina de montaña y silencio; abajo, los ferris y las tiendas de seda.

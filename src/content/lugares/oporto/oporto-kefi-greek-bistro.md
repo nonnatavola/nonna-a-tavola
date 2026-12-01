@@ -12,7 +12,7 @@ gallery:
   - /media/oporto/kefi-greek-bistro-2.jpg
   - /media/oporto/kefi-greek-bistro-3.jpg
 cuisine: ["griega"]
-geoStatus: revisar
+geoStatus: notfound
 ---
 
 El primer café-bistró griego moderno del centro de Lisboa, en el barrio de Lapa-Estrela, entre la Asamblea de la República y la Basílica da Estrela. Atlas Lisboa lo define como *"una incorporación vibrante a Estrela que sirve cosas muy serias desde el almuerzo hasta la cena"*.

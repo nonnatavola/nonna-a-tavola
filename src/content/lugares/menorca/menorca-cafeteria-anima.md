@@ -10,6 +10,6 @@ curiosity: >-
 glutenFree: Todas sus tartas caseras son GF.
 hidden: false
 cuisine: ["cafe"]
-geoStatus: revisar
+geoStatus: notfound
 ---
 Una cafetería con mucho encanto para escaparse un ratito del bullicio de Ciutadella. ⁠Recomiendo no irse de allí sin haber probado los zumos caseros (el de mandarina es mi preferido) y el bizcocho de naranja.

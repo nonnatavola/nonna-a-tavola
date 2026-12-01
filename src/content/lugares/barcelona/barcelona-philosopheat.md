@@ -8,7 +8,7 @@ gallery:
 glutenFree: Carta 100% GF
 hidden: false
 cuisine: ["vegetariana", "brunch", "cafe"]
-geoStatus: revisar
+geoStatus: notfound
 ---
 Brunch en Eixample que combina comida saludable, café de especialidad y repostería sin gluten. En la carta encontrarás tostadas de aguacate, bowls, sándwiches y dulces, además de opciones veganas. ⁠⁠⁠⁠
 

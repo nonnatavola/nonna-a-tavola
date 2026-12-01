@@ -9,7 +9,7 @@ curiosity: Su spa está integrado en una antigua cueva, con piscina interior de
   piedra natural, sauna y baño de vapor. ⁠
 order: 9
 hidden: false
-geoStatus: revisar
+geoStatus: notfound
 ---
 Hotel 5★ Relais & Châteaux repartido entre cinco casas históricas en el centro de Ciutadella. Tiene desayuno incluido, piscina y el restaurante Casa Faustino, con cocina mediterránea de productores locales. También organiza paseos en barco por la costa. ⁠⁠
 

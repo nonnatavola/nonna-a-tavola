@@ -12,7 +12,7 @@ gallery:
   - /media/barcelona/flying-monkey-2.jpg
 cuisine: ["brunch", "cafe", "vinos"]
 seating: ["cocina-vista"]
-geoStatus: revisar
+geoStatus: notfound
 ---
 
 Brunch de inspiración oriental en un local diminuto de cocina abierta, donde el Oriente Medio se cruza con los clásicos del brunch. Funciona de desayuno a cena sin parar. La casa lo resume así: *"somos muy de empezar el día con nuestro café de especialidad, tostado en Barcelona, acompañado de nuestros desayunos preparados con pan de masa madre de Oz"*. También es wine bar, con comidas sencillas de elaboraciones laboriosas.

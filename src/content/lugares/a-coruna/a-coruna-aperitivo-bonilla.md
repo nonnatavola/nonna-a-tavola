@@ -9,6 +9,6 @@ curiosity: "Una de sus icónicas latas aparece en la película Parásitos, ganad
   del Óscar a mejor película. "
 order: 1
 hidden: false
-geoStatus: revisar
+geoStatus: notfound
 ---
 Un clásico coruñés para el aperitivo, conocido por sus patatas fritas crujientes, elaboradas en Arteixo con aceite de oliva y sal marina. Sus churrerías también son famosas por los churros recién hechos con chocolate.
