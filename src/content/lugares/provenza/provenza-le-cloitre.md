@@ -12,6 +12,7 @@ coords: "43.33578, 5.423328"
 gallery:
   - /media/provenza/le-cloitre-2.jpg
   - /media/provenza/le-cloitre-3.jpg
+geoStatus: revisar
 ---
 
 Hotel boutique de 19 habitaciones en un edificio con ocho siglos de historia, a un paso del anfiteatro romano. Murales divertidos, paredes azules y un espíritu desenfadado muy alejado del hotel clásico; abajo, L'Épicerie du Cloître y su terraza.

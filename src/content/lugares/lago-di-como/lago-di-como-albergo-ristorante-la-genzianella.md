@@ -11,6 +11,7 @@ glutenFree: "cocina típica de montaña: polenta, pasta, embutidos, quesos, carn
 coords: "45.807338, 9.598179"
 cuisine: ["italiana"]
 seating: ["aire-libre"]
+geoStatus: revisar
 ---
 
 Albergo-ristorante en plena montaña, en medio del verde del Monte San Primo, a 1.100 metros de altitud, pegado a bosques y pastos, en una zona muy tranquila. Está a unos 13 km de los Jardines de Villa Melzi, o sea arriba del todo, lejísimos del bullicio de Bellagio. Un must de carta: la polenta con queso (plato clásico de la cocina alpina italiana hecha a base de semola), la ensaladilla rusa de pollo, el plato de quesos italianos y la salchicha a la brasa con patatas caseras.

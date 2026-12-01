@@ -11,6 +11,7 @@ glutenFree: ""
 coords: "45.848961, 9.10849"
 cuisine: ["pizza", "autor", "pasteleria", "cocteles"]
 seating: ["terraza"]
+geoStatus: revisar
 ---
 
 El aperitivo más contemporáneo. Terraza a pie de lago, cocina del chef Giuseppe Cascio (mezcla de su experiencia en Italia y el extranjero) y una coctelería pensada de otra manera: cócteles con ingredientes de primerísima calidad y deliberadamente poco alcohólicos. De 15:00 a 18:00 sirven Afternoon Tea en la Sala Bistrot o en la terraza, con bocaditos y pastelería artesanal de temporada.

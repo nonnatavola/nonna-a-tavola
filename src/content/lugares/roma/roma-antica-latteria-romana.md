@@ -11,6 +11,7 @@ glutenFree: "platos naturalmente sin gluten en carta vitello tonnato, roast-beef
 coords: "41.636614, 12.511621"
 cuisine: ["pasteleria", "cocteles", "italiana"]
 seating: ["barra"]
+geoStatus: revisar
 ---
 
 Un cocktail bar diminuto entre Campo de' Fiori y Piazza Farnese donde entras por una copa y acabas cenando: mármol, madera, luz cálida y una barra hecha para quedarse horas. Imprescindibles el negroni de la casa, los maritozzini salados (burrata y anchoas, pulled pork con cebolla caramelizada)y el vitello tonnato.

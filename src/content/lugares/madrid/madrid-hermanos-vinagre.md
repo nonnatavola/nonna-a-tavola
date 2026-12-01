@@ -12,9 +12,10 @@ curiosity: 'lo llevan los hermanos Enrique y Carlos Valentí, y el dato que lo
   dos.'
 glutenFree: encurtidos, conservas, escabeches, gildas y platillos fríos son
   naturalmente sin gluten.
-coords: 40.422863, -3.697006
 order: 3
 hidden: false
 cuisine: ["tapas", "autor"]
+coords: "40.422863, -3.697006"
+geoStatus: osm
 ---
 Taberna castiza de tapas y aperitivos: tapas tradicionales reinventadas, encurtidos artesanos, conservas, escabeches y platillos fríos, con vermú, caña bien tirada y producto gastronómico español, en un local que combina tradición madrileña con una imagen moderna y muy cuidada. Traveler lo corona como *"el templo castizo más aclamado de la capital"*. Sus chips de bolsa son caseras, te las sirven calentitas y están de muerte.

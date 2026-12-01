@@ -17,5 +17,6 @@ coords: 40.961791, 29.092025
 order: 2
 hidden: false
 cuisine: ["turca"]
+geoStatus: revisar
 ---
 la localización es el plato fuerte: el restaurante está entre las dos cúpulas del Cağaloğlu Hamamı, dentro de un hammam en funcionamiento. Cocina turca contemporánea en un marco que no tiene equivalente en la ciudad.

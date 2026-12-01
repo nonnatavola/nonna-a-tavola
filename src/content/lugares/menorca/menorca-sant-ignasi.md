@@ -13,6 +13,7 @@ gallery:
   - /media/menorca/sant-ignasi-2.jpg
   - /media/menorca/sant-ignasi-3.jpg
   - /media/menorca/sant-ignasi-4.jpg
+geoStatus: revisar
 ---
 
 Antigua casa señorial del siglo XVIII rodeada de árboles autóctonos y muros de piedra seca, con piscina entre arbolado, alquiler de bicis y el restaurante Smoix como gran reclamo. A 15 min de la Plaça des Born.

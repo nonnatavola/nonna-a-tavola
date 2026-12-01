@@ -15,5 +15,6 @@ coords: 40.36986, -3.760288
 order: 7
 hidden: false
 cuisine: ["italiana", "mediterranea"]
+geoStatus: revisar
 ---
 Bistró mediterráneo moderno y original, con el lema más directo del mundo: *"good food, good wine"*. La carta es corta y muy apetecible, y lo interesante es cómo cruza fronteras: sabores mediterráneos del Líbano, Italia y España en el mismo menú.

@@ -11,6 +11,7 @@ glutenFree: ""
 coords: "38.715446, -9.14719"
 gallery:
   - /media/lisboa/patio-do-tijolo-2.jpg
+geoStatus: revisar
 ---
 
 24 habitaciones de diseño con encanto portugués, incluidas habitaciones familiares, con balcón y con vistas a la ciudad. Lo mejor es el patio que le da nombre: *"un espacio tranquilo para leer, trabajar y contemplar"*, descrito por el hotel como su "peaceful gathering space". Está en la Guía Michelin de hoteles.

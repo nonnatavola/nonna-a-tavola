@@ -12,6 +12,7 @@ coords: "41.892409, 12.502862"
 gallery:
   - /media/roma/forno-conti-2.jpg
 cuisine: ["pizza", "italiana", "cafe", "pasteleria"]
+geoStatus: revisar
 ---
 
 Obrador artesanal + cafetería moderna de *specialty coffee*,a diferencia de los anteriores, clásicos romanos, aquí saltamos a la modernez. En el mostrador: cornetti simples y hojaldrados, brioches, maritozzi (también en versión salada), babka y carrot cake imprescindibles, crostate, quiches, focaccia blanca genovesa, pizzas y bocadillos rellenos como el de alcachofa y pecorino.

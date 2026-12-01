@@ -11,6 +11,7 @@ glutenFree: Consultar opciones
 coords: -8.519951, 115.26312
 hidden: false
 cuisine: ["brunch", "cafe", "pasteleria"]
+geoStatus: revisar
 ---
 Cafetería acogedora para un desayuno tranquilo, con café, bollería recién hecha y propuestas de brunch. ⁠⁠
 

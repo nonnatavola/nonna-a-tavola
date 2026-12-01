@@ -12,6 +12,7 @@ coords: "45.669981, 9.201542"
 gallery:
   - /media/lago-di-como/helvetia-2.jpg
 cuisine: ["italiana"]
+geoStatus: revisar
 ---
 
 Es el registro de restaurante de mantel, no de trattoria. Está en los pórticos de San Pietro, en el casco de Tremezzo, a un paso del Grand Hotel Tremezzo y de Villa Carlotta. Te traen un aperitivo buenísimo y recomiendo en especial el risotto de naranja y pato!

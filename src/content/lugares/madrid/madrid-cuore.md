@@ -14,6 +14,7 @@ coords: 40.479186, -3.703775
 order: 2
 hidden: false
 cuisine: ["brunch", "cafe", "pasteleria", "helado"]
+geoStatus: revisar
 ---
 Un rincón de Chamberí que combina helado artesanal hecho cada día, café de especialidad, bollería y brunch. 
 

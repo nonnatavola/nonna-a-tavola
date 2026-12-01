@@ -13,6 +13,7 @@ gallery:
   - /media/barcelona/salsa-2.jpg
   - /media/barcelona/salsa-3.jpg
 cuisine: ["catalana", "mexicana"]
+geoStatus: revisar
 ---
 
 Street food mexicano en la zona alta de Barcelona, con tacos como eje de la carta y envío a domicilio. Preguntar siempre por el taco del mes, y son un must la ensaladilla pacifico, los totopos con guacamole y los tacos de cochinilla pibil.

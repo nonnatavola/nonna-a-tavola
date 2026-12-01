@@ -11,6 +11,7 @@ glutenFree: Muchas opciones GF y muy atentos con el tema
 hidden: false
 coords: "-8.757045, 115.168349"
 cuisine: ["japonesa", "latina", "marisco", "cocteles"]
+geoStatus: revisar
 ---
 Restaurante de pescado fresco y sushi con influencias japonesas y peruanas, cócteles y ambiente tropical. Importante reservar, siempre está lleno y hay muy buen ambiente.
 

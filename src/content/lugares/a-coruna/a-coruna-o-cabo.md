@@ -14,6 +14,7 @@ gallery:
   - /media/a-coruna/o-cabo-3.jpg
   - /media/a-coruna/o-cabo-4.jpg
 cuisine: ["gallega", "marisco"]
+geoStatus: revisar
 ---
 
 Muy cerquita de la Plaza de Lugo y cerca del puerto. Es el clásico sitio de toda la vida: cocina gallega casera, pescados y mariscos frescos de la ría, carnes de calidad. Solete de la Guía Repsol. Platos estrella: la tortilla (es LA razón por la que la gente va, la Repsol la señala como recomendación de la casa), calamares, croca y las zamburiñas gratinadas.
