@@ -9,7 +9,7 @@ export const LOCALES: Record<Lang, string> = { es: 'es-ES', en: 'en-GB', it: 'it
 /** Interface texts. Content (places, trips…) is translated automatically into src/i18n/*.json. */
 const UI = {
   es: {
-    about: 'Acerca de', tavolas: 'Tavolas', trips: "Tinny's trips", map: 'Mapa', contact: 'Contacto',
+    about: 'Acerca de', tavolas: 'Tavolas', countries: 'Países', trips: "Tinny's trips", map: 'Mapa', contact: 'Contacto',
     openMenu: 'Abrir menú', language: 'Idioma', otherDestinations: 'Otros destinos',
     fine: 'Recomendaciones personales, sin publicidad.',
     seeOnMap: 'Ver en el mapa', curiosity: 'Dato curioso', glutenFree: 'Sin gluten', summary: 'Resumen', categories: 'Categorías',
@@ -33,7 +33,7 @@ const UI = {
     notFound: 'Página no encontrada', notFoundText: 'Esta mesa no existe… pero hay muchas otras esperándote.', backHome: 'Volver a las Tavolas',
   },
   en: {
-    about: 'About', tavolas: 'Tavolas', trips: "Tinny's trips", map: 'Map', contact: 'Contact',
+    about: 'About', tavolas: 'Tavolas', countries: 'Countries', trips: "Tinny's trips", map: 'Map', contact: 'Contact',
     openMenu: 'Open menu', language: 'Language', otherDestinations: 'Other destinations',
     fine: 'Personal recommendations, no advertising.',
     seeOnMap: 'See on the map', curiosity: 'Did you know?', glutenFree: 'Gluten-free', summary: 'Summary', categories: 'Categories',
@@ -57,7 +57,7 @@ const UI = {
     notFound: 'Page not found', notFoundText: "This table doesn't exist… but plenty of others are waiting for you.", backHome: 'Back to the Tavolas',
   },
   it: {
-    about: 'Chi sono', tavolas: 'Tavolas', trips: "Tinny's trips", map: 'Mappa', contact: 'Contatti',
+    about: 'Chi sono', tavolas: 'Tavolas', countries: 'Paesi', trips: "Tinny's trips", map: 'Mappa', contact: 'Contatti',
     openMenu: 'Apri il menu', language: 'Lingua', otherDestinations: 'Altre destinazioni',
     fine: 'Consigli personali, senza pubblicità.',
     seeOnMap: 'Vedi sulla mappa', curiosity: 'Curiosità', glutenFree: 'Senza glutine', summary: 'Riepilogo', categories: 'Categorie',

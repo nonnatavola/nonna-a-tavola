@@ -8,7 +8,7 @@ import '@fontsource/poppins/latin-600.css';
 import '@fontsource/poppins/latin-700.css';
 import '../styles/global.css';
 import { getCollection } from 'astro:content';
-import { LANGS, LANG_NAMES, LOCALES, href, langFromPath, setting, settings, switchLang, t, type Lang } from '../lib/i18n';
+import { LANGS, LANG_NAMES, LOCALES, href, langFromPath, setting, settings, slugify, switchLang, t, tr, type Lang } from '../lib/i18n';
 
 interface Props {
   title?: string; description?: string; active?: string; image?: string;
@@ -32,6 +32,17 @@ const nav = [
   { path: '/guardados/', label: t(lang, 'saved'), id: 'guardados' },
 ];
 const here = Astro.url.pathname;
+// Submenú de Tavolas: países en el orden de la portada (enlazan a su sección en la portada)
+const destinosNav = (await getCollection('destinos', (d) => !d.data.hidden)).sort((a, b) => a.data.order - b.data.order);
+const countriesNav: { id: string; name: string }[] = [];
+for (const d of destinosNav) {
+  const key = d.data.country || '';
+  const id = slugify(key) || 'otros';
+  if (!countriesNav.some((c) => c.id === id)) countriesNav.push({ id, name: (key && (tr(lang, `destinos/${d.data.slug}`, 'country') ?? key)) || t(lang, 'otherDestinations') });
+}
+const citySlug = here.match(/\/tavolas\/([^/]+)\//)?.[1];
+const currentCountry = slugify(destinosNav.find((d) => d.data.slug === citySlug)?.data.country || '') || '';
+const subOpen = active === 'tavolas';
 ---
 <!DOCTYPE html>
 <html lang={lang}>
@@ -76,7 +87,21 @@ const here = Astro.url.pathname;
       </button>
       <nav id="menu" class="menu">
         <ul>
-          {nav.map((n) => (
+          {nav.map((n) => n.id === 'tavolas' && countriesNav.length > 1 ? (
+            <li class="has-sub">
+              <span class="sub-head">
+                <a href={href(lang, n.path)} class={active === n.id ? 'is-active' : ''} aria-current={active === n.id ? 'page' : undefined}>{n.label}</a>
+                <button type="button" class="sub-toggle" aria-expanded={String(subOpen)} aria-controls="sub-tavolas" aria-label={t(lang, 'countries')}>
+                  <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4.5 6 8.5l4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+                </button>
+              </span>
+              <ul class="sub" id="sub-tavolas" hidden={!subOpen}>
+                {countriesNav.map((c) => (
+                  <li><a href={href(lang, '/') + '#' + c.id} class={c.id === currentCountry ? 'is-current' : ''}>{c.name}</a></li>
+                ))}
+              </ul>
+            </li>
+          ) : (
             <li><a href={href(lang, n.path)} class={active === n.id ? 'is-active' : ''} aria-current={active === n.id ? 'page' : undefined}>{n.label}{n.id === 'guardados' && <span class="saved-count" data-saved-count hidden></span>}</a></li>
           ))}
         </ul>
@@ -148,6 +173,20 @@ const here = Astro.url.pathname;
       btn?.addEventListener('click', () => {
         const open = header?.classList.toggle('open');
         btn.setAttribute('aria-expanded', String(!!open));
+      });
+      // Submenú de países
+      const subBtn = document.querySelector<HTMLButtonElement>('.sub-toggle');
+      const sub = document.getElementById('sub-tavolas');
+      subBtn?.addEventListener('click', () => {
+        const show = sub!.hidden;
+        sub!.hidden = !show;
+        subBtn.setAttribute('aria-expanded', String(show));
+      });
+      // al elegir un país en el móvil, cerrar el menú
+      sub?.addEventListener('click', (e) => {
+        if (!(e.target as HTMLElement).closest('a')) return;
+        header?.classList.remove('open');
+        btn?.setAttribute('aria-expanded', 'false');
       });
     }
   </script>

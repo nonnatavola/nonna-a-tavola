@@ -368,3 +368,22 @@ a:hover .gal img { transform: none; }
 .place > .ig:first-of-type:not(.addr + .ig) { margin-left: 0; }
 @media (max-width: 600px) { .fopts { position: fixed; left: 16px; right: 16px; top: auto; bottom: 16px; max-width: none; width: auto; } }
 .fcount[hidden] { display: none; }
+
+/* Tavolas → countries submenu */
+.sub-head { display: inline-flex; align-items: center; gap: 4px; }
+.sub-toggle { display: grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
+.sub-toggle svg { transition: transform .2s; }
+.sub-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+.menu ul.sub { gap: 2px; margin: 4px 0 6px; padding-left: 14px; border-left: 1px solid var(--line); }
+.menu ul.sub[hidden] { display: none; }
+.menu ul.sub a { font-size: clamp(13px, .85vw, 15px); letter-spacing: .1em; padding: 3px 0; color: var(--muted); }
+.menu ul.sub a:hover, .menu ul.sub a.is-current { color: var(--ink); border-color: currentColor; }
+.country { scroll-margin-top: 24px; }
+@media (max-width: 860px) {
+  .menu { max-height: calc(100dvh - 80px); overflow-y: auto; }
+  .sub-toggle { width: 44px; height: 44px; }
+  .menu ul.sub { display: grid; grid-template-columns: 1fr 1fr; column-gap: 16px; }
+  .menu ul.sub a { font-size: 15px; padding: 9px 0; }
+  .country { scroll-margin-top: 90px; }
+}
+.saved-count[hidden] { display: none; }
