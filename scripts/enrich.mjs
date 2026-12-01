@@ -299,8 +299,8 @@ function parseMaps(u) {
   if (nm) out.name = nm.replace(/\+/g, ' ').split(',')[0].trim();
   return out;
 }
-const CAT_OF = (k, v) =>
-  k === 'tourism' && STAY.includes(v) ? 'stays'
+function CAT_OF(k, v) {
+  return k === 'tourism' && STAY.includes(v) ? 'stays'
   : k === 'amenity' && ['cafe'].includes(v) ? 'mornings'
   : k === 'shop' && ['bakery', 'pastry', 'confectionery', 'coffee'].includes(v) ? 'mornings'
   : (k === 'amenity' || k === 'shop') && v === 'ice_cream' ? 'gelato'
@@ -308,8 +308,9 @@ const CAT_OF = (k, v) =>
   : k === 'shop' && ['wine', 'alcohol', 'beverages'].includes(v) ? 'vermut'
   : k === 'amenity' && ['restaurant', 'fast_food', 'food_court'].includes(v) ? 'lunch-dinners'
   : ['tourism', 'historic', 'leisure'].includes(k) ? 'places' : '';
-const q = (v) => JSON.stringify(v);
-const arr = (fm, k) => (get(fm, k).match(/"([^"]+)"/g) || []).map((x) => x.slice(1, -1));
+}
+function q(v) { return JSON.stringify(v); }
+function arr(fm, k) { return (get(fm, k).match(/"([^"]+)"/g) || []).map((x) => x.slice(1, -1)); }
 
 async function autofill(file) {
   let { fm, body } = read(file);
