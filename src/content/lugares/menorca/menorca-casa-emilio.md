@@ -12,5 +12,7 @@ curiosity: Aunque comparte nombre con el chef, Casa Emilio es también un
 glutenFree: Consulta al reservar qué platos pueden adaptar, arroces aptos.
 hidden: false
 coords: "39.869306, 4.137827"
+cuisine: ["menorquina", "marisco"]
+seating: ["mar"]
 ---
 Primera línea de mar, donde el producto menorquín manda: pescados frescos, arroces y langosta en caldereta, con arroz o con huevos fritos y patatas.

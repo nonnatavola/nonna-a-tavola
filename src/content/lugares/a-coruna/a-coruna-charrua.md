@@ -12,6 +12,8 @@ coords: "43.369063, -8.403169"
 gallery:
   - /media/a-coruna/charrua-2.jpg
   - /media/a-coruna/charrua-3.jpg
+cuisine: ["gallega", "latina", "brasa"]
+seating: ["terraza"]
 ---
 
 Parrilla uruguaya, cortes de carne de distintas partes del mundo pasados por brasa, provolone fundido, verduras a la parrilla, corazones de lechuga asados con César y parmesano, y una tabla de quesos gallegos (Da Josefa, Xirós, Galmesán...) que merece parada.

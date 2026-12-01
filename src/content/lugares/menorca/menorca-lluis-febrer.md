@@ -10,5 +10,6 @@ curiosity: Lluís empezó a investigar la repostería sin gluten cuando
 glutenFree: Desde 2024 elaboran únicamente productos sin gluten
 hidden: false
 coords: "39.981781, 4.010687"
+cuisine: ["menorquina", "pasteleria"]
 ---
 Pastelería familiar que combina repostería tradicional menorquina y elaboración artesanal. Entre sus especialidades están las ensaimadas, los dulces típicos de la isla y las pastas; también hacen envíos a Baleares y la península!

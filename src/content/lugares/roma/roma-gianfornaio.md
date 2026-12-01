@@ -12,5 +12,6 @@ glutenFree: Un día a la semana, traen productos de newfood Roma GF como pizza, 
 order: 2
 hidden: false
 coords: "41.928996, 12.485777"
+cuisine: ["pizza", "cafe", "pasteleria"]
 ---
 Panadería-cafetería abierta de la mañana a la noche: desayuno con cornetti (simples, de crema, de chocolate), galletas, tartas, crostate, rosquillas y muffins, más pizza al taglio crujiente a cualquier hora, comida rápida, merienda y aperitivo.

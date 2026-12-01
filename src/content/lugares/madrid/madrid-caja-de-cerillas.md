@@ -14,5 +14,6 @@ glutenFree: "Por tamaño y carta corta, es de los sitios donde el cocinero te
 coords: 40.436172, -3.70547
 order: 15
 hidden: false
+cuisine: ["espanola"]
 ---
 Local de dimensiones reducidas, con apenas ocho mesas elegantemente vestidas y decorado con mucho gusto: *"todo invita a repetir"*. Cocina española, con casquería como una de sus señas, mesas redondas y ese perfil de sitio donde comen los locales y de joya por descubrir.

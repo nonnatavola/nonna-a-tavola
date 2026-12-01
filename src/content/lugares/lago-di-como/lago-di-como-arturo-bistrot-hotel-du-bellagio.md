@@ -11,6 +11,8 @@ glutenFree: "sin información publicada."
 geoStatus: notfound
 gallery:
   - /media/lago-di-como/arturo-bistrot-hotel-du-bellagio-2.jpg
+cuisine: ["italiana", "cocteles"]
+seating: ["terraza", "vistas"]
 ---
 
 El corazón convivial del Hotel Du Lac, justo en el paseo de Bellagio: desayuno, comida, cena y cócteles, todo con vistas al lago. Cocina italiana sin complicaciones y de buen producto clásicos mediterráneos, pasta hecha como en casa, y unas mezze maniche alla carbonara con panceta de ternera, pimienta negra y pecorino rallado al momento que son su plato bandera. Los postres y la terraza de media tarde se llevan muy buenas críticas.

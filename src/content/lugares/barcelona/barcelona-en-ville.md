@@ -12,6 +12,7 @@ coords: "41.382891, 2.16863"
 gallery:
   - /media/barcelona/en-ville-2.jpg
   - /media/barcelona/en-ville-3.jpg
+cuisine: ["catalana", "francesa"]
 ---
 
 Restaurante 100 % sin gluten de cocina catalana y mediterránea con ingredientes del mundo y estética de bistrot francés. Carta muy extensa; mis preferidos son: calamares, canelones sin gluten, alcachofa a la brasa croquetas, y 'pa amb tomàquet' sin gluten.

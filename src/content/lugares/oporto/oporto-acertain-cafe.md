@@ -12,6 +12,7 @@ geoStatus: notfound
 gallery:
   - /media/oporto/acertain-cafe-2.jpg
   - /media/oporto/acertain-cafe-3.jpg
+cuisine: ["cafe"]
 ---
 
 Café de especialidad todo el día en una de las calles de barrio con más ambiente de Oporto. Un espacio muy luminoso y lleno de arte, construido alrededor de las mañanas lentas y el café de filtro: comida sencilla, buen café y una energía creativa tranquila.

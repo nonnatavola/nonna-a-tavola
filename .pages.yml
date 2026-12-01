@@ -71,6 +71,116 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
       - name: address
         label: Dirección
         type: string
@@ -151,6 +261,116 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
       - name: address
         label: Dirección
         type: string
@@ -231,6 +451,116 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
       - name: address
         label: Dirección
         type: string
@@ -311,6 +641,116 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
       - name: address
         label: Dirección
         type: string
@@ -391,6 +831,116 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
       - name: address
         label: Dirección
         type: string
@@ -471,6 +1021,116 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
       - name: address
         label: Dirección
         type: string
@@ -551,6 +1211,116 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
       - name: address
         label: Dirección
         type: string
@@ -631,6 +1401,116 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
       - name: address
         label: Dirección
         type: string
@@ -711,6 +1591,116 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
       - name: address
         label: Dirección
         type: string
@@ -791,6 +1781,116 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
       - name: address
         label: Dirección
         type: string
@@ -871,6 +1971,116 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
       - name: address
         label: Dirección
         type: string
@@ -951,6 +2161,116 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
       - name: address
         label: Dirección
         type: string
@@ -1031,6 +2351,116 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
       - name: address
         label: Dirección
         type: string

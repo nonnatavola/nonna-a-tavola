@@ -11,6 +11,7 @@ glutenFree: "freidora dedicada exclusiva para sin gluten y sección entera de ca
 coords: "51.516428, -0.187793"
 gallery:
   - /media/londres/hobson-s-fish-chips-2.jpg
+cuisine: ["britanica", "marisco"]
 ---
 
 Fish and chips tradicional con pescado fresco solo de origen sostenible; las reseñas lo llaman *"uno de los mejores sitios de Londres para comer el plato más típico de la ciudad"*.

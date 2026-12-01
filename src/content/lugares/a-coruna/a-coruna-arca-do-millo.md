@@ -11,6 +11,7 @@ glutenFree: ""
 coords: "43.458709, -8.176843"
 gallery:
   - /media/a-coruna/arca-do-millo-2.jpg
+cuisine: ["gallega", "vegetariana", "pasteleria"]
 ---
 
 Obrador artesanal de panadería y pastelería 100 % sin gluten, en la Ciudad Vieja. Lo que vas a encontrar: pan recién horneado, bollería esponjosa, empanadas caseras y galletas crujientes, además de productos veganos y sin lactosa. Sus bollitos de leche son lo más!

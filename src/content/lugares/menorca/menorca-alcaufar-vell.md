@@ -11,6 +11,8 @@ glutenFree: "Muchas opciones de platos sin gluten: cocina de producto, carnes, p
 coords: "39.82511, 4.296072"
 gallery:
   - /media/menorca/alcaufar-vell-2.jpg
+cuisine: ["catalana"]
+seating: ["aire-libre"]
 ---
 
 Una finca señorial que es, en palabras de la propia casa, "una maravilla arquitectónica conocida en toda la isla". Casa familiar imponente rodeada de jardines y extensas tierras de labranza, con piscina exterior, spa y cena al aire libre en un olivar. "El silencio que habla del ayer" y lo define como *"un remanso de paz en Sant Lluís que fusiona historia, bosque y mar"*.

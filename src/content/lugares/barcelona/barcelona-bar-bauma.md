@@ -11,6 +11,8 @@ glutenFree: "Hay varias opciones sin gluten"
 coords: "41.397853, 2.162784"
 gallery:
   - /media/barcelona/bar-bauma-2.jpg
+cuisine: ["tapas", "catalana"]
+seating: ["barra"]
 ---
 
 Bar de tapas clásico, modernizado sin perder la esencia: cocina tradicional catalana y tapas para compartir, con mucha luz y aire de barra de siempre.

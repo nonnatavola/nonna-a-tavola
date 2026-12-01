@@ -11,6 +11,7 @@ glutenFree: "obrador 100 % GF; publican hasta artículos sobre hábitos de segur
 coords: "51.470546, -0.171921"
 gallery:
   - /media/londres/manna-dew-2.jpg
+cuisine: ["pasteleria"]
 ---
 
 Panadería 100 % sin gluten famosa por sus croissants y bollería premiados; también envían pedidos online y las reseñas dicen que llegan *"frescos, perfectamente empaquetados y con instrucciones para recalentarlos"*.

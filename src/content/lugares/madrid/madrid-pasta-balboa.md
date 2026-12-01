@@ -12,5 +12,6 @@ glutenFree: Es un sitio especializado en pasta sin gluten
 coords: 40.430229, -3.70163
 order: 18
 hidden: false
+cuisine: ["italiana"]
 ---
 Local pequeño y acogedor, de ambiente informal y muy agradable, con pasta fresca hecha a diario en variedades sin trigo: maíz, garbanzo y lenteja, además de pseudocereales. Cocina italiana del centro de Italia.

@@ -11,6 +11,7 @@ glutenFree: "no tienen menú sin gluten publicado, pero el formato ayuda cocina 
 coords: "38.7088, -9.156144"
 gallery:
   - /media/lisboa/da-noi-2.jpg
+cuisine: ["italiana", "portuguesa", "mediterranea", "cocteles"]
 ---
 
 Cocina mediterránea de producto en un barrio con alma, pensada para compartir: todo hecho a mano y desde cero, con platos sencillos que juegan al ingrediente en su mejor momento. El ambiente es íntimo, a la luz de las velas, y la carta de vinos es un punto fuerte gran selección de naturales y orgánicos de pequeños productores portugueses, más cócteles clásicos con un giro.

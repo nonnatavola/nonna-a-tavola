@@ -12,6 +12,7 @@ coords: "51.516269, -0.150299"
 gallery:
   - /media/londres/lina-stores-2.jpg
   - /media/londres/lina-stores-3.jpg
+cuisine: ["italiana"]
 ---
 
 Delicatessen italiana desde 1944 con pasta fresca hecha a mano, panini y dolci; abre para desayuno, comida y cena, y tiene Bar Lina en Shoreditch, Soho y Manchester.

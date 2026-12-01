@@ -15,5 +15,7 @@ glutenFree: con estrella Michelin y propuesta cambiante te montan el menú
 coords: 40.463236, -3.688372
 order: 10
 hidden: false
+cuisine: ["autor"]
+seating: ["cocina-vista"]
 ---
 Una estrella Michelin y un Sol Repsol. Restaurante contemporáneo con cocina vista, dos barras y alma nipona, con una propuesta que Michelin describe como cambiante y mimada, llena de personalidad. Abrió en noviembre de 2021.

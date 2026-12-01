@@ -13,6 +13,8 @@ gallery:
   - /media/oporto/bosco-porto-2.jpg
   - /media/oporto/bosco-porto-3.jpg
   - /media/oporto/bosco-porto-4.jpg
+cuisine: ["italiana", "fusion"]
+seating: ["aire-libre"]
 ---
 
 No es solo un restaurante: se presenta como "un restaurante, un bar, un jardín, un bosque cultural", un espacio de fusión que te invita a apreciar el arte y la vida. Carta de temporada que cambia con las estaciones.

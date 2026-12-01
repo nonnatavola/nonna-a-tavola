@@ -11,6 +11,7 @@ glutenFree: "vermut casero, conservas, escalivada y platos de producto de calid"
 coords: "41.400755, 2.15215"
 gallery:
   - /media/barcelona/bodega-neus-2.jpg
+cuisine: ["tapas", "vinos"]
 ---
 
 La más completa de las tres si quieres comer de verdad con el vermut: mantiene la esencia de las antiguas bodegas, mesas de mármol blanco, vermut casero y vino a granel, pero con una propuesta de tapas y platos donde hay cocina, no solo conservas en lata.

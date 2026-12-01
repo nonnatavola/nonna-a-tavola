@@ -11,6 +11,7 @@ glutenFree: "no tienen carta GF publicada y la información disponible es escasa
 coords: "38.738391, -9.13101"
 gallery:
   - /media/lisboa/salon-de-lisboa-2.jpg
+cuisine: ["portuguesa"]
 ---
 
 Bistró de barrio con aire francés que se define a sí mismo como *"salón de bem beber e bom comer"*: platos pequeños muy bien ejecutados, buena música y una carta de vinos notable. Lo que más se repite en reseñas son las empanadas de camarón, y la panna cotta.

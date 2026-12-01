@@ -12,6 +12,7 @@ coords: "40.000647, 3.836887"
 gallery:
   - /media/menorca/la-reina-2.jpg
   - /media/menorca/la-reina-3.jpg
+cuisine: ["cafe", "cocteles"]
 ---
 
 Specialty coffee y cocktails en un rincón con mucho encanto, justo al lado del Imperi: desayunos completos, meriendas caseras, sándwiches, zumos, matcha y café de verdad.

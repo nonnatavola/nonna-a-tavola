@@ -14,6 +14,8 @@ gallery:
   - /media/menorca/cantina-3.jpg
   - /media/menorca/cantina-4.jpg
   - /media/menorca/cantina-5.jpg
+cuisine: ["tapas", "menorquina"]
+seating: ["aire-libre", "vistas", "mar"]
 ---
 
 Restaurante y bar al aire libre entre un olivar con vistas al mar, con menús que celebran el patrimonio culinario menorquín: aperitivos, tapas y producto local. Plan redondo de medio día: arte + comida.

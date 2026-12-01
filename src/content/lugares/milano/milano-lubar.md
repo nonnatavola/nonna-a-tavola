@@ -11,6 +11,7 @@ glutenFree: ""
 coords: "45.472657, 9.200118"
 gallery:
   - /media/milano/lubar-2.jpg
+seating: ["aire-libre"]
 ---
 
 Sicilia dentro de un palacio neoclásico: LùBar se ubica en el ala de la Villa Reale que alberga la Galleria d'Arte Moderna, con un invernadero acristalado y mesas entre el verde del jardín histórico. Abierto desde el desayuno hasta la noche, pero brilla en el aperitivo.

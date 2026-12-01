@@ -11,6 +11,8 @@ glutenFree: "sin información oficial"
 coords: "45.81204, 9.082464"
 gallery:
   - /media/lago-di-como/da-pietro-2.jpg
+cuisine: ["italiana"]
+seating: ["terraza"]
 ---
 
 Histórico de la plaza de la catedral, recientemente reformado y con nueva gestión: equipo joven, servicio muy profesional y cocina que ha subido claramente de nivel. Es además pastificio propio, así que la pasta fresca es la razón para venir y tienen también propuesta de street food.

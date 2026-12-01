@@ -11,6 +11,7 @@ glutenFree: "Están inscritos en la AIC y todos sus platos entrantes, primeros, 
 coords: "41.905903, 12.459018"
 gallery:
   - /media/roma/la-soffitta-renovatio-2.jpg
+cuisine: ["pizza", "italiana", "pasteleria"]
 ---
 
 Cocina romana y abruzzesa más pizzería napolitana, a dos pasos de la Ciudad del Vaticano: una casa de familia con cuatro generaciones detrás. Imprescindibles su pizza napolitana de cornicione alto y masa madre, la gricia, la trippa alla romana, el ossobuco con puré y el cartoccio de calamarcitos y calabacín fritos. La pastelería es propia, hecha por su pastelero.

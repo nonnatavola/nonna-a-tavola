@@ -14,5 +14,6 @@ glutenFree: vinos naturales, quesos, carnes y verduras de temporada. Carta corta
 coords: 40.427364, -3.710065
 order: 12
 hidden: false
+cuisine: ["vinos"]
 ---
 Wine bar de vino natural abierto por tres parisinos en una calle tranquila entre el bullicio de Conde Duque y el aire castizo del centro de Madrid. La fórmula: cocina de mercado directa y de temporada más muchos vinos naturales por copa. Es un local súper acogedor, servicio atento y cercano y, sobre todo, la recomendación de vinos, que es donde brillan. Ellos lo resumen así: *"la idea de Amis era crear un lugar muy cálido y acogedor donde se puedan compartir buenos momentos entre amigos"*, y Vogue dio el objetivo por "más que cumplido" a los tres meses de abrir.

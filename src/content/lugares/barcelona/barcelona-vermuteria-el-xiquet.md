@@ -11,6 +11,7 @@ glutenFree: "vermut, gildas, encurtidos y conservas son naturalmente sin gluten.
 coords: "41.399613, 2.159261"
 gallery:
   - /media/barcelona/vermuteria-el-xiquet-2.jpg
+cuisine: ["vinos"]
 ---
 
 Vermutería pura y dura: vermut de la casa buenísimo, mucha variedad de gildas y ambiente para quedarte un rato con amigos o en familia; personal muy amable.

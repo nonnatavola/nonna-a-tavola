@@ -11,6 +11,7 @@ glutenFree: "tienen dumplings sin gluten y, según las reseñas, *\"se toman el 
 coords: "51.517746, -0.134507"
 gallery:
   - /media/londres/ugly-dumpling-2.jpg
+cuisine: ["china", "asiatica"]
 ---
 
 Dumplings que fusionan ingredientes de temporada occidentales con recetas caseras asiáticas, pasando el dumpling de snack callejero a plato de restaurante.

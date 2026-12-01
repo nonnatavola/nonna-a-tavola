@@ -11,6 +11,7 @@ glutenFree: "Con estrella Michelin y menús largos, se adaptan."
 coords: "51.512734, -0.141486"
 gallery:
   - /media/londres/sketch-2.jpg
+cuisine: ["autor"]
 ---
 
 El más icónico de los cuatro: un restaurante y bar donde conviven cocina con estrella Michelin, arte contemporáneo y diseño imaginativo bajo un mismo techo histórico, una casa señorial de Mayfair. The Gallery es la sala rosa que ha dado la vuelta al mundo, *"el sitio es tan rosa en la vida real que supera a las fotos"* con decoración ecléctica y música en directo, servicio excelente y comida sobresaliente.

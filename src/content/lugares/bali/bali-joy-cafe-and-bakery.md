@@ -10,6 +10,7 @@ curiosity: "Joy no es solo su nombre: el equipo lo presenta como su filosofía,
 glutenFree: Consultar opciones
 coords: -8.519951, 115.26312
 hidden: false
+cuisine: ["brunch", "cafe", "pasteleria"]
 ---
 Cafetería acogedora para un desayuno tranquilo, con café, bollería recién hecha y propuestas de brunch. ⁠⁠
 

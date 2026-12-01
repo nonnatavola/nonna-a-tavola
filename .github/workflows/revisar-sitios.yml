@@ -1,0 +1,47 @@
+name: Revisar sitios (OpenStreetMap)
+
+# Se lanza a mano (Actions → «Revisar sitios (OpenStreetMap)» → Run workflow).
+# Busca cada sitio en OpenStreetMap con su nombre exacto y, si lo encuentra,
+# corrige el punto del mapa y añade Instagram, tipo de cocina y terraza.
+# Los que no encuentra quedan marcados para revisar (ver el resumen de la ejecución).
+on:
+  workflow_dispatch:
+    inputs:
+      ciudad:
+        description: "Solo esta ciudad (ej. roma). Vacío = todas"
+        required: false
+        default: ""
+      todos:
+        description: "Volver a revisar también los ya encontrados"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: automatico
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Revisar sitios
+        run: node scripts/enrich.mjs ${{ inputs.ciudad && format('--only={0}', inputs.ciudad) || '' }} ${{ inputs.todos && '--all' || '' }}
+      - name: Guardar
+        run: |
+          if [ -n "$(git status --porcelain src/content)" ]; then
+            git config user.name "nonna-a-tavola-bot"
+            git config user.email "nonnatavola@users.noreply.github.com"
+            git add src/content
+            git commit -m "Revisar sitios con OpenStreetMap (automático)"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi

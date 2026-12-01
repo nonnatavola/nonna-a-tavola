@@ -11,6 +11,7 @@ glutenFree: "Al ser carta corta y cambiante, con cocina a la vista y de autor, l
 coords: "45.460979, 9.207946"
 gallery:
   - /media/milano/sandi-2.jpg
+cuisine: ["italiana", "autor", "pasteleria"]
 ---
 
 Bistrot de cocina moderna con contaminación francesa sobre una base muy concreta de cocina italiana. La carta es corta: 5-6 entrantes, otros tantos entre primeros y segundos, y una carta de postres breve con un par de quesos y tres dulces.

@@ -11,6 +11,7 @@ glutenFree: "buen terreno, marisco y pescado a la brasa y plancha."
 coords: "41.397146, 2.173076"
 gallery:
   - /media/barcelona/lluritu-2.jpg
+cuisine: ["marisco", "brasa"]
 ---
 
 Marisquería desenfadada especializada en brasa y plancha, con carta inspirada en las tradiciones marineras de toda la costa española, imprescindibles: ensaladilla de txangurro, navajas, tortilla de patata con salsa de cabeza de gambas, bocadillo de sepia en pan de Viena y cualquier pescado del día!

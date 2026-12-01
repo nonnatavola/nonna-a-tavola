@@ -12,6 +12,7 @@ coords: "43.368679, -8.403627"
 gallery:
   - /media/a-coruna/a-taberna-de-cunqueiro-2.jpg
   - /media/a-coruna/a-taberna-de-cunqueiro-3.jpg
+cuisine: ["gallega", "marisco", "autor"]
 ---
 
 En plena Ciudad Vieja, a dos pasos de María Pita. Cocina tradicional gallega, casera y de mercado, con producto de primera calidad y un ambiente cálido que es medio secreto del éxito.Platos estrella: el pulpo (lo señalan todas las reseñas como la firma de la casa, con cachelos), la empanada gallega y el marisco.

@@ -14,5 +14,7 @@ glutenFree: Se adaptan
 coords: 40.392324, -3.756283
 order: 4
 hidden: false
+cuisine: ["brunch", "cafe", "pasteleria"]
+seating: ["barra"]
 ---
 El más ambicioso de los cuatro y el que mejor plan da: brunch, café de especialidad, panadería propia, coworking, eventos y cursos de cocina, todo en el mismo sitio. The Infatuation lo describe así: *"desayunar en En Bruto, un mercado de comida, una cafetería de jornada completa y un laboratorio científico de comida, todo en uno, es más una experiencia que una comida normal"*. El sistema es de barra: pides en la cafetería, eliges tu sitio y te llevan la comida. Laptop-friendly de lunes a viernes, con bollería fresca y talleres.

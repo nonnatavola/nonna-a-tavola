@@ -11,6 +11,8 @@ glutenFree: "todas las conservas, los salazones y los vinos son naturalmente sin
 coords: "41.373994, 2.165569"
 gallery:
   - /media/barcelona/quimet-i-quimet-2.jpg
+cuisine: ["tapas", "vinos"]
+seating: ["barra"]
 ---
 
 La bodega-taberna más icónica de Barcelona para el vermut: un local diminuto, de pie y pidiendo en la barra, con las paredes forradas de botellas del suelo al techo. Especialistas en conservas, tapas y montaditos, sus montaditos de conservas son la institución, montados al momento sobre la barra.

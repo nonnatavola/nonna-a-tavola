@@ -27,6 +27,7 @@ const UI = {
     viewMine: 'Ver mi lista', seeSavedOnMap: 'Ver en el mapa', clearList: 'Vaciar lista', confirmClear: '¿Seguro? Pulsa otra vez para vaciar', copyFallback: 'Copia este enlace:',
     cityTitle: '{city}: dónde comer, dormir y qué hacer', siteTagline: 'Guía de restaurantes, hoteles y planes con opciones sin gluten',
     cityDescriptionGf: 'Dónde comer, dormir y qué hacer en {city}: {n} sitios probados por Nonna a Tavola, con información sin gluten.',
+    filters: 'Filtrar', cuisine: 'Cocina', seating: 'Mesa', price: 'Precio', clearFilters: 'Quitar filtros', noResults: 'Ningún sitio coincide con estos filtros.', results: '{n} sitios',
     prev: 'Anterior', next: 'Siguiente', photosLabel: 'Fotos del viaje',
     quotes: 'Frases', aboutAlt: 'Tinny, autora de Nonna a Tavola', follow: 'Seguir',
     notFound: 'Página no encontrada', notFoundText: 'Esta mesa no existe… pero hay muchas otras esperándote.', backHome: 'Volver a las Tavolas',
@@ -50,6 +51,7 @@ const UI = {
     viewMine: 'See my list', seeSavedOnMap: 'See on the map', clearList: 'Clear list', confirmClear: 'Sure? Tap again to clear', copyFallback: 'Copy this link:',
     cityTitle: '{city}: where to eat, stay and what to do', siteTagline: 'A guide to restaurants, hotels and plans, with gluten-free options',
     cityDescriptionGf: 'Where to eat, stay and what to do in {city}: {n} places tried by Nonna a Tavola, with gluten-free notes.',
+    filters: 'Filter', cuisine: 'Cuisine', seating: 'Seating', price: 'Price', clearFilters: 'Clear filters', noResults: 'No places match these filters.', results: '{n} places',
     prev: 'Previous', next: 'Next', photosLabel: 'Trip photos',
     quotes: 'Quotes', aboutAlt: 'Tinny, author of Nonna a Tavola', follow: 'Follow',
     notFound: 'Page not found', notFoundText: "This table doesn't exist… but plenty of others are waiting for you.", backHome: 'Back to the Tavolas',
@@ -73,6 +75,7 @@ const UI = {
     viewMine: 'Vedi la mia lista', seeSavedOnMap: 'Vedi sulla mappa', clearList: 'Svuota la lista', confirmClear: 'Sicuro? Tocca di nuovo per svuotare', copyFallback: 'Copia questo link:',
     cityTitle: '{city}: dove mangiare, dormire e cosa fare', siteTagline: 'Guida a ristoranti, hotel e piani, con opzioni senza glutine',
     cityDescriptionGf: 'Dove mangiare, dormire e cosa fare a {city}: {n} posti provati da Nonna a Tavola, con informazioni senza glutine.',
+    filters: 'Filtra', cuisine: 'Cucina', seating: 'Tavolo', price: 'Prezzo', clearFilters: 'Rimuovi filtri', noResults: 'Nessun posto corrisponde a questi filtri.', results: '{n} posti',
     prev: 'Precedente', next: 'Successiva', photosLabel: 'Foto del viaggio',
     quotes: 'Frasi', aboutAlt: 'Tinny, autrice di Nonna a Tavola', follow: 'Segui',
     notFound: 'Pagina non trovata', notFoundText: 'Questa tavola non esiste… ma ce ne sono tante altre che ti aspettano.', backHome: 'Torna alle Tavolas',
@@ -138,3 +141,58 @@ export function setting(lang: Lang, key: keyof typeof settings) {
   return tr(lang, 'settings', key) ?? (settings[key] as string);
 }
 export { settings };
+
+// ---------- Filtros: tipo de cocina, tipo de mesa, precio ----------
+type L3 = Record<Lang, string>;
+export const CUISINES: { id: string; label: L3 }[] = [
+  { id: 'italiana', label: { es: 'Italiana', en: 'Italian', it: 'Italiana' } },
+  { id: 'pizza', label: { es: 'Pizza', en: 'Pizza', it: 'Pizza' } },
+  { id: 'tapas', label: { es: 'Tapas', en: 'Tapas', it: 'Tapas' } },
+  { id: 'espanola', label: { es: 'Española', en: 'Spanish', it: 'Spagnola' } },
+  { id: 'catalana', label: { es: 'Catalana', en: 'Catalan', it: 'Catalana' } },
+  { id: 'gallega', label: { es: 'Gallega', en: 'Galician', it: 'Galiziana' } },
+  { id: 'menorquina', label: { es: 'Menorquina', en: 'Menorcan', it: 'Minorchina' } },
+  { id: 'portuguesa', label: { es: 'Portuguesa', en: 'Portuguese', it: 'Portoghese' } },
+  { id: 'francesa', label: { es: 'Francesa', en: 'French', it: 'Francese' } },
+  { id: 'mediterranea', label: { es: 'Mediterránea', en: 'Mediterranean', it: 'Mediterranea' } },
+  { id: 'griega', label: { es: 'Griega', en: 'Greek', it: 'Greca' } },
+  { id: 'turca', label: { es: 'Turca', en: 'Turkish', it: 'Turca' } },
+  { id: 'britanica', label: { es: 'Británica', en: 'British', it: 'Britannica' } },
+  { id: 'japonesa', label: { es: 'Japonesa', en: 'Japanese', it: 'Giapponese' } },
+  { id: 'china', label: { es: 'China', en: 'Chinese', it: 'Cinese' } },
+  { id: 'asiatica', label: { es: 'Asiática', en: 'Asian', it: 'Asiatica' } },
+  { id: 'indonesia', label: { es: 'Indonesia', en: 'Indonesian', it: 'Indonesiana' } },
+  { id: 'mexicana', label: { es: 'Mexicana', en: 'Mexican', it: 'Messicana' } },
+  { id: 'latina', label: { es: 'Latinoamericana', en: 'Latin American', it: 'Latinoamericana' } },
+  { id: 'marisco', label: { es: 'Pescado y marisco', en: 'Seafood', it: 'Pesce e frutti di mare' } },
+  { id: 'brasa', label: { es: 'Carne y brasa', en: 'Grill', it: 'Carne e brace' } },
+  { id: 'vegetariana', label: { es: 'Vegetariana / vegana', en: 'Vegetarian / vegan', it: 'Vegetariana / vegana' } },
+  { id: 'autor', label: { es: 'De autor', en: 'Chef-driven', it: "D'autore" } },
+  { id: 'fusion', label: { es: 'Fusión', en: 'Fusion', it: 'Fusion' } },
+  { id: 'brunch', label: { es: 'Brunch', en: 'Brunch', it: 'Brunch' } },
+  { id: 'cafe', label: { es: 'Café de especialidad', en: 'Specialty coffee', it: 'Caffè specialty' } },
+  { id: 'pasteleria', label: { es: 'Panadería y pastelería', en: 'Bakery & pastry', it: 'Panetteria e pasticceria' } },
+  { id: 'helado', label: { es: 'Helado', en: 'Ice cream', it: 'Gelato' } },
+  { id: 'vinos', label: { es: 'Vinos', en: 'Wine', it: 'Vini' } },
+  { id: 'cocteles', label: { es: 'Cócteles', en: 'Cocktails', it: 'Cocktail' } },
+];
+export const SEATING: { id: string; label: L3 }[] = [
+  { id: 'terraza', label: { es: 'Terraza', en: 'Terrace', it: 'Terrazza' } },
+  { id: 'barra', label: { es: 'Barra', en: 'Bar counter', it: 'Bancone' } },
+  { id: 'aire-libre', label: { es: 'Al aire libre / jardín', en: 'Open air / garden', it: "All'aperto / giardino" } },
+  { id: 'vistas', label: { es: 'Con vistas', en: 'With a view', it: 'Con vista' } },
+  { id: 'mar', label: { es: 'Junto al mar', en: 'By the sea', it: 'Sul mare' } },
+  { id: 'sala-privada', label: { es: 'Sala privada', en: 'Private room', it: 'Sala privata' } },
+  { id: 'grupos', label: { es: 'Mesas para grupos', en: 'Group tables', it: 'Tavoli per gruppi' } },
+  { id: 'mesa-compartida', label: { es: 'Mesa compartida', en: 'Shared table', it: 'Tavolo condiviso' } },
+  { id: 'cocina-vista', label: { es: 'Cocina a la vista', en: 'Open kitchen', it: 'Cucina a vista' } },
+];
+export const PRICES = ['€', '€€', '€€€', '€€€€'];
+export const labelOf = (list: { id: string; label: L3 }[], id: string, lang: Lang) => list.find((x) => x.id === id)?.label[lang] ?? id;
+/** "@handle" a partir de lo que escriba en el editor (handle, @handle o URL de Instagram). */
+export const igHandle = (v: string) => {
+  const s = (v || '').trim();
+  if (!s) return '';
+  const m = s.match(/instagram\.com\/([A-Za-z0-9._]+)/i);
+  return (m ? m[1] : s.replace(/^@/, '')).replace(/[/?#].*$/, '');
+};

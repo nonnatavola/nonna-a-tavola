@@ -11,6 +11,7 @@ glutenFree: "opciones sin gluten (también de pasta GF)"
 coords: "41.147289, -8.613546"
 gallery:
   - /media/oporto/a-despensa-2.jpg
+cuisine: ["italiana"]
 ---
 
 Italiano de barrio con toque español, abierto desde 2016. Pasta fresca, risottos e ingredientes escogidos uno a uno, con influencias ligures y del norte de Italia.

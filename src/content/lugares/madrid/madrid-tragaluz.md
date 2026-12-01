@@ -16,5 +16,7 @@ glutenFree: Muchas opciones sin gluten, incluida la pasta.
 coords: 40.351812, -3.903483
 order: 2
 hidden: false
+cuisine: ["italiana"]
+seating: ["aire-libre"]
 ---
 Italiano mediterráneo con tres espacios: bar, restaurante y jardín. Tipico restaurante que sirve tanto para comer y cenar como para una copa o un cóctel a última hora. Tiene crítica en Gastroactitud y reseña en Elle. Para mi son un must los tagliatelle de ragú y el vitello tonnato.

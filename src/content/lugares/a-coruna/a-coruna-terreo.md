@@ -12,6 +12,7 @@ coords: "43.293896, -8.251672"
 gallery:
   - /media/a-coruna/terreo-2.jpg
   - /media/a-coruna/terreo-3.jpg
+cuisine: ["autor", "vinos"]
 ---
 
 Cocina de producto con punto informal y una de las mesas más queridas de la ciudad: arroces, pescado de lonja, carnes, steak tartar con un toque picante y focaccia de anchoa sobre queso de Arzúa. Postres caseros y bodega muy cuidada.

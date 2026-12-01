@@ -11,6 +11,8 @@ glutenFree: "tienen opciones sin gluten declaradas (también sin lactosa, vegana
 coords: "38.71148, -9.133874"
 gallery:
   - /media/lisboa/chapito-a-mesa-2.jpg
+cuisine: ["portuguesa", "brasa"]
+seating: ["aire-libre", "vistas"]
 ---
 
 Cocina portuguesa tradicional con una de las mejores vistas de Lisboa, justo bajo las murallas del Castelo de São Jorge y con el Tejo a tus pies. Platos estrella: el arroz de polvo à Chapitô, el bacalhau à Conde da Guarda (brandada con espinacas, crumble de broa y tomate seco) y el lombo de atún braseado.

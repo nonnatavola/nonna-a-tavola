@@ -7,6 +7,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Gallery from '../components/Gallery.astro';
 import SaveButton from '../components/SaveButton.astro';
 import { abs, inLang, plain, publisher, schemaType } from '../lib/seo';
+import { CUISINES, SEATING, PRICES, labelOf, igHandle } from '../lib/i18n';
 import { CATEGORIES, FOOD, fmtMonth, href, langFromPath, placeCity, refSlug, slugify, t, tr } from '../lib/i18n';
 
 interface Props { destino: CollectionEntry<'destinos'> }
@@ -47,6 +48,13 @@ const counters = [
 ];
 const trips = (await getCollection('viajes', (p) => !p.data.draft && refSlug(p.data.destino) === d.slug)).sort((a, b) => +b.data.date - +a.data.date);
 const pageUrl = href(lang, `/tavolas/${d.slug}/`);
+// Opciones de filtro presentes en esta ciudad
+const has = (k: 'cuisine' | 'seating') => new Set(all.flatMap((l) => l.data[k]));
+const cuisineOpts = CUISINES.filter((c) => has('cuisine').has(c.id));
+const seatingOpts = SEATING.filter((c) => has('seating').has(c.id));
+const priceOpts = PRICES.filter((p) => all.some((l) => l.data.price === p));
+const showFilters = cuisineOpts.length + seatingOpts.length + priceOpts.length > 0;
+const tagsOf = (l: (typeof all)[number]) => [...l.data.cuisine.map((c) => labelOf(CUISINES, c, lang)), ...l.data.seating.map((c) => labelOf(SEATING, c, lang))];
 const jsonld = [
   {
     '@context': 'https://schema.org',
@@ -108,18 +116,43 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
     </div>
   </nav>
 
+  {showFilters && (
+    <section class="filters" aria-label={t(lang, 'filters')} data-filters>
+      {[
+        { key: 'cuisine', label: t(lang, 'cuisine'), opts: cuisineOpts.map((c) => ({ v: c.id, l: c.label[lang] })) },
+        { key: 'seating', label: t(lang, 'seating'), opts: seatingOpts.map((c) => ({ v: c.id, l: c.label[lang] })) },
+        { key: 'price', label: t(lang, 'price'), opts: priceOpts.map((p) => ({ v: p, l: p })) },
+      ].filter((f) => f.opts.length).map((f) => (
+        <details class="fgroup" data-key={f.key}>
+          <summary>{f.label}<span class="fcount" hidden></span></summary>
+          <div class="fopts">
+            {f.opts.map((o) => (
+              <label class="fchip"><input type="checkbox" value={o.v} /><span>{o.l}</span></label>
+            ))}
+          </div>
+        </details>
+      ))}
+      <button type="button" class="fclear" hidden>{t(lang, 'clearFilters')}</button>
+      <span class="fresults" role="status" data-tpl={t(lang, 'results', { n: '{n}' })}></span>
+    </section>
+  )}
+  <p class="empty-state" data-noresults hidden>{t(lang, 'noResults')}</p>
+
   {groups.map((g) => (
     <section class="cat" id={g.id}>
       <header class="cat-head"><h2>{g.label}</h2><p>{g.sub[lang]}</p></header>
       <div class="grid">
         {g.items.map((l) => (
-          <article class="place" id={l.id}>
+          <article class="place" id={l.id} data-cuisine={l.data.cuisine.join(' ')} data-seating={l.data.seating.join(' ')} data-price={l.data.price}>
             <div class="media">
               <Gallery images={[l.data.image, ...l.data.gallery]} alt={l.data.name} label={l.data.name} sub={g.label} prev={t(lang, 'prev')} next={t(lang, 'next')} />
               <SaveButton id={l.id} name={l.data.name} />
             </div>
             <h3>{l.data.name}</h3>
-            {l.data.zone && <p class="zone">{l.data.zone}</p>}
+            {(l.data.zone || l.data.price) && (
+              <p class="zone">{l.data.zone}{l.data.zone && l.data.price && <span class="sep"> · </span>}{l.data.price && <span class="price" title={t(lang, 'price')}>{l.data.price}</span>}</p>
+            )}
+            {tagsOf(l).length > 0 && <p class="tags">{tagsOf(l).join(' · ')}</p>}
             <div class="desc">{l.html ? <Fragment set:html={l.html} /> : <l.Content />}</div>
             {l.curiosity && (
               <details>
@@ -136,6 +169,12 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
                 {l.data.address || t(lang, 'seeOnMap')}
               </a>
             ) : null}
+            {igHandle(l.data.instagram) && (
+              <a class="ig" href={`https://www.instagram.com/${igHandle(l.data.instagram)}/`} target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>
+                @{igHandle(l.data.instagram)}
+              </a>
+            )}
           </article>
         ))}
       </div>
@@ -162,6 +201,50 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
 
 <script>
   {
+    // Filtros (cocina, mesa, precio): OR dentro de cada grupo, AND entre grupos
+    const box = document.querySelector<HTMLElement>('[data-filters]');
+    if (box) {
+      const places = [...document.querySelectorAll<HTMLElement>('article.place')];
+      const sections = [...document.querySelectorAll<HTMLElement>('section.cat')];
+      const res = box.querySelector<HTMLElement>('.fresults')!;
+      const clear = box.querySelector<HTMLButtonElement>('.fclear')!;
+      const apply = () => {
+        const sel: Record<string, string[]> = {};
+        box.querySelectorAll<HTMLElement>('.fgroup').forEach((g) => {
+          const vals = [...g.querySelectorAll<HTMLInputElement>('input:checked')].map((i) => i.value);
+          sel[g.dataset.key!] = vals;
+          const c = g.querySelector<HTMLElement>('.fcount')!;
+          c.textContent = String(vals.length); c.hidden = !vals.length;
+        });
+        const active = Object.values(sel).some((v) => v.length);
+        let shown = 0;
+        places.forEach((p) => {
+          const ok = Object.entries(sel).every(([k, vals]) => {
+            if (!vals.length) return true;
+            const mine = (p.dataset[k] || '').split(' ');
+            return vals.some((v) => mine.includes(v));
+          });
+          p.hidden = !ok;
+          if (ok) shown++;
+        });
+        sections.forEach((s) => {
+          const any = s.querySelector('article.place:not([hidden])');
+          s.hidden = !any;
+          const chip = document.querySelector<HTMLElement>(`.cats a[href="#${s.id}"]`);
+          if (chip) chip.hidden = !any;
+        });
+        clear.hidden = !active;
+        res.textContent = active ? res.dataset.tpl!.replace('{n}', String(shown)) : '';
+        document.querySelector<HTMLElement>('[data-noresults]')!.hidden = shown > 0;
+      };
+      box.addEventListener('change', apply);
+      clear.addEventListener('click', () => { box.querySelectorAll<HTMLInputElement>('input:checked').forEach((i) => (i.checked = false)); apply(); });
+      // cerrar los desplegables al hacer clic fuera
+      document.addEventListener('click', (e) => {
+        box.querySelectorAll<HTMLDetailsElement>('details[open]').forEach((d) => { if (!d.contains(e.target as Node)) d.open = false; });
+      });
+    }
+
     // Carruseles de fotos
     document.querySelectorAll<HTMLElement>('[data-gal]').forEach((g) => {
       const track = g.querySelector<HTMLElement>('.gal-track')!;

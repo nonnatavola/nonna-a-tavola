@@ -11,6 +11,7 @@ glutenFree: "no tienen masa sin gluten, y por su propio planteamiento (una sola 
 coords: "38.728056, -9.165678"
 gallery:
   - /media/lisboa/lupita-pizzaria-2.jpg
+cuisine: ["pizza", "vinos"]
 ---
 
 Pizzería diminuta y desenfadada que se ha convertido en una de las mejores de Lisboa: masa de fermentación natural, estilo napolitano pero a su manera, y producto local de primera. Clásicos infalibles: la marinara y la margherita, además de versiones creativas de temporada. Buena carta de vinos naturales y cerveza artesanal de MUSA.

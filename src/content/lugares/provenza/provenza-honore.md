@@ -11,6 +11,8 @@ glutenFree: "la oficina de turismo de PACA lo lista expresamente con \"gluten-fr
 coords: "43.78857, 4.832886"
 gallery:
   - /media/provenza/honore-2.jpg
+cuisine: ["brunch"]
+seating: ["terraza"]
 ---
 
 El templo del brunch en Provenza: avocado toast, pancakes esponjosos, ensaladas, latte, matcha... Carta generosa en continuo, 7 días a la semana, así que puedes desayunar a las tres de la tarde sin que nadie te juzgue.

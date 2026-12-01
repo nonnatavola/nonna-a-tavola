@@ -15,5 +15,6 @@ curiosity: 'está dentro del Muhsinzâde Han, un caravanserai (posada de
 coords: 41.014928, 28.974104
 order: 3
 hidden: false
+cuisine: ["turca", "cocteles"]
 ---
 tienen carta de kahvaltı (desayuno turco), comida, cócteles, vinos y postres. Cocina ambiciosa de mezes anatolios modernos, especialidades regionales y clásicos de Estambul reinterpretados. Precio alto y un 8,8/10 en las guías locales; también entre los top de [Trip.com](http://trip.com/) con 4,7/5.

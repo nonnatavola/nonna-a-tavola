@@ -12,6 +12,7 @@ coords: "41.888086, 12.477807"
 gallery:
   - /media/roma/da-enzo-2.jpg
   - /media/roma/da-enzo-3.jpg
+cuisine: ["italiana"]
 ---
 
 La trattoria de Trastevere de toda la vida: un comedor diminuto, mesas pegadas y cola en la puerta desde que abren. Los clásicos romanos: cacio e pepe, carbonara, amatriciana y gricia (de las mejores de Roma según los rankings locales) además de polpette, carciofo alla giudia, trippa y coda alla vaccinara.

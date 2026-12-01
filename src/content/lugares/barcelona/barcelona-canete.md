@@ -12,6 +12,8 @@ coords: "41.37914, 2.173138"
 gallery:
   - /media/barcelona/canete-2.jpg
   - /media/barcelona/canete-3.jpg
+cuisine: ["catalana"]
+seating: ["barra"]
 ---
 
 Tapeo de alto nivel y fritura elegante en el Raval, con dos ambientes muy diferenciados que ellos resumen como *"Barra y Mantel"*: la barra, cañas, platillos y jolgorio, sin reserva, con cocina enteramente a la vista y barra de postres en la entrada y el comedor del fondo, más íntimo y tradicional, este sí con reserva. Cocina catalana y mediterránea de producto: croquetas de bogavante, canelón de pularda, cap i pota y el famoso bikini de calamar.

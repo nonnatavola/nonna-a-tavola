@@ -13,5 +13,6 @@ glutenFree: obrador 100 % GF y listado en Celicidad, Gluto y Find Me Gluten
 coords: 41.398668, 2.150839
 order: 1
 hidden: false
+cuisine: ["pasteleria"]
 ---
 Obrador 100 % sin gluten: pan, pasteles, bollería y café horneados a diario, croissants, baguettes, sándwiches y tartas. Recomiendo el croissant de chocolate, el donut y las croquetas!

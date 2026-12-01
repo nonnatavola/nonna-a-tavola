@@ -11,6 +11,8 @@ glutenFree: "brasa de leña y carbón, chuletón y verduras asadas son naturalme
 geoStatus: notfound
 gallery:
   - /media/barcelona/parking-sotano-2.jpg
+cuisine: ["pizza", "brasa"]
+seating: ["mesa-compartida"]
 ---
 
 Steak bar donde todo gira alrededor de la brasa de leña y carbón: chuletones y entrecots, guarniciones (*sides*) y mesas compartidas. Está literalmente en el sótano del Parking Pizza de Marimon, y aun siendo subterráneo tiene luz natural. Apuesta declarada por el entrecot como uno de los platos que más sale. Carne de producto de calidad y formato desenfadado.

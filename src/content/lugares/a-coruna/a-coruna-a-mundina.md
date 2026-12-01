@@ -11,6 +11,8 @@ glutenFree: "Se adaptan bien."
 coords: "43.369143, -8.401515"
 gallery:
   - /media/a-coruna/a-mundina-2.jpg
+cuisine: ["gallega", "japonesa", "marisco"]
+seating: ["barra"]
 ---
 
 Cocina gallega honesta y de producto diario comprado directamente a los productores, en un espacio de dos alturas con barra para tapear y copa de vino. Imprescindibles: salpicón de bogavante, calderada de pescados y torrija con toffee, además de su carro de quesos.

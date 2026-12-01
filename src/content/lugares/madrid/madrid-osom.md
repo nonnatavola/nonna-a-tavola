@@ -12,5 +12,6 @@ glutenFree: Tienen pan y opciones sin gluten como pancakes ¡Están increíbles!
 coords: 40.412553, -3.695247
 order: 1
 hidden: false
+cuisine: ["brunch", "cafe"]
 ---
 Café de especialidad y brunch con una carta que ellos presentan así: *"nuestro menú de brunch es imprescindible en Madrid: entra y compruébalo tú misma"*. Y hay tres formatos distintos según lo que busques: el Atelier, la Cantine y la Coffee House, que es laptop-friendly para trabajar.

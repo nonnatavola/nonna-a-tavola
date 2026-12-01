@@ -15,5 +15,6 @@ glutenFree: carne a la brasa, verduras...
 coords: 40.428008, -3.709994
 order: 8
 hidden: false
+cuisine: ["latina"]
 ---
 Platitos. Carne. Vino. Cocina argentina en un ambiente intimista, con platos pequeños para compartir y la carne como eje, en el barrio de Conde Duque.

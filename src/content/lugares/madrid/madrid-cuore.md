@@ -13,6 +13,7 @@ glutenFree: "El 90 % de sus helados son sin gluten y también ofrecen muchas
 coords: 40.479186, -3.703775
 order: 2
 hidden: false
+cuisine: ["brunch", "cafe", "pasteleria", "helado"]
 ---
 Un rincón de Chamberí que combina helado artesanal hecho cada día, café de especialidad, bollería y brunch. 
 

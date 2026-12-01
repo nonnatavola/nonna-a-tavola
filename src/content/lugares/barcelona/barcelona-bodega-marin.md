@@ -12,6 +12,7 @@ coords: "41.402559, 2.160964"
 gallery:
   - /media/barcelona/bodega-marin-2.jpg
   - /media/barcelona/bodega-marin-3.jpg
+cuisine: ["tapas", "vinos"]
 ---
 
 Bodega centenaria en plena Gràcia: tapas, vino y vermut en el formato de siempre. Espacio amplio para ser una bodega (hasta 300 personas en eventos), lo que la convierte en el plan de grupo del barrio. Figura como parada fija en las rutas culturales de Gràcia.

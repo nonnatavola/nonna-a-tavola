@@ -11,6 +11,7 @@ glutenFree: "Ossobuco y el risotto (confirmando que no llevan harina)."
 coords: "45.471849, 9.184703"
 gallery:
   - /media/milano/trattoria-del-ciumba-2.jpg
+cuisine: ["italiana", "autor"]
 ---
 
 Cocina meneghina clásica en pleno Brera, con los iconos de siempre: cotoletta alla milanese, ossobuco, risotto y un ragù que varias reseñas describen como el mejor que han probado.

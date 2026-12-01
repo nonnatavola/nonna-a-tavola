@@ -13,6 +13,7 @@ gallery:
   - /media/oporto/genuino-porto-2.jpg
   - /media/oporto/genuino-porto-3.jpg
   - /media/oporto/genuino-porto-4.jpg
+cuisine: ["vinos"]
 ---
 
 Está en la Rua de Miguel Bombarda, la calle de las galerías de arte de Oporto, y el nombre completo ya es el manifiesto: "vino natural y buena comida". Es destino en la ciudad para vinos naturales, vermuts artesanos y cocina de temporada dirigida por el chef. Aparece reseñado en Falstaff y en Eater.

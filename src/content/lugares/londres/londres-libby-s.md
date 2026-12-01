@@ -12,6 +12,7 @@ coords: "51.545724, -0.162155"
 gallery:
   - /media/londres/libby-s-2.jpg
   - /media/londres/libby-s-3.jpg
+cuisine: ["pasteleria"]
 ---
 
 Obrador 100 % sin gluten junto a Portobello Road: brownies, donuts, porciones, bollería y café.

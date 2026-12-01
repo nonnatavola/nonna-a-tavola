@@ -11,6 +11,8 @@ glutenFree: ""
 coords: "51.520956, -0.152104"
 gallery:
   - /media/londres/carlotta-2.jpg
+cuisine: ["italiana", "cocteles"]
+seating: ["terraza"]
 ---
 
 Trattoria italoamericana de inspiración retro del grupo Big Mamma, con terraza en pleno Marylebone Village: pasta alla vodka casera, pescado entero asado, tiramisú y una buena carta de cócteles y vinos italianos, en un ambiente mullido y vintage. 4,8/5 con más de 16.000 reseñas.

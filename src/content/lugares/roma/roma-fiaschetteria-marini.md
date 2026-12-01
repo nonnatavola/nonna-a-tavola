@@ -11,6 +11,8 @@ glutenFree: "Tienen opciones, las albóndigas son sin pan rallado! Quesos muy bu
 coords: "41.908581, 12.498155"
 gallery:
   - /media/roma/fiaschetteria-marini-2.jpg
+cuisine: ["italiana", "vinos"]
+seating: ["vistas"]
 ---
 
 Osteria romana de las de verdad, con ambiente cálido e informal de taberna casera. La carbonara es el plato por el que va la gente, pero también triunfan las polpette (albóndigas), la *amatriciana* en rigatoni, la parmigiana de berenjena y las tartas caseras, todo acompañado de vinos naturales.

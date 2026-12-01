@@ -12,6 +12,7 @@ coords: "40.00001, 3.839537"
 gallery:
   - /media/menorca/nibs-2.jpg
   - /media/menorca/nibs-3.jpg
+cuisine: ["griega", "vegetariana", "cafe"]
 ---
 
 Healthy bar y café de especialidad en espacio renovado: bowls de granola con yogur griego, fruta y semillas (enormes), pancakes, porridge, tostadas, bagels, smoothies, Buddha bowls y opciones veganas.

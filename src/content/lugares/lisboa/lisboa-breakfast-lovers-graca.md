@@ -11,6 +11,7 @@ glutenFree: "de los mejores de la lista para desayunar. Tienen pan sin gluten y 
 coords: "38.717054, -9.133491"
 gallery:
   - /media/lisboa/breakfast-lovers-graca-2.jpg
+cuisine: ["cafe"]
 ---
 
 Mini cadena lisboeta obsesionada con una cosa: el huevo escalfado. Su lema es *"Best Benedict in this crazy world"* y lo defienden con hasta nueve versiones de eggs Benedict, además de una carta larga de tostas abiertas, pancakes, zumos recién hechos y bowls de yogur con açaí y fruta.

@@ -7,7 +7,7 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_run:
-    workflows: ["Coordenadas y traducciones"]
+    workflows: ["Coordenadas y traducciones", "Revisar sitios (OpenStreetMap)"]
     types: [completed]
 
 permissions:

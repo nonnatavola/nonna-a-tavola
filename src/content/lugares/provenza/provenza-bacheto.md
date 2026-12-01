@@ -12,6 +12,7 @@ coords: "43.957718, 5.778715"
 gallery:
   - /media/provenza/bacheto-2.jpg
   - /media/provenza/bacheto-3.jpg
+seating: ["vistas"]
 ---
 
 Restaurante bistronómico provenzal que celebra el producto local y de temporada con una cocina provenzal y mediterránea, cálida y generosa.

@@ -11,6 +11,7 @@ glutenFree: ""
 coords: "41.912585, 12.497878"
 gallery:
   - /media/roma/new-food-2.jpg
+cuisine: ["pizza", "pasteleria"]
 ---
 
 Forno 100 % sin gluten y sin lactosa famoso por tenerlo absolutamente todo: cornetti hechos a mano con masa propia, supplì clásico, pizza con patatas, pizza roja, pan, bollería y dulces. Consumo en el local y para llevar. Tienen también hand made lasaña.... Increíble para llevársela a casa jeje

@@ -11,6 +11,7 @@ glutenFree: "100 % GF y vegano, además Kosher certificado SKA y con opciones ba
 coords: "51.514828, -0.153911"
 gallery:
   - /media/londres/borough-22-2.jpg
+cuisine: ["vegetariana", "cafe"]
 ---
 
 Donuts sin gluten y veganos, horneados y fritos, premiados, con envío a todo Reino Unido.

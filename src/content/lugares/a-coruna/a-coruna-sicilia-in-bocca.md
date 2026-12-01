@@ -11,6 +11,7 @@ glutenFree: "tienen carta sin gluten de verdad, extensa: pizza margherita, prosc
 geoStatus: notfound
 gallery:
   - /media/a-coruna/sicilia-in-bocca-2.jpg
+cuisine: ["pizza", "italiana", "brasa"]
 ---
 
 Local amplio y céntrico. Pizza 100 % napolitana elaborada en horno de leña por pizzeros italianos, con el lema de la casa: *"100 % comida italiana, respetamos la tradición en todos nuestros platos"*.

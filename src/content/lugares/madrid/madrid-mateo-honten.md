@@ -15,5 +15,7 @@ glutenFree: Hay muchas opciones sin gluten y se adaptan.
 geoStatus: notfound
 order: 6
 hidden: false
+cuisine: ["japonesa"]
+seating: ["barra"]
 ---
 Taberna japonesa "de amigos para amigos", así se presentan ellos. Es una izakaya de las de verdad: cocina japonesa de barra, informal, ruidosa y de picoteo, para ir sin plan y sentarte donde pilles.
