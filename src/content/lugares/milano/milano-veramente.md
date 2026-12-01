@@ -1,20 +1,25 @@
 ---
-name: "Veramente"
-destino: milano
+name: Veramente
 category: lunch-dinners
-order: 3
-zone: ""
-image: "/media/milano/veramente.jpg"
-address: ""
-curiosity: "detrás están los fundadores de Il Mannarino junto a los hermanos que lanzaron Miscusi, con la consultoría del chef estrellado Andrea Berton. Y es muy de su filosofía anti-postureo: \"somos para quien se olvida de fotografiar el plato porque ya tiene el tenedor dentro\". Travellers' Choice 2025."
-glutenFree: "opciones sin gluten."
+image: /media/milano/veramente.jpg
 gallery:
   - /media/milano/veramente-2.jpg
-cuisine: ["pizza", "italiana"]
-coords: "45.475274, 9.184974"
+curiosity: >-
+  detrás están los fundadores de Il Mannarino junto a los hermanos que lanzaron
+  Miscusi, con la consultoría del chef estrellado Andrea Berton. Y es muy de su
+  filosofía anti-postureo: "somos para quien se olvida de fotografiar el plato
+  porque ya tiene el tenedor dentro". Travellers' Choice 2025.
+glutenFree: opciones sin gluten.
+instagram: https://www.instagram.com/veramente_ristorante/?hl=es
+cuisine:
+  - pizza
+  - italiana
+seating:
+  - terraza
+coords: 45.475274, 9.184974
 geoStatus: osm
-seating: ["terraza"]
 autofill: "-"
+order: 3
+hidden: false
 ---
-
 Cocina regional de toda la península, sin florituras ni reinvenciones, pensada para compartir y alargar la sobremesa. *"hoy salgo, tengo ganas de comer VERAMENTE"*. Platos estrella: la arancina alla milanese (su invento, homenaje a la vez al Duomo y a Sicilia), la pizza scrocchiarella, el risotto alla milanese, el pulpo con patatas y los spaghetti alla Nerano. Carta de vinos 100% italiana.
