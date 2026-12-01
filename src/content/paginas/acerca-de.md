@@ -18,7 +18,7 @@ gallery:
 ---
 Nonna a Tavola nace del amor por la comida y, sobre todo, por compartirla. Crecí en una familia italiana donde sentarse en la mesa no era comer y disfrutar de la comida, era un auténtico ritual. Mi abuela, **la nonna,** nos enseñó que la gastronomía no solo alimenta el cuerpo, sino también los vínculos. Para ella, cada plato era una excusa para reunirnos, alargar las sobremesas y celebrar lo cotidiano.
 
-Con el tiempo, ese amor se convirtió en algo más: la necesidad de encontrar lugares donde todos pudiéramos disfrutar sin preocupaciones. Sé  lo que implica viajar o salir a comer en grupo cuando tienes restricciones alimentarias. Por eso este proyecto también nace desde ahí: descubrir y compartir sitios donde ir con pareja, amigos o familia, sin renunciar a nada.
+Con el tiempo, ese amor se convirtió en algo más: la necesidad de encontrar lugares donde todos pudiéramos disfrutar sin preocupaciones. Hace unos años me diagnosticaron celiaquía y sé  lo que implica viajar o salir a comer en grupo cuando tienes restricciones alimentarias. Por eso este proyecto también nace desde ahí: descubrir y compartir sitios donde ir con pareja, amigos o familia, sin renunciar a nada.
 
 Pero Nonna a Tavola también crece gracias a algo muy bonito y muy especial: mis amigas (y amigas de amigas) y mi familia, que, cada vez que viajan, me escriben para pedirme recomendaciones. Ese "¿dónde comemos?" que se repite viaje tras viaje y que, casi sin darme cuenta, convirtió mis listas y tips en algo compartido.
 
