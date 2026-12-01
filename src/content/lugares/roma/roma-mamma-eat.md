@@ -11,10 +11,14 @@ curiosity: >-
   transparente o de color para no confundirlos. El proyecto es de Marcella
   Navarro, y todos sus locales están certificados por la AIC (Asociación
   Italiana de Celiaquía).
-order: 3
-hidden: false
-cuisine: ["pizza", "italiana"]
+instagram: mama_eat
+cuisine:
+  - pizza
+  - italiana
 geoStatus: notfound
 autofill: "-"
+order: 3
+hidden: false
+seating: []
 ---
 Cocina napolitana con alma romana en plena plaza de San Cosimato, y el sitio definitivo si comes sin gluten en Roma: aquí todo el menú existe en versión GF sin que se note la diferencia. Sus imprescindibles son la pizza napolitana de masa ligera y bien fermentada, los crocchè y arancini fritos, la carbonara y la pasta e piselli alla napoletana.
