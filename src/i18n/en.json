@@ -765,6 +765,18 @@
   "curiosity": "Time Out sums it up in a single sentence: <em>“the embassy of Castellón-style vermouth drinking in Barcelona</em>”. At the helm is Ramon Tolrà, a 25-year-old lad – hence the name, <em>‘el xiquet’</em>, which in Valencian/Castellón dialect literally means ‘the lad’.",
   "glutenFree": "Vermouth, gildas, pickles and tinned food are naturally gluten-free."
  },
+ "lugares/barcelona-zz-prueba-1": {
+  "_h": {
+   "description": "a78d5f7e38d2"
+  },
+  "description": "<p>Test.</p>\n"
+ },
+ "lugares/barcelona-zz-prueba-2": {
+  "_h": {
+   "description": "074433833c26"
+  },
+  "description": "<p>Brunch with a terrace.</p>\n"
+ },
  "lugares/estambul-aheste": {
   "_h": {
    "description": "09bb7cb7672b",

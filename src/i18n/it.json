@@ -765,6 +765,18 @@
   "curiosity": "Time Out lo descrive così: <em>\"l'ambasciata del vermouth di Castellón a Barcellona\"</em>. A gestirlo c’è Ramon Tolrà, un ragazzo di 25 anni, da cui il nome, <em>«el xiquet»</em>, che in valenciano/castellonese significa letteralmente «il ragazzo».",
   "glutenFree": "Il vermouth, le gildas, i sottaceti e le conserve sono naturalmente senza glutine."
  },
+ "lugares/barcelona-zz-prueba-1": {
+  "_h": {
+   "description": "a78d5f7e38d2"
+  },
+  "description": "<p>Prova.</p>\n"
+ },
+ "lugares/barcelona-zz-prueba-2": {
+  "_h": {
+   "description": "074433833c26"
+  },
+  "description": "<p>Brunch con terrazza.</p>\n"
+ },
  "lugares/estambul-aheste": {
   "_h": {
    "description": "09bb7cb7672b",
