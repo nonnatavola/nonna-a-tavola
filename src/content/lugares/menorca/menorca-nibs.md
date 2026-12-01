@@ -8,7 +8,7 @@ gallery:
 curiosity: >-
   solo walk-in, no aceptan reservas, así que madruga en verano. Reabrió hace
   poco en un espacio nuevo y más luminoso.
-glutenFree: Tienen pan sin gluten casero de un horno menorquín 100% GF
+glutenFree: Tienen pan sin gluten casero de Lluis Febrer 100% GF
 instagram: https://www.instagram.com/nibsmenorca/?hl=es
 cuisine:
   - griega
