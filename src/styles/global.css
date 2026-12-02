@@ -387,3 +387,5 @@ a:hover .gal img { transform: none; }
   .country { scroll-margin-top: 90px; }
 }
 .saved-count[hidden] { display: none; }
+
+.site-footer .tagline { margin: 0; color: var(--ink); font: 300 clamp(20px, 1.7vw, 28px)/1.35 var(--head); letter-spacing: .02em; max-width: 34ch; }

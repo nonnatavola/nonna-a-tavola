@@ -2741,6 +2741,10 @@ content:
       - name: contactText
         label: Texto de la página de contacto
         type: text
+      - name: tagline
+        label: Frase del pie de página
+        type: string
+        description: La propuesta de valor que sale abajo en todas las páginas. Se traduce sola a inglés e italiano.
       - name: followLabel
         label: Texto sobre los enlaces a redes
         type: string
