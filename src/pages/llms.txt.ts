@@ -15,6 +15,7 @@ export async function GET() {
     '## Páginas principales',
     `- [Tavolas (todos los destinos)](${SITE}/)`,
     `- [Mapa con todos los sitios](${SITE}/mapa/)`,
+    `- [Dates: ideas para una cita según el momento, el ambiente y los gustos](${SITE}/dates/)`,
     `- [Tinny's trips (diarios de viaje)](${SITE}/trips/)`,
     `- [Acerca de](${SITE}/acerca-de/)`,
     `- [Contacto](${SITE}/contacto/)`,
@@ -30,7 +31,7 @@ export async function GET() {
       lines.push(`### ${c.label}`);
       for (const l of items) {
         const desc = plain(l.body ?? '', 160);
-        const gf = l.data.glutenFree ? ' [info sin gluten]' : '';
+        const gf = l.data.gf === '100' ? ' [100% sin gluten]' : l.data.gf === 'celiaco' ? ' [seguro para celíacos]' : l.data.gf ? ' [opciones sin gluten]' : '';
         lines.push(`- [${l.data.name}](${SITE}/tavolas/${d.data.slug}/#${l.id})${l.data.zone ? `, ${l.data.zone}` : ''}${gf}: ${desc}`);
       }
       lines.push('');
