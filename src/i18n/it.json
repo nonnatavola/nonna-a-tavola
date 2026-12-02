@@ -2931,16 +2931,16 @@
  "settings": {
   "_h": {
    "homeIntro": "2f5a1298140d",
+   "tagline": "4ab73369ead9",
    "description": "797c4a8cc3da",
    "contactText": "c38d5325f8d9",
-   "followLabel": "e64e99a94617",
-   "tagline": "4ab73369ead9"
+   "followLabel": "e64e99a94617"
   },
   "homeIntro": "Viaggiare, scoprire e ritrovarci sempre a tavola.",
+  "tagline": "Posti selezionati dove mangiare, bere e dormire, adatti ai celiaci.",
   "description": "Guide di viaggio autentiche per scoprire le città attraverso la loro gastronomia: dove fare colazione, pranzare, dormire e cosa fare. Con opzioni senza glutine.",
   "contactText": "Se hai in mente un viaggio e hai bisogno di una guida su misura per te, basata sui tuoi programmi, i tuoi gusti e il tipo di posti che sai già che ti piaceranno, non esitare a contattarmi!",
-  "followLabel": "Alexia ",
-  "tagline": "Posti selezionati dove mangiare, bere e dormire, adatti ai celiaci."
+  "followLabel": "Alexia "
  },
  "viajes/2025-08-10-una-semana-en-menorca": {
   "_h": {
