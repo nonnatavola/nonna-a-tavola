@@ -19,5 +19,6 @@ order: 17
 hidden: false
 cuisine: []
 seating: []
+gfLevel: "100"
 ---
 Smashburger joint con una identidad muy marcada: se autodenominan *"Premier Burger Joint"* y su lema es *"Real is Rare®"*. La carta es corta: clásica, gluten free, carne picada a diario ("blended daily") y aplastada al momento ("smashed on-demand"), con patatas con sazonador y spicy mayo, y el combinado "burger y cerveza / booze & bite!!".

@@ -25,5 +25,6 @@ autofill: "-"
 order: 7
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Cocina tradicional vasca con influencias de la Península Ibérica en un ambiente moderno y divertido: escabeches, curados, ensaladas y pintxos vascos, cocina fría a precios accesibles, pensada exactamente para vermut y tardeo. El imprescindible es su tortilla de patatas, de textura muy melosa y el interior jugoso o la normal o la de chistorra!

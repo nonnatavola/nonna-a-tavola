@@ -21,5 +21,6 @@ autofill: "-"
 order: 1
 hidden: false
 seating: []
+gfLevel: "100"
 ---
 Obrador 100 % sin gluten: pan, pasteles, bollería y café horneados a diario, croissants, baguettes, sándwiches y tartas. Recomiendo el croissant de chocolate, el donut y las croquetas!

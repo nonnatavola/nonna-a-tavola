@@ -1,0 +1,7 @@
+---
+import View from '../../views/Legal.astro';
+export function getStaticPaths() {
+  return [{ params: { lang: 'en' } }, { params: { lang: 'it' } }];
+}
+---
+<View kind="privacidad" />

@@ -23,5 +23,6 @@ autofill: "-"
 order: 7
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Cafetería de especialidad pequeñita e íntima, con solo 16 asientos, y una de las mejores paradas de brunch de Lisboa. Carta casera con opciones veganas y no vegetarianas: tostas de pan de masa madre con salmón ahumado y mousse de cardamomo, aguacate machacado con ricotta de cabra y cebolla crujiente, el tamago (huevo mayo con mostaza de Dijon y alcaparras) o el osso buco desmigado con harissa. Para lo dulce, chia pudding, yogur griego con granola casera y bollería recién hecha.

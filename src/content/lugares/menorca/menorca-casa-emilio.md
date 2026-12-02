@@ -21,5 +21,6 @@ coords: 39.869306, 4.137827
 geoStatus: revisar
 autofill: "-"
 hidden: false
+gfLevel: "opciones"
 ---
 Primera línea de mar, donde el producto menorquín manda: pescados frescos, arroces y langosta en caldereta, con arroz o con huevos fritos y patatas.

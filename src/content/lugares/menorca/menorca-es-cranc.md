@@ -13,5 +13,6 @@ coords: "39.984477, 3.840868"
 cuisine: ["menorquina", "marisco"]
 geoStatus: revisar
 autofill: "-"
+gfLevel: "opciones"
 ---
 Es un clásico de cocina marinera menorquina cuya estrella es la caldereta de langosta. Recomiendo no saltarse los mejillanes tramontana, la tortilla de camarones y la langosta con huevos y patatas fritas.

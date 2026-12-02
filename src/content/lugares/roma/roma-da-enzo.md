@@ -21,5 +21,6 @@ autofill: "-"
 order: 6
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 La trattoria de Trastevere de toda la vida: un comedor diminuto, mesas pegadas y cola en la puerta desde que abren. Los clásicos romanos: cacio e pepe, carbonara, amatriciana y gricia (de las mejores de Roma según los rankings locales) además de polpette, carciofo alla giudia, trippa y coda alla vaccinara.

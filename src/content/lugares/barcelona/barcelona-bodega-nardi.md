@@ -18,5 +18,6 @@ seating:
 geoStatus: notfound
 autofill: "-"
 hidden: false
+gfLevel: "opciones"
 ---
 Marisquería informal en pleno Born, con mucha barra, **pescado y marisco de lonja** y platos para compartir. Entre sus must: **zamburiñas a la plancha con tomate, ajo y perejil**, huevos rotos con gamba roja y pescado del día a la robata, acompañados de vinos orange increíbles, déjate aconsejar.

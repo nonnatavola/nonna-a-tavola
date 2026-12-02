@@ -15,6 +15,7 @@ cuisine: ["pasteleria"]
 coords: "51.545724, -0.162155"
 geoStatus: osm
 autofill: "-"
+gfLevel: "opciones"
 ---
 
 Obrador 100 % sin gluten junto a Portobello Road: brownies, donuts, porciones, bollería y café.

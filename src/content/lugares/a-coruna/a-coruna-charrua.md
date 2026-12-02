@@ -26,5 +26,6 @@ geoStatus: osm
 autofill: "-"
 order: 1
 hidden: false
+gfLevel: "opciones"
 ---
 Parrilla uruguaya, cortes de carne de distintas partes del mundo pasados por brasa, provolone fundido, verduras a la parrilla, corazones de lechuga asados con César y parmesano, y una tabla de quesos gallegos (Da Josefa, Xirós, Galmesán...) que merece parada.

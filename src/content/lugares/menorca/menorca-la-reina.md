@@ -20,5 +20,6 @@ autofill: "-"
 order: 3
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Specialty coffee y cocktails en un rincón con mucho encanto, justo al lado del Imperi: desayunos completos, meriendas caseras, sándwiches, zumos, matcha y café de verdad.

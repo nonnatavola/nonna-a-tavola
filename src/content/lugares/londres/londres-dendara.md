@@ -18,5 +18,6 @@ autofill: "-"
 order: 4
 hidden: false
 seating: []
+gfLevel: "100"
 ---
 Obrador artesanal de productos integrales y herbal bar, sin gluten, sin lácteos y sin azúcar refinado, vegano y low sugar friendly. Probado y recomendado: empanada de pollo salada, postre de manzana y latte de avena.

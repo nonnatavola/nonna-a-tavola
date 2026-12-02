@@ -22,5 +22,6 @@ autofill: "-"
 order: 9
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Al pie de Les Baux-de-Provence, en un parque natural de 100 hectáreas: hotel 5★ con 30 habitaciones y 9 villas de lujo, miembro de Small Luxury Hotels. Tiene piscinas, spa, restaurante gastronómico con una estrella Michelin, bistró, golf de 18 hoyos, sala de cine y circuito de salud (parcours de santé). La cocina del estrellado la definen como una alianza de tradición y modernidad. A unos 61 km del aeropuerto de Marsella-Provenza.

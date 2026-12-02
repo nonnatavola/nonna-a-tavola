@@ -15,6 +15,7 @@ seating: ["grupos"]
 coords: "51.515248, -0.135795"
 geoStatus: osm
 autofill: "-"
+gfLevel: "opciones"
 ---
 
 Brunch australiano premiado en pleno Soho, a un paseo de Oxford Circus. Restaurante all-day y coctelería, relajado y con mucha energía, famoso por sus bottomless brunches y por funcionar igual de bien para grupos. Platos que destaca SquareMeal: un donut de Vegemite, trufa y queso y una mini tostada de atún. Parte de la Daisy Green Collection, de inspiración australiana.

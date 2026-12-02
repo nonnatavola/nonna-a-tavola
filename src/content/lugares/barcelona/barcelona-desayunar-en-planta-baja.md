@@ -20,5 +20,6 @@ order: 1
 hidden: false
 cuisine: []
 seating: []
+gfLevel: "opciones"
 ---
 es el bar-restaurante del Hotel Primero Primera, el hotel-casa familiar que ya tienes fichado en STAYS. Es decir, desayunas en la planta baja de la casa de los Pérez-Sala, con el jardín y la piscina al lado, en una zona tranquilísima de Tres Torres donde no pisa un turista. Ambiente de club británico y decoración de casa de verdad lo metería en cualquier guía de *"restaurantes para sentirse como en casa"*. En mi casa, tenemos la costumbre de desayunar allí el 24 de Diciembre!

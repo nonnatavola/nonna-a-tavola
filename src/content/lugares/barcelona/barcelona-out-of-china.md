@@ -20,5 +20,6 @@ autofill: "-"
 order: 10
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Restaurante familiar de cocina china desde 2002, sin reserva necesaria: dim sum, pato, albóndigas y mochis. Recomiendo los rollos de primavera, cualquier tipo de gyozas (las de trufa un must) y las albóndigas y el paro pekin son de otro planeta.

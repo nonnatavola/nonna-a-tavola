@@ -22,5 +22,6 @@ geoStatus: notfound
 autofill: "-"
 order: 7
 hidden: false
+gfLevel: "opciones"
 ---
 Steak bar donde todo gira alrededor de la brasa de leña y carbón: chuletones y entrecots, guarniciones (*sides*) y mesas compartidas. Está literalmente en el sótano del Parking Pizza de Marimon, y aun siendo subterráneo tiene luz natural. Apuesta declarada por el entrecot como uno de los platos que más sale. Carne de producto de calidad y formato desenfadado.

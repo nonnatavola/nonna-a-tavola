@@ -18,5 +18,6 @@ geoStatus: osm
 autofill: "-"
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Pastelería familiar que combina repostería tradicional menorquina y elaboración artesanal. Entre sus especialidades están las ensaimadas, los dulces típicos de la isla y las pastas; también hacen envíos a Baleares y la península!

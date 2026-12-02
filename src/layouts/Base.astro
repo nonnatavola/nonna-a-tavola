@@ -82,6 +82,10 @@ const subOpen = active === 'tavolas';
   <header class="site-header">
     <div class="bar">
       <a class="logo" href={href(lang, '/')}>NONNA A TAVOLA</a>
+      <button type="button" class="search-btn" data-search-open aria-haspopup="dialog" aria-label={t(lang, 'search')}>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <span>{t(lang, 'search')}</span>
+      </button>
       <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label={t(lang, 'openMenu')}>
         <span></span><span></span>
       </button>
@@ -129,6 +133,15 @@ const subOpen = active === 'tavolas';
     </div>
   </header>
 
+  <dialog class="search" id="search" aria-label={t(lang, 'search')} data-index={href(lang, '/').replace(/\/$/, '') + '/buscar.json'} data-none={t(lang, 'searchNone')} data-city={t(lang, 'searchCity')}>
+    <div class="search-box">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input type="search" placeholder={t(lang, 'searchPh')} aria-label={t(lang, 'search')} autocomplete="off" enterkeyhint="go" />
+      <button type="button" class="search-close" aria-label={t(lang, 'close')}>✕</button>
+    </div>
+    <ul class="search-results" role="list"></ul>
+  </dialog>
+
   <div class="content">
     <main>
       <slot />
@@ -137,6 +150,7 @@ const subOpen = active === 'tavolas';
       {settings.tagline && <p class="tagline" lang="en">{settings.tagline}</p>}
       <p>{setting(lang, 'homeIntro')}</p>
       <p class="fine">© {new Date().getFullYear()} Nonna a Tavola · {t(lang, 'fine')}</p>
+      <p class="fine legal-links"><a href={href(lang, '/aviso-legal/')}>{t(lang, 'legalNotice')}</a> · <a href={href(lang, '/privacidad/')}>{t(lang, 'privacy')}</a></p>
     </footer>
   </div>
 
@@ -189,6 +203,55 @@ const subOpen = active === 'tavolas';
         header?.classList.remove('open');
         btn?.setAttribute('aria-expanded', 'false');
       });
+    }
+  </script>
+  <script>
+    // Buscador: carga el índice la primera vez que se abre
+    {
+      const dlg = document.getElementById('search') as HTMLDialogElement | null;
+      if (dlg) {
+        const input = dlg.querySelector('input')!;
+        const list = dlg.querySelector('.search-results')!;
+        type Item = { t: string; n: string; s: string; k?: string; u: string; i?: string; h?: string; nn?: string };
+        let items: Item[] | null = null;
+        const norm = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+        const esc = (x: string) => x.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+        async function load() {
+          if (items) return;
+          try {
+            items = await (await fetch(dlg!.dataset.index!)).json();
+            items!.forEach((it) => { it.nn = norm(it.n); it.h = norm([it.n, it.s, it.k || ''].join(' ')); });
+          } catch { items = []; }
+          render();
+        }
+        function render() {
+          const q = norm(input.value.trim());
+          if (!q || !items) { list.innerHTML = ''; return; }
+          const words = q.split(/\s+/);
+          const hits = items
+            .filter((it) => words.every((w) => it.h!.includes(w)))
+            .map((it) => ({ it, r: (it.nn!.startsWith(q) ? 0 : it.nn!.includes(q) ? 1 : 2) + (it.t === 'c' ? -0.5 : 0) }))
+            .sort((a, b) => a.r - b.r || a.it.n.localeCompare(b.it.n))
+            .slice(0, 40);
+          list.innerHTML = hits.length
+            ? hits.map(({ it }) => `<li><a href="${esc(it.u)}">${it.i ? `<img src="${esc(it.i)}" alt="" loading="lazy">` : '<span class="ph0"></span>'}<span><b>${esc(it.n)}</b><small>${it.t === 'c' ? esc(dlg!.dataset.city!) + (it.s ? ' · ' + esc(it.s) : '') : esc(it.s)}</small></span></a></li>`).join('')
+            : `<li class="none">${esc(dlg!.dataset.none!)}</li>`;
+        }
+        const open = () => { dlg.showModal(); input.focus(); input.select(); load(); };
+        document.querySelectorAll('[data-search-open]').forEach((b) => b.addEventListener('click', open));
+        document.addEventListener('keydown', (e) => {
+          const tag = (e.target as HTMLElement).tagName;
+          if (e.key === '/' && !dlg.open && !['INPUT', 'TEXTAREA', 'SELECT'].includes(tag)) { e.preventDefault(); open(); }
+        });
+        input.addEventListener('input', render);
+        input.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') { const a = list.querySelector('a'); if (a) { e.preventDefault(); a.click(); } }
+        });
+        dlg.querySelector('.search-close')!.addEventListener('click', () => dlg.close());
+        dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+        // al elegir un sitio de la misma página, cerrar y saltar a él
+        list.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) dlg.close(); });
+      }
     }
   </script>
 </body>

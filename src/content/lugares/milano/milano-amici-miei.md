@@ -17,5 +17,6 @@ geoStatus: revisar
 autofill: "-"
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Trattoria de ambiente familiar donde descubrir la cocina tradicional milanesa: ossobuco con risotto al azafrán, cotoletta alla milanese y recetas lombardas acompañadas de vinos italianos. ⁠

@@ -21,5 +21,6 @@ autofill: "-"
 order: 4
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 cocina española acogedora y bien hecha. La carta se organiza en entrantes y verduras, pastas, carnes a la parrilla y postres caseros, formato sencillo, ejecución cuidada.

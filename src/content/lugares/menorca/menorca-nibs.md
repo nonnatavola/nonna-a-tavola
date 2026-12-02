@@ -21,5 +21,6 @@ geoStatus: osm
 autofill: "-"
 order: 4
 hidden: false
+gfLevel: "opciones"
 ---
 Healthy bar y café de especialidad en espacio renovado: bowls de granola con yogur griego, fruta y semillas (enormes), pancakes, porridge, tostadas, bagels, smoothies, Buddha bowls y opciones veganas.

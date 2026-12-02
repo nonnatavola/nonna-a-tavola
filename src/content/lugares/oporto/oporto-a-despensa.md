@@ -19,5 +19,6 @@ autofill: "-"
 order: 3
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Italiano de barrio con toque español, abierto desde 2016. Pasta fresca, risottos e ingredientes escogidos uno a uno, con influencias ligures y del norte de Italia.

@@ -2,8 +2,8 @@
   "name": "nonna-a-tavola",
   "version": "1.0.0",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
+    "dev": "node scripts/images.mjs && astro dev",
+    "build": "node scripts/images.mjs && astro build",
     "preview": "astro preview"
   },
   "dependencies": {

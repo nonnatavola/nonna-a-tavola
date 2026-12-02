@@ -13,6 +13,7 @@ hidden: false
 cuisine: ["brunch", "cafe", "pasteleria"]
 geoStatus: revisar
 autofill: "-"
+gfLevel: "opciones"
 ---
 Cafetería acogedora para un desayuno tranquilo, con café, bollería recién hecha y propuestas de brunch. ⁠⁠
 

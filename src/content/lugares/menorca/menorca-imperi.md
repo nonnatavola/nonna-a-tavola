@@ -15,6 +15,7 @@ seating: ["barra"]
 coords: "40.000536, 3.836986"
 geoStatus: osm
 autofill: "-"
+gfLevel: "opciones"
 ---
 
 El café de toda la vida por excelencia: barra de mármol, arcos de piedra antiguos, comida sin pretensiones y clientela local parlanchina. Sus 'cocs' recién hechos, el croissant y la ensaimada son la rutina matutina de medio Ciutadella.

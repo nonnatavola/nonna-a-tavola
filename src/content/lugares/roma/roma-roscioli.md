@@ -24,5 +24,6 @@ geoStatus: osm
 autofill: "-"
 order: 10
 hidden: false
+gfLevel: "opciones"
 ---
 Mitad charcutería gourmet, mitad restaurante: te sientas entre jamones colgando y estanterías de producto, con una bodega de más de 2.800 referencias. Aquí se vienen a comer los clásicos romanos elevados carbonara, cacio e pepe, gricia y amatriciana más la burrata con anchoas del Cantábrico y una tabla de embutidos y quesos de escándalo.

@@ -14,6 +14,7 @@ seating: ["mar"]
 coords: "-8.820052, 115.112004"
 geoStatus: osm
 autofill: "-"
+gfLevel: "opciones"
 ---
 Café relajado de Bingin para un brunch largo, smoothies y café después de la playa. ⁠⁠
 

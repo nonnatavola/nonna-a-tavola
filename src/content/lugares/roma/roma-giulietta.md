@@ -16,5 +16,6 @@ autofill: "-"
 order: 13
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Un "salotto" romano muy cerquita de Campo de' Fiori, donde Alessandro Pistoia hace cocina romana de siempre pero muy cuidada Must Nonna's: pierdas los fiori di zucca rellenos de ricotta sobre fondue de azafrán, la gricia y una cacio e pepe que muchos consideran de las mejores de Roma.

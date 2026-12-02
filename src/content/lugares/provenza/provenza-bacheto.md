@@ -19,5 +19,6 @@ autofill: "-"
 order: 7
 hidden: false
 cuisine: []
+gfLevel: "opciones"
 ---
 Restaurante bistronómico provenzal que celebra el producto local y de temporada con una cocina provenzal y mediterránea, cálida y generosa.

@@ -4,3 +4,4 @@ dist-preview/
 .astro/
 .DS_Store
 scripts/out/
+public/_img/

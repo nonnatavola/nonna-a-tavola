@@ -1,4 +1,5 @@
 ---
+import { srcset } from '../lib/img';
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
@@ -57,7 +58,7 @@ const photos = d.photos.map((p, i) => ({ ...p, caption: captions?.[i] || p.capti
       {excerpt && <p class="lead">{excerpt}</p>}
     </header>
 
-    {d.cover && <div class="trip-cover"><img src={d.cover} alt="" /></div>}
+    {d.cover && <div class="trip-cover"><img src={d.cover} srcset={srcset(d.cover)} sizes="100vw" alt="" /></div>}
 
     <div class="trip-text">{body ? <Fragment set:html={body} /> : <Content />}</div>
 
@@ -73,7 +74,7 @@ const photos = d.photos.map((p, i) => ({ ...p, caption: captions?.[i] || p.capti
         <div class="strip-track" tabindex="0">
           {photos.map((p) => (
             <figure>
-              <img src={p.image} alt={p.caption || ''} loading="lazy" />
+              <img src={p.image} srcset={srcset(p.image)} sizes="(max-width: 860px) 80vw, 30vw" alt={p.caption || ''} loading="lazy" />
               {p.caption && <figcaption>{p.caption}</figcaption>}
             </figure>
           ))}

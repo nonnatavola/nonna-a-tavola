@@ -15,6 +15,7 @@ geoStatus: notfound
 autofill: "-"
 hidden: false
 seating: []
+gfLevel: "100"
 ---
 Brunch en Eixample que combina comida saludable, café de especialidad y repostería sin gluten. En la carta encontrarás tostadas de aguacate, bowls, sándwiches y dulces, además de opciones veganas. ⁠⁠⁠⁠
 

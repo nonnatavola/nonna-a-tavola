@@ -1,4 +1,5 @@
 import { defineCollection } from 'astro:content';
+import { gfLevel } from './lib/gf';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
@@ -42,6 +43,7 @@ const lugares = defineCollection({
     address: z.string().nullish().transform((v) => v ?? ''),
     curiosity: z.string().nullish().transform((v) => v ?? ''),
     glutenFree: z.string().nullish().transform((v) => v ?? ''),
+    gfLevel: z.string().nullish().transform((v) => v ?? ''),
     instagram: z.string().nullish().transform((v) => v ?? ''),
     price: z.string().nullish().transform((v) => v ?? ''),
     cuisine: z.array(z.string()).nullish().transform((v) => v ?? []),
@@ -52,7 +54,7 @@ const lugares = defineCollection({
     geoStatus: z.string().optional().nullable(),
     hidden: z.boolean().optional().default(false),
   // un sitio sin foto es un borrador: no se publica hasta que tenga foto
-  }).transform((d) => withCoords({ ...d, hidden: d.hidden || !d.image })),
+  }).transform((d) => withCoords({ ...d, hidden: d.hidden || !d.image, gf: gfLevel(d.gfLevel, d.glutenFree) })),
 });
 
 const viajes = defineCollection({

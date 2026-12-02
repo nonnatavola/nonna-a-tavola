@@ -19,5 +19,6 @@ autofill: "-"
 order: 6
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Vermutería pura y dura: vermut de la casa buenísimo, mucha variedad de gildas y ambiente para quedarte un rato con amigos o en familia; personal muy amable.

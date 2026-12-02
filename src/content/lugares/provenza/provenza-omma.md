@@ -21,5 +21,6 @@ coords: 43.788333, 5.028157
 autofill: "-"
 order: 4
 hidden: false
+gfLevel: "opciones"
 ---
 Restaurante gastronómico de cocina francesa, provenzal y moderna, en la Guía Michelin y con 12/20 "Table Gourmande" en Gault&Millau 2026. Terraza, menú infantil, admite animales y tiene alojamiento. Gault&Millau lo clasifica de estilo romántico.

@@ -21,5 +21,6 @@ autofill: "-"
 order: 5
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Está en la Rua de Miguel Bombarda, la calle de las galerías de arte de Oporto, y el nombre completo ya es el manifiesto: "vino natural y buena comida". Es destino en la ciudad para vinos naturales, vermuts artesanos y cocina de temporada dirigida por el chef. Aparece reseñado en Falstaff y en Eater.

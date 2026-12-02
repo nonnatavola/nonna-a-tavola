@@ -15,6 +15,7 @@ cuisine: ["cafe"]
 coords: "43.369985, -8.401381"
 geoStatus: osm
 autofill: "-"
+gfLevel: "opciones"
 ---
 
 Los churros artesanos más famosos de Galicia, con chocolate caliente. Es una tradición local para desayunos y meriendas desde 1932, con varios locales propios en la ciudad. Y ojo, que en la misma casa está la lata de patatas fritas más famosa de España

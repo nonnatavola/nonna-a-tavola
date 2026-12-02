@@ -19,5 +19,6 @@ autofill: "-"
 order: 4
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 un bistrot-caffetteria diminuto a menos de 100 metros de la Chiesa di Santa Maria ai Monti y a un paso de la placita del rione. Se hizo famoso por su bollería casera y unos pancakes increíbles, servidos en torres con capas de fresas y plátano entre piso y piso, y por un detalle que es la mitad del encanto: todo se sirve en vajilla antigua de porcelana descabalada, lo que le da ese aire de desayuno en casa de tu abuela.

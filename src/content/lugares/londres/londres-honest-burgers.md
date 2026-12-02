@@ -13,6 +13,7 @@ gallery:
   - /media/londres/honest-burgers-2.jpg
 geoStatus: revisar
 autofill: "-"
+gfLevel: "opciones"
 ---
 
 Hamburguesería británica nacida en Brixton en 2011, que hace casi todo en casa, tienen carnicería propia, y con menús locales distintos en cada restaurante, con hamburguesas y cervezas específicas de cada barrio.

@@ -14,6 +14,7 @@ cuisine: ["pasteleria"]
 coords: "51.470546, -0.171921"
 geoStatus: osm
 autofill: "-"
+gfLevel: "100"
 ---
 
 Panadería 100 % sin gluten famosa por sus croissants y bollería premiados; también envían pedidos online y las reseñas dicen que llegan *"frescos, perfectamente empaquetados y con instrucciones para recalentarlos"*.

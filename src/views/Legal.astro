@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import { LEGAL } from '../lib/legal';
+import { langFromPath, settings } from '../lib/i18n';
+interface Props { kind: 'aviso' | 'privacidad' }
+const { kind } = Astro.props;
+const lang = langFromPath(Astro.url.pathname);
+const doc = LEGAL[kind][lang];
+const s = settings as Record<string, string>;
+const owner = { name: s.legalName || '', id: s.legalId || '', address: s.legalAddress || '', email: s.email, site: 'nonnatavola.com' };
+---
+<Base title={doc.title}>
+  <article class="legal">
+    <h1>{doc.title}</h1>
+    <p class="updated">{doc.updated}</p>
+    {doc.sections(owner).map((sec) => (
+      <section>
+        <h2>{sec.h}</h2>
+        {sec.p.map((p) => <p set:html={p} />)}
+      </section>
+    ))}
+  </article>
+</Base>

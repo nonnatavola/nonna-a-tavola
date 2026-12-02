@@ -24,5 +24,6 @@ geoStatus: osm
 autofill: "-"
 order: 2
 hidden: false
+gfLevel: "opciones"
 ---
 Mediterráneo con guiños a la cocina portuguesa tradicional, en un edificio de arquitectura neoárabe rehabilitado y lleno de detalle: ladrillo visto, decoración ecléctica y tres ambientes distintos restaurante, bar y terraza.

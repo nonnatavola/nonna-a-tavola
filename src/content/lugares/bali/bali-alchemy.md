@@ -11,5 +11,6 @@ cuisine: ["cafe"]
 coords: "-8.506269, 115.251621"
 geoStatus: osm
 autofill: "-"
+gfLevel: "opciones"
 ---
 Café 100 % vegetal con bowls, ensaladas y platos saludables en un espacio dedicado también al bienestar y al yoga. 

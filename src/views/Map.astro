@@ -1,4 +1,5 @@
 ---
+import { sized } from '../lib/img';
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { CATEGORIES, href, langFromPath, placeCity, t, tr } from '../lib/i18n';
@@ -20,7 +21,7 @@ const places = lugares
       cl: label[l.data.category] ?? l.data.category,
       city: city.data.slug,
       ct: tr(lang, `destinos/${city.data.slug}`, 'title') ?? city.data.title,
-      img: l.data.image,
+      img: sized(l.data.image),
       url: href(lang, `/tavolas/${city.data.slug}/`) + '#' + l.id,
       lat: l.data.lat,
       lng: l.data.lng,
@@ -35,7 +36,7 @@ const cities = destinos
 const cats = CATEGORIES.filter((c) => places.some((p) => p!.c === c.id));
 ---
 <Base title={t(lang, 'map')} active="mapa" description={t(lang, 'mapDescription')}>
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css" />
   <section class="map-page">
     <div class="map-tools">
       <label class="sel">
@@ -54,7 +55,7 @@ const cats = CATEGORIES.filter((c) => places.some((p) => p!.c === c.id));
     <p class="map-note">{t(lang, 'mapNote', { n: places.length })}</p>
   </section>
 
-  <script is:inline src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script is:inline src="/vendor/leaflet/leaflet.js"></script>
   <script is:inline define:vars={{ places, cities, seePlace: t(lang, 'seePlace') }}>
     {
       const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);

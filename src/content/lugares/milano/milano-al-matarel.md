@@ -24,5 +24,6 @@ autofill: "-"
 order: 5
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Uno de los últimos baluartes de la auténtica *cucina meneghina*. El plato estrella es el legendario ossobuco in gremolada con risotto alla milanese con la carne tan tierna que se separa del hueso sola. Los tagliatelle caseros al huevo con jabalí, los tortelloni ai tre sapori, el *rostin negàa*, los nervetti y la tarta de manzana. El antipasto es un sinfín de nervetti, cebollas, salami y setas.

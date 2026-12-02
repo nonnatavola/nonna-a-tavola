@@ -22,6 +22,7 @@ autofill: "-"
 order: 9
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 el original está escondido tras unas escaleras en pleno centro, y allí Nagahira mezcla culturas, técnicas y sabores para una experiencia que ellos venden como irrepetible. La segunda sede, Ikigai Velázquez, es su versión más refinada y cosmopolita: *"una oda japonesa con aire neoyorquino"*, con técnica, producto y guiños entre Japón, Madrid y Nueva York en un solo restaurante. Mi recomendación es dejarte llevar por el personal en cuanto a platos.
 

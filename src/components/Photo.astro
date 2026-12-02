@@ -1,9 +1,11 @@
 ---
-interface Props { src?: string; alt: string; label?: string; sub?: string; eager?: boolean }
-const { src, alt, label = alt, sub = '', eager = false } = Astro.props;
+import { srcset } from '../lib/img';
+interface Props { src?: string; alt: string; label?: string; sub?: string; eager?: boolean; sizes?: string }
+const { src, alt, label = alt, sub = '', eager = false, sizes = '(max-width: 600px) 100vw, (max-width: 1100px) 50vw, 33vw' } = Astro.props;
+const set = srcset(src);
 ---
 {src ? (
-  <div class="ph"><img src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" /></div>
+  <div class="ph"><img src={src} srcset={set} sizes={set ? sizes : undefined} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : undefined} /></div>
 ) : (
   <div class="ph empty" aria-hidden="true"><div><span>{label}</span>{sub && <small>{sub}</small>}</div></div>
 )}

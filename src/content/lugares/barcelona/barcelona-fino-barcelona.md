@@ -22,5 +22,6 @@ autofill: "-"
 order: 3
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Bar de tapas y bar de vinos a la vez: ellos mismos lo venden como *"comida, cócteles y buena música"*. La carta arranca con una sección de salazones que es casi su firma: gilda comú, gilda seitó, gilda Fina y anchoa del Cantábrico, más platos especiales y una buena carta de vinos naturales. Las reseñas coinciden en que todo lo que se pide gusta

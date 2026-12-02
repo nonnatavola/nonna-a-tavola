@@ -23,5 +23,6 @@ autofill: "-"
 order: 3
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Taberna castiza de tapas y aperitivos: tapas tradicionales reinventadas, encurtidos artesanos, conservas, escabeches y platillos fríos, con vermú, caña bien tirada y producto gastronómico español, en un local que combina tradición madrileña con una imagen moderna y muy cuidada. Traveler lo corona como *"el templo castizo más aclamado de la capital"*. Sus chips de bolsa son caseras, te las sirven calentitas y están de muerte.

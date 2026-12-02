@@ -17,5 +17,6 @@ order: 2
 hidden: false
 cuisine: []
 seating: []
+gfLevel: "opciones"
 ---
 El sitio de merienda por excelencia de Sant Antoni: café australiano de jornada completa, con brunch, café de especialidad y bollería casera.

@@ -20,5 +20,6 @@ autofill: "-"
 order: 3
 hidden: false
 seating: []
+gfLevel: "100"
 ---
 Donuts sin gluten y veganos, horneados y fritos, premiados, con envío a todo Reino Unido.

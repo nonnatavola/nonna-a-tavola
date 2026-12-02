@@ -21,5 +21,6 @@ geoStatus: osm
 autofill: "-"
 order: 1
 hidden: false
+gfLevel: "opciones"
 ---
 El desayuno en el propio mercado: barra de toda la vida dentro de Sa Plaça, perfecto para empezar el día entre puestos de pescado y huerta, con el bullicio local de fondo. Aparece en todas las listas de desayunos imprescindibles de Ciutadella.

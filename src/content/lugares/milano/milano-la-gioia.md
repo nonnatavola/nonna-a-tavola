@@ -21,5 +21,6 @@ autofill: "-"
 order: 1
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Fine dining italiano clásico, de los que apuestan por la sencillez bien ejecutada más que por el experimento: ambiente refinado, servicio al milímetro y una carta corta de grandes clásicos. Lo que todo el mundo pide: su cacio e pepe (también en versión con trufa negra), el risotto, las linguine all'astice, la tartare de atún rojo, la cotoletta alla milanese y, de postre, el tiramisú de chocolate.

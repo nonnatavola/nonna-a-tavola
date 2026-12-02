@@ -28,6 +28,7 @@ geoStatus: revisar
 autofill: "-"
 order: 6
 hidden: false
+gfLevel: "opciones"
 ---
 Un café de barrio de all-day dining, con brunch todos los días de 7:30 a 16:00 y café de especialidad. Se presenta como *"tu local en Chelsea y Hammersmith"* y su lema lo dice todo: "de los locales, para los locales, por los locales".
 

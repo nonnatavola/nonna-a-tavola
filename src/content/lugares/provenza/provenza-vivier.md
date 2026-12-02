@@ -19,5 +19,6 @@ geoStatus: revisar
 autofill: "-"
 order: 6
 hidden: false
+gfLevel: "opciones"
 ---
 Una estrella Michelin y la única mesa estrellada del pueblo. A las puertas del village, elegante y cálido, con terraza asomada sobre la Sorgue, el río que atraviesa el pueblo. Cocina del chef Romain Gandolphe: platos muy cuidados que mezclan sabores y texturas con delicadeza y sutileza, a partir de producto local y de temporada seleccionado entre productores de Provenza y el Vaucluse.

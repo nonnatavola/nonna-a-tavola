@@ -20,5 +20,6 @@ autofill: "-"
 order: 2
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 En plena plaza del centro del pueblo. Cocina tradicional de influencias mediterráneas con carta corta: 3 entrantes, 3 platos y 5 postres, cubriendo pescado, carne y opción vegetariana. El chef cambia la carta cada mes según lo que llega a los mercados locales, y se abastece intensivamente de proveedores de la zona. Los maridajes son de lo más recomendado. *Platos estrella:* el carpaccio de pescado está siempre en la carta pero preparado de forma distinta cada mes, y el chef Riccardo Isotti destaca en la parrilla de cerdo (costillas, lomo alto, solomillo) según Gault&Millau.

@@ -23,5 +23,6 @@ autofill: "-"
 order: 12
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Bistró local de producto casero con tres vidas al día: desayuno todo el día, plato del día al mediodía y café de especialidad y vino natural por copas o botellas. De lunes a viernes hay plato del día con ingredientes de temporada y locales, trabajan muy de cerca con granjas y proveedores de la zona y de miércoles a viernes abren para cenar a partir de las 18:00, con menú de temporada y una carta de vinos nobles muy seleccionada. Plato destacado de la carta de noche: ñoquis caseros con pesto, calabacín y miel de ajo fermentado.

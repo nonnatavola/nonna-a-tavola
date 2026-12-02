@@ -19,5 +19,6 @@ autofill: "-"
 order: 5
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Taberna madrileña que ellos mismos definen como "Taberna Singular": el nombre suena afrancesado y snob, pero lo que hay dentro es tasca de toda la vida puesta al día.

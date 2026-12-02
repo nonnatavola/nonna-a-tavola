@@ -22,5 +22,6 @@ autofill: "-"
 order: 8
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Institución milanesa absoluta. Los piatti storici son la razón de venir: risotto alla milanese con pistilos de azafrán, ossobuco de ternera al horno con risotto de azafrán, la costoletta alla milanese que las reseñas llaman *"oreja de elefante"* por su tamaño, y los mundeghili, las albóndigas milanesas tradicionales. Tienen carta de vinos propia y de destilados y licores.

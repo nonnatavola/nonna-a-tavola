@@ -75,6 +75,20 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten"
+            - name: "celiaco"
+              label: "Seguro para celíacos (sin contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
         label: Instagram
         type: string
@@ -272,6 +286,20 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten"
+            - name: "celiaco"
+              label: "Seguro para celíacos (sin contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
         label: Instagram
         type: string
@@ -469,6 +497,20 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten"
+            - name: "celiaco"
+              label: "Seguro para celíacos (sin contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
         label: Instagram
         type: string
@@ -666,6 +708,20 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten"
+            - name: "celiaco"
+              label: "Seguro para celíacos (sin contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
         label: Instagram
         type: string
@@ -863,6 +919,20 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten"
+            - name: "celiaco"
+              label: "Seguro para celíacos (sin contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
         label: Instagram
         type: string
@@ -1060,6 +1130,20 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten"
+            - name: "celiaco"
+              label: "Seguro para celíacos (sin contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
         label: Instagram
         type: string
@@ -1257,6 +1341,20 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten"
+            - name: "celiaco"
+              label: "Seguro para celíacos (sin contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
         label: Instagram
         type: string
@@ -1454,6 +1552,20 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten"
+            - name: "celiaco"
+              label: "Seguro para celíacos (sin contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
         label: Instagram
         type: string
@@ -1651,6 +1763,20 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten"
+            - name: "celiaco"
+              label: "Seguro para celíacos (sin contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
         label: Instagram
         type: string
@@ -1848,6 +1974,20 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten"
+            - name: "celiaco"
+              label: "Seguro para celíacos (sin contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
         label: Instagram
         type: string
@@ -2045,6 +2185,20 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten"
+            - name: "celiaco"
+              label: "Seguro para celíacos (sin contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
         label: Instagram
         type: string
@@ -2242,6 +2396,20 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten"
+            - name: "celiaco"
+              label: "Seguro para celíacos (sin contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
         label: Instagram
         type: string
@@ -2439,6 +2607,20 @@ content:
         label: Sin gluten
         type: text
         description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten"
+            - name: "celiaco"
+              label: "Seguro para celíacos (sin contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
         label: Instagram
         type: string
@@ -2748,6 +2930,17 @@ content:
       - name: followLabel
         label: Texto sobre los enlaces a redes
         type: string
+      - name: legalName
+        label: "Aviso legal · Titular de la web"
+        type: string
+        description: Nombre y apellidos (o nombre de la empresa) que aparece en el aviso legal y la política de privacidad.
+      - name: legalId
+        label: "Aviso legal · NIF"
+        type: string
+      - name: legalAddress
+        label: "Aviso legal · Domicilio"
+        type: string
+        description: Dirección postal (puede ser la de contacto profesional).
       - name: analyticsToken
         label: Estadísticas (token de Cloudflare Web Analytics)
         type: string

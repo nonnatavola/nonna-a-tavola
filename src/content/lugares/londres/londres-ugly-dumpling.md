@@ -15,6 +15,7 @@ coords: "51.517746, -0.134507"
 geoStatus: osm
 seating: ["terraza"]
 autofill: "-"
+gfLevel: "celiaco"
 ---
 
 Dumplings que fusionan ingredientes de temporada occidentales con recetas caseras asiáticas, pasando el dumpling de snack callejero a plato de restaurante.

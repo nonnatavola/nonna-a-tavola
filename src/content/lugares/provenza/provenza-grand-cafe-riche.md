@@ -23,5 +23,6 @@ geoStatus: osm
 autofill: "-"
 order: 3
 hidden: false
+gfLevel: "opciones"
 ---
 Bistró auténtico y la institución del pueblo. Abren todos los días, lo cual lo convierte en el comodín absoluto: café de la mañana, comida, cena y copa. Platos hechos en casa con producto fresco y local, y una pastelería con especial buena pinta.

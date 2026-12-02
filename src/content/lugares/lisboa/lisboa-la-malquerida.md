@@ -21,5 +21,6 @@ autofill: "-"
 order: 10
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Taquería de barrio pequeña, ruidosa y honesta, con tortillas hechas a mano en el momento y sabores que te llevan directo a la calle en México. Los imprescindibles: tacos al pastor, birria y hongos, más la queso quesadilla y los chips & guac. Salsas libres para montarte el taco a tu gusto.

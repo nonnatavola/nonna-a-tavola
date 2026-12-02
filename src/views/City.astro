@@ -7,7 +7,8 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Gallery from '../components/Gallery.astro';
 import SaveButton from '../components/SaveButton.astro';
 import { abs, inLang, plain, publisher, schemaType } from '../lib/seo';
-import { CUISINES, SEATING, PRICES, labelOf, igHandle } from '../lib/i18n';
+import { CUISINES, SEATING, PRICES, GF_LEVELS, labelOf, igHandle } from '../lib/i18n';
+import { gfIncludes } from '../lib/gf';
 import { CATEGORIES, FOOD, fmtMonth, href, langFromPath, placeCity, refSlug, slugify, t, tr } from '../lib/i18n';
 
 interface Props { destino: CollectionEntry<'destinos'> }
@@ -53,7 +54,8 @@ const has = (k: 'cuisine' | 'seating') => new Set(all.flatMap((l) => l.data[k]))
 const cuisineOpts = CUISINES.filter((c) => has('cuisine').has(c.id));
 const seatingOpts = SEATING.filter((c) => has('seating').has(c.id));
 const priceOpts = PRICES.filter((p) => all.some((l) => l.data.price === p));
-const showFilters = cuisineOpts.length + seatingOpts.length + priceOpts.length > 0;
+const gfOpts = GF_LEVELS.filter((g) => all.some((l) => gfIncludes(l.data.gf).includes(g.id)));
+const showFilters = gfOpts.length + cuisineOpts.length + seatingOpts.length + priceOpts.length > 0;
 const tagsOf = (l: (typeof all)[number]) => [...l.data.cuisine.map((c) => labelOf(CUISINES, c, lang)), ...l.data.seating.map((c) => labelOf(SEATING, c, lang))];
 const jsonld = [
   {
@@ -119,6 +121,7 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
   {showFilters && (
     <section class="filters" aria-label={t(lang, 'filters')} data-filters>
       {[
+        { key: 'gf', label: t(lang, 'glutenFree'), opts: gfOpts.map((g) => ({ v: g.id, l: g.label[lang] })) },
         { key: 'cuisine', label: t(lang, 'cuisine'), opts: cuisineOpts.map((c) => ({ v: c.id, l: c.label[lang] })) },
         { key: 'seating', label: t(lang, 'seating'), opts: seatingOpts.map((c) => ({ v: c.id, l: c.label[lang] })) },
         { key: 'price', label: t(lang, 'price'), opts: priceOpts.map((p) => ({ v: p, l: p })) },
@@ -143,7 +146,7 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
       <header class="cat-head"><h2>{g.label}</h2><p>{g.sub[lang]}</p></header>
       <div class="grid">
         {g.items.map((l) => (
-          <article class="place" id={l.id} data-cuisine={l.data.cuisine.join(' ')} data-seating={l.data.seating.join(' ')} data-price={l.data.price}>
+          <article class="place" id={l.id} data-cuisine={l.data.cuisine.join(' ')} data-seating={l.data.seating.join(' ')} data-price={l.data.price} data-gf={gfIncludes(l.data.gf).join(' ')}>
             <div class="media">
               <Gallery images={[l.data.image, ...l.data.gallery]} alt={l.data.name} label={l.data.name} sub={g.label} prev={t(lang, 'prev')} next={t(lang, 'next')} />
               <SaveButton id={l.id} name={l.data.name} />
@@ -152,6 +155,7 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
             {(l.data.zone || l.data.price) && (
               <p class="zone">{l.data.zone}{l.data.zone && l.data.price && <span class="sep"> · </span>}{l.data.price && <span class="price" title={t(lang, 'price')}>{l.data.price}</span>}</p>
             )}
+            {l.data.gf && <p class={`gfbadge gf-${l.data.gf}`}><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>{labelOf(GF_LEVELS, l.data.gf, lang)}</p>}
             {tagsOf(l).length > 0 && <p class="tags">{tagsOf(l).join(' · ')}</p>}
             <div class="desc">{l.html ? <Fragment set:html={l.html} /> : <l.Content />}</div>
             {l.curiosity && (

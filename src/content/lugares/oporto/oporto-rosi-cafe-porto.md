@@ -19,5 +19,6 @@ geoStatus: revisar
 autofill: "-"
 order: 2
 hidden: false
+gfLevel: "opciones"
 ---
 Tostadores de café de especialidad: tuestan en casa, preparan al momento. Desayuno, brunch y almuerzo. Tiene un patio-jardín trasero muy mono.

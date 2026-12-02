@@ -20,5 +20,6 @@ geoStatus: osm
 autofill: "-"
 order: 9
 hidden: false
+gfLevel: "opciones"
 ---
 Bar de tapas clásico, modernizado sin perder la esencia: cocina tradicional catalana y tapas para compartir, con mucha luz y aire de barra de siempre.

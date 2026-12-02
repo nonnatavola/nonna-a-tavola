@@ -23,5 +23,6 @@ autofill: "-"
 order: 7
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Cocina meneghina clásica en pleno Brera, con los iconos de siempre: cotoletta alla milanese, ossobuco, risotto y un ragù que varias reseñas describen como el mejor que han probado.

@@ -21,5 +21,6 @@ geoStatus: osm
 autofill: "-"
 order: 3
 hidden: false
+gfLevel: "opciones"
 ---
 Café de especialidad y brunch en uno de los locales más bonitos de la ciudad, con carta saludable y opciones veganas y vegetarianas.

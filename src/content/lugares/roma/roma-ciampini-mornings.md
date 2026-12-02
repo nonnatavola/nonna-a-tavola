@@ -22,5 +22,6 @@ geoStatus: revisar
 autofill: "-"
 order: 1
 hidden: false
+gfLevel: "opciones"
 ---
 Caffè, pastelería, heladería y bistrot asomado a "el salón de Roma": una de las plazas más bonitas y exclusivas del centro, entre las calles de compras y el corazón político de la ciudad, presidida por la basílica de San Lorenzo in Lucina. Desayuno rápido en barra o mesa en la terraza para tomárselo con calma. De los helados, los de yogur y mango son los que recomiendan si solo vas de paso.

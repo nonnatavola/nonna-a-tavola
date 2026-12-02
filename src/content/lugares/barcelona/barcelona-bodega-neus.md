@@ -20,5 +20,6 @@ autofill: "-"
 order: 3
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 La más completa de las tres si quieres comer de verdad con el vermut: mantiene la esencia de las antiguas bodegas, mesas de mármol blanco, vermut casero y vino a granel, pero con una propuesta de tapas y platos donde hay cocina, no solo conservas en lata.

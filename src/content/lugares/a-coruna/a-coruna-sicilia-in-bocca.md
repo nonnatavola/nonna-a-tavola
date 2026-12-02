@@ -21,6 +21,7 @@ autofill: "-"
 order: 7
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Local amplio y céntrico. Pizza 100 % napolitana elaborada en horno de leña por pizzeros italianos, con el lema de la casa: *"100 % comida italiana, respetamos la tradición en todos nuestros platos"*.
 

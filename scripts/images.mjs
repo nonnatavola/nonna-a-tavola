@@ -1,0 +1,33 @@
+// Genera versiones ligeras (WebP, 480/960/1600 px de ancho) de cada foto de public/media
+// en public/_img/. La web las usa con srcset para que el móvil descargue la pequeña.
+// Las fotos originales no se tocan. Solo procesa lo nuevo o cambiado.
+import fs from 'node:fs';
+import path from 'node:path';
+import sharp from 'sharp';
+
+export const WIDTHS = [480, 960, 1600];
+const SRC = 'public/media', OUT = 'public/_img';
+const files = fs.readdirSync(SRC, { recursive: true }).filter((f) => /\.(jpe?g|png|webp)$/i.test(f));
+let made = 0, skipped = 0, failed = 0;
+const queue = [...files];
+async function work() {
+  for (let f; (f = queue.shift()); ) {
+    const src = path.join(SRC, f);
+    const base = path.join(OUT, f.replace(/\.[^.]+$/, ''));
+    const mtime = fs.statSync(src).mtimeMs;
+    const done = WIDTHS.every((w) => fs.existsSync(`${base}-${w}.webp`) && fs.statSync(`${base}-${w}.webp`).mtimeMs >= mtime);
+    if (done) { skipped++; continue; }
+    try {
+      fs.mkdirSync(path.dirname(base), { recursive: true });
+      const img = sharp(src, { failOn: 'none' }).rotate();
+      const { width = 0 } = await img.metadata();
+      for (const w of WIDTHS) {
+        // si la foto es más pequeña que el tamaño, se guarda a su tamaño real
+        await img.clone().resize({ width: Math.min(w, width || w), withoutEnlargement: true }).webp({ quality: 78 }).toFile(`${base}-${w}.webp`);
+      }
+      made++;
+    } catch (e) { failed++; console.warn('No se pudo procesar', f, e.message); }
+  }
+}
+await Promise.all(Array.from({ length: 4 }, work));
+console.log(`Fotos optimizadas: ${made} nuevas, ${skipped} ya hechas, ${failed} con error`);

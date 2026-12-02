@@ -23,5 +23,6 @@ autofill: "-"
 order: 4
 hidden: false
 seating: []
+gfLevel: "100"
 ---
 Cocina veronesa a base de arroz en pleno centro de Roma. Los risottos son la casa entera: el clásico all'Isolana, el *cacio e pepe* en versión risotto, el de Amarone della Valpolicella, el de vieiras, el de crema de calabacín con guanciale y pecorino... Trabajan con su propio arroz Vialone Nano y Lillà.

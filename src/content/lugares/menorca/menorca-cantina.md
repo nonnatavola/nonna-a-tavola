@@ -25,5 +25,6 @@ geoStatus: osm
 autofill: "-"
 order: 4
 hidden: false
+gfLevel: "opciones"
 ---
 Restaurante y bar al aire libre entre un olivar con vistas al mar, con menús que celebran el patrimonio culinario menorquín: aperitivos, tapas y producto local. Plan redondo de medio día: arte + comida.

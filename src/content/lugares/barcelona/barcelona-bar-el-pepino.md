@@ -27,5 +27,6 @@ autofill: "-"
 order: 2
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Trattoria y vinos naturales: cocina mediterránea con acento italiano, muy buena pasta y platos pensados para compartir, con una carta de vinos naturales que es la mitad del plan. Son super atentos y con buenas recomendaciones de vino, ves al cocinero trabajar al detalle desde la mesa, me encanta.

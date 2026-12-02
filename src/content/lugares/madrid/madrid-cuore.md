@@ -23,6 +23,7 @@ autofill: "-"
 order: 2
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Un rincón de Chamberí que combina helado artesanal hecho cada día, café de especialidad, bollería y brunch. 
 

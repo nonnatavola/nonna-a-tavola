@@ -20,5 +20,6 @@ autofill: "-"
 order: 3
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Café de especialidad todo el día en una de las calles de barrio con más ambiente de Oporto. Un espacio muy luminoso y lleno de arte, construido alrededor de las mañanas lentas y el café de filtro: comida sencilla, buen café y una energía creativa tranquila.

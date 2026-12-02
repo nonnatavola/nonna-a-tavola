@@ -20,5 +20,6 @@ geoStatus: osm
 autofill: "-"
 order: 4
 hidden: false
+gfLevel: "opciones"
 ---
 Cafetería de alma australiana y uno de los mejores brunch de la ciudad: café de especialidad tostado por ellos mismos, flat whites impecables y platos de brunch que cumplen de verdad. El giro divertido es que por la noche se convierten en bar de smash burgers y cerveza artesanal local.

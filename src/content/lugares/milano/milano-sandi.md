@@ -26,5 +26,6 @@ autofill: "-"
 order: 9
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Bistrot de cocina moderna con contaminación francesa sobre una base muy concreta de cocina italiana. La carta es corta: 5-6 entrantes, otros tantos entre primeros y segundos, y una carta de postres breve con un par de quesos y tres dulces.

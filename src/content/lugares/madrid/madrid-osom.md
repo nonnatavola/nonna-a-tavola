@@ -20,5 +20,6 @@ autofill: "-"
 order: 1
 hidden: false
 seating: []
+gfLevel: "opciones"
 ---
 Café de especialidad y brunch con una carta que ellos presentan así: *"nuestro menú de brunch es imprescindible en Madrid: entra y compruébalo tú misma"*. Y hay tres formatos distintos según lo que busques: el Atelier, la Cantine y la Coffee House, que es laptop-friendly para trabajar.

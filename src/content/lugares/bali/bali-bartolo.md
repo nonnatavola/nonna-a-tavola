@@ -15,5 +15,6 @@ cuisine: ["italiana", "francesa", "cocteles"]
 coords: "-8.813617, 115.109971"
 geoStatus: osm
 autofill: "-"
+gfLevel: "opciones"
 ---
 Bistró y coctelería de inspiración francesa e italiana, ideal para una cena con vino, platos para compartir y cócteles. ⁠⁠Recomiendo que probéis las gildas y el steak tartar.

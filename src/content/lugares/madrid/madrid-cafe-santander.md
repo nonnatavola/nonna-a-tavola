@@ -21,5 +21,6 @@ autofill: "-"
 order: 1
 hidden: false
 cuisine: []
+gfLevel: "opciones"
 ---
 Cocina cántabra, de producto de calidad y con platos muy representativos de Cantabria. Recomiendo el pincho de tortilla (de los mejores de Madrid), el steak tartar y el plato de patatas y morcilla.

@@ -2,6 +2,7 @@
 // Carrusel de fotos de un sitio: en el móvil se desliza con el dedo,
 // en el ordenador se pasa con las flechas. Con una sola foto es una imagen normal.
 import Photo from './Photo.astro';
+import { srcset } from '../lib/img';
 interface Props { images: string[]; alt: string; label?: string; sub?: string; prev?: string; next?: string }
 const { images, alt, label = alt, sub = '', prev = '←', next = '→' } = Astro.props;
 const list = images.filter(Boolean);
@@ -12,7 +13,7 @@ const list = images.filter(Boolean);
   <div class="ph gal" data-gal>
     <div class="gal-track" tabindex="0" aria-roledescription="carousel" aria-label={alt}>
       {list.map((src, i) => (
-        <img src={src} alt={i === 0 ? alt : ''} loading="lazy" decoding="async" />
+        <img src={src} srcset={srcset(src)} sizes={srcset(src) ? '(max-width: 600px) 100vw, (max-width: 1100px) 50vw, 33vw' : undefined} alt={i === 0 ? alt : ''} loading="lazy" decoding="async" />
       ))}
     </div>
     <button type="button" class="gal-btn gal-prev" aria-label={prev} data-dir="-1">‹</button>
