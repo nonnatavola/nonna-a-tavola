@@ -10,11 +10,17 @@ curiosity: >-
   El vermut tiene un papel protagonista en su carta de cócteles; además, Bartolo
   tiene un restaurante hermano en Canggu, Lulu Bistrot. ⁠
 glutenFree: Incluye una carta sin gluten. Confirma los platos disponibles.
-hidden: false
-cuisine: ["italiana", "francesa", "cocteles"]
-coords: "-8.813617, 115.109971"
+gfLevel: opciones
+instagram: https://www.instagram.com/bartolo.bali/?hl=es
+cuisine:
+  - italiana
+  - francesa
+  - cocteles
+coords: -8.813617, 115.109971
 geoStatus: osm
 autofill: "-"
-gfLevel: "opciones"
+hidden: false
+ambience: []
+seating: []
 ---
 Bistró y coctelería de inspiración francesa e italiana, ideal para una cena con vino, platos para compartir y cócteles. ⁠⁠Recomiendo que probéis las gildas y el steak tartar.
