@@ -1,7 +1,10 @@
 ---
 name: Palazzo Roma
 category: stays
-image: /media/roma/palazzo-roma.jpg
+image: /media/junior-suite.jpg
+gallery:
+  - /media/541153011.jpg
+  - /media/d6369f38-jpg.avif
 curiosity: >-
   pertenece al grupo Shedir Collection, el mismo de Vilon, Maalot, Umiltà 36 y
   el Capri Tiberio Palace una pequeña colección de palacios romanos
@@ -13,6 +16,7 @@ autofill: "-"
 order: 4
 hidden: false
 cuisine: []
+ambience: []
 seating: []
 ---
 Cinco estrellas de lujo en un palacio noble de Via del Corso, con el registro de "hospitalidad italiana auténtica": habitaciones amplias y muy decoradas, servicio a la antigua usanza. Miembro de The Leading Hotels of the World.
