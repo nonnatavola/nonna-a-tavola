@@ -35,8 +35,8 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: public/_img
-          key: img-${{ hashFiles('public/media/**') }}
-          restore-keys: img-
+          key: img-v2-${{ hashFiles('public/media/**') }}
+          restore-keys: img-v2-
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

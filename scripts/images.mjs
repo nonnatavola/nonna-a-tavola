@@ -8,7 +8,7 @@ import sharp from 'sharp';
 export const WIDTHS = [480, 960, 1600];
 const SRC = 'public/media', OUT = 'public/_img';
 const files = fs.readdirSync(SRC, { recursive: true }).filter((f) => /\.(jpe?g|png|webp)$/i.test(f));
-let made = 0, skipped = 0, failed = 0;
+let made = 0, skipped = 0, failed = 0, small = 0;
 const queue = [...files];
 async function work() {
   for (let f; (f = queue.shift()); ) {
@@ -20,14 +20,20 @@ async function work() {
     try {
       fs.mkdirSync(path.dirname(base), { recursive: true });
       const img = sharp(src, { failOn: 'none' }).rotate();
-      const { width = 0 } = await img.metadata();
+      const { width = 0, height = 0 } = await img.metadata();
+      // fotos pequeñas (menos de 1000 px de lado largo): no se recomprimen, se sirve el original tal cual
+      if (Math.max(width, height) < 1000) {
+        for (const w of WIDTHS) fs.rmSync(`${base}-${w}.webp`, { force: true });
+        small++;
+        continue;
+      }
       for (const w of WIDTHS) {
         // si la foto es más pequeña que el tamaño, se guarda a su tamaño real
-        await img.clone().resize({ width: Math.min(w, width || w), withoutEnlargement: true }).webp({ quality: 78 }).toFile(`${base}-${w}.webp`);
+        await img.clone().resize({ width: Math.min(w, width || w), withoutEnlargement: true }).webp({ quality: 84 }).toFile(`${base}-${w}.webp`);
       }
       made++;
     } catch (e) { failed++; console.warn('No se pudo procesar', f, e.message); }
   }
 }
 await Promise.all(Array.from({ length: 4 }, work));
-console.log(`Fotos optimizadas: ${made} nuevas, ${skipped} ya hechas, ${failed} con error`);
+console.log(`Fotos optimizadas: ${made} nuevas, ${skipped} ya hechas, ${small} pequeñas sin tocar, ${failed} con error`);
