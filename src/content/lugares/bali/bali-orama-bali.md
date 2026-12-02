@@ -9,8 +9,12 @@ curiosity: >-
   Sus habitaciones llevan nombres inspirados en la naturaleza: Helios significa
   sol, Kyma ola y Thalassa mar. Además, el hotel incorpora obras de distintos
   artistas en sus espacios.
-hidden: false
+instagram: https://www.instagram.com/orama.bali/?hl=es
 geoStatus: notfound
 autofill: "-"
+hidden: false
+cuisine: []
+ambience: []
+seating: []
 ---
 Un íntimo hotel boutique de solo cinco habitaciones, escondido sobre la costa de Uluwatu, diseño minimalista, mucha luz natural y ritmo lento. Está a dos minutos andando de Suluban Beach y muy cerca del ambiente surfero de Single Fin. ⁠
