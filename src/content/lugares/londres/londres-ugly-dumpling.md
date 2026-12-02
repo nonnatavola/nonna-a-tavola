@@ -5,8 +5,8 @@ image: /media/londres/ugly-dumpling.jpg
 gallery:
   - /media/londres/ugly-dumpling-2.jpg
 glutenFree: >-
-  tienen dumplings sin gluten y, según las reseñas "se toman el sin gluten en
-  serio: sirven la comida en platos de otro color" para evitar confusiones.
+  tienen dumplings sin gluten y sirven la comida en platos de otro color" para
+  evitar confusiones.
 gfLevel: celiaco
 instagram: https://www.instagram.com/ugly.dumpling.uk/?hl=es
 cuisine:
