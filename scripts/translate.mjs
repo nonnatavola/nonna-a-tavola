@@ -63,7 +63,7 @@ for (const f of mdFiles('src/content/viajes')) {
 }
 {
   const s = JSON.parse(fs.readFileSync('src/data/settings.json', 'utf8'));
-  for (const f of ['homeIntro', 'tagline', 'description', 'contactText', 'followLabel']) add('settings', f, s[f]);
+  for (const f of ['homeIntro', 'description', 'contactText', 'followLabel']) add('settings', f, s[f]);
 }
 
 // 2) DeepL

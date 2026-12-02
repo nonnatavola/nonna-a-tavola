@@ -2744,7 +2744,7 @@ content:
       - name: tagline
         label: Frase del pie de página
         type: string
-        description: La propuesta de valor que sale abajo en todas las páginas. Se traduce sola a inglés e italiano.
+        description: La propuesta de valor que sale abajo en todas las páginas. Sale tal cual en los tres idiomas (no se traduce).
       - name: followLabel
         label: Texto sobre los enlaces a redes
         type: string

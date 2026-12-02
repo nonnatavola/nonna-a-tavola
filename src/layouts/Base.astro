@@ -134,7 +134,7 @@ const subOpen = active === 'tavolas';
       <slot />
     </main>
     <footer class="site-footer">
-      {settings.tagline && <p class="tagline">{setting(lang, 'tagline')}</p>}
+      {settings.tagline && <p class="tagline" lang="en">{settings.tagline}</p>}
       <p>{setting(lang, 'homeIntro')}</p>
       <p class="fine">© {new Date().getFullYear()} Nonna a Tavola · {t(lang, 'fine')}</p>
     </footer>
