@@ -27,7 +27,7 @@ const UI = {
     viewMine: 'Ver mi lista', seeSavedOnMap: 'Ver en el mapa', clearList: 'Vaciar lista', confirmClear: '¿Seguro? Pulsa otra vez para vaciar', copyFallback: 'Copia este enlace:',
     cityTitle: '{city}: dónde comer, dormir y qué hacer', siteTagline: 'Guía de restaurantes, hoteles y planes con opciones sin gluten',
     cityDescriptionGf: 'Dónde comer, dormir y qué hacer en {city}: {n} sitios probados por Nonna a Tavola, con información sin gluten.',
-    soon: 'Pronto', legalNotice: 'Aviso legal', privacy: 'Privacidad', search: 'Buscar', searchPh: 'Busca un sitio, ciudad, barrio o cocina…', searchNone: 'Nada por aquí. Prueba con otra palabra.', searchCity: 'Ciudad', close: 'Cerrar', filters: 'Filtrar', cuisine: 'Cocina', seating: 'Mesa', price: 'Precio', clearFilters: 'Quitar filtros', noResults: 'Ningún sitio coincide con estos filtros.', results: '{n} sitios',
+    gfCross: 'Puede haber contaminación cruzada: pregunta en el local.', gfCrossNote: 'Salvo en los sitios 100% sin gluten, puede haber contaminación cruzada.', soon: 'Pronto', legalNotice: 'Aviso legal', privacy: 'Privacidad', search: 'Buscar', searchPh: 'Busca un sitio, ciudad, barrio o cocina…', searchNone: 'Nada por aquí. Prueba con otra palabra.', searchCity: 'Ciudad', close: 'Cerrar', filters: 'Filtrar', cuisine: 'Cocina', seating: 'Mesa', price: 'Precio', clearFilters: 'Quitar filtros', noResults: 'Ningún sitio coincide con estos filtros.', results: '{n} sitios',
     prev: 'Anterior', next: 'Siguiente', photosLabel: 'Fotos del viaje',
     quotes: 'Frases', aboutAlt: 'Tinny, autora de Nonna a Tavola', follow: 'Seguir',
     notFound: 'Página no encontrada', notFoundText: 'Esta mesa no existe… pero hay muchas otras esperándote.', backHome: 'Volver a las Tavolas',
@@ -51,7 +51,7 @@ const UI = {
     viewMine: 'See my list', seeSavedOnMap: 'See on the map', clearList: 'Clear list', confirmClear: 'Sure? Tap again to clear', copyFallback: 'Copy this link:',
     cityTitle: '{city}: where to eat, stay and what to do', siteTagline: 'A guide to restaurants, hotels and plans, with gluten-free options',
     cityDescriptionGf: 'Where to eat, stay and what to do in {city}: {n} places tried by Nonna a Tavola, with gluten-free notes.',
-    soon: 'Soon', legalNotice: 'Legal notice', privacy: 'Privacy', search: 'Search', searchPh: 'Search a place, city, area or cuisine…', searchNone: 'Nothing here. Try another word.', searchCity: 'City', close: 'Close', filters: 'Filter', cuisine: 'Cuisine', seating: 'Seating', price: 'Price', clearFilters: 'Clear filters', noResults: 'No places match these filters.', results: '{n} places',
+    gfCross: 'Cross-contamination possible: check with the venue.', gfCrossNote: 'Except at 100% gluten-free places, cross-contamination is possible.', soon: 'Soon', legalNotice: 'Legal notice', privacy: 'Privacy', search: 'Search', searchPh: 'Search a place, city, area or cuisine…', searchNone: 'Nothing here. Try another word.', searchCity: 'City', close: 'Close', filters: 'Filter', cuisine: 'Cuisine', seating: 'Seating', price: 'Price', clearFilters: 'Clear filters', noResults: 'No places match these filters.', results: '{n} places',
     prev: 'Previous', next: 'Next', photosLabel: 'Trip photos',
     quotes: 'Quotes', aboutAlt: 'Tinny, author of Nonna a Tavola', follow: 'Follow',
     notFound: 'Page not found', notFoundText: "This table doesn't exist… but plenty of others are waiting for you.", backHome: 'Back to the Tavolas',
@@ -75,7 +75,7 @@ const UI = {
     viewMine: 'Vedi la mia lista', seeSavedOnMap: 'Vedi sulla mappa', clearList: 'Svuota la lista', confirmClear: 'Sicuro? Tocca di nuovo per svuotare', copyFallback: 'Copia questo link:',
     cityTitle: '{city}: dove mangiare, dormire e cosa fare', siteTagline: 'Guida a ristoranti, hotel e piani, con opzioni senza glutine',
     cityDescriptionGf: 'Dove mangiare, dormire e cosa fare a {city}: {n} posti provati da Nonna a Tavola, con informazioni senza glutine.',
-    soon: 'Presto', legalNotice: 'Note legali', privacy: 'Privacy', search: 'Cerca', searchPh: 'Cerca un posto, città, quartiere o cucina…', searchNone: 'Niente qui. Prova con un’altra parola.', searchCity: 'Città', close: 'Chiudi', filters: 'Filtra', cuisine: 'Cucina', seating: 'Tavolo', price: 'Prezzo', clearFilters: 'Rimuovi filtri', noResults: 'Nessun posto corrisponde a questi filtri.', results: '{n} posti',
+    gfCross: 'Possibile contaminazione crociata: chiedi al locale.', gfCrossNote: 'Tranne nei posti 100% senza glutine, può esserci contaminazione crociata.', soon: 'Presto', legalNotice: 'Note legali', privacy: 'Privacy', search: 'Cerca', searchPh: 'Cerca un posto, città, quartiere o cucina…', searchNone: 'Niente qui. Prova con un’altra parola.', searchCity: 'Città', close: 'Chiudi', filters: 'Filtra', cuisine: 'Cucina', seating: 'Tavolo', price: 'Prezzo', clearFilters: 'Rimuovi filtri', noResults: 'Nessun posto corrisponde a questi filtri.', results: '{n} posti',
     prev: 'Precedente', next: 'Successiva', photosLabel: 'Foto del viaggio',
     quotes: 'Frasi', aboutAlt: 'Tinny, autrice di Nonna a Tavola', follow: 'Segui',
     notFound: 'Pagina non trovata', notFoundText: 'Questa tavola non esiste… ma ce ne sono tante altre che ti aspettano.', backHome: 'Torna alle Tavolas',
@@ -199,7 +199,7 @@ export const igHandle = (v: string) => {
 
 export const GF_LEVELS: { id: string; label: L3 }[] = [
   { id: 'opciones', label: { es: 'Con opciones sin gluten', en: 'Gluten-free options', it: 'Opzioni senza glutine' } },
-  { id: 'celiaco', label: { es: 'Seguro para celíacos', en: 'Celiac-safe', it: 'Sicuro per celiaci' } },
+  { id: 'celiaco', label: { es: 'Con protocolo para celíacos', en: 'Coeliac protocol', it: 'Con protocollo per celiaci' } },
   { id: '100', label: { es: '100% sin gluten', en: '100% gluten-free', it: '100% senza glutine' } },
 ];
 

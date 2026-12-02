@@ -82,11 +82,11 @@ content:
         options:
           values:
             - name: "opciones"
-              label: "Con opciones sin gluten"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
             - name: "celiaco"
-              label: "Seguro para celíacos (sin contaminación cruzada)"
+              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
-              label: "100% sin gluten"
+              label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
               label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
@@ -312,11 +312,11 @@ content:
         options:
           values:
             - name: "opciones"
-              label: "Con opciones sin gluten"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
             - name: "celiaco"
-              label: "Seguro para celíacos (sin contaminación cruzada)"
+              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
-              label: "100% sin gluten"
+              label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
               label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
@@ -542,11 +542,11 @@ content:
         options:
           values:
             - name: "opciones"
-              label: "Con opciones sin gluten"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
             - name: "celiaco"
-              label: "Seguro para celíacos (sin contaminación cruzada)"
+              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
-              label: "100% sin gluten"
+              label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
               label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
@@ -772,11 +772,11 @@ content:
         options:
           values:
             - name: "opciones"
-              label: "Con opciones sin gluten"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
             - name: "celiaco"
-              label: "Seguro para celíacos (sin contaminación cruzada)"
+              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
-              label: "100% sin gluten"
+              label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
               label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
@@ -1002,11 +1002,11 @@ content:
         options:
           values:
             - name: "opciones"
-              label: "Con opciones sin gluten"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
             - name: "celiaco"
-              label: "Seguro para celíacos (sin contaminación cruzada)"
+              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
-              label: "100% sin gluten"
+              label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
               label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
@@ -1232,11 +1232,11 @@ content:
         options:
           values:
             - name: "opciones"
-              label: "Con opciones sin gluten"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
             - name: "celiaco"
-              label: "Seguro para celíacos (sin contaminación cruzada)"
+              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
-              label: "100% sin gluten"
+              label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
               label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
@@ -1462,11 +1462,11 @@ content:
         options:
           values:
             - name: "opciones"
-              label: "Con opciones sin gluten"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
             - name: "celiaco"
-              label: "Seguro para celíacos (sin contaminación cruzada)"
+              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
-              label: "100% sin gluten"
+              label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
               label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
@@ -1692,11 +1692,11 @@ content:
         options:
           values:
             - name: "opciones"
-              label: "Con opciones sin gluten"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
             - name: "celiaco"
-              label: "Seguro para celíacos (sin contaminación cruzada)"
+              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
-              label: "100% sin gluten"
+              label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
               label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
@@ -1922,11 +1922,11 @@ content:
         options:
           values:
             - name: "opciones"
-              label: "Con opciones sin gluten"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
             - name: "celiaco"
-              label: "Seguro para celíacos (sin contaminación cruzada)"
+              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
-              label: "100% sin gluten"
+              label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
               label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
@@ -2152,11 +2152,11 @@ content:
         options:
           values:
             - name: "opciones"
-              label: "Con opciones sin gluten"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
             - name: "celiaco"
-              label: "Seguro para celíacos (sin contaminación cruzada)"
+              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
-              label: "100% sin gluten"
+              label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
               label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
@@ -2382,11 +2382,11 @@ content:
         options:
           values:
             - name: "opciones"
-              label: "Con opciones sin gluten"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
             - name: "celiaco"
-              label: "Seguro para celíacos (sin contaminación cruzada)"
+              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
-              label: "100% sin gluten"
+              label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
               label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
@@ -2612,11 +2612,11 @@ content:
         options:
           values:
             - name: "opciones"
-              label: "Con opciones sin gluten"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
             - name: "celiaco"
-              label: "Seguro para celíacos (sin contaminación cruzada)"
+              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
-              label: "100% sin gluten"
+              label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
               label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram
@@ -2842,11 +2842,11 @@ content:
         options:
           values:
             - name: "opciones"
-              label: "Con opciones sin gluten"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
             - name: "celiaco"
-              label: "Seguro para celíacos (sin contaminación cruzada)"
+              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
-              label: "100% sin gluten"
+              label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
               label: "Sin opciones / no lo sé (no mostrar etiqueta)"
       - name: instagram

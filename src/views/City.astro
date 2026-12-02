@@ -135,6 +135,7 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
             {f.opts.map((o) => (
               <label class="fchip"><input type="checkbox" value={o.v} /><span>{o.l}</span></label>
             ))}
+            {f.key === 'gf' && <p class="fnote">{t(lang, 'gfCrossNote')}</p>}
           </div>
         </details>
       ))}
@@ -159,6 +160,7 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
               <p class="zone">{l.data.zone}{l.data.zone && l.data.price && <span class="sep"> · </span>}{l.data.price && <span class="price" title={t(lang, 'price')}>{l.data.price}</span>}</p>
             )}
             {l.data.gf && <p class={`gfbadge gf-${l.data.gf}`}><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>{labelOf(GF_LEVELS, l.data.gf, lang)}</p>}
+            {l.data.gf && l.data.gf !== '100' && <p class="gfcross">{t(lang, 'gfCross')}</p>}
             {tagsOf(l).length > 0 && <p class="tags">{tagsOf(l).join(' · ')}</p>}
             <div class="desc">{l.html ? <Fragment set:html={l.html} /> : <l.Content />}</div>
             {l.curiosity && (

@@ -105,6 +105,7 @@ const usedSe = SEATING.filter((c) => places.some((p) => p.se.includes(c.id)));
             {q.opts.map((o, i) => (
               <label class="fchip"><input type={q.multi ? 'checkbox' : 'radio'} name={q.name} value={o.v} checked={!q.multi && o.v === '' && i === 0} /><span>{o.l}</span></label>
             ))}
+            {q.name === 'gf' && <p class="fnote">{t(lang, 'gfCrossNote')}</p>}
           </div>
         </fieldset>
       ))}
