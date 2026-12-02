@@ -199,7 +199,6 @@ export const igHandle = (v: string) => {
 
 export const GF_LEVELS: { id: string; label: L3 }[] = [
   { id: 'opciones', label: { es: 'Con opciones sin gluten', en: 'Gluten-free options', it: 'Opzioni senza glutine' } },
-  { id: 'celiaco', label: { es: 'Con protocolo para celíacos', en: 'Coeliac protocol', it: 'Con protocollo per celiaci' } },
   { id: '100', label: { es: '100% sin gluten', en: '100% gluten-free', it: '100% senza glutine' } },
 ];
 

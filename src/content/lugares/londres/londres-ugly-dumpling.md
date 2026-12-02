@@ -7,7 +7,7 @@ gallery:
 glutenFree: >-
   tienen dumplings sin gluten y sirven la comida en platos de otro color para
   evitar confusiones.
-gfLevel: celiaco
+gfLevel: opciones
 instagram: https://www.instagram.com/ugly.dumpling.uk/?hl=es
 cuisine:
   - china

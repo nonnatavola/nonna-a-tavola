@@ -83,8 +83,6 @@ content:
           values:
             - name: "opciones"
               label: "Con opciones sin gluten (puede haber contaminación cruzada)"
-            - name: "celiaco"
-              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
               label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
@@ -313,8 +311,6 @@ content:
           values:
             - name: "opciones"
               label: "Con opciones sin gluten (puede haber contaminación cruzada)"
-            - name: "celiaco"
-              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
               label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
@@ -543,8 +539,6 @@ content:
           values:
             - name: "opciones"
               label: "Con opciones sin gluten (puede haber contaminación cruzada)"
-            - name: "celiaco"
-              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
               label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
@@ -773,8 +767,6 @@ content:
           values:
             - name: "opciones"
               label: "Con opciones sin gluten (puede haber contaminación cruzada)"
-            - name: "celiaco"
-              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
               label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
@@ -1003,8 +995,6 @@ content:
           values:
             - name: "opciones"
               label: "Con opciones sin gluten (puede haber contaminación cruzada)"
-            - name: "celiaco"
-              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
               label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
@@ -1233,8 +1223,6 @@ content:
           values:
             - name: "opciones"
               label: "Con opciones sin gluten (puede haber contaminación cruzada)"
-            - name: "celiaco"
-              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
               label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
@@ -1463,8 +1451,6 @@ content:
           values:
             - name: "opciones"
               label: "Con opciones sin gluten (puede haber contaminación cruzada)"
-            - name: "celiaco"
-              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
               label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
@@ -1693,8 +1679,6 @@ content:
           values:
             - name: "opciones"
               label: "Con opciones sin gluten (puede haber contaminación cruzada)"
-            - name: "celiaco"
-              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
               label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
@@ -1923,8 +1907,6 @@ content:
           values:
             - name: "opciones"
               label: "Con opciones sin gluten (puede haber contaminación cruzada)"
-            - name: "celiaco"
-              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
               label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
@@ -2153,8 +2135,6 @@ content:
           values:
             - name: "opciones"
               label: "Con opciones sin gluten (puede haber contaminación cruzada)"
-            - name: "celiaco"
-              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
               label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
@@ -2383,8 +2363,6 @@ content:
           values:
             - name: "opciones"
               label: "Con opciones sin gluten (puede haber contaminación cruzada)"
-            - name: "celiaco"
-              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
               label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
@@ -2613,8 +2591,6 @@ content:
           values:
             - name: "opciones"
               label: "Con opciones sin gluten (puede haber contaminación cruzada)"
-            - name: "celiaco"
-              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
               label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"
@@ -2843,8 +2819,6 @@ content:
           values:
             - name: "opciones"
               label: "Con opciones sin gluten (puede haber contaminación cruzada)"
-            - name: "celiaco"
-              label: "Con protocolo para celíacos (puede haber contaminación cruzada)"
             - name: "100"
               label: "100% sin gluten (local sin gluten)"
             - name: "ninguno"

@@ -400,7 +400,6 @@ a:hover .gal img { transform: none; }
 
 /* Gluten-free badge */
 .place .gfbadge { display: inline-flex; align-items: center; gap: 6px; margin: 10px 0 0; padding: 5px 11px 5px 9px; border: 1px solid currentColor; border-radius: 999px; font: 500 12px/1 'Poppins', sans-serif; letter-spacing: .04em; color: #3d6b45; }
-.place .gfbadge.gf-celiaco { background: #eef5ef; }
 .place .gfbadge.gf-100 { background: #3d6b45; color: #fff; border-color: #3d6b45; }
 .place:target { outline: 2px solid var(--ink); outline-offset: 10px; }
 

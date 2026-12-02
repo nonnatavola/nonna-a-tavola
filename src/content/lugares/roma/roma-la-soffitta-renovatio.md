@@ -23,6 +23,6 @@ autofill: "-"
 order: 1
 hidden: false
 seating: []
-gfLevel: "celiaco"
+gfLevel: "opciones"
 ---
 Cocina romana y abruzzesa más pizzería napolitana, a dos pasos de la Ciudad del Vaticano: una casa de familia con cuatro generaciones detrás. Imprescindibles su pizza napolitana de cornicione alto y masa madre, la gricia, la trippa alla romana, el ossobuco con puré y el cartoccio de calamarcitos y calabacín fritos. La pastelería es propia, hecha por su pastelero.
