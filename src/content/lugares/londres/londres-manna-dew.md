@@ -1,20 +1,25 @@
 ---
-name: "Manna Dew"
-destino: londres
+name: Manna Dew
 category: mornings
-order: 1
-zone: ""
-image: "/media/londres/manna-dew.jpg"
-address: ""
-curiosity: "ganaron el Triple Gold de los FFFA 2025 y envían su bollería sin gluten de Londres a Estados Unidos."
-glutenFree: "obrador 100 % GF; publican hasta artículos sobre hábitos de seguridad para celíacos."
+image: /media/londres/manna-dew.jpg
 gallery:
   - /media/londres/manna-dew-2.jpg
-cuisine: ["pasteleria"]
-coords: "51.470546, -0.171921"
+curiosity: >-
+  ganaron el Triple Gold de los FFFA 2025 y envían su bollería sin gluten de
+  Londres a Estados Unidos.
+glutenFree: >-
+  obrador 100 % GF; publican hasta artículos sobre hábitos de seguridad para
+  celíacos.
+gfLevel: "100"
+instagram: https://www.instagram.com/mannadew.london/?hl=es
+cuisine:
+  - pasteleria
+coords: 51.470546, -0.171921
 geoStatus: osm
 autofill: "-"
-gfLevel: "100"
+order: 1
+hidden: false
+ambience: []
+seating: []
 ---
-
 Panadería 100 % sin gluten famosa por sus croissants y bollería premiados; también envían pedidos online y las reseñas dicen que llegan *"frescos, perfectamente empaquetados y con instrucciones para recalentarlos"*.
