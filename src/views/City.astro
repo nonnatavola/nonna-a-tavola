@@ -243,6 +243,15 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
       };
       box.addEventListener('change', apply);
       clear.addEventListener('click', () => { box.querySelectorAll<HTMLInputElement>('input:checked').forEach((i) => (i.checked = false)); apply(); });
+      // cerrar los desplegables al hacer scroll (un poco) o al tocar fuera
+      let openedAt = 0;
+      box.addEventListener('toggle', (e) => {
+        const d = e.target as HTMLDetailsElement;
+        if (d.open) { openedAt = window.scrollY; box.querySelectorAll<HTMLDetailsElement>('details[open]').forEach((o) => { if (o !== d) o.open = false; }); }
+      }, true);
+      window.addEventListener('scroll', () => {
+        if (Math.abs(window.scrollY - openedAt) > 80) box.querySelectorAll<HTMLDetailsElement>('details[open]').forEach((d) => (d.open = false));
+      }, { passive: true });
       // cerrar los desplegables al hacer clic fuera
       document.addEventListener('click', (e) => {
         box.querySelectorAll<HTMLDetailsElement>('details[open]').forEach((d) => { if (!d.contains(e.target as Node)) d.open = false; });

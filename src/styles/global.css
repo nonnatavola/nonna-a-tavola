@@ -366,7 +366,15 @@ a:hover .gal img { transform: none; }
 .place .ig:hover { color: var(--ink); text-decoration: underline; }
 .place .addr + .ig { margin-left: 18px; }
 .place > .ig:first-of-type:not(.addr + .ig) { margin-left: 0; }
-@media (max-width: 600px) { .fopts { position: fixed; left: 16px; right: 16px; top: auto; bottom: 16px; max-width: none; width: auto; } }
+@media (max-width: 600px) {
+  /* en el móvil, las opciones se abren justo debajo de la fila de filtros, a todo el ancho */
+  .filters { position: relative; }
+  .fgroup { position: static; }
+  .fopts { top: calc(100% + 8px); left: var(--pad); right: var(--pad); width: auto; max-width: none; padding: 12px; gap: 8px; }
+  .fchip span { padding: 8px 13px; font-size: 14px; }
+  .filters { gap: 8px; }
+  .fgroup summary { padding: 9px 13px; gap: 6px; font-size: 12px; letter-spacing: .07em; }
+}
 .fcount[hidden] { display: none; }
 
 /* Tavolas → countries submenu */
