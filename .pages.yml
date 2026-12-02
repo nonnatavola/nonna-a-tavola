@@ -3177,6 +3177,10 @@ content:
       - name: followLabel
         label: Texto sobre los enlaces a redes
         type: string
+      - name: datesLive
+        label: "Dates publicado"
+        type: boolean
+        description: "Desactivado: la página Dates muestra el aviso de «muy pronto». Actívalo cuando el campo Ambiente esté completo. Mientras tanto puedes probar la versión completa en nonnatavola.com/dates/#preview"
       - name: legalName
         label: "Aviso legal · Titular de la web"
         type: string

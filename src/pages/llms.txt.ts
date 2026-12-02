@@ -15,7 +15,7 @@ export async function GET() {
     '## Páginas principales',
     `- [Tavolas (todos los destinos)](${SITE}/)`,
     `- [Mapa con todos los sitios](${SITE}/mapa/)`,
-    `- [Dates: ideas para una cita según el momento, el ambiente y los gustos](${SITE}/dates/)`,
+    ...((settings as { datesLive?: boolean }).datesLive ? [`- [Dates: ideas para una cita según el momento, el ambiente y los gustos](${SITE}/dates/)`] : []),
     `- [Tinny's trips (diarios de viaje)](${SITE}/trips/)`,
     `- [Acerca de](${SITE}/acerca-de/)`,
     `- [Contacto](${SITE}/contacto/)`,

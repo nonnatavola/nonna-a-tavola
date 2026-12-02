@@ -6,6 +6,8 @@ import { AMBIENCE, CATEGORIES, CUISINES, GF_LEVELS, PRICES, SEATING, href, label
 import { gfIncludes } from '../lib/gf';
 import { sized } from '../lib/img';
 import { plain } from '../lib/seo';
+import { settings } from '../lib/i18n';
+const live = (settings as { datesLive?: boolean }).datesLive === true;
 
 const lang = langFromPath(Astro.url.pathname);
 const L = {
@@ -19,6 +21,7 @@ const L = {
     results: 'Vuestros sitios', count: '{n} sitios', none: 'Nada encaja con todo eso. Prueba a quitar alguna opción.',
     start: 'Elige al menos una opción y aquí aparecerán los sitios.', see: 'Ver ficha', stays: 'Y para dormir', reset: 'Empezar de nuevo',
     metaDesc: 'Ideas para una cita: restaurantes, bares y planes según el momento, el ambiente y lo que os gusta. Con opciones sin gluten.',
+    soon: 'Muy pronto', soonText: ['En unos días llega <b>Dates</b>: la forma más fácil de elegir dónde ir en una cita.', 'Cuéntanos cómo es —primera cita, en pareja, un aniversario o una escapada—, qué plan os apetece (tranquilo para hablar, animado, algo especial o informal), lo que os gusta (vino, cócteles, vistas, terraza…) y vuestro presupuesto. Te propondremos los sitios que mejor encajan, con los filtros de siempre: tipo de cocina, tipo de mesa y sin gluten.', 'Estamos terminando de afinar cada sitio para que las recomendaciones sean las buenas.'], soonCta: 'Mientras tanto, explora las Tavolas →',
   },
   en: {
     title: 'Dates', lead: 'Tell me what the date is like and I’ll tell you where to go. Tap whatever fits — everything else is optional.',
@@ -30,6 +33,7 @@ const L = {
     results: 'Your places', count: '{n} places', none: 'Nothing matches all of that. Try removing an option.',
     start: 'Pick at least one option and the places will appear here.', see: 'See place', stays: 'And somewhere to stay', reset: 'Start again',
     metaDesc: 'Date ideas: restaurants, bars and plans by occasion, vibe and what you both like. With gluten-free options.',
+    soon: 'Coming soon', soonText: ['In a few days we’re launching <b>Dates</b>: the easiest way to choose where to go on a date.', 'Tell us what it’s like — a first date, a couple, an anniversary or a getaway — the vibe you’re after (quiet to talk, lively, something special or casual), what you both like (wine, cocktails, views, a terrace…) and your budget. We’ll suggest the places that fit best, with the usual filters: cuisine, type of table and gluten-free.', 'We’re fine-tuning every place so the recommendations are spot on.'], soonCta: 'In the meantime, explore the Tavolas →',
   },
   it: {
     title: 'Dates', lead: 'Raccontami com’è l’appuntamento e ti dico dove andare. Tocca le opzioni giuste: il resto è facoltativo.',
@@ -41,6 +45,7 @@ const L = {
     results: 'I vostri posti', count: '{n} posti', none: 'Niente corrisponde a tutto questo. Prova a togliere un’opzione.',
     start: 'Scegli almeno un’opzione e qui appariranno i posti.', see: 'Vedi scheda', stays: 'E per dormire', reset: 'Ricomincia',
     metaDesc: 'Idee per un appuntamento: ristoranti, bar e piani per momento, atmosfera e gusti. Con opzioni senza glutine.',
+    soon: 'Prossimamente', soonText: ['Tra qualche giorno arriva <b>Dates</b>: il modo più facile per scegliere dove andare a un appuntamento.', 'Raccontaci com’è — primo appuntamento, in coppia, un anniversario o una fuga — che atmosfera cercate (tranquilla per parlare, vivace, qualcosa di speciale o informale), cosa vi piace (vino, cocktail, vista, terrazza…) e il vostro budget. Ti proporremo i posti più adatti, con i soliti filtri: cucina, tipo di tavolo e senza glutine.', 'Stiamo rifinendo ogni posto perché i consigli siano quelli giusti.'], soonCta: 'Nel frattempo, scopri le Tavolas →',
   },
 }[lang];
 
@@ -77,8 +82,16 @@ const questions = [
 const usedCu = CUISINES.filter((c) => places.some((p) => p.cu.includes(c.id)));
 const usedSe = SEATING.filter((c) => places.some((p) => p.se.includes(c.id)));
 ---
-<Base title={L.title} active="dates" description={L.metaDesc}>
-  <section class="dates">
+<Base title={L.title} active="dates" description={L.metaDesc} noindex={!live}>
+  {!live && (
+    <section class="dates dates-soon" data-soon>
+      <p class="soon-tag">{L.soon}</p>
+      <h1>{L.title}</h1>
+      {L.soonText.map((p) => <p set:html={p} />)}
+      <a class="soon-cta" href={href(lang, '/')}>{L.soonCta}</a>
+    </section>
+  )}
+  <section class="dates" data-live hidden={!live}>
     <header class="dates-head">
       <h1>{L.title}</h1>
       <p>{L.lead}</p>
@@ -241,6 +254,9 @@ const usedSe = SEATING.filter((c) => places.some((p) => p.se.includes(c.id)));
     }, true);
     addEventListener('scroll', () => { if (Math.abs(scrollY - openedAt) > 80) box.querySelectorAll<HTMLDetailsElement>('details[open]').forEach((d) => (d.open = false)); }, { passive: true });
     document.addEventListener('click', (e) => box.querySelectorAll<HTMLDetailsElement>('details[open]').forEach((d) => { if (!d.contains(e.target as Node)) d.open = false; }));
+    // Mientras Dates no está publicado, la versión completa se puede probar con #preview
+    const soon = document.querySelector<HTMLElement>('[data-soon]');
+    if (soon && location.hash === '#preview') { soon.hidden = true; document.querySelector<HTMLElement>('[data-live]')!.hidden = false; }
     run();
   </script>
 </Base>
