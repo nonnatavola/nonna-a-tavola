@@ -22,5 +22,6 @@ autofill: "-"
 order: 8
 hidden: false
 seating: []
+ambience: ["informal"]
 ---
 Bistró de barrio con aire francés que se define a sí mismo como *"salón de bem beber e bom comer"*: platos pequeños muy bien ejecutados, buena música y una carta de vinos notable. Lo que más se repite en reseñas son las empanadas de camarón, y la panna cotta.

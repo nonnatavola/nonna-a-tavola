@@ -19,6 +19,7 @@ autofill: "-"
 order: 1
 hidden: false
 seating: []
+ambience: ["informal", "especial"]
 ---
 Cocina mediterránea contemporánea, con pasión por el producto local y de temporada y menú que cambia con las estaciones. Está en la Guía Michelin 2026 y tiene Sol Repsol. Situado en el Hotel Rural Sant Ignasi, el más antiguo de la región, con raíces que se remontan al siglo XVIII, rodeado de naturaleza. Recomiendo el onglet de ternera con salsa de chalota confitada, hierbas y judías verdes y los ravioli de cigalas ¡Increíbles!
 

@@ -17,6 +17,7 @@ autofill: "-"
 order: 6
 hidden: false
 seating: []
+ambience: ["informal"]
 ---
 Obrador que hornea a diario pan, pizza, galletas, dulces y pastelería salada: cornetti, fagottini, trecce de hojaldre, crostate, muffins, brownies y pizza al taglio. Muy de barrio, muy de "pan de verdad".
 

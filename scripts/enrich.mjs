@@ -100,9 +100,17 @@ const SEATING_RULES = {
   'mesa-compartida': /\b(mesas? compartidas?|communal table|mesas? largas?|mesa comunal)/,
   'cocina-vista': /\b(cocina (abierta|a la vista|vista)|open kitchen|ves c[oó]mo cocinan)/,
 };
+const AMBIENCE_RULES = {
+  "romantico": /rom[aá]ntic|romantic|velas|candle|luz tenue|luces tenues|para una cita|en pareja|atardecer|puesta de sol|sunset/,
+  "intimo": /[ií]ntim|pocas mesas|apenas \w+ mesas|acogedor|cozy|cosy|recogid|peque[nñ]o local|local peque[nñ]o|diminut/,
+  "tranquilo": /tranquil|calma|sin prisa|relajad|silencios|para (hablar|charlar)|sosiego|apacible/,
+  "animado": /animad|bullicios[oa]|vibrante|siempre (lleno|a tope)|ambientaz|\bdj\b|m[uú]sica en directo|ruidos|festiv|ambientazo|lleno de gente|cola para/,
+  "informal": /informal|sin pretensiones|casual|de barrio|street food|para picar|desenfadad|tasca|taberna|bocadill|de pie|en la barra/,
+  "especial": /para celebrar(?! el a[nñ]o)|aniversario|ocasi[oó]n especial|michelin|men[uú] degustaci|tasting menu|alta cocina|capricho|lujo|elegante|sofisticad/,
+};
 function keywords(fm, body, city) {
   const cat = get(fm, 'category');
-  if (cat === 'stays' || cat === 'places') return { cuisine: [], seating: [] };
+  if (cat === 'stays' || cat === 'places') return { cuisine: [], seating: [], ambience: [] };
   const txt = (get(fm, 'name') + ' ' + get(fm, 'zone') + ' ' + body + ' ' + get(fm, 'curiosity')).toLowerCase();
   const cuisine = Object.entries(CUISINE_RULES).filter(([, re]) => re.test(txt)).map(([k]) => k);
   if (cat === 'gelato' && !cuisine.includes('helado')) cuisine.push('helado');
@@ -115,7 +123,8 @@ function keywords(fm, body, city) {
   }
   if (cat === 'vermut' && !cuisine.includes('vinos')) cuisine.push('vinos');
   const seating = Object.entries(SEATING_RULES).filter(([, re]) => re.test(txt)).map(([k]) => k);
-  return { cuisine, seating };
+  const ambience = Object.entries(AMBIENCE_RULES).filter(([, re]) => re.test(txt)).map(([k]) => k);
+  return { cuisine, seating, ambience };
 }
 
 // ---------- 2) OpenStreetMap ----------
@@ -352,6 +361,8 @@ async function autofill(file) {
     const seat = [...new Set([...arr(fm, 'seating'), ...kw.seating, ...(x.outdoor_seating === 'yes' ? ['terraza'] : [])])];
     if (cuis.length) fm = set(fm, 'cuisine', list(cuis));
     if (seat.length) fm = set(fm, 'seating', list(seat));
+    const amb = [...new Set([...arr(fm, 'ambience'), ...kw.ambience])];
+    if (amb.length) fm = set(fm, 'ambience', list(amb));
   }
   fm = set(fm, 'autofill', q(mapsUrl || '-'));
   write(file, fm, body);

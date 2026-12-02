@@ -15,6 +15,7 @@ coords: "-8.820052, 115.112004"
 geoStatus: osm
 autofill: "-"
 gfLevel: "opciones"
+ambience: ["tranquilo"]
 ---
 Café relajado de Bingin para un brunch largo, smoothies y café después de la playa. ⁠⁠
 

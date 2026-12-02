@@ -24,6 +24,7 @@ geoStatus: osm
 autofill: "-"
 order: 2
 hidden: false
+ambience: ["informal"]
 ---
 El bar-restaurante 10_11 del hotel Portrait de la familia Ferragamo (Lungarno Collection) se asoma a una plaza porticada de 2.800 m² con jardín y logia: cócteles de autor a la hora dorada, cocina italiana para compartir y un brunch dominical que se ha vuelto ritual. Premiado además como mejor desayuno de Italia en 2024 y 2025, así que sirve tanto para tu sección de desayunos como para la de copas.
 

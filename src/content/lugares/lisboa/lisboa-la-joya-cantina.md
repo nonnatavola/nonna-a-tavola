@@ -21,5 +21,6 @@ autofill: "-"
 order: 6
 hidden: false
 seating: []
+ambience: ["intimo", "animado", "informal", "especial"]
 ---
 Cantina de inspiración argentina diminuta y con mucho ambiente, donde la carta es corta pero todo está al detalle, más que platos, "mini-tapas de lujo". Imprescindibles la milanesa napolitana, las empanadas, el pulpo a la parrilla, los puerros asados en puré de almendra, la humita y, de postre, el flan con dulce de leche o los pancakes de dulce de leche.

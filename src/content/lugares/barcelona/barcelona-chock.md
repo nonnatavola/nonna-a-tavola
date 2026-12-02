@@ -20,5 +20,6 @@ order: 2
 hidden: false
 seating: []
 gfLevel: "100"
+ambience: ["informal"]
 ---
 Pastelería 100 % sin gluten, famosa por sus chökdonuts y la chocolatería; se definen como pastelería *"casual e hípster"*, con opciones veganas. Recomiendo las focaccias calientes, los cinnamon Rolls de cualquier sabor y las brookie.

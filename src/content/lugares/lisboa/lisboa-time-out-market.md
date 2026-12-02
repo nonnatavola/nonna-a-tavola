@@ -24,5 +24,6 @@ order: 5
 hidden: false
 seating: []
 gfLevel: "opciones"
+ambience: ["especial"]
 ---
 El food hall más famoso de la ciudad y la forma más rápida de probar lo mejor de Lisboa en una sola mesa: 26 restaurantes, 8 quioscos, 8 bares y 5 tiendas con bancos corridos en el centro. Hay puestos de chefs top (incluidos dos con tres estrellas Michelin), desde marisco y bifana hasta pastéis de nata y pasta.

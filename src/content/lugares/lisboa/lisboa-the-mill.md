@@ -20,5 +20,6 @@ autofill: "-"
 order: 3
 hidden: false
 gfLevel: "opciones"
+ambience: ["intimo"]
 ---
 Café luso-australiano abierto en 2016 que trajo a Lisboa el brunch estilo aussie: local pequeño, mesas comunales, cocina abierta y una ventana a la que asoma el tranvía. Imprescindibles los pancakes de arándanos, el avocado toast con huevos poché, los huevos con chouriço y la granola casera; los fines de semana sacan el Vegemite on toast, guiño a sus raíces.

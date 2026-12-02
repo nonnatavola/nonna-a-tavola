@@ -20,5 +20,6 @@ order: 1
 hidden: false
 seating: []
 gfLevel: "opciones"
+ambience: ["informal"]
 ---
 Marisquería desenfadada especializada en brasa y plancha, con carta inspirada en las tradiciones marineras de toda la costa española, imprescindibles: ensaladilla de txangurro, navajas, tortilla de patata con salsa de cabeza de gambas, bocadillo de sepia en pan de Viena y cualquier pescado del día!

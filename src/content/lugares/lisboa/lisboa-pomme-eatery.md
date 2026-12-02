@@ -22,5 +22,6 @@ order: 11
 hidden: false
 seating: []
 gfLevel: "opciones"
+ambience: ["informal"]
 ---
 Concepto de comida, vinos naturales y sidras, con producto local, de temporada y ecológico. Platos contemporáneos pensados para compartir, con opciones vegetarianas. Ambiente informal pero refinado.

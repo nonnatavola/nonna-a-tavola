@@ -14,6 +14,7 @@ cuisine: ["italiana", "helado"]
 coords: "51.462011, -0.113724"
 geoStatus: osm
 autofill: "-"
+ambience: ["animado", "informal"]
 ---
 
 Italiano independiente de barrio dentro del bullicioso Market Row de Brixton, con platos de pasta fresca artesanal, buen precio y mucho ambiente; también take away y delivery.

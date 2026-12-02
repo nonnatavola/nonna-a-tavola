@@ -23,5 +23,6 @@ order: 11
 hidden: false
 seating: []
 gfLevel: "opciones"
+ambience: ["informal", "especial"]
 ---
 La taberna romana por excelencia en pleno Trastevere, abierta desde 1910 y en la guía Michelin: cocina de toda la vida en un ambiente rústico con servicio impecable. Los imprescindibles son los Ravioli Mimosa (receta secreta premiada, ni carne ni pescado), la cacio e pepe, la carbonara y la amatriciana y los supplì y el carciofo para empezar.

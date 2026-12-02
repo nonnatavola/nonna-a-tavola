@@ -14,6 +14,7 @@ cuisine: ["cocteles"]
 coords: "45.476775, 9.217579"
 geoStatus: osm
 autofill: "-"
+ambience: ["informal"]
 ---
 
 El templo del aperitivo milanés y parada obligatoria aunque quede un poco a desmano del centro. Su trago es el Negroni Sbagliato® (marca registrada suya), servido en esa copa gigantesca que es ya icono de la ciudad, pero la carta tiene unos 400 cócteles y también hay cocina para picar y cenar. Ambiente de bar clásico de verdad: camareros de chaqueta blanca y luz cálida.

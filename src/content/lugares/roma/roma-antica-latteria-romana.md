@@ -23,5 +23,6 @@ autofill: "-"
 order: 12
 hidden: false
 gfLevel: "opciones"
+ambience: ["intimo", "informal"]
 ---
 Un cocktail bar diminuto entre Campo de' Fiori y Piazza Farnese donde entras por una copa y acabas cenando: mármol, madera, luz cálida y una barra hecha para quedarse horas. Imprescindibles el negroni de la casa, los maritozzini salados (burrata y anchoas, pulled pork con cebolla caramelizada)y el vitello tonnato.

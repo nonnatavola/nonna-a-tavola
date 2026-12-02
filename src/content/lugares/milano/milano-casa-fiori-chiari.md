@@ -22,5 +22,6 @@ order: 2
 hidden: false
 seating: []
 gfLevel: "opciones"
+ambience: ["informal", "especial"]
 ---
 Uno de los sitios de moda de Brera: ambiente elegante pero casual, luz cálida y clientela bastante mundana (algún vip incluido). Cocina italiana clásica muy cuidada con acento napolitano: pizza baja, fina y de las mejores de la zona según los clientes, fiori di zucca rellenos de ricotta con anchoas del Cantábrico y limón, tempura de calamares con salsa tártara, tortelli de calabaza y parmesano y bastante producto de mar.

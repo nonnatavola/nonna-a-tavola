@@ -13,6 +13,7 @@ cuisine: ["mexicana"]
 geoStatus: revisar
 autofill: "-"
 gfLevel: "opciones"
+ambience: ["informal"]
 ---
 Local desenfadado perfecto para cenas informales.
 

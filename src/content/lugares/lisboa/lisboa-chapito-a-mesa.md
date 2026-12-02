@@ -27,5 +27,6 @@ autofill: "-"
 order: 1
 hidden: false
 gfLevel: "opciones"
+ambience: ["intimo"]
 ---
 Cocina portuguesa tradicional con una de las mejores vistas de Lisboa, justo bajo las murallas del Castelo de São Jorge y con el Tejo a tus pies. Platos estrella: el arroz de polvo à Chapitô, el bacalhau à Conde da Guarda (brandada con espinacas, crumble de broa y tomate seco) y el lombo de atún braseado.

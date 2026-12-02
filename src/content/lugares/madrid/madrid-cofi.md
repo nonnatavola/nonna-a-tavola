@@ -17,5 +17,6 @@ autofill: "-"
 order: 3
 hidden: false
 seating: []
+ambience: ["intimo", "informal"]
 ---
 Café de especialidad en formato espresso bar pequeño y acogedor, con café y matcha como eje y dulces caseros. Es de los sitios que funcionan como punto de encuentro de barrio, una reseña lo resume perfecto: *"últimamente, siempre que me muevo de barrio en Madrid, cuando quedo con amigos o simplemente..."*,

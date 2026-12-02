@@ -26,5 +26,6 @@ autofill: "-"
 order: 4
 hidden: false
 seating: []
+ambience: ["romantico", "intimo", "informal"]
 ---
 Cocina mediterránea de producto en un barrio con alma, pensada para compartir: todo hecho a mano y desde cero, con platos sencillos que juegan al ingrediente en su mejor momento. El ambiente es íntimo, a la luz de las velas, y la carta de vinos es un punto fuerte gran selección de naturales y orgánicos de pequeños productores portugueses, más cócteles clásicos con un giro.

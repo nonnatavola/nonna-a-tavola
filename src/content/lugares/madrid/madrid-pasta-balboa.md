@@ -20,5 +20,6 @@ order: 18
 hidden: false
 seating: []
 gfLevel: "opciones"
+ambience: ["intimo", "informal"]
 ---
 Local pequeño y acogedor, de ambiente informal y muy agradable, con pasta fresca hecha a diario en variedades sin trigo: maíz, garbanzo y lenteja, además de pseudocereales. Cocina italiana del centro de Italia.

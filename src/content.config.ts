@@ -48,6 +48,7 @@ const lugares = defineCollection({
     price: z.string().nullish().transform((v) => v ?? ''),
     cuisine: z.array(z.string()).nullish().transform((v) => v ?? []),
     seating: z.array(z.string()).nullish().transform((v) => v ?? []),
+    ambience: z.array(z.string()).nullish().transform((v) => v ?? []),
     coords: z.string().nullish(),
     lat: coord,
     lng: coord,

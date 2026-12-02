@@ -19,5 +19,6 @@ order: 7
 hidden: false
 seating: []
 gfLevel: "opciones"
+ambience: ["informal"]
 ---
 La tasca portuguesa de manual: comedor sencillo, carta solo en portugués, cola de lisboetas en la puerta y raciones gigantescas pensadas para compartir. El plato estrella indiscutible es el bacalhau assado en aceite de oliva con patatas y garbanzos, seguido del bife de alho (filete al ajo) y las sardinas a la parrilla.

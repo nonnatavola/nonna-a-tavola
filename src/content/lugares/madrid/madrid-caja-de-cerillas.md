@@ -23,5 +23,6 @@ order: 15
 hidden: false
 seating: []
 gfLevel: "opciones"
+ambience: ["intimo", "especial"]
 ---
 Local de dimensiones reducidas, con apenas ocho mesas elegantemente vestidas y decorado con mucho gusto: *"todo invita a repetir"*. Cocina española, con casquería como una de sus señas, mesas redondas y ese perfil de sitio donde comen los locales y de joya por descubrir.

@@ -20,5 +20,6 @@ autofill: "-"
 hidden: false
 seating: []
 gfLevel: "opciones"
+ambience: ["informal"]
 ---
 El lado más desenfadado del chef Miquel Sánchez, donde la cocina mexicana se encuentra con el producto mediterráneo. Para compartir: tostada de ceviche verde, tacos de carnitas y cócteles como margarita o la paloma. ⁠Déjate aconsejar!

@@ -202,3 +202,12 @@ export const GF_LEVELS: { id: string; label: L3 }[] = [
   { id: 'celiaco', label: { es: 'Seguro para celíacos', en: 'Celiac-safe', it: 'Sicuro per celiaci' } },
   { id: '100', label: { es: '100% sin gluten', en: '100% gluten-free', it: '100% senza glutine' } },
 ];
+
+export const AMBIENCE: { id: string; label: L3 }[] = [
+  { id: 'romantico', label: { es: 'Romántico', en: 'Romantic', it: 'Romantico' } },
+  { id: 'intimo', label: { es: 'Íntimo', en: 'Intimate', it: 'Intimo' } },
+  { id: 'tranquilo', label: { es: 'Tranquilo', en: 'Quiet', it: 'Tranquillo' } },
+  { id: 'animado', label: { es: 'Animado', en: 'Lively', it: 'Vivace' } },
+  { id: 'informal', label: { es: 'Informal', en: 'Casual', it: 'Informale' } },
+  { id: 'especial', label: { es: 'Especial', en: 'Special occasion', it: 'Occasione speciale' } },
+];

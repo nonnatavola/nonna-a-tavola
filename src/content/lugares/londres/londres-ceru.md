@@ -18,5 +18,6 @@ hidden: false
 cuisine: []
 seating: []
 gfLevel: "opciones"
+ambience: ["intimo"]
 ---
 Cocina levantina (mediterráneo oriental) en platos para compartir, desde bandejas ligeras de mediodía hasta cenas largas, con ambiente muy acogedor y muy buena relación calidad-precio.

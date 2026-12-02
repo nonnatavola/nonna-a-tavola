@@ -23,5 +23,6 @@ autofill: "-"
 order: 3
 hidden: false
 gfLevel: "opciones"
+ambience: ["informal"]
 ---
 Cocina gallega honesta y de producto diario comprado directamente a los productores, en un espacio de dos alturas con barra para tapear y copa de vino. Imprescindibles: salpicón de bogavante, calderada de pescados y torrija con toffee, además de su carro de quesos.

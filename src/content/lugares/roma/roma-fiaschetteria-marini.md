@@ -22,5 +22,6 @@ autofill: "-"
 order: 8
 hidden: false
 gfLevel: "opciones"
+ambience: ["informal"]
 ---
 Osteria romana de las de verdad, con ambiente cálido e informal de taberna casera. La carbonara es el plato por el que va la gente, pero también triunfan las polpette (albóndigas), la *amatriciana* en rigatoni, la parmigiana de berenjena y las tartas caseras, todo acompañado de vinos naturales.

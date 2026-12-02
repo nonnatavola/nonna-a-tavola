@@ -22,5 +22,6 @@ order: 2
 hidden: false
 seating: []
 gfLevel: "opciones"
+ambience: ["informal"]
 ---
 Una tasca minúscula en Chiado que se ha convertido en peregrinaje gastronómico: carta escrita a diario en una pizarra según lo que llegue fresco del mercado, en formato petiscos para compartir. Recomiendo el picadinho de carapau, el braseado de atún, las navajas y las vieiras, con recetas regionales portuguesas.

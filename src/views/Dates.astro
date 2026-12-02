@@ -1,0 +1,246 @@
+---
+// Dates: unas preguntas rápidas sobre la cita y una lista de sitios ordenada por lo bien que encajan.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { AMBIENCE, CATEGORIES, CUISINES, GF_LEVELS, PRICES, SEATING, href, labelOf, langFromPath, placeCity, t, tr } from '../lib/i18n';
+import { gfIncludes } from '../lib/gf';
+import { sized } from '../lib/img';
+import { plain } from '../lib/seo';
+
+const lang = langFromPath(Astro.url.pathname);
+const L = {
+  es: {
+    title: 'Dates', lead: 'Cuéntame cómo es la cita y te digo dónde ir. Toca las opciones que encajen: el resto es opcional.',
+    city: 'Ciudad', anyCity: 'Cualquiera',
+    moment: 'Momento', moments: { primera: 'Primera cita', pareja: 'En pareja', aniversario: 'Aniversario o celebración', escapada: 'Escapada de casados' },
+    plan: 'Plan', plans: { tranquilo: 'Tranquilo, para hablar', animado: 'Animado', especial: 'Algo especial', informal: 'Informal' },
+    likes: 'Os gusta', likesList: { vino: 'Vino', cocteles: 'Cócteles', vistas: 'Vistas', terraza: 'Terraza', autor: 'Cocina de autor', dulce: 'Dulce y brunch' },
+    budget: 'Presupuesto', anyBudget: 'Da igual', gf: 'Sin gluten', anyGf: 'No hace falta',
+    results: 'Vuestros sitios', count: '{n} sitios', none: 'Nada encaja con todo eso. Prueba a quitar alguna opción.',
+    start: 'Elige al menos una opción y aquí aparecerán los sitios.', see: 'Ver ficha', stays: 'Y para dormir', reset: 'Empezar de nuevo',
+    metaDesc: 'Ideas para una cita: restaurantes, bares y planes según el momento, el ambiente y lo que os gusta. Con opciones sin gluten.',
+  },
+  en: {
+    title: 'Dates', lead: 'Tell me what the date is like and I’ll tell you where to go. Tap whatever fits — everything else is optional.',
+    city: 'City', anyCity: 'Any',
+    moment: 'Occasion', moments: { primera: 'First date', pareja: 'Couple', aniversario: 'Anniversary or celebration', escapada: 'Married couple’s getaway' },
+    plan: 'Vibe', plans: { tranquilo: 'Quiet, to talk', animado: 'Lively', especial: 'Something special', informal: 'Casual' },
+    likes: 'You both like', likesList: { vino: 'Wine', cocteles: 'Cocktails', vistas: 'Views', terraza: 'Terrace', autor: 'Chef’s cuisine', dulce: 'Sweet & brunch' },
+    budget: 'Budget', anyBudget: 'Any', gf: 'Gluten-free', anyGf: 'Not needed',
+    results: 'Your places', count: '{n} places', none: 'Nothing matches all of that. Try removing an option.',
+    start: 'Pick at least one option and the places will appear here.', see: 'See place', stays: 'And somewhere to stay', reset: 'Start again',
+    metaDesc: 'Date ideas: restaurants, bars and plans by occasion, vibe and what you both like. With gluten-free options.',
+  },
+  it: {
+    title: 'Dates', lead: 'Raccontami com’è l’appuntamento e ti dico dove andare. Tocca le opzioni giuste: il resto è facoltativo.',
+    city: 'Città', anyCity: 'Qualsiasi',
+    moment: 'Momento', moments: { primera: 'Primo appuntamento', pareja: 'In coppia', aniversario: 'Anniversario o festa', escapada: 'Fuga di coppia sposata' },
+    plan: 'Atmosfera', plans: { tranquilo: 'Tranquillo, per parlare', animado: 'Vivace', especial: 'Qualcosa di speciale', informal: 'Informale' },
+    likes: 'Vi piace', likesList: { vino: 'Vino', cocteles: 'Cocktail', vistas: 'Vista', terraza: 'Terrazza', autor: 'Cucina d’autore', dulce: 'Dolci e brunch' },
+    budget: 'Budget', anyBudget: 'Qualsiasi', gf: 'Senza glutine', anyGf: 'Non serve',
+    results: 'I vostri posti', count: '{n} posti', none: 'Niente corrisponde a tutto questo. Prova a togliere un’opzione.',
+    start: 'Scegli almeno un’opzione e qui appariranno i posti.', see: 'Vedi scheda', stays: 'E per dormire', reset: 'Ricomincia',
+    metaDesc: 'Idee per un appuntamento: ristoranti, bar e piani per momento, atmosfera e gusti. Con opzioni senza glutine.',
+  },
+}[lang];
+
+const destinos = (await getCollection('destinos', (d) => !d.data.hidden)).sort((a, b) => a.data.order - b.data.order);
+const lugares = await getCollection('lugares', (l) => !l.data.hidden && ['mornings', 'gelato', 'lunch-dinners', 'aperitivo', 'vermut', 'stays'].includes(l.data.category));
+const catLabel = Object.fromEntries(CATEGORIES.map((c) => [c.id, c.label]));
+const cityTitle = (slug: string) => { const d = destinos.find((x) => x.data.slug === slug); return d ? tr(lang, `destinos/${slug}`, 'title') ?? d.data.title : slug; };
+const places = lugares.flatMap((l) => {
+  const city = placeCity(l);
+  if (!destinos.some((d) => d.data.slug === city)) return [];
+  return [{
+    id: l.id, n: l.data.name, city, ct: cityTitle(city), cat: l.data.category, cl: catLabel[l.data.category] ?? l.data.category,
+    cu: l.data.cuisine, se: l.data.seating, am: l.data.ambience, gf: gfIncludes(l.data.gf), gfl: l.data.gf ? labelOf(GF_LEVELS, l.data.gf, lang) : '',
+    p: l.data.price, img: sized(l.data.image, 960), u: href(lang, `/tavolas/${city}/`) + '#' + l.id,
+    d: plain(tr(lang, `lugares/${l.id}`, 'description') ?? l.body ?? '', 170),
+  }];
+});
+const cities = destinos.filter((d) => places.some((p) => p.city === d.data.slug)).map((d) => ({ v: d.data.slug, l: cityTitle(d.data.slug) }));
+const labels = {
+  am: Object.fromEntries(AMBIENCE.map((a) => [a.id, a.label[lang]])),
+  cu: Object.fromEntries(CUISINES.map((a) => [a.id, a.label[lang]])),
+  se: Object.fromEntries(SEATING.map((a) => [a.id, a.label[lang]])),
+  likes: L.likesList, count: L.count, none: L.none, start: L.start, see: L.see,
+};
+const group = (name: string, title: string, opts: { v: string; l: string }[], multi = false) => ({ name, title, opts, multi });
+const questions = [
+  group('city', L.city, [{ v: '', l: L.anyCity }, ...cities]),
+  group('moment', L.moment, Object.entries(L.moments).map(([v, l]) => ({ v, l }))),
+  group('plan', L.plan, Object.entries(L.plans).map(([v, l]) => ({ v, l }))),
+  group('likes', L.likes, Object.entries(L.likesList).map(([v, l]) => ({ v, l })), true),
+  group('budget', L.budget, [{ v: '', l: L.anyBudget }, ...PRICES.slice(0, 3).map((p) => ({ v: p, l: p === '€€€' ? '€€€+' : p }))]),
+  group('gf', L.gf, [{ v: '', l: L.anyGf }, ...GF_LEVELS.map((g) => ({ v: g.id, l: g.label[lang] }))]),
+];
+const usedCu = CUISINES.filter((c) => places.some((p) => p.cu.includes(c.id)));
+const usedSe = SEATING.filter((c) => places.some((p) => p.se.includes(c.id)));
+---
+<Base title={L.title} active="dates" description={L.metaDesc}>
+  <section class="dates">
+    <header class="dates-head">
+      <h1>{L.title}</h1>
+      <p>{L.lead}</p>
+    </header>
+
+    <form class="dates-q" data-dates-form>
+      {questions.map((q) => (
+        <fieldset>
+          <legend>{q.title}</legend>
+          <div class="fopts-inline">
+            {q.opts.map((o, i) => (
+              <label class="fchip"><input type={q.multi ? 'checkbox' : 'radio'} name={q.name} value={o.v} checked={!q.multi && o.v === '' && i === 0} /><span>{o.l}</span></label>
+            ))}
+          </div>
+        </fieldset>
+      ))}
+      <button type="reset" class="fclear">{L.reset}</button>
+    </form>
+
+    <div class="dates-results" data-results hidden>
+      <div class="dates-bar">
+        <h2>{L.results} <span class="fresults" data-count></span></h2>
+        <div class="filters" data-filters>
+          {[
+            { key: 'cu', label: t(lang, 'cuisine'), opts: usedCu.map((c) => ({ v: c.id, l: c.label[lang] })) },
+            { key: 'se', label: t(lang, 'seating'), opts: usedSe.map((c) => ({ v: c.id, l: c.label[lang] })) },
+          ].map((f) => (
+            <details class="fgroup" data-key={f.key}>
+              <summary>{f.label}<span class="fcount" hidden></span></summary>
+              <div class="fopts">{f.opts.map((o) => <label class="fchip"><input type="checkbox" value={o.v} /><span>{o.l}</span></label>)}</div>
+            </details>
+          ))}
+        </div>
+      </div>
+      <ol class="dates-list" data-list></ol>
+      <h2 class="dates-stays" data-stays-title hidden>{L.stays}</h2>
+      <ol class="dates-list" data-stays></ol>
+    </div>
+    <p class="empty-state" data-start>{L.start}</p>
+    <button type="button" class="dates-jump" data-jump hidden></button>
+  </section>
+
+  <script type="application/json" id="dates-data" set:html={JSON.stringify({ places, labels })} />
+  <script>
+    type P = { id: string; n: string; city: string; ct: string; cat: string; cl: string; cu: string[]; se: string[]; am: string[]; gf: string[]; gfl: string; p: string; img?: string; u: string; d: string };
+    const { places, labels } = JSON.parse(document.getElementById('dates-data')!.textContent!) as { places: P[]; labels: any };
+    const form = document.querySelector<HTMLFormElement>('[data-dates-form]')!;
+    const out = document.querySelector<HTMLElement>('[data-results]')!;
+    const list = document.querySelector<HTMLElement>('[data-list]')!;
+    const staysList = document.querySelector<HTMLElement>('[data-stays]')!;
+    const staysTitle = document.querySelector<HTMLElement>('[data-stays-title]')!;
+    const start = document.querySelector<HTMLElement>('[data-start]')!;
+    const count = document.querySelector<HTMLElement>('[data-count]')!;
+    const box = document.querySelector<HTMLElement>('[data-filters]')!;
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+    const rank = (p: string) => (p ? p.length : 0);
+
+    // Pesos: cada respuesta suma puntos a los sitios que encajan (y guarda el motivo para enseñarlo)
+    const MOMENT: Record<string, Record<string, number>> = {
+      primera: { tranquilo: 2, informal: 1.5, intimo: 1, animado: 0.5, especial: -1, _drinks: 1.5 },
+      pareja: { romantico: 2, intimo: 1.5, especial: 1, tranquilo: 0.5 },
+      aniversario: { especial: 3, romantico: 2, intimo: 1, _views: 1.5, _autor: 1.5, informal: -1 },
+      escapada: { romantico: 1.5, especial: 1, intimo: 1, _views: 1.5 },
+    };
+    const PLAN: Record<string, Record<string, number>> = {
+      tranquilo: { tranquilo: 3, intimo: 1.5, animado: -2 },
+      animado: { animado: 3, informal: 1, tranquilo: -1 },
+      especial: { especial: 3, romantico: 1, _autor: 1.5 },
+      informal: { informal: 3, animado: 0.5, especial: -1.5 },
+    };
+    const has = (p: P, k: string) => {
+      if (k === '_drinks') return ['aperitivo', 'vermut'].includes(p.cat) || p.cu.some((c) => ['vinos', 'cocteles'].includes(c));
+      if (k === '_views') return p.se.some((s) => ['vistas', 'mar'].includes(s));
+      if (k === '_autor') return p.cu.includes('autor');
+      return p.am.includes(k);
+    };
+    const LIKE: Record<string, (p: P) => boolean> = {
+      vino: (p) => p.cu.includes('vinos') || p.cat === 'vermut',
+      cocteles: (p) => p.cu.includes('cocteles') || p.cat === 'aperitivo',
+      vistas: (p) => p.se.some((s) => ['vistas', 'mar'].includes(s)),
+      terraza: (p) => p.se.some((s) => ['terraza', 'aire-libre'].includes(s)),
+      autor: (p) => p.cu.includes('autor'),
+      dulce: (p) => ['mornings', 'gelato'].includes(p.cat) || p.cu.some((c) => ['pasteleria', 'brunch', 'helado'].includes(c)),
+    };
+    const reasonOf = (k: string) => (k.startsWith('_') ? { _drinks: labels.likes.cocteles, _views: labels.likes.vistas, _autor: labels.likes.autor }[k] : labels.am[k]);
+
+    function score(p: P, a: Record<string, any>) {
+      let s = 0;
+      const why = new Set<string>();
+      for (const table of [a.moment && MOMENT[a.moment], a.plan && PLAN[a.plan]]) {
+        if (!table) continue;
+        for (const [k, w] of Object.entries(table)) if (has(p, k)) { s += w; if (w > 0) why.add(reasonOf(k)); }
+      }
+      for (const l of a.likes) if (LIKE[l]?.(p)) { s += 2; why.add(labels.likes[l]); }
+      if (a.budget && p.p) s += rank(p.p) <= rank(a.budget) || (a.budget === '€€€' && rank(p.p) >= 3) ? 0.5 : -3;
+      if (p.gfl) why.add(p.gfl);
+      return { s, why: [...why].filter(Boolean).slice(0, 4) };
+    }
+    const card = (p: P, why: string[]) => `
+      <li class="date-card" data-cu="${p.cu.join(' ')}" data-se="${p.se.join(' ')}">
+        <a href="${esc(p.u)}" class="ph">${p.img ? `<img src="${esc(p.img)}" alt="${esc(p.n)}" loading="lazy">` : ''}</a>
+        <div>
+          <p class="meta">${esc(p.ct)} · ${esc(p.cl)}${p.p ? ' · ' + esc(p.p) : ''}</p>
+          <h3><a href="${esc(p.u)}">${esc(p.n)}</a></h3>
+          ${why.length ? `<p class="why">${why.map(esc).join(' · ')}</p>` : ''}
+          <p class="desc">${esc(p.d)}</p>
+          <a class="see" href="${esc(p.u)}">${esc(labels.see)} →</a>
+        </div>
+      </li>`;
+
+    function run() {
+      const f = new FormData(form);
+      const a = { city: f.get('city') || '', moment: f.get('moment') || '', plan: f.get('plan') || '', likes: f.getAll('likes') as string[], budget: f.get('budget') || '', gf: f.get('gf') || '' };
+      const touched = a.moment || a.plan || a.likes.length || a.budget || a.gf || a.city;
+      out.hidden = !touched; start.hidden = !!touched;
+      if (!touched) return;
+      const pool = places.filter((p) => (!a.city || p.city === a.city) && (!a.gf || p.gf.includes(a.gf as string)));
+      const scored = pool.filter((p) => p.cat !== 'stays').map((p) => ({ p, ...score(p, a) }));
+      // con preguntas de gusto, solo los que suman; si solo hay ciudad/presupuesto/gluten, todos
+      const picky = a.moment || a.plan || a.likes.length;
+      const top = scored.filter((x) => (picky ? x.s > 0 : x.s >= 0)).sort((x, y) => y.s - x.s || x.p.n.localeCompare(y.p.n)).slice(0, 40);
+      list.innerHTML = top.length ? top.map((x) => card(x.p, x.why)).join('') : `<li class="empty-state">${esc(labels.none)}</li>`;
+      // escapada: también alojamientos
+      const stays = a.moment === 'escapada' ? pool.filter((p) => p.cat === 'stays').map((p) => ({ p, ...score(p, a) })).sort((x, y) => y.s - x.s).slice(0, 8) : [];
+      staysTitle.hidden = !stays.length;
+      staysList.innerHTML = stays.map((x) => card(x.p, x.why)).join('');
+      applyFilters();
+      updateJump();
+    }
+    function applyFilters() {
+      const sel: Record<string, string[]> = {};
+      box.querySelectorAll<HTMLElement>('.fgroup').forEach((g) => {
+        const v = [...g.querySelectorAll<HTMLInputElement>('input:checked')].map((i) => i.value);
+        sel[g.dataset.key!] = v;
+        const c = g.querySelector<HTMLElement>('.fcount')!; c.textContent = String(v.length); c.hidden = !v.length;
+      });
+      let n = 0;
+      list.querySelectorAll<HTMLElement>('.date-card').forEach((el) => {
+        const ok = Object.entries(sel).every(([k, v]) => !v.length || v.some((x) => (el.dataset[k] || '').split(' ').includes(x)));
+        el.hidden = !ok; if (ok) n++;
+      });
+      count.textContent = labels.count.replace('{n}', String(n));
+    }
+    // En el móvil, un botón flotante para bajar a los resultados mientras respondes
+    const jump = document.querySelector<HTMLButtonElement>('[data-jump]')!;
+    function updateJump() {
+      const below = !out.hidden && out.getBoundingClientRect().top > innerHeight - 40;
+      jump.hidden = !below || innerWidth > 860;
+      jump.textContent = count.textContent + ' ↓';
+    }
+    jump.addEventListener('click', () => out.scrollIntoView({ behavior: 'smooth' }));
+    addEventListener('scroll', updateJump, { passive: true });
+    form.addEventListener('change', run);
+    form.addEventListener('reset', () => setTimeout(run));
+    box.addEventListener('change', applyFilters);
+    let openedAt = 0;
+    box.addEventListener('toggle', (e) => {
+      const d = e.target as HTMLDetailsElement;
+      if (d.open) { openedAt = scrollY; box.querySelectorAll<HTMLDetailsElement>('details[open]').forEach((o) => { if (o !== d) o.open = false; }); }
+    }, true);
+    addEventListener('scroll', () => { if (Math.abs(scrollY - openedAt) > 80) box.querySelectorAll<HTMLDetailsElement>('details[open]').forEach((d) => (d.open = false)); }, { passive: true });
+    document.addEventListener('click', (e) => box.querySelectorAll<HTMLDetailsElement>('details[open]').forEach((d) => { if (!d.contains(e.target as Node)) d.open = false; }));
+    run();
+  </script>
+</Base>

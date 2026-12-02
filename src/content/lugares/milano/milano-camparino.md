@@ -19,5 +19,6 @@ geoStatus: osm
 autofill: "-"
 order: 3
 hidden: false
+ambience: ["informal"]
 ---
 El aperitivo milanés en su forma original, desde 1915. Decoración liberty, mosaicos, hierro forjado y barra de pie donde se pide de toda la vida el Campari Seltz, perfectamente frío, rojo y burbujeante. También está el Campari Shakerato, el único cóctel de un solo ingrediente. Tres espacios: el Bar di Passo y su terraza en la planta baja (desayuno, comida, aperitivo y cena), la Sala Spiritello en el primero, y la Sala Gaspare Campari en los antiguos almacenes del sótano, solo con reserva.

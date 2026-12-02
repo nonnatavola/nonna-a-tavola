@@ -25,5 +25,6 @@ order: 11
 hidden: false
 seating: []
 gfLevel: "opciones"
+ambience: ["especial"]
 ---
 barbacoa japonesa al carbón, especializado en wagyu y ternera de Kobe, con cocina popular japonesa de producto premium. El espacio es el concepto: once mesas-barbacoa de fabricación propia repartidas en dos salas contiguas, donde tú mismo asas sobre el carbón. Son tajantes con la prensa: *"agradecemos todas las solicitudes, pero no hacemos este tipo de colaboraciones"*.

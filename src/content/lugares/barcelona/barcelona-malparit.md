@@ -25,5 +25,6 @@ autofill: "-"
 order: 8
 hidden: false
 gfLevel: "opciones"
+ambience: ["informal"]
 ---
 El local "más gamberro" del Grupo No Hay Mañana, con cocina catalana tradicional de producto y toque contemporáneo. Funciona en dos registros: tapeo desenfadado en barra o experiencia gastronómica de alto nivel en mesa. Platos de la carta: ostra de Normandía N3 al natural, anchoa del Cantábrico "00", boquerones en vinagre, gilda triple, atún con foie y sus croquetas, que venden como *"las croquetas favoritas de tu abuela aunque no te lo admita"*.
