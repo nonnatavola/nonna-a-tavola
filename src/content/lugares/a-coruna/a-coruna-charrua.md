@@ -4,7 +4,6 @@ category: lunch-dinners
 image: /media/a-coruna/charrua.jpg
 gallery:
   - /media/a-coruna/charrua-2.jpg
-  - /media/a-coruna/charrua-3.jpg
 curiosity: >-
   nació de un asado improvisado en la terraza de un piso de 10 m² en A Coruña,
   donde su fundador uruguayo, Ignacio Juanvelz, cocinó para unos amigos sobre la

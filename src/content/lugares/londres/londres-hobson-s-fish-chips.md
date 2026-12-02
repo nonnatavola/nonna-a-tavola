@@ -2,8 +2,6 @@
 name: Hobson's Fish & Chips
 category: lunch-dinners
 image: /media/londres/hobson-s-fish-chips.jpg
-gallery:
-  - /media/londres/hobson-s-fish-chips-2.jpg
 curiosity: >-
   un cliente no celíaco escribió que prefiere el rebozado sin gluten al normal y
   tienen hasta cerveza sin gluten para acompañar.

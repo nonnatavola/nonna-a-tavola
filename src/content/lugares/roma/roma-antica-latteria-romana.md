@@ -4,7 +4,6 @@ category: lunch-dinners
 image: /media/roma/antica-latteria-romana.jpg
 gallery:
   - /media/1c1cea87-2bb7-4ac2-8152-2b095d20d6ff-jpg.avif
-  - /media/gallery-tumbler.jpg
 curiosity: >-
   el local era una antigua latteria romana las lecherías de barrio donde se
   vendía leche, queso y se comía rápido y de ahí viene el nombre y el espíritu

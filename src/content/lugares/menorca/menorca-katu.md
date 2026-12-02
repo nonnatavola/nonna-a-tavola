@@ -3,7 +3,6 @@ name: Katú
 category: lunch-dinners
 image: /media/igexport-dr2rtxfdaqk-3.jpg
 gallery:
-  - /media/barra-y-sala.jpg
   - /media/igexport-dr2rtxfdaqk.jpg
 curiosity: >
   Katú significa «gato» en tzeltal, lengua de Chiapas, y conecta así con su

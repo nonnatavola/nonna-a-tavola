@@ -2,8 +2,6 @@
 name: Do Norte
 category: mornings
 image: /media/oporto/do-norte.jpg
-gallery:
-  - /media/oporto/do-norte-2.jpg
 curiosity: >-
   es un negocio familiar abierto en 2019. Tienen un segundo sitio en Oporto del
   mismo grupo, así que las guías de brunch de la ciudad los listan dos veces. El

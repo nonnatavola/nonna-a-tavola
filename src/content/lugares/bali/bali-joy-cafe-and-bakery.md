@@ -3,7 +3,6 @@ name: Joy café & bakery
 category: mornings
 image: /media/imgdownloader-f2f508bc.jpeg
 gallery:
-  - /media/imgdownloader-aee7eb75.webp
   - /media/imgdownloader-c18e4d0f.webp
 curiosity: >-
   Joy no es solo su nombre: el equipo lo presenta como su filosofía, una

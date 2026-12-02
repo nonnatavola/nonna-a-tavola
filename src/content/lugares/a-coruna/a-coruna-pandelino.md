@@ -2,8 +2,6 @@
 name: Pandelino
 category: mornings
 image: /media/a-coruna/pandelino.jpg
-gallery:
-  - /media/a-coruna/pandelino-2.jpg
 curiosity: >-
   el modelo es poco habitual y muy bonito de contar: en lugar de hornearlo todo
   ellos, funcionan como escaparate de obradores pequeños de la zona, vas a
