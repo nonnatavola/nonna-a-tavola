@@ -159,8 +159,6 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
             {(l.data.zone || l.data.price) && (
               <p class="zone">{l.data.zone}{l.data.zone && l.data.price && <span class="sep"> · </span>}{l.data.price && <span class="price" title={t(lang, 'price')}>{l.data.price}</span>}</p>
             )}
-            {l.data.gf && <p class={`gfbadge gf-${l.data.gf}`}><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>{labelOf(GF_LEVELS, l.data.gf, lang)}</p>}
-            {l.data.gf && l.data.gf !== '100' && <p class="gfcross">{t(lang, 'gfCross')}</p>}
             {tagsOf(l).length > 0 && <p class="tags">{tagsOf(l).join(' · ')}</p>}
             <div class="desc">{l.html ? <Fragment set:html={l.html} /> : <l.Content />}</div>
             {l.curiosity && (
@@ -169,8 +167,11 @@ const maps = (q: string, name: string) => 'https://www.google.com/maps/search/?a
                 <div set:html={l.curiosity} />
               </details>
             )}
-            {l.glutenFree && (
-              <p class="gf"><b>{t(lang, 'glutenFree')} · </b><Fragment set:html={l.glutenFree} /></p>
+            {(l.glutenFree || l.data.gf) && (
+              <div class={`gf${l.data.gf === '100' ? ' gf-100' : ''}`}>
+                <p><b>{l.data.gf ? labelOf(GF_LEVELS, l.data.gf, lang) : t(lang, 'glutenFree')}{l.glutenFree && ' · '}</b>{l.glutenFree && <Fragment set:html={l.glutenFree} />}</p>
+                {l.data.gf && l.data.gf !== '100' && <p class="gfcross">{t(lang, 'gfCross')}</p>}
+              </div>
             )}
             {g.id !== 'places' || l.data.address ? (
               <a class="addr" href={maps(l.data.address, l.data.name)} target="_blank" rel="noopener">

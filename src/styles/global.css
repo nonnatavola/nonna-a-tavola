@@ -399,8 +399,6 @@ a:hover .gal img { transform: none; }
 .site-footer .tagline { margin: 0; color: var(--ink); font: 300 clamp(20px, 1.7vw, 28px)/1.35 var(--head); letter-spacing: .02em; max-width: 34ch; }
 
 /* Gluten-free badge */
-.place .gfbadge { display: inline-flex; align-items: center; gap: 6px; margin: 10px 0 0; padding: 5px 11px 5px 9px; border: 1px solid currentColor; border-radius: 999px; font: 500 12px/1 'Poppins', sans-serif; letter-spacing: .04em; color: #3d6b45; }
-.place .gfbadge.gf-100 { background: #3d6b45; color: #fff; border-color: #3d6b45; }
 .place:target { outline: 2px solid var(--ink); outline-offset: 10px; }
 
 /* Search */
@@ -477,5 +475,8 @@ dialog.search::backdrop { background: rgba(20,20,20,.35); }
 .dates-soon .soon-tag { display: inline-block; padding: 6px 12px; border: 1px solid var(--ink); border-radius: 999px; font: 500 12px/1 'Poppins', sans-serif; letter-spacing: .12em; text-transform: uppercase; margin: 0; }
 .soon-cta { display: inline-block; margin-top: 14px; font: 400 15px/1.3 var(--head); letter-spacing: .12em; text-transform: uppercase; }
 .soon-pill { display: inline-block; margin-left: 8px; padding: 3px 7px; border: 1px solid currentColor; border-radius: 999px; font: 500 9px/1 'Poppins', sans-serif; letter-spacing: .08em; vertical-align: 3px; }
-.place .gfcross { margin: 6px 0 0; font-size: 13px; color: var(--muted); font-style: italic; }
+.gf p { margin: 0; }
+.gf .gfcross { margin-top: 6px; font-size: 13px; color: var(--muted); font-style: italic; }
+.gf.gf-100 { background: #3d6b45; color: #fff; }
+.gf.gf-100 b { color: #fff; }
 .fnote { flex-basis: 100%; margin: 4px 2px 0; font-size: 13px; line-height: 1.4; color: var(--muted); }
