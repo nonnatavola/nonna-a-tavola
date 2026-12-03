@@ -16,3 +16,9 @@ export function sized(src: string | undefined, w: 480 | 960 | 1600 = 480) {
   const v = variant(src, w);
   return exists(v) ? v : src;
 }
+/** Imagen para compartir (1200×630 JPG), o la original si no existe */
+export function ogImage(src?: string) {
+  if (!src || !src.startsWith('/media/')) return src;
+  const v = src.replace(/^\/media\//, '/_img/og/').replace(/\.[^./]+$/, '') + '.jpg';
+  return exists(v) ? v : src;
+}

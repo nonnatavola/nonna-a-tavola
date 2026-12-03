@@ -15,6 +15,14 @@ async function work() {
     const src = path.join(SRC, f);
     const base = path.join(OUT, f.replace(/\.[^.]+$/, ''));
     const mtime = fs.statSync(src).mtimeMs;
+    // imagen para compartir (WhatsApp, Instagram, Facebook…): JPG 1200×630 recortado
+    const og = path.join(OUT, 'og', f.replace(/\.[^.]+$/, '') + '.jpg');
+    if (!fs.existsSync(og) || fs.statSync(og).mtimeMs < mtime) {
+      try {
+        fs.mkdirSync(path.dirname(og), { recursive: true });
+        await sharp(src, { failOn: 'none' }).rotate().resize(1200, 630, { fit: 'cover', position: 'attention' }).flatten({ background: '#ffffff' }).jpeg({ quality: 80, mozjpeg: true }).toFile(og);
+      } catch (e) { console.warn('Sin imagen para compartir', f, e.message); }
+    }
     const done = WIDTHS.every((w) => fs.existsSync(`${base}-${w}.webp`) && fs.statSync(`${base}-${w}.webp`).mtimeMs >= mtime);
     if (done) { skipped++; continue; }
     try {

@@ -1,6 +1,6 @@
 // Índice del buscador (uno por idioma): ciudades y sitios con sus palabras clave.
 import { getCollection } from 'astro:content';
-import { CATEGORIES, CUISINES, SEATING, GF_LEVELS, href, labelOf, placeCity, tr, type Lang } from './i18n';
+import { CATEGORIES, CUISINES, SEATING, GF_LEVELS, href, labelOf, placeCity, placeUrl, tr, type Lang } from './i18n';
 import { sized } from './img';
 
 export async function searchIndex(lang: Lang) {
@@ -20,7 +20,7 @@ export async function searchIndex(lang: Lang) {
       l.data.gf ? 'gluten sin gluten gluten-free senza glutine celiaco celíaco gf' : '',
       l.data.zone, country(d), l.data.price,
     ].filter(Boolean).join(' ');
-    return [{ t: 'p', n: l.data.name, s: `${cityTitle(d)} · ${catLabel[l.data.category] ?? l.data.category}`, k, u: href(lang, `/tavolas/${d.data.slug}/`) + '#' + l.id, i: sized(l.data.image) }];
+    return [{ t: 'p', n: l.data.name, s: `${cityTitle(d)} · ${catLabel[l.data.category] ?? l.data.category}`, k, u: placeUrl(lang, l), i: sized(l.data.image) }];
   });
   return new Response(JSON.stringify([...cities, ...places]), { headers: { 'Content-Type': 'application/json' } });
 }

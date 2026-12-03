@@ -2,6 +2,7 @@
 // Dates: unas preguntas rápidas sobre la cita y una lista de sitios ordenada por lo bien que encajan.
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import { placeUrl } from '../lib/i18n';
 import { AMBIENCE, CATEGORIES, CUISINES, GF_LEVELS, PRICES, SEATING, href, labelOf, langFromPath, placeCity, t, tr } from '../lib/i18n';
 import { gfIncludes } from '../lib/gf';
 import { sized } from '../lib/img';
@@ -59,7 +60,7 @@ const places = lugares.flatMap((l) => {
   return [{
     id: l.id, n: l.data.name, city, ct: cityTitle(city), cat: l.data.category, cl: catLabel[l.data.category] ?? l.data.category,
     cu: l.data.cuisine, se: l.data.seating, am: l.data.ambience, gf: gfIncludes(l.data.gf), gfl: l.data.gf ? labelOf(GF_LEVELS, l.data.gf, lang) : '',
-    p: l.data.price, img: sized(l.data.image, 960), u: href(lang, `/tavolas/${city}/`) + '#' + l.id,
+    p: l.data.price, img: sized(l.data.image, 960), u: placeUrl(lang, l),
     d: plain(tr(lang, `lugares/${l.id}`, 'description') ?? l.body ?? '', 170),
   }];
 });

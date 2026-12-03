@@ -1,4 +1,5 @@
 ---
+import { placeUrl } from '../lib/i18n';
 import { sized } from '../lib/img';
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
@@ -22,7 +23,7 @@ const places = lugares
       city: city.data.slug,
       ct: tr(lang, `destinos/${city.data.slug}`, 'title') ?? city.data.title,
       img: sized(l.data.image),
-      url: href(lang, `/tavolas/${city.data.slug}/`) + '#' + l.id,
+      url: placeUrl(lang, l),
       lat: l.data.lat,
       lng: l.data.lng,
     };

@@ -1,0 +1,65 @@
+---
+// Página propia de cada sitio: para compartirla (con foto y descripción) y para Google.
+import { render, type CollectionEntry } from 'astro:content';
+import { marked } from 'marked';
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import PlaceCard from '../components/PlaceCard.astro';
+import ShareButton from '../components/ShareButton.astro';
+import { abs, inLang, plain, publisher, schemaType } from '../lib/seo';
+import { CATEGORIES, CUISINES, GF_LEVELS, href, igHandle, labelOf, langFromPath, placeUrl, slugify, t, tr } from '../lib/i18n';
+import { ogImage } from '../lib/img';
+
+interface Props { lugar: CollectionEntry<'lugares'>; destino: CollectionEntry<'destinos'> }
+const { lugar, destino } = Astro.props;
+const lang = langFromPath(Astro.url.pathname);
+const d = destino.data;
+const cityTitle = tr(lang, `destinos/${d.slug}`, 'title') ?? d.title;
+const country = tr(lang, `destinos/${d.slug}`, 'country') ?? d.country;
+const k = `lugares/${lugar.id}`;
+const inline = (s: string) => marked.parseInline(s) as string;
+const l = {
+  ...lugar,
+  Content: (await render(lugar)).Content,
+  html: tr(lang, k, 'description') as string | undefined,
+  curiosity: (tr(lang, k, 'curiosity') as string | undefined) ?? (lugar.data.curiosity ? inline(lugar.data.curiosity) : ''),
+  glutenFree: (tr(lang, k, 'glutenFree') as string | undefined) ?? (lugar.data.glutenFree ? inline(lugar.data.glutenFree) : ''),
+};
+const cat = CATEGORIES.find((c) => c.id === lugar.data.category);
+const gfLabel = lugar.data.gf ? labelOf(GF_LEVELS, lugar.data.gf, lang) : '';
+// Descripción para Google y para la vista previa al compartir (WhatsApp, Instagram…)
+const desc = [gfLabel && `${gfLabel}.`, plain(l.html ?? lugar.body ?? '', 150)].filter(Boolean).join(' ');
+const cityUrl = href(lang, `/tavolas/${d.slug}/`);
+const jsonld = [{
+  '@context': 'https://schema.org',
+  '@type': schemaType(lugar.data.category),
+  name: lugar.data.name,
+  url: abs(placeUrl(lang, lugar)),
+  inLanguage: inLang(lang),
+  description: plain(l.html ?? lugar.body ?? ''),
+  ...(lugar.data.image ? { image: [lugar.data.image, ...lugar.data.gallery].map(abs) } : {}),
+  ...(lugar.data.address ? { address: { '@type': 'PostalAddress', streetAddress: lugar.data.address, addressLocality: d.title, ...(d.country ? { addressCountry: d.country } : {}) } } : {}),
+  ...(typeof lugar.data.lat === 'number' ? { geo: { '@type': 'GeoCoordinates', latitude: lugar.data.lat, longitude: lugar.data.lng } } : {}),
+  ...(lugar.data.gf ? { amenityFeature: { '@type': 'LocationFeatureSpecification', name: gfLabel, value: true } } : {}),
+  ...(lugar.data.price ? { priceRange: lugar.data.price } : {}),
+  ...(lugar.data.cuisine.length && !['stays', 'places'].includes(lugar.data.category) ? { servesCuisine: lugar.data.cuisine.map((c) => labelOf(CUISINES, c, lang)) } : {}),
+  ...(igHandle(lugar.data.instagram) ? { sameAs: [`https://www.instagram.com/${igHandle(lugar.data.instagram)}/`] } : {}),
+  isPartOf: { '@type': 'CollectionPage', url: abs(cityUrl) },
+  publisher: publisher(),
+}];
+---
+<Base title={`${lugar.data.name} · ${cityTitle}`} description={desc} image={ogImage(lugar.data.image)} active="tavolas" ogType="article" jsonld={jsonld}>
+  <Breadcrumbs items={[
+    { label: t(lang, 'tavolas'), href: href(lang, '/') },
+    ...(country ? [{ label: country, href: href(lang, '/') + '#' + slugify(d.country) }] : []),
+    { label: cityTitle, href: cityUrl },
+    { label: lugar.data.name },
+  ]} />
+  <div class="place-page">
+    <PlaceCard l={l} catLabel={cat?.label ?? ''} city={d} cityTitle={cityTitle} full />
+    <div class="place-actions">
+      <ShareButton url={placeUrl(lang, lugar)} title={`${lugar.data.name} · ${cityTitle}`} text={plain(l.html ?? lugar.body ?? '', 120)} label />
+    </div>
+    <a class="more-in" href={cityUrl + '#' + lugar.id}>← {t(lang, 'moreIn', { city: cityTitle })}</a>
+  </div>
+</Base>

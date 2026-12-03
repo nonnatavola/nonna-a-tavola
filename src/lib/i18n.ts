@@ -21,7 +21,7 @@ const UI = {
     tripsIntro: 'Mis viajes, con fotos, planes y las mesas donde me senté.', tripsSoon: 'Muy pronto, los diarios de viaje.',
     tripsDescription: 'Diarios de viaje de Tinny: fotos, planes y los sitios donde comió en cada ciudad.',
     seeTrip: 'Ver viaje', tripPhotos: 'El viaje en fotos', whereIAte: 'Dónde comí y dormí', fullGuide: 'Guía completa de {city}',
-    saved: 'Guardados', save: 'Guardar', unsave: 'Quitar de guardados', savedIntro: 'Los sitios que has guardado con el corazón. Se guardan en este navegador.',
+    share: 'Compartir', copied: 'Enlace copiado', moreIn: 'Más sitios en {city}', saved: 'Guardados', save: 'Guardar', unsave: 'Quitar de guardados', savedIntro: 'Los sitios que has guardado con el corazón. Se guardan en este navegador.',
     savedEmpty: 'Todavía no has guardado ningún sitio. Pulsa el corazón de cualquier restaurante, hotel o plan para tenerlo aquí.',
     shareList: 'Compartir mi lista', linkCopied: 'Enlace copiado', sharedIntro: 'Una lista compartida contigo.', saveAll: 'Guardar todos en mi lista',
     viewMine: 'Ver mi lista', seeSavedOnMap: 'Ver en el mapa', clearList: 'Vaciar lista', confirmClear: '¿Seguro? Pulsa otra vez para vaciar', copyFallback: 'Copia este enlace:',
@@ -45,7 +45,7 @@ const UI = {
     tripsIntro: 'My trips, with photos, plans and the tables I sat at.', tripsSoon: 'Travel diaries coming soon.',
     tripsDescription: "Tinny's travel diaries: photos, plans and the places she ate in each city.",
     seeTrip: 'See the trip', tripPhotos: 'The trip in photos', whereIAte: 'Where I ate and stayed', fullGuide: 'Full guide to {city}',
-    saved: 'Saved', save: 'Save', unsave: 'Remove from saved', savedIntro: 'The places you saved with the heart. They are kept in this browser.',
+    share: 'Share', copied: 'Link copied', moreIn: 'More places in {city}', saved: 'Saved', save: 'Save', unsave: 'Remove from saved', savedIntro: 'The places you saved with the heart. They are kept in this browser.',
     savedEmpty: "You haven't saved any places yet. Tap the heart on any restaurant, hotel or plan to keep it here.",
     shareList: 'Share my list', linkCopied: 'Link copied', sharedIntro: 'A list shared with you.', saveAll: 'Save all to my list',
     viewMine: 'See my list', seeSavedOnMap: 'See on the map', clearList: 'Clear list', confirmClear: 'Sure? Tap again to clear', copyFallback: 'Copy this link:',
@@ -69,7 +69,7 @@ const UI = {
     tripsIntro: 'I miei viaggi, con foto, piani e le tavole a cui mi sono seduta.', tripsSoon: 'Presto i diari di viaggio.',
     tripsDescription: 'I diari di viaggio di Tinny: foto, piani e i posti dove ha mangiato in ogni città.',
     seeTrip: 'Vedi il viaggio', tripPhotos: 'Il viaggio in foto', whereIAte: 'Dove ho mangiato e dormito', fullGuide: 'Guida completa di {city}',
-    saved: 'Salvati', save: 'Salva', unsave: 'Rimuovi dai salvati', savedIntro: 'I posti che hai salvato con il cuore. Restano salvati in questo browser.',
+    share: 'Condividi', copied: 'Link copiato', moreIn: 'Altri posti a {city}', saved: 'Salvati', save: 'Salva', unsave: 'Rimuovi dai salvati', savedIntro: 'I posti che hai salvato con il cuore. Restano salvati in questo browser.',
     savedEmpty: 'Non hai ancora salvato nessun posto. Tocca il cuore di un ristorante, hotel o piano per ritrovarlo qui.',
     shareList: 'Condividi la mia lista', linkCopied: 'Link copiato', sharedIntro: 'Una lista condivisa con te.', saveAll: 'Salva tutti nella mia lista',
     viewMine: 'Vedi la mia lista', seeSavedOnMap: 'Vedi sulla mappa', clearList: 'Svuota la lista', confirmClear: 'Sicuro? Tocca di nuovo per svuotare', copyFallback: 'Copia questo link:',
@@ -122,6 +122,13 @@ export const refSlug = (v: string) => (v || '').split('/').pop()!.replace(/\.(md
 /** A place's city is the folder it lives in (src/content/lugares/<city>/...). */
 export const placeCity = (entry: { filePath?: string; data: { destino?: string } }) =>
   entry.filePath?.match(/lugares\/([^/]+)\//)?.[1] ?? refSlug(entry.data.destino ?? '');
+/** Dirección propia de cada sitio: /tavolas/<ciudad>/<sitio>/ */
+export const placeSlug = (entry: { id: string; filePath?: string; data: { destino?: string } }) => {
+  const city = placeCity(entry);
+  return entry.id.startsWith(city + '-') ? entry.id.slice(city.length + 1) : entry.id;
+};
+export const placeUrl = (lang: Lang, entry: { id: string; filePath?: string; data: { destino?: string } }) =>
+  href(lang, `/tavolas/${placeCity(entry)}/${placeSlug(entry)}/`);
 
 // ---------- automatic content translations ----------
 type Tr = Record<string, Record<string, unknown>>;

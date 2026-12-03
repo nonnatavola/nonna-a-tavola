@@ -492,3 +492,26 @@ dialog.search::backdrop { background: rgba(20,20,20,.35); }
     radial-gradient(35% 30% at 60% 20%, hsl(calc(var(--h) + 20) 60% 88%), transparent 70%); }
 .soon-label { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font: 400 clamp(15px, 1.2vw, 19px)/1 var(--head); letter-spacing: .3em; text-transform: uppercase; text-shadow: 0 1px 14px rgba(0,0,0,.35); background: rgba(0,0,0,.08); }
 .city-card.is-soon h3 { color: var(--muted); }
+
+/* Compartir */
+.share-btn { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.92); color: var(--ink); cursor: pointer; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+.media .share-btn { position: absolute; z-index: 3; top: 12px; right: 64px; }
+.share-btn.with-label { width: auto; border-radius: 999px; padding: 0 18px; gap: 8px; display: inline-flex; font: 400 14px/1 var(--head); letter-spacing: .1em; text-transform: uppercase; }
+.toast { position: fixed; z-index: 40; left: 50%; bottom: 24px; transform: translateX(-50%); padding: 12px 20px; border-radius: 999px; background: var(--ink); color: var(--paper); font-size: 15px; box-shadow: 0 10px 30px -8px rgba(0,0,0,.4); }
+.toast[hidden] { display: none; }
+.place h3 a { text-decoration: none; color: inherit; }
+.place h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+/* Página de un sitio */
+.place-page { max-width: 1120px; padding: clamp(10px, 2vw, 30px) 0 0; }
+@media (min-width: 900px) {
+  .place-full { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(32px, 4vw, 64px); align-items: start; }
+  .place-full > .media { grid-column: 1; grid-row: 1 / span 30; position: sticky; top: 24px; }
+  .place-full > :not(.media) { grid-column: 2; }
+  .place-full .place-title { margin-top: 0; }
+}
+.place-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 28px; }
+.place-actions .share-btn { box-shadow: none; border: 1px solid var(--ink); background: none; }
+.place-full .place-title { font: 300 clamp(30px, 3vw, 46px)/1.15 var(--head); letter-spacing: .04em; margin: 22px 0 6px; }
+.place-full .desc { font-size: 18px; }
+.more-in { display: inline-block; margin-top: 36px; font: 400 14px/1.3 var(--head); letter-spacing: .12em; text-transform: uppercase; }
+@media (max-width: 860px) { .place-page { padding-left: var(--pad); padding-right: var(--pad); } }

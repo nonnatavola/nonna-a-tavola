@@ -62,6 +62,7 @@ const subOpen = active === 'tavolas';
   <meta property="og:locale" content={ogLocale(lang)} />
   {LANGS.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={ogLocale(l)} />)}
   {image && <meta property="og:image" content={new URL(image, Astro.site).href} />}
+  {image?.startsWith('/_img/og/') && <><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /></>}
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="sitemap" href="/sitemap-index.xml" />
   {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
@@ -254,6 +255,26 @@ const subOpen = active === 'tavolas';
         list.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) dlg.close(); });
       }
     }
+  </script>
+  <div class="toast" role="status" aria-live="polite" data-toast hidden>{t(lang, 'copied')}</div>
+  <script>
+    // Compartir: en el móvil abre el menú de compartir del sistema (WhatsApp, Instagram…);
+    // en el ordenador copia el enlace y avisa.
+    document.addEventListener('click', async (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>('[data-share]');
+      if (!b) return;
+      e.preventDefault();
+      const url = b.dataset.share!, title = b.dataset.shareTitle || document.title, text = b.dataset.shareText || '';
+      if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+        try { await navigator.share({ title, text: text ? `${title} — ${text}` : title, url }); } catch {}
+        return;
+      }
+      try { await navigator.clipboard.writeText(url); } catch {
+        const i = document.createElement('input'); i.value = url; document.body.append(i); i.select(); document.execCommand('copy'); i.remove();
+      }
+      const toast = document.querySelector<HTMLElement>('[data-toast]')!;
+      toast.hidden = false; clearTimeout((toast as any)._t); (toast as any)._t = setTimeout(() => (toast.hidden = true), 2200);
+    });
   </script>
 </body>
 </html>
