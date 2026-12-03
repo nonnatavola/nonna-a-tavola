@@ -58,7 +58,7 @@ const jsonld = [{
   <div class="place-page">
     <PlaceCard l={l} catLabel={cat?.label ?? ''} city={d} cityTitle={cityTitle} full />
     <div class="place-actions">
-      <ShareButton url={placeUrl(lang, lugar)} title={`${lugar.data.name} · ${cityTitle}`} text={plain(l.html ?? lugar.body ?? '', 120)} label />
+      <ShareButton url={placeUrl(lang, lugar)} title={`${lugar.data.name} · ${cityTitle}`} text={plain(l.html ?? lugar.body ?? '', 120)} id={lugar.id} label />
     </div>
     <a class="more-in" href={cityUrl + '#' + lugar.id}>← {t(lang, 'moreIn', { city: cityTitle })}</a>
   </div>

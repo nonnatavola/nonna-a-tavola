@@ -21,7 +21,7 @@ const shareText = plain(l.html ?? l.body ?? '', 120);
   </div>
   <div class="place-head">
     {full ? <h1 class="place-title">{l.data.name}</h1> : <h3><a href={url}>{l.data.name}</a></h3>}
-    <ShareButton url={url} title={`${l.data.name} · ${cityTitle}`} text={shareText} />
+    <ShareButton url={url} title={`${l.data.name} · ${cityTitle}`} text={shareText} id={l.id} />
   </div>
   {(l.data.zone || l.data.price) && (
     <p class="zone">{l.data.zone}{l.data.zone && l.data.price && <span class="sep"> · </span>}{l.data.price && <span class="price" title={t(lang, 'price')}>{l.data.price}</span>}</p>

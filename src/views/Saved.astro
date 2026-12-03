@@ -26,7 +26,7 @@ const places = (await getCollection('lugares', (l) => !l.data.hidden))
   });
 const ui = {
   empty: t(lang, 'savedEmpty'), shared: t(lang, 'sharedIntro'), saveAll: t(lang, 'saveAll'), mine: t(lang, 'viewMine'),
-  copied: t(lang, 'linkCopied'), unsave: t(lang, 'unsave'), confirm: t(lang, 'confirmClear'), clear: t(lang, 'clearList'), fallback: t(lang, 'copyFallback'),
+  copied: t(lang, 'linkCopied'), sharedTitle: t(lang, 'sharedTitle'), sharedHint: t(lang, 'sharedHint'), unsave: t(lang, 'unsave'), confirm: t(lang, 'confirmClear'), clear: t(lang, 'clearList'), fallback: t(lang, 'copyFallback'),
 };
 ---
 <Base title={t(lang, 'saved')} active="guardados" description={t(lang, 'savedIntro')} noindex>
@@ -45,6 +45,11 @@ const ui = {
     </div>
   </section>
   <section class="wrap" id="saved-list" aria-live="polite"></section>
+  <section class="wrap shared-block" id="shared-block" hidden>
+    <header class="cat-head"><h2>{t(lang, 'sharedTitle')}</h2><p>{t(lang, 'sharedHint')}</p></header>
+    <div class="grid" id="shared-list"></div>
+    <button type="button" class="pill ghost" id="clear-shared">{t(lang, 'clearList')}</button>
+  </section>
 
   <script is:inline define:vars={{ places, ui }}>
     {
@@ -57,7 +62,23 @@ const ui = {
         return m ? decodeURIComponent(m[1]).split(',').filter((id) => byId.has(id)) : null;
       };
 
+      const sharedRead = () => { try { return JSON.parse(localStorage.getItem('nt-shared') || '[]'); } catch { return []; } };
+      const savedSet = () => new Set(window.ntSaved.read());
+      function renderShared() {
+        const ids = sharedIds() ? [] : sharedRead().filter((id) => byId.has(id));
+        $('shared-block').hidden = !ids.length;
+        const saved = savedSet();
+        $('shared-list').innerHTML = ids.map((id) => byId.get(id)).map((p) => `
+          <article class="place">
+            <div class="media">
+              <a href="${esc(p.url)}" class="ph${p.img ? '' : ' empty'}">${p.img ? `<img src="${esc(p.img)}" alt="${esc(p.n)}" loading="lazy">` : `<div><span>${esc(p.n)}</span><small>${esc(p.c)}</small></div>`}</a>
+              <button type="button" class="save-btn${saved.has(p.id) ? ' on' : ''}" data-save="${esc(p.id)}" aria-pressed="${saved.has(p.id)}" aria-label="${esc(p.n)}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.3 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3.1 1.6-1.9 3.1-3.1 5.2-3.1 3.5 0 5.4 3.5 4.1 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg></button>
+            </div>
+            <a class="saved-link" href="${esc(p.url)}"><h3>${esc(p.n)}</h3><p class="zone">${esc(p.ct)} · ${esc(p.c)}</p></a>
+          </article>`).join('');
+      }
       function render() {
+        renderShared();
         const shared = sharedIds();
         const ids = shared ?? window.ntSaved.read().filter((id) => byId.has(id));
         $('saved-tools').hidden = !!shared || !ids.length;
@@ -107,7 +128,9 @@ const ui = {
         window.ntSaved.write([...new Set([...mine, ...(sharedIds() || [])])]);
         location.hash = '';
       });
+      $('clear-shared').addEventListener('click', () => { localStorage.removeItem('nt-shared'); renderShared(); });
       document.addEventListener('nt-saved-change', render);
+      addEventListener('focus', renderShared);
       addEventListener('hashchange', render);
       render();
     }

@@ -264,6 +264,13 @@ const subOpen = active === 'tavolas';
       const b = (e.target as HTMLElement).closest<HTMLElement>('[data-share]');
       if (!b) return;
       e.preventDefault();
+      // recordar lo compartido para la sección «Compartidos» de Guardados
+      if (b.dataset.shareId) {
+        try {
+          const prev = JSON.parse(localStorage.getItem('nt-shared') || '[]').filter((x: string) => x !== b.dataset.shareId);
+          localStorage.setItem('nt-shared', JSON.stringify([b.dataset.shareId, ...prev].slice(0, 60)));
+        } catch {}
+      }
       const url = b.dataset.share!, title = b.dataset.shareTitle || document.title, text = b.dataset.shareText || '';
       if (navigator.share && matchMedia('(pointer: coarse)').matches) {
         try { await navigator.share({ title, text: text ? `${title} — ${text}` : title, url }); } catch {}
