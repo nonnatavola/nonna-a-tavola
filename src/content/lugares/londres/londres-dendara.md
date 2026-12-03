@@ -5,10 +5,8 @@ image: /media/londres/dendara.jpg
 gallery:
   - /media/londres/dendara-2.jpg
   - /media/londres/dendara-3.jpg
-curiosity: >-
-  lo describen como *"una panadería diminuta donde todo sabe sorprendentemente
-  indulgente"* pese a no llevar gluten, ni lácteos, ni azúcar refinado.
-glutenFree: obrador dedicado 100% sin gluten.
+curiosity: "Lo describen como *\"una panadería diminuta donde todo sabe sorprendentemente indulgente\"* pese a no llevar gluten, ni lácteos, ni azúcar refinado."
+glutenFree: "Obrador dedicado 100% sin gluten."
 instagram: https://www.instagram.com/dendara.uk/?hl=es
 cuisine:
   - vegetariana

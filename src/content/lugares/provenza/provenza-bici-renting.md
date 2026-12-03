@@ -6,7 +6,7 @@ order: 1
 zone: ""
 image: "/media/provenza/bici-renting.jpg"
 address: ""
-curiosity: "tienen tres tiendas repartidas por Provenza (Saint-Rémy, Vaison-la-Romaine y Bonnieux), así que puedes montarte una escapada de varios días saltando de una a otra."
+curiosity: "Tienen tres tiendas repartidas por Provenza (Saint-Rémy, Vaison-la-Romaine y Bonnieux), así que puedes montarte una escapada de varios días saltando de una a otra."
 glutenFree: ""
 geoStatus: notfound
 autofill: "-"

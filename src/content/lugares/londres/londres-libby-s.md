@@ -5,10 +5,8 @@ image: /media/londres/libby-s.jpg
 gallery:
   - /media/londres/libby-s-2.jpg
   - /media/londres/libby-s-3.jpg
-curiosity: >-
-  se definen como *"una panadería pequeña con un gran puñetazo de sabor"* y su
-  lema es "Always Gluten Free", además hay opciones sin azúcar.
-glutenFree: obrador dedicado multipremiado, de los más seguros de Londres.
+curiosity: "Se definen como *\"una panadería pequeña con un gran puñetazo de sabor\"* y su lema es \"Always Gluten Free\"; además, hay opciones sin azúcar."
+glutenFree: "Obrador dedicado multipremiado, de los más seguros de Londres."
 gfLevel: opciones
 instagram: https://www.instagram.com/libbyslondon/?hl=es
 cuisine:

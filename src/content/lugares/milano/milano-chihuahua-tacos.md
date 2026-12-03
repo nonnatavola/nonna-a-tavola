@@ -10,9 +10,7 @@ curiosity: >-
   Las tortillas llegan a diario desde un obrador de una familia mexicana en
   Umbría, que trabaja el maíz italiano con la técnica tradicional de la
   nixtamalización.
-glutenFree: |-
-  Los tacos son de maíz, aptos.
-  ⁠
+glutenFree: "Los tacos son de maíz, aptos."
 instagram: https://www.instagram.com/chihuahuatacos_/?hl=es
 cuisine:
   - mexicana
@@ -24,4 +22,5 @@ seating: []
 gfLevel: "opciones"
 ambience: ["informal"]
 ---
-Mexican bar informal donde los protagonistas son los tacos con tortillas artesanales de maíz. Entre sus propuestas están el taco del Pastore con cerdo y guacamole y el California con rib eye, además de margaritas, palomas y una selección de tequila y mezcal!
+
+Mexican bar informal donde los protagonistas son los tacos con tortillas artesanales de maíz. Entre sus propuestas están el taco del Pastore con cerdo y guacamole y el California con rib eye, además de margaritas, palomas y una selección de tequilas y mezcales.

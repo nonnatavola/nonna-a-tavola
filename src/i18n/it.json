@@ -11,7 +11,7 @@
  },
  "destinos/bali": {
   "_h": {
-   "title": "c75e1db83e33",
+   "title": "b882b5a4adc9",
    "country": "b609db89f09d",
    "quote": "50425b4ed4f9"
   },
@@ -53,7 +53,7 @@
   "_h": {
    "title": "1030b518d35e",
    "country": "f15ee8119973",
-   "quote": "0e349ad9111e"
+   "quote": "0356dc60ee3a"
   },
   "title": "Lisbona",
   "country": "Portogallo",
@@ -93,7 +93,7 @@
   "_h": {
    "title": "4c2094c480fa",
    "country": "2af03265336c",
-   "quote": "9969fd6f24cd"
+   "quote": "6ab67b15bb3f"
   },
   "title": "Milano",
   "country": "Italia",
@@ -130,7 +130,7 @@
  "lugares/a-coruna-a-mundina": {
   "_h": {
    "description": "24b23335cc81",
-   "curiosity": "35dfb7da368d",
+   "curiosity": "9793548e397b",
    "glutenFree": "729d963e8e22"
   },
   "description": "<p>Cucina galiziana genuina, con prodotti freschi acquistati ogni giorno direttamente dai produttori, in un locale su due piani con bancone dove gustare tapas e un bicchiere di vino. Da non perdere: salpicón di aragosta, calderada di pesce e torrija al caramello, oltre al loro carrello dei formaggi.</p>\n",
@@ -139,8 +139,8 @@
  },
  "lugares/a-coruna-a-taberna-de-cunqueiro": {
   "_h": {
-   "description": "f0e2721fd970",
-   "curiosity": "0231b364b35e",
+   "description": "96eafeef779f",
+   "curiosity": "11aa0e89c887",
    "glutenFree": "94aff745b810"
   },
   "description": "<p>Proprio nel cuore della Città Vecchia, a due passi da María Pita. Cucina tradizionale galiziana, casalinga e a base di prodotti freschi del mercato, con ingredienti di prima qualità e un’atmosfera accogliente che è un po’ il segreto del suo successo. Piatti da non perdere: il polpo (che tutte le recensioni indicano come il piatto forte del locale, servito con cachelos), l’empanada galiziana e i frutti di mare.</p>\n",
@@ -156,7 +156,7 @@
  "lugares/a-coruna-aperitivo-bonilla": {
   "_h": {
    "description": "eab5cb931c98",
-   "curiosity": "0540a48cd972"
+   "curiosity": "9ff500b1ca60"
   },
   "description": "<p>Un classico di La Coruña da gustare all’aperitivo, famoso per le sue patatine fritte croccanti, preparate ad Arteixo con olio d’oliva e sale marino. Le sue churrerías sono famose anche per i churros appena fatti con cioccolato.</p>\n",
   "curiosity": "Una delle sue iconiche lattine compare nel film “Parasite”, vincitore dell’Oscar come miglior film. "
@@ -180,8 +180,8 @@
  "lugares/a-coruna-charrua": {
   "_h": {
    "description": "208de1b808eb",
-   "curiosity": "3158a23dbae6",
-   "glutenFree": "68af76975095"
+   "curiosity": "23f698792e71",
+   "glutenFree": "03d7c130fba0"
   },
   "description": "<p>Grigliata alla uruguaiana, tagli di carne provenienti da diverse parti del mondo cotti alla brace, provolone fuso, verdure alla griglia, cuori di lattuga arrostiti con salsa Caesar e parmigiano, e un tagliere di formaggi galiziani (Da Josefa, Xirós, Galmesán...) che merita davvero una sosta.</p>\n",
   "curiosity": "È nato da un barbecue improvvisato sulla terrazza di un appartamento di 10 m² a La Coruña, dove il suo fondatore uruguaiano, Ignacio Juanvelz, ha cucinato per alcuni amici sul ferro da stiro perché non c’era un tavolo; qualcuno ha esclamato «grigliata alla charrúa, servita dal proprietario in persona» e il nome è rimasto. Oggi il progetto si è già espanso a Madrid.",
@@ -189,9 +189,9 @@
  },
  "lugares/a-coruna-churreria-bonilla-a-la-vista": {
   "_h": {
-   "description": "c427ad058cfd",
-   "curiosity": "e5eb9077bffd",
-   "glutenFree": "7f840116cd3d"
+   "description": "93a567a29c9a",
+   "curiosity": "1bc356dab9af",
+   "glutenFree": "febb39d857a9"
   },
   "description": "<p>I churros artigianali più famosi della Galizia, con cioccolata calda. È una tradizione locale per la colazione e la merenda fin dal 1932, con diversi locali di proprietà in città. E attenzione: proprio nello stesso locale c’è la confezione di patatine fritte più famosa di tutta la Spagna</p>\n",
   "curiosity": "La storia è fantastica. Nel 1932, a Ferrol, Salvador Bonilla lasciò la Marina e iniziò a preparare churros e patatine fritte con l’olio d’oliva; visto quanto costava all’epoca, tutti gli dissero che non sarebbe durata a lungo. Nel novembre del 1949 la famiglia si trasferì a La Coruña e aprì la churrería in via Orzán. Oggi la gestisce Fernando Bonilla, nipote di Salvador; il marchio è presente in decine di paesi, Oprah Winfrey ha inserito le sue patatine nella sua lista dei preferiti e Zara ha lanciato una collezione per bambini con loro, felpe, magliette e borse ispirate al design delle lattine. Da churrería di quartiere a icona mondiale senza cambiare la ricetta.",
@@ -208,7 +208,7 @@
  "lugares/a-coruna-mercado-de-san-agustin": {
   "_h": {
    "description": "0f341c971c61",
-   "curiosity": "b7c6da1f2e20"
+   "curiosity": "20a706d0dff1"
   },
   "description": "<p>Un mercato alimentare tradizionale e, allo stesso tempo, il posto più divertente dove mangiare a La Coruña: bancarelle di pesce e frutti di mare del mercato ittico, formaggi, panetterie storiche e un’area gastronomica dove gustare tapas e bere vino con i prodotti appena acquistati lì accanto.</p>\n",
   "curiosity": "La sua spettacolare copertura parabolica l'ha reso un simbolo della modernità di La Coruña degli anni '30. È stato progettato nel 1932 da Santiago Rey Pedreira e Antonio Tenreiro, i due architetti comunali che hanno plasmato la città del XX secolo. All’interno c’è ancora un panificio aperto nel 1941, subito dopo la Guerra Civile, che ormai è giunto alla terza generazione."
@@ -216,15 +216,15 @@
  "lugares/a-coruna-noa-boutique-hotel": {
   "_h": {
    "description": "8e809a3221d3",
-   "curiosity": "67157d4a6aa8"
+   "curiosity": "91280290823f"
   },
   "description": "<p>Si trova a 11 km da A Coruña e a 8 km dall'aeroporto, a 5 minuti a piedi dal castello di Santa Cruz (XVI secolo), con vista sulla ría. È presente nella Guida Michelin e ha ricevuto il Travellers' Choice di Tripadvisor 2025. Il messaggio è chiaro: «stacca la spina e goditi la filosofia slow in una riserva naturale».</p>\n",
   "curiosity": "Il concetto è presentato con un’ambizione insolita per un hotel di provincia: NOA vuole rappresentare «la Galizia urbana del XXI secolo, A Coruña come città cosmopolita in continuo movimento, senza perdere il carattere e l’identità galiziana». I tre pilastri della struttura sono il design, la gastronomia e il relax, e la definiscono come <em>«un viaggio attraverso i sensi</em>»."
  },
  "lugares/a-coruna-noro-plaza": {
   "_h": {
-   "description": "0094162b29b6",
-   "curiosity": "bdc2264d5beb"
+   "description": "a549a7609167",
+   "curiosity": "2abdcf3d0801"
   },
   "description": "<p>Un apartotel boutique con 12 appartamenti. La posizione è impareggiabile, a pochi metri da Plaza de María Pita, proprio in centro, con i principali musei e ristoranti della città raggiungibili a piedi. Gli appartamenti dispongono di cucina completa con isola, frigorifero, microonde e lavanderia.</p>\n",
   "curiosity": "Prima si chiamava \"Housingcoruña NORO PLAZA\" e poi si è riposizionato come marchio boutique. Il suo slogan lo descrive bene: <em>\"dettagli che ti fanno venire voglia di restare ancora un po'\"</em>. Il nome NORO deriva, ovviamente, dal nord-ovest, l'angolo atlantico."
@@ -232,7 +232,7 @@
  "lugares/a-coruna-o-cabo": {
   "_h": {
    "description": "f64d9203ebed",
-   "curiosity": "9d11bf18cb1b",
+   "curiosity": "02ca3a6c5219",
    "glutenFree": "d0bd3e45d517"
   },
   "description": "<p>Proprio vicinissimo alla Plaza de Lugo e vicino al porto. È il classico locale di sempre: cucina galiziana casalinga, pesce e frutti di mare freschi della ría, carni di qualità. Insignito di un “Solete” dalla Guida Repsol. Piatti da non perdere: la tortilla (è IL motivo per cui la gente ci va, la Repsol la segnala come raccomandazione della casa), i calamari, la croca e le capesante gratinate.</p>\n",
@@ -242,8 +242,8 @@
  "lugares/a-coruna-pandelino": {
   "_h": {
    "description": "253834bc51b4",
-   "curiosity": "281906350b31",
-   "glutenFree": "c290c393e4a5"
+   "curiosity": "d134e9c7da3d",
+   "glutenFree": "dd9d72a030e8"
   },
   "description": "<p>È una panetteria con due anime: appena entri c’è la zona vendita con pane artigianale, molti dei quali provenienti da laboratori vicini che li riforniscono, e poi la zona degustazione dove puoi sederti. Ampia varietà di pane d’autore, alle olive nere, alle olive verdi, al pomodoro essiccato... Oltre al pane e ai dolci, vendono biscotti decorati, succhi di frutta, latticini, prodotti salati e cesti regalo gourmet, con colazioni e cesti consegnati a domicilio.</p>\n",
   "curiosity": "Il modello è piuttosto insolito e molto interessante: invece di sfornare tutto da soli, fungono da vetrina per i piccoli laboratori della zona; vai da Pandelino e assaggi i pani di diverse panetterie galiziane tutti sullo stesso bancone.",
@@ -252,8 +252,8 @@
  "lugares/a-coruna-sicilia-in-bocca": {
   "_h": {
    "description": "10a0f487cef5",
-   "curiosity": "02f7d3fdf987",
-   "glutenFree": "1b8e0f2d2592"
+   "curiosity": "449be7559eeb",
+   "glutenFree": "4dc750cada2c"
   },
   "description": "<p>Locale spazioso e in centro. Pizza 100% napoletana cotta nel forno a legna da pizzaioli italiani, con il motto del locale: <em>\"100% cucina italiana, rispettiamo la tradizione in tutti i nostri piatti\"</em>.</p>\n<p>La migliore pizza della Galizia e la seconda migliore in Spagna secondo la classifica 50 Top Pizza 2025, con il marchio “Ristorante Eccellente” assegnato dalla stessa guida. Il quotidiano La Voz de Galicia le ha dedicato un intero articolo quando ha conquistato il secondo posto a livello nazionale.</p>\n<p>Uno dei piatti che spicca di più è la pizza fuori menu con impasto al nero di seppia: chiedi sempre quali sono le specialità fuori menu.</p>\n",
   "curiosity": "Hanno un food truck che si chiama MAGIOLINO, pronto a portare la loro pizza \"in ogni angolo della Spagna\"",
@@ -262,8 +262,8 @@
  "lugares/a-coruna-terreo": {
   "_h": {
    "description": "42094d077e19",
-   "curiosity": "566e0bfdcccd",
-   "glutenFree": "86a053f2acf4"
+   "curiosity": "0410ca0f6f69",
+   "glutenFree": "f683b7bd5b5f"
   },
   "description": "<p>Una cucina a base di prodotti freschi con un tocco informale e uno dei locali più amati della città: piatti a base di riso, pesce fresco dal mercato, carni, steak tartare con un tocco piccante e focaccia alle acciughe su formaggio di Arzúa. Dolci fatti in casa e una cantina ben curata.</p>\n",
   "curiosity": "È nella Guida Michelin, che sottolinea che puoi ordinare quasi tutto in mezza porzione: l'ideale per assaggiare un po' di tutto.",
@@ -272,22 +272,22 @@
  "lugares/a-coruna-the-mop-foundation": {
   "_h": {
    "description": "3a90a125a0d4",
-   "curiosity": "6716e53657f1"
+   "curiosity": "2b2eb2944c02"
   },
   "description": "<p>La tappa culturale imperdibile della città: un vecchio capannone industriale ristrutturato dall’architetta Elsa Urquijo e trasformato in uno spazio espositivo di altissimo livello. Il suo progetto ruota attorno a tre pilastri: A Coruña, la fotografia e la moda.</p>\n",
   "curiosity": "La Fondazione Marta Ortega Pérez è stata fondata nel 2022 e ha già portato a La Coruña mostre di Peter Lindbergh (2021), Steven Meisel (2022) e Helmut Newton (<em>Fact &amp; Fiction</em>). Il bello è che l’ingresso di solito è gratuito e le mostre sono temporanee, quindi ti conviene dare un’occhiata al programma prima di andarci."
  },
  "lugares/a-coruna-vintage-coffe": {
   "_h": {
-   "description": "73492d6cfe17"
+   "description": "59b602ce5c40"
   },
   "description": "<p>Negozio di moda vintage con articoli scelti con cura, accessori e vestiti pieni di personalità. Ha aperto nel 2011 ed è stato uno dei primi negozi specializzati in vintage della città. ⁠</p>\n"
  },
  "lugares/bali-alchemy": {
   "_h": {
    "description": "7934f4717ec9",
-   "curiosity": "825197e78a98",
-   "glutenFree": "f15305aa99d4"
+   "curiosity": "4ad103cd7bc1",
+   "glutenFree": "e11be1978429"
   },
   "description": "<p>Caffetteria 100% vegetale con bowls, insalate e piatti salutari in un locale dedicato anche al benessere e allo yoga.</p>\n",
   "curiosity": "Molti dei suoi piatti sono crudi: non vengono né cotti né riscaldati oltre i 43 °C. ⁠\n",
@@ -295,16 +295,16 @@
  },
  "lugares/bali-artisan": {
   "_h": {
-   "description": "52e9de6497f4",
-   "curiosity": "c6ae3381ab26"
+   "description": "64789c062ea1",
+   "curiosity": "fe86f286ae83"
   },
   "description": "<p>Panetteria e ristorante dove iniziare la giornata con prodotti a lievitazione naturale, brunch e caffè di qualità o concluderla con una cena più elaborata. ⁠⁠⁠⁠</p>\n",
   "curiosity": "Cambia carattere nel corso della giornata: dalla panetteria e dal brunch passa a servire piatti cucinati alla piastra, pesce e pasta fatta in casa la sera. ⁠"
  },
  "lugares/bali-bartolo": {
   "_h": {
-   "description": "f10972df136d",
-   "curiosity": "7f4191b3dda4",
+   "description": "8e0d0de5def9",
+   "curiosity": "eefeefdade10",
    "glutenFree": "767bcdd4a880"
   },
   "description": "<p>Bistrot e cocktail bar di ispirazione francese e italiana, perfetto per una cena con del vino, piatti da condividere e cocktail. ⁠⁠Vi consiglio di provare le gildas e lo steak tartare.</p>\n",
@@ -314,8 +314,8 @@
  "lugares/bali-fish-market": {
   "_h": {
    "description": "8e3ad0b3fddb",
-   "curiosity": "86d4e3ed57da",
-   "glutenFree": "b805dd3da23f"
+   "curiosity": "d1e43e0a83d4",
+   "glutenFree": "49a7a810f7dd"
   },
   "description": "<p>Ristorante di pesce fresco e sushi con influenze giapponesi e peruviane, cocktail e atmosfera tropicale. È importante prenotare, è sempre pieno e l'atmosfera è davvero fantastica.</p>\n",
   "curiosity": "La sua idea prende spunto dal Paia Fish Market delle Hawaii, fondato nel 1989, e lo combina con la cucina giapponese e peruviana. ⁠",
@@ -324,16 +324,16 @@
  "lugares/bali-fitzroy-resort-uluwatu": {
   "_h": {
    "description": "cff86d1c10e0",
-   "curiosity": "54b954f526d3"
+   "curiosity": "8ab50e1cff7c"
   },
   "description": "<p>Uno dei resort più spettacolari sulle scogliere di Uluwatu, con ville dotate di piscina privata e vista sull’Oceano Indiano. Pietra, legno e giardini tropicali.</p>\n<p>⁠</p>\n<p>⁠</p>\n",
   "curiosity": "Le Tropical Villas misurano 90 m² e dalla camera da letto si accede direttamente alla piscina e al giardino privato"
  },
  "lugares/bali-joy-cafe-and-bakery": {
   "_h": {
-   "description": "156204dd0b04",
-   "curiosity": "fd5aedb5d57a",
-   "glutenFree": "1b399fd0cb1b"
+   "description": "2eda8b2ffb3d",
+   "curiosity": "ffc97ed888ac",
+   "glutenFree": "1a091a22a5f8"
   },
   "description": "<p>Una caffetteria accogliente per una colazione tranquilla, con caffè, pasticcini appena sfornati e proposte per il brunch. ⁠⁠</p>\n",
   "curiosity": "Joy non è solo il suo nome: il team lo presenta come la propria filosofia, un invito a godersi i piccoli momenti della giornata. ⁠",
@@ -342,7 +342,7 @@
  "lugares/bali-kala": {
   "_h": {
    "description": "df05f52d8b60",
-   "curiosity": "d4553793afff"
+   "curiosity": "b93207e8116d"
   },
   "description": "<p>Se hai voglia di staccare un po’ dalla cucina mediterranea e dallo stile brunch, Kala è il posto giusto per te. Un ristorante di ispirazione greca dove condividere meze, polpo alla griglia e piatti cotti alla brace, accompagnati da vino e cocktail spettacolari.</p>\n<p>⁠⁠</p>\n",
   "curiosity": "È stato creato da un gruppo di amici che volevano un locale di quartiere dallo spirito greco, dove i pasti si protrassero tra chiacchiere e piatti da condividere. ⁠"
@@ -350,7 +350,7 @@
  "lugares/bali-la-terraza": {
   "_h": {
    "description": "037689f47105",
-   "curiosity": "b9b35c64256e",
+   "curiosity": "6960bd8bd775",
    "glutenFree": "849dc41bedc2"
   },
   "description": "<p>Un ristorante italiano sulla scogliera, con due terrazze affacciate sul mare, pizza, pasta fatta in casa e cocktail: l’ideale per cenare guardando il tramonto. ⁠⁠Le loro “Bowls” sono un must, insieme alle pizze (non senza glutine)</p>\n",
@@ -359,7 +359,7 @@
  },
  "lugares/bali-orama-bali": {
   "_h": {
-   "description": "434321546a09",
+   "description": "daed92b54007",
    "curiosity": "4f79ac6cae2d"
   },
   "description": "<p>Un intimo hotel boutique con sole cinque camere, nascosto sulla costa di Uluwatu, dal design minimalista, con tanta luce naturale e un ritmo rilassato. Si trova a due minuti a piedi da Suluban Beach e vicinissimo all’atmosfera da surfisti di Single Fin. ⁠</p>\n",
@@ -368,7 +368,7 @@
  "lugares/bali-ours": {
   "_h": {
    "description": "bf4ba6317177",
-   "curiosity": "0256d60c1afa",
+   "curiosity": "4c30023c02cb",
    "glutenFree": "9f5647f102e8"
   },
   "description": "<p>Da Ours ci sono brunch, burrata, pasta e cocktail, quindi è perfetto sia per iniziare la giornata senza fretta che per tornare dopo la spiaggia. ⁠Se ci andate a colazione, ti consiglio di provare le uova strapazzate con parmigiano e avocado; se invece ci andate a pranzo, da non perdere sono la pasta alla carbonara con tartufo (c’è anche l’opzione senza glutine) o l’hamburger di wagyu.</p>\n<p>⁠</p>\n",
@@ -378,16 +378,16 @@
  "lugares/bali-savaya-bali": {
   "_h": {
    "description": "d951e5452045",
-   "curiosity": "fa4c213aaa6d"
+   "curiosity": "1e68b60d2c4e"
   },
   "description": "<p>Un locale spettacolare sulle scogliere di Uluwatu, perfetto per godersi il tramonto o semplicemente per dare un'occhiata al posto. Non te lo consiglio come beach club diurno, ma ti consiglio di dare un'occhiata ai DJ residenti in quelle serate per andare a bere qualche cocktail dopo cena.</p>\n",
   "curiosity": "La sua struttura più iconica è The Cube, un cubo che sporge dalla scogliera, a circa 100 metri sopra l'oceano. ⁠"
  },
  "lugares/bali-single-fin": {
   "_h": {
-   "description": "be648706f972",
-   "curiosity": "184bb7c89704",
-   "glutenFree": "707afe7bc3de"
+   "description": "2195ea5ada5b",
+   "curiosity": "f232a595eb49",
+   "glutenFree": "c69bd6ab8af0"
   },
   "description": "<p>Bar e ristorante sulla scogliera, famoso per la <strong>vista sul surf e sul tramonto</strong>, con cibo, cocktail, musica e un’atmosfera fantastica. Ti consiglio di andarci per vedere il tramonto, non tanto per pranzare o cenare.</p>\n<p>⁠</p>\n",
   "curiosity": "Ha aperto nel 2008 ed è passato dall'essere un piccolo punto di ritrovo per surfisti a diventare uno dei locali più famosi di Uluwatu. ⁠",
@@ -395,9 +395,9 @@
  },
  "lugares/bali-suka-uluwatu": {
   "_h": {
-   "description": "6e875508ee39",
-   "curiosity": "ed85e526584e",
-   "glutenFree": "c41b6554505f"
+   "description": "8cde32b7a5aa",
+   "curiosity": "b0623e5cbcb7",
+   "glutenFree": "b3aa18b3c4a8"
   },
   "description": "<p>Un locale alla mano, perfetto per cene informali.</p>\n<p>⁠</p>\n",
   "curiosity": "Oltre alla colazione, organizza serate a tema con tacos e margarita. ⁠",
@@ -405,8 +405,8 @@
  },
  "lugares/bali-sundays-beach-club": {
   "_h": {
-   "description": "1122249cda2f",
-   "curiosity": "956950e40705"
+   "description": "d1844a3ce62b",
+   "curiosity": "c089c8bbb04f"
   },
   "description": "<p>Un programma fantastico per passare la giornata senza troppa gente: acque cristalline, sdraio sulla sabbia e pranzo con vista sul mare. Puoi fare kayak, paddle surf o snorkeling a seconda della marea e restare fino al tramonto, quando accendono i falò sulla spiaggia.</p>\n<p>⁠</p>\n",
   "curiosity": "Per arrivare alla spiaggia devi scendere lungo la scogliera con un ascensore inclinato. Il pass giornaliero per adulti costa 800.000 IDR e include 500.000 IDR di credito per cibo e bevande; l’ingresso è in ordine di arrivo. ⁠\n"
@@ -414,8 +414,8 @@
  "lugares/bali-the-hut-hut": {
   "_h": {
    "description": "87162e2c8034",
-   "curiosity": "a428c66073ec",
-   "glutenFree": "6f7d7def7bf6"
+   "curiosity": "3b88e2abf780",
+   "glutenFree": "8366b9e980be"
   },
   "description": "<p>Un piccolo hotel boutique perfetto per staccare la spina in coppia. I suoi bungalow hanno un patio privato con vista sulla piscina e sul giardino. Prenota in anticipo⁠ e, se possibile, chiedi la suite: Bungalow Room. Sei vicinissimo al centro di Uluwatu (in moto)</p>\n",
   "curiosity": "Ha solo sei camere e offre caffè e tè gratis tutto il giorno, così puoi prolungare la colazione o gustarla a bordo piscina. ⁠",
@@ -423,9 +423,9 @@
  },
  "lugares/bali-the-loft": {
   "_h": {
-   "description": "4d921beb5989",
-   "curiosity": "1fed7b3554b7",
-   "glutenFree": "8f12c460ef19"
+   "description": "6fe32ac44caa",
+   "curiosity": "967461d2585b",
+   "glutenFree": "4425b4fb3baa"
   },
   "description": "<p>Un caffè dall'atmosfera rilassata a Bingin, perfetto per un brunch lungo, frullati e un caffè dopo la spiaggia. ⁠⁠</p>\n",
   "curiosity": "A casa preparano prodotti come lo yogurt e il muesli, e tostano la loro miscela di caffè insieme ai collaboratori di Padonan. ⁠",
@@ -433,7 +433,7 @@
  },
  "lugares/bali-the-ulu-hills": {
   "_h": {
-   "description": "c3364c0c8177",
+   "description": "02cd767528b7",
    "curiosity": "9705261ce79a"
   },
   "description": "<p>Un rifugio tranquillo su una collina a Uluwatu, con ville circondate da giardini e piscina privata per goderti Bali al tuo ritmo. Ci sono opzioni con una, due o tre camere da letto, con soggiorno e cucina o piccolo angolo cottura. ⁠⁠</p>\n<p>⁠</p>\n",
@@ -452,8 +452,8 @@
  "lugares/barcelona-bar-bauma": {
   "_h": {
    "description": "931db02b96ae",
-   "curiosity": "21e1756a4f06",
-   "glutenFree": "1121d2925ddb"
+   "curiosity": "8448ae2a973e",
+   "glutenFree": "4ff0e8efd5aa"
   },
   "description": "<p>Un classico bar di tapas, rinnovato senza perdere la sua essenza: cucina tradizionale catalana e tapas da condividere, con tanto luce e l’atmosfera di un bar di una volta.</p>\n",
   "curiosity": "È stato un punto di ritrovo per politici, attori, scrittori e personaggi letterari della Barcellona del XX secolo, e da 50 anni si trova proprio in quell’angolo. Lo riassumono alla grande: <em>«Il Bar Bauma non cerca di essere niente. È e basta».</em>",
@@ -473,7 +473,7 @@
   "_h": {
    "description": "2333a29cf448",
    "curiosity": "ec81af25783a",
-   "glutenFree": "44436350ad7d"
+   "glutenFree": "4f4d0105a58e"
   },
   "description": "<p>Cucina tradizionale basca con influenze della penisola iberica in un ambiente moderno e divertente: piatti marinati, salumi, insalate e pintxos baschi, piatti freddi a prezzi accessibili, pensati proprio per l’aperitivo e il “tardeo”. Da non perdere la loro tortilla di patate, dalla consistenza morbida e dall’interno succoso: puoi scegliere quella classica o quella con la chistorra!</p>\n",
   "curiosity": "Rosalía ha detto che la migliore tortilla di Barcellona si mangia da El Pollo, e quel messaggio <em>“apparentemente innocente”</em> ha scatenato il delirio tra i proprietari: il locale si è riempito, eppure la loro intenzione non era mai stata quella di diventare un bar specializzato in tortillas. Il locale è del 1987 e ora El Mundo lo colloca tra i cinque migliori di Barcellona in occasione della Giornata mondiale della tortilla. E hanno aperto il locale gemello proprio porta a porta, con una foto gigante di una gallina d’acqua (l’uccello) all’ingresso.",
@@ -482,7 +482,7 @@
  "lugares/barcelona-bar-lombo": {
   "_h": {
    "description": "3aa996f238c0",
-   "glutenFree": "b8a8c6930c7d"
+   "glutenFree": "c3742815b7cf"
   },
   "description": "<p>La cucina italiana dello chef Eugeni de Diego, che la definisce <em>“mediterranea con un tocco italiano</em>”. La filosofia la spiegano loro stessi: <em>“Siamo di Barcellona e ci affascina la gastronomia italiana, quella di sempre. Da Lombo troverai una cucina senza fronzoli e di qualità, dove il prodotto la fa da padrone».</em> Un menu breve ma con prodotti eccellenti, un locale accogliente e arredato con gusto, e un servizio che tutte le recensioni definiscono eccellente. Eugeni de Diego è un ex di elBulli e Lombo è solo una delle tappe del suo piccolo impero di quartiere: sono anche i proprietari del Colmado Wilmot e della Cervecería 640, tutti e tre vicinissimi tra loro. Ti consiglio il Vitello Tonnato, la focaccia (non è senza glutine), le melanzane alla parmigiana, le pappardelle all’ossobuco e la selezione di formaggi.</p>\n",
   "glutenFree": "Il menu è breve e incentrato sui prodotti, il che rende molto più facile adattarlo"
@@ -498,8 +498,8 @@
  "lugares/barcelona-bodega-marin": {
   "_h": {
    "description": "29613eadc7d2",
-   "curiosity": "f2fadba03438",
-   "glutenFree": "049af427a75e"
+   "curiosity": "3907ef88c380",
+   "glutenFree": "0b5d57a5c905"
   },
   "description": "<p>Enoteca centenaria nel cuore di Gràcia: tapas, vino e vermouth come una volta. Spazio ampio per essere un’enoteca (fino a 300 persone durante gli eventi), il che la rende il posto perfetto per uscire in gruppo nel quartiere. È una tappa fissa nei percorsi culturali di Gràcia.</p>\n",
   "curiosity": "Dal 1916 conquista i palati. E la storia che c'è dietro è da film: una coppia ha lasciato tutto in Perù ed è tornata per salvare la Bodega Marín, una cantina con oltre 120 anni di storia che stava per scomparire. È conosciuta come il «patrimonio del vermouth di Gràcia».",
@@ -508,7 +508,7 @@
  "lugares/barcelona-bodega-nardi": {
   "_h": {
    "description": "ccac920c6b1a",
-   "curiosity": "eabba21651d4",
+   "curiosity": "53b99aede86f",
    "glutenFree": "f48773011e42"
   },
   "description": "<p>Un ristorante informale specializzato in pesce nel cuore del Born, con un lungo bancone, <strong>pesce e frutti di mare freschi dal mercato</strong> e piatti da condividere. Tra i piatti da non perdere: <strong>capesante alla griglia con pomodoro, aglio e prezzemolo</strong>, uova strapazzate con gamberi rossi e pesce del giorno alla robata, accompagnati da incredibili vini orange: fatti consigliare.</p>\n",
@@ -529,7 +529,7 @@
   "_h": {
    "description": "eaf864945a29",
    "curiosity": "8d68b8b9e476",
-   "glutenFree": "bdd6a6ab30d7"
+   "glutenFree": "916bb631ead9"
   },
   "description": "<p>È il bar-ristorante dell’Hotel Casa Sagnier. È aperto tutto il giorno e offre quattro diverse esperienze: ristorante, caffetteria, bar e cocktail bar, con un’atmosfera decisamente cosmopolita. Cucina mediterranea a base di prodotti di stagione e di alta qualità, firmata dallo chef Jorge Aranda. Ti consiglio i piselli del Maresme, i piatti a base di riso, i funghi... ma prima di iniziare... le patate Bonilla e il formaggino stagionato sott'olio d'oliva!</p>\n",
   "curiosity": "Il nome è un omaggio a Enric Sagnier, l'architetto che nel 1892 costruì l'edificio come sua abitazione e studio; il caffè prende il nome dall'uomo che ha progettato la casa in cui si trova.",
@@ -548,8 +548,8 @@
  "lugares/barcelona-casa-taos": {
   "_h": {
    "description": "4de06c923ba5",
-   "curiosity": "979c9d11a298",
-   "glutenFree": "b10e579f2127"
+   "curiosity": "375d4f1a5589",
+   "glutenFree": "3cc2e220dc78"
   },
   "description": "<p>Un bistrot locale che propone prodotti fatti in casa, con tre momenti della giornata: colazione tutto il giorno, piatto del giorno a pranzo e caffè speciali e vino naturale al bicchiere o in bottiglia. Dal lunedì al venerdì c’è il piatto del giorno con ingredienti di stagione e locali; collaborano a stretto contatto con aziende agricole e fornitori della zona, e dal mercoledì al venerdì sono aperti per cena a partire dalle 18:00, con un menu di stagione e una carta dei vini pregiati molto selezionata. Piatto da non perdere nel menu serale: gnocchi fatti in casa con pesto, zucchine e miele d’aglio fermentato.</p>\n",
   "curiosity": "È nato come caffetteria specializzata e ristorante vegano all’interno di uno spazio di coworking a Poblenou, con una sezione dedicata alla vendita di prodotti sostenibili, e si è poi trasferito dalla sua sede originaria di Poblenou a Sant Martí. Il nome gioca sul concetto <em>di «trova la tua casa (del caffè)»</em> che si ripete spesso nelle guide europee sul caffè.",
@@ -578,7 +578,7 @@
  "lugares/barcelona-coure": {
   "_h": {
    "description": "f2384aeb61c5",
-   "glutenFree": "1eb7899601be"
+   "glutenFree": "2de3a2a4e1d3"
   },
   "description": "<p>Due spazi in uno: il bancone all’ingresso, classico e moderno allo stesso tempo, considerato “il bancone più ambito di Barcellona”, dove puoi mangiare tapas senza prenotazione; e, scendendo qualche gradino, un’elegantissima sala da pranzo nel seminterrato, caratterizzata da texture e tonalità di grigio e marrone, con finestre che si affacciano sul verde esterno. Cucina catalana contemporanea d’autore dello chef Albert Ventura, con un menu degustazione stagionale a un prezzo ben al di sotto del suo valore: alta cucina a prezzi ragionevoli. Albert Ventura l’ha aperto nel 2005 e da allora <em>«un esercito sempre più numeroso di estimatori ben nutriti è rimasto per anni sconcertato dal ripetuto rifiuto di Michelin di assegnargli la stella</em>»: la stella non è mai arrivata, ma la clientela locale non ha mai smesso di tornare. Ventura si rifiuta di avere un menu in inglese --- <em>«gli stranieri che mi chiedono un menu in inglese al Coure si arrabbiano perché non ce l’ho</em>».</p>\n",
   "glutenFree": "Cucina d'autore, locale intimo, chef al bancone e menu stagionale. Avvisa al momento della prenotazione e ti consiglieranno i piatti disponibili."
@@ -605,9 +605,9 @@
  },
  "lugares/barcelona-fino-barcelona": {
   "_h": {
-   "description": "d1189a3de4ca",
+   "description": "c56da0add8f8",
    "curiosity": "e3f09f811662",
-   "glutenFree": "bb2178e522c2"
+   "glutenFree": "73be7fc61c2f"
   },
   "description": "<p>È sia un bar di tapas che un wine bar: loro stessi lo descrivono come <em>“cibo, cocktail e buona musica</em>”. Il menu parte con una sezione dedicata ai prodotti salati che è quasi il loro marchio di fabbrica: gilda comú, gilda seitó, gilda Fina e acciughe del Cantabrico, oltre a piatti speciali e una buona selezione di vini naturali. Le recensioni concordano sul fatto che tutto quello che ordini piace</p>\n",
   "curiosity": "Il nome è un triplice gioco di parole: “fino” per il vino di Jerez, per il buon gusto e per la loro “Gilda Fina”, la versione della casa del classico pincho, che hanno trasformato nel loro marchio di fabbrica.",
@@ -658,8 +658,8 @@
  "lugares/barcelona-la-papa": {
   "_h": {
    "description": "c62777450790",
-   "curiosity": "828a2840ff04",
-   "glutenFree": "a051ff5c6b22"
+   "curiosity": "929835cde644",
+   "glutenFree": "b2b5735efe61"
   },
   "description": "<p>Caffè di specialità e brunch in uno dei locali più belli della città, con un menu salutare e opzioni vegane e vegetariane.</p>\n",
   "curiosity": "Il loro budino di chia con mango, maracuja e lime è sia vegano che senza glutine, ed è disponibile sia a Barcellona che a Madrid.",
@@ -678,8 +678,8 @@
  "lugares/barcelona-lluritu": {
   "_h": {
    "description": "62e41a4900a2",
-   "curiosity": "d97f5c8f0c57",
-   "glutenFree": "790fe42e9bda"
+   "curiosity": "fe77678dae2d",
+   "glutenFree": "34a2f52b6835"
   },
   "description": "<p>Ristorante di pesce informale specializzato in piatti alla brace e alla piastra, con un menu ispirato alle tradizioni marinaresche di tutta la costa spagnola. Da non perdere: insalata di txangurro, cannolicchi, frittata di patate con salsa di teste di gamberi, panino con seppia su pane viennese e qualsiasi pesce del giorno!</p>\n",
   "curiosity": "I proprietari lo descrivono così: <em>\"Lluritu è il ristorante di pesce dei nostri sogni! Abbiamo creato proprio il tipo di locale in cui ci piacerebbe andare. E infatti ci andiamo. E anche spesso!\"</em>.",
@@ -688,7 +688,7 @@
  "lugares/barcelona-malparit": {
   "_h": {
    "description": "7e605c52b74a",
-   "curiosity": "0f59bfdeb35f",
+   "curiosity": "f784a7f3f24f",
    "glutenFree": "e604ccead21d"
   },
   "description": "<p>Il locale “più ribelle” del Gruppo No Hay Mañana, con cucina catalana tradizionale a base di prodotti freschi e un tocco contemporaneo. Offre due tipi di esperienza: tapas informali al bancone o un’esperienza gastronomica di alto livello al tavolo. Piatti dal menu: ostriche della Normandia N3 al naturale, acciughe del Cantabrico “00”, boquerones sott’aceto, gilda tripla, tonno con foie gras e le sue crocchette, che pubblicizzano come <em>“le crocchette preferite di tua nonna, anche se non te lo ammetterà mai</em>”.</p>\n",
@@ -698,8 +698,8 @@
  "lugares/barcelona-merendar-en-federal-cafe": {
   "_h": {
    "description": "4efd3020e7e1",
-   "curiosity": "3411567f2806",
-   "glutenFree": "4a4846c15c1c"
+   "curiosity": "b681356833f0",
+   "glutenFree": "d4823c6518c8"
   },
   "description": "<p>Il locale per la merenda per eccellenza a Sant Antoni: caffè australiano aperto tutto il giorno, con brunch, caffè di specialità e dolci fatti in casa.</p>\n",
   "curiosity": "È stato uno dei locali che ha portato la cultura del caffè australiano a Barcellona e, di conseguenza, uno dei responsabili del fatto che Carrer del Parlament sia diventata la via del brunch della città; ha aperto quando Sant Antoni non era ancora \"Sant Antoni\". Ha una seconda sede nel quartiere Gotico, nel Passatge de la Pau, più nascosta e più carina per fare merenda.",
@@ -708,8 +708,8 @@
  "lugares/barcelona-out-of-china": {
   "_h": {
    "description": "d1e54df167db",
-   "curiosity": "072880adf81a",
-   "glutenFree": "f3a9cb230c15"
+   "curiosity": "3215f3a96eb6",
+   "glutenFree": "a794f7ffdfe2"
   },
   "description": "<p>Ristorante a conduzione familiare con cucina cinese dal 2002, non serve prenotare: dim sum, anatra, polpette e mochi. Ti consiglio gli involtini primavera, qualsiasi tipo di gyoza (quelli al tartufo sono imperdibili) e le polpette e l’anatra alla pechinese, che sono davvero fuori dal mondo.</p>\n",
   "curiosity": "È apparso su Time Out e nella lista dei migliori ristoranti cinesi di Barcellona per festeggiare il Capodanno cinese di Barcelona Secreta.",
@@ -718,8 +718,8 @@
  "lugares/barcelona-parking-sotano": {
   "_h": {
    "description": "365029d93d85",
-   "curiosity": "344e898f1747",
-   "glutenFree": "8b13a8a1d4f2"
+   "curiosity": "8683e05125fe",
+   "glutenFree": "01f165ebfd00"
   },
   "description": "<p>Un steak bar dove tutto ruota intorno alla griglia a legna e carbone: bistecche e entrecôte, contorni (<em>sides</em>) e tavoli condivisi. Si trova letteralmente nel seminterrato del Parking Pizza di Marimon e, pur essendo sotterraneo, è illuminato dalla luce naturale. Una scelta decisa a favore dell’entrecôte come uno dei piatti più richiesti. Carne di qualità e un’atmosfera informale.</p>\n",
   "curiosity": "È il fratello “carnivoro” di Parking Pizza, il progetto nato in Carrer de Londres 98 con un’idea che loro stessi ripetono come un mantra: <em>“né ristorante né pizzeria, Parking Pizza è un bar che serve pizze”</em>, con impasto a lunga lievitazione e forno a legna.",
@@ -727,8 +727,8 @@
  },
  "lugares/barcelona-philosopheat": {
   "_h": {
-   "description": "f44ac579163d",
-   "glutenFree": "517a56b7ced6"
+   "description": "19f1c3f78a5d",
+   "glutenFree": "2142aa501ae4"
   },
   "description": "<p>Brunch nell'Eixample che unisce cibo sano, caffè di qualità e dolci senza glutine. Nel menu troverai toast all'avocado, bowl, panini e dolci, oltre a opzioni vegane. ⁠⁠⁠⁠</p>\n<p>⁠</p>\n",
   "glutenFree": "Menu 100% senza glutine"
@@ -736,7 +736,7 @@
  "lugares/barcelona-quimet-i-quimet": {
   "_h": {
    "description": "113b2bc59fef",
-   "curiosity": "fe196f5ce12c",
+   "curiosity": "ef1641b6d2ec",
    "glutenFree": "3a7ff0c1f52c"
   },
   "description": "<p>La cantina-taverna più iconica di Barcellona per il vermouth: un locale piccolissimo, dove si sta in piedi e si ordina al bancone, con le pareti ricoperte di bottiglie dal pavimento al soffitto. Specialisti in conserve, tapas e montaditos, i loro montaditos con le conserve sono un vero e proprio must, preparati al momento sul bancone.</p>\n",
@@ -747,7 +747,7 @@
   "_h": {
    "description": "0918015fb748",
    "curiosity": "73b7f37f1b2e",
-   "glutenFree": "f538322588e8"
+   "glutenFree": "04f9ce05f123"
   },
   "description": "<p>Street food messicano nella zona alta di Barcellona, con i tacos come piatto forte del menu e consegna a domicilio. Chiedi sempre qual è il taco del mese: da non perdere l’insalata “pacifico”, i totopos con guacamole e i tacos di cochinilla pibil.</p>\n",
   "curiosity": "Il nome è un gioco di parole sul detto spagnolo, il loro motto è “Estás en tu salsa” e lo completano con “ti mancheranno le dita per tutta questa salsa”. Lo spiegano così: <em>«Siamo tra quelli che scelgono una strada nuova per tornare a casa, ecco perché abbiamo 5 salse, una per ogni giorno della settimana</em>». Il quotidiano «El Periódico» le ha inserite tra le <em>«taquerías mediterranee che fondono la gastronomia messicana con quella catalana</em>».",
@@ -757,7 +757,7 @@
   "_h": {
    "description": "0bd8a9169a00",
    "curiosity": "051dd12a9ed6",
-   "glutenFree": "f9860e73772a"
+   "glutenFree": "2ddad50698cc"
   },
   "description": "<p>Un vero e proprio locale da vermouth: il vermouth della casa è fantastico, c’è una grande varietà di gildas e l’atmosfera è perfetta per passare un po’ di tempo con gli amici o in famiglia; il personale è molto gentile.</p>\n",
   "curiosity": "Time Out lo descrive così: <em>\"l'ambasciata del vermouth di Castellón a Barcellona\"</em>. A gestirlo c’è Ramon Tolrà, un ragazzo di 25 anni, da cui il nome, <em>«el xiquet»</em>, che in valenciano/castellonese significa letteralmente «il ragazzo».",
@@ -784,7 +784,7 @@
  "lugares/estambul-casa-foscolo": {
   "_h": {
    "description": "a3d002d87152",
-   "curiosity": "c0950a7b5cb5"
+   "curiosity": "c7ad15ec7cba"
   },
   "description": "<p>Ha aperto da poco ed è il più bello dei tre dal punto di vista del design. Fa parte di Design Hotels (gruppo Marriott) e si trova a 10 minuti a piedi dall’Avenida Istiklal e dalla Torre di Galata. Hanno conservato gli elementi architettonici neoclassici originali dell’edificio risalente agli anni 1900. Al piano terra c’è la Minoa Library, perfetta per un caffè nel pomeriggio, e sul tetto c’è il Terrace Bar, dove puoi gustare ottimi martini e ammirare la vista sulla Torre di Galata da un lato e sul Bosforo dall’altro.</p>\n",
   "curiosity": "L'edificio è stato costruito tra il 1890 e il 1900 come uno degli ultimi apart-hotel, uno dei primi della città. "
@@ -799,7 +799,7 @@
  },
  "lugares/estambul-lokanta": {
   "_h": {
-   "description": "eb6d8f8271b5",
+   "description": "60749e20a7c1",
    "curiosity": "6bffab55a7ba"
   },
   "description": "<p>La location è il vero punto forte: il ristorante si trova tra le due cupole del Cağaloğlu Hamamı, all’interno di un hammam ancora in funzione. Cucina turca contemporanea in un ambiente che non ha eguali in città.</p>\n",
@@ -808,14 +808,14 @@
  "lugares/estambul-monkey": {
   "_h": {
    "description": "63e12562e595",
-   "curiosity": "a7a73d27a09e"
+   "curiosity": "3b69aff0cf10"
   },
   "description": "<p>Bar sul tetto per godersi il tramonto. Terrazza panoramica con vista sul Corno d’Oro, sulla penisola storica e sul mare, cocktail al tramonto e set house davvero groovy per tutta l’estate. Funzionano con la stessa formula sin dall’apertura: panorama, musica e divertimento.</p>\n",
   "curiosity": "Si trova sul tetto dell’edificio Nejat Eczacıbaşı, sede dell’İKSV, la Fondazione di Istanbul per la Cultura e le Arti, l’istituzione che organizza il Festival del Cinema, la Biennale e il Festival del Jazz della città. Insomma: ti bevi lo spritz letteralmente proprio sopra il quartier generale culturale di Istanbul."
  },
  "lugares/estambul-olden-1772": {
   "_h": {
-   "description": "e341dbbc178b",
+   "description": "41dc3b816697",
    "curiosity": "d59246ffedee"
   },
   "description": "<p>Hanno un menu con kahvaltı (colazione turca), pranzi, cocktail, vini e dessert. Una cucina ambiziosa fatta di meze anatolici moderni, specialità regionali e classici di Istanbul rivisitati. Prezzi alti e un punteggio di 8,8/10 nelle guide locali; è anche tra i migliori su <a href=\"http://trip.com/\">Trip.com</a> con 4,7/5.</p>\n",
@@ -823,9 +823,9 @@
  },
  "lugares/estambul-soho-house": {
   "_h": {
-   "description": "3501e608fd57",
-   "curiosity": "ad7bd4d62a8a",
-   "glutenFree": "2aa0ed68cd60"
+   "description": "d09a547b1c67",
+   "curiosity": "022e1a596280",
+   "glutenFree": "548a641aac00"
   },
   "description": "<p>Club privato e hotel con camere, ristoranti, palestra, spa, hammam interno e vista sul Bosforo. È riservato ai soci, ma il suo caffè Allis è aperto al pubblico, quindi è il punto di accesso per chi non è socio.</p>\n",
   "curiosity": "Il Palazzo Corpi fu costruito nel 1873 su commissione di Ignazio Corpi, un potente armatore genovese, che ingaggiò l’architetto italiano Giacomo Leoni per realizzare una residenza signorile che portasse il cognome della sua famiglia. In seguito è diventata la prima sede diplomatica che il governo degli Stati Uniti abbia mai posseduto in Europa e una delle prime che abbia mai acquistato al mondo. Nel 2014 il governo statunitense ha affittato l’edificio a Soho House, che lo ha restaurato conservando la maggior parte degli elementi originali, compresi gli affreschi del XVIII secolo, e lo ha arredato con pezzi vintage.",
@@ -833,7 +833,7 @@
  },
  "lugares/estambul-soho-house-stays": {
   "_h": {
-   "description": "a6e7a7fb86e7",
+   "description": "192361000603",
    "curiosity": "46b05f8ed825"
   },
   "description": "<p>È un club privato e un hotel, quindi le camere sono riservate ai soci e ai loro ospiti. Camere spaziose (la <em>Room Mezzanine</em> misura circa 60 m²), ristoranti, palestra solo per adulti, spa Cowshed sotterranea e un autentico hammam turco all’interno del palazzo stesso. Si accettano animali domestici.Al quinto piano c’è una terrazza solarium con lettini e vista sulla città.</p>\n",
@@ -851,7 +851,7 @@
   "_h": {
    "description": "83b2071d20e2",
    "curiosity": "fb78fc48077e",
-   "glutenFree": "3d33c3cc0fe1"
+   "glutenFree": "8245c77cf8cb"
   },
   "description": "<p>Albergo-ristorante in piena montagna, immerso nel verde del Monte San Primo, a 1.100 metri di altitudine, circondato da boschi e pascoli, in una zona molto tranquilla. Si trova a circa 13 km dai Giardini di Villa Melzi, cioè proprio in cima, lontanissimo dal trambusto di Bellagio. Da non perdere nel menu: la polenta al formaggio (un classico della cucina alpina italiana a base di semola), l’insalata russa di pollo, il tagliere di formaggi italiani e la salsiccia alla brace con patate fatte in casa.</p>\n",
   "curiosity": "Il Monte San Primo (1.682 m) è la vetta più alta del “triangolo lariano”, la penisola che separa i due bracci del lago, e da lassù si vedono entrambi i bracci contemporaneamente. La <em>genzianella</em> è la genziana alpina, quel fiore blu di alta montagna che cresce proprio su quei pascoli: un nome che ti fa capire a che altitudine ti trovi ancora prima di arrivare.",
@@ -866,8 +866,8 @@
  "lugares/lago-di-como-arturo-bistrot-hotel-du-bellagio": {
   "_h": {
    "description": "1e2ef1e75fc6",
-   "curiosity": "1cf57d57b95c",
-   "glutenFree": "1125a6636c10"
+   "curiosity": "0b77fc105ae6",
+   "glutenFree": "e1691be213cd"
   },
   "description": "<p>Il cuore conviviale dell’Hotel Du Lac, proprio sul lungolago di Bellagio: colazione, pranzo, cena e cocktail, il tutto con vista sul lago. Cucina italiana semplice e genuina, con classici mediterranei, pasta fatta in casa e le mezze maniche alla carbonara con pancetta di manzo, pepe nero e pecorino grattugiato al momento, che sono il loro piatto forte. Anche i dolci e la terrazza nel tardo pomeriggio raccolgono ottime recensioni.</p>\n",
   "curiosity": "L'idea è quella di \"ritmo quotidiano dell'hotel\": la giornata inizia con calma e finisce con un brindisi affacciati sul lago. C'è anche uno spazio chiamato \"La Balera di Arturo\", un omaggio alle tradizionali sale da ballo italiane.",
@@ -877,7 +877,7 @@
   "_h": {
    "description": "c0bf029ee8e6",
    "curiosity": "aacc5fb2fb6d",
-   "glutenFree": "fe655774031c"
+   "glutenFree": "f9624f152aa3"
   },
   "description": "<p>Terrazza panoramica e giardino all’italiana affacciati sul nuovo lungolago, con tavoli tra le siepi e vista aperta sull’acqua. È aperto da mezzogiorno fino a sera: pranzi all’aperto, cioccolata calda, gelato artigianale, cocktail d’autore al tramonto e serate con musica sotto le stelle. Il suo Sunday Brunch è ormai diventato un classico della domenica a Como.</p>\n",
   "curiosity": "È il progetto nella città della mitica Villa d'Este: l'hotel di Cernobbio, cioè il servizio e i cocktail di un leggendario cinque stelle, ma in versione giardino pubblico e proprio sul lungolago. Ha riaperto in concomitanza con l'inaugurazione del nuovo lungolago.",
@@ -887,7 +887,7 @@
   "_h": {
    "description": "f21192b25761",
    "curiosity": "acfd7d96c761",
-   "glutenFree": "317d6f7e5036"
+   "glutenFree": "8c855f83ee6b"
   },
   "description": "<p>È una macelleria. Letteralmente: una macelleria moderna dal gusto retrò trasformata in una bottega a conduzione familiare, con tavolini affacciati sul lago dove ti siedi, ordini lo spritz e te lo portano su un bellissimo vassoio di formaggi e salumi, gli stessi che vendono nel negozio. Ha delle pareti a scomparsa che d’estate si aprono completamente per far entrare la brezza del lago. Ci vai sia per bere un espresso, sia per un aperitivo, sia per prepararti un picnic da portare in riva al lago.</p>\n",
   "curiosity": "È \"uno degli stuzzichini più famosi del Lago di Como, e lo preparano in una macelleria proprio accanto alla villa di Clooney. Laglio è proprio il paese dove si trova Villa Oleandra, uno dei 4 borghi più belli del lago. Hanno anche un'Ape d'epoca che noleggiano per gli eventi.",
@@ -896,8 +896,8 @@
  "lugares/lago-di-como-da-pietro": {
   "_h": {
    "description": "cc53bdd5964f",
-   "curiosity": "9e535f470979",
-   "glutenFree": "cb3d8e7e132f"
+   "curiosity": "d65d88fd67ab",
+   "glutenFree": "743a5fdb2a2a"
   },
   "description": "<p>Un locale storico nella piazza della cattedrale, recentemente ristrutturato e con una nuova gestione: un team giovane, un servizio molto professionale e una cucina che ha decisamente alzato il livello. Ha anche un proprio laboratorio di pasta, quindi la pasta fresca è il motivo per cui vale la pena andarci, e offrono anche un’offerta di street food.</p>\n",
   "curiosity": "La terrazza si affaccia direttamente sul Duomo di Como, uno dei pochi posti dove puoi cenare con della pasta fresca con una cattedrale gotico-rinascimentale sullo sfondo. Loro lo riassumono così: \"L'essenza della nostra ospitalità sta nell'energia del centro città\".",
@@ -907,7 +907,7 @@
   "_h": {
    "description": "bbbcc1a7d6af",
    "curiosity": "59e9ca7b1a18",
-   "glutenFree": "345e272e7271"
+   "glutenFree": "4b5dad65fe98"
   },
   "description": "<p>È un ristorante di classe, non una trattoria. Si trova sotto i portici di San Pietro, nel centro storico di Tremezzo, a due passi dal Grand Hotel Tremezzo e da Villa Carlotta. Ti servono un aperitivo fantastico e ti consiglio in particolare il risotto all’arancia e anatra!</p>\n",
   "curiosity": "Il nome è una traccia storica. \"Helvetia\" è il nome latino della Svizzera, e la Tremezzina è stata per secoli un passaggio obbligato sulla strada per il Lago di Lugano e il Cantone Ticino; gli hotel e i ristoranti ottocenteschi sul lago venivano battezzati con nomi svizzeri perché la loro clientela arrivava proprio da lì. Un retaggio di quando il turismo sul Lago di Como era svizzero e tedesco, non da Instagram.",
@@ -924,7 +924,7 @@
  "lugares/lago-di-como-hotel-tremezzo": {
   "_h": {
    "description": "a2114e598d1d",
-   "curiosity": "40d84c20b7cd"
+   "curiosity": "8ea74facf664"
   },
   "description": "<p>L'aperitivo da cartolina sul lago. Nel primo pomeriggio prende il via l'\"aperitivo buzz\": più di 500 candeline che si accendono sui tavoli. Servono anche pranzi, cocktail e drink per tutto il giorno.</p>\n",
   "curiosity": "L'hotel è stato costruito tra il 1908 e il 1910 su progetto dell'architetto Costantino Ferrario e ha ospitato l'élite del Grand Tour e dive come Greta Garbo, che lo definì il suo rifugio preferito. Oggi fa parte della catena Preferred Legend."
@@ -932,8 +932,8 @@
  "lugares/lago-di-como-la-serra-bistrot": {
   "_h": {
    "description": "84038610f975",
-   "curiosity": "a6532d3e97b2",
-   "glutenFree": "26bb42dc21dd"
+   "curiosity": "a7a68a2aaf9f",
+   "glutenFree": "cb954c583e84"
   },
   "description": "<p><em>\"Un'oasi di sapori sul Lago di Como\"</em>: un bistrot di cucina creativa all'interno del Castello di Vezio, sulle rive di Varenna. Ecco come lo descrivono: <em>\"La Serra è nata per offrire un'esperienza culinaria unica, immersa nel fascino senza tempo del Castello di Vezio. Circondato da una vegetazione rigogliosa e affacciato sulle acque blu del lago, ogni piatto racconta una storia di sapori autentici e ingredienti di alta qualità».</em> È allo stesso tempo ristorante e agriturismo e dal giardino si gode di una vista mozzafiato sul centro del lago. Due avvertenze: per alcuni tavoli (quelli con vista) c’è un supplemento di 20 €, e arrivare lì richiede un po’ di attenzione: una volta raggiunta la piazzetta Belvedere di Vezio, non seguire le indicazioni per il Castello, ma sali a sinistra lungo la strada; l’ingresso della proprietà si trova sulla destra.</p>\n",
   "curiosity": "Fa parte dell’Unione Ristoranti del Buon Ricordo, la storica associazione italiana in cui ogni ristorante ha un piatto simbolo e un piatto in ceramica dipinto a mano che viene regalato a chi lo chiede. Il suo è un uovo cotto a bassa temperatura su una crema di formaggio di capra stagionato. Il Castello di Vezio è una fortezza medievale che domina Varenna, famosa per le sue sculture in gesso e per lo spettacolo di falconeria.",
@@ -949,8 +949,8 @@
  },
  "lugares/lago-di-como-mandarin-oriental-stays": {
   "_h": {
-   "description": "bd1c63859732",
-   "curiosity": "63fa3e45217c"
+   "description": "88a4485a406e",
+   "curiosity": "e24a74f5a6c3"
   },
   "description": "<p>75 camere, suite e ville private distribuite in nove edifici diversi, il che garantisce una privacy fuori dal comune (24 camere, 49 suite e due ville private; molte con balcone o terrazza privati).Giardino botanico con 54 specie di piante e fiori, spa con bagno turco, piscina coperta e la famosa piscina galleggiante. Il ristorante gastronomico L'Aria è guidato dallo chef Massimiliano Blasone.</p>\n",
   "curiosity": "Il cuore del resort è Villa Roccabruna, risalente al XVIII secolo (1799), acquistata nel 1827 dalla soprano Giuditta Pasta e ristrutturata dall’architetto Philip Ferranti. Lei trasformò la casa in un salotto per artisti: qui sono passati Donizetti, Bellini, Rossini, Manzoni e Stendhal. La <em>Penthouse Suite</em>, all’ultimo piano della villa, conserva travi a vista e parquet intarsiato, mentre la <em>Panoramic Terrace Suite</em> ha una terrazza con vista a 270 gradi. Prima era il CastaDiva Resort &amp; Spa, che il Mandarin Oriental ha comprato nel 2018 e ha riaperto nella primavera del 2019."
@@ -958,14 +958,14 @@
  "lugares/lago-di-como-residence-la-limonera": {
   "_h": {
    "description": "f660e3673d90",
-   "curiosity": "c5b2c8540b85"
+   "curiosity": "fcb3d161fb4b"
   },
   "description": "<p>La scelta con carattere e un prezzo ragionevole. 11 appartamenti con angolo cottura, proprio nel cuore del centro storico di Bellagio e a soli 100 metri dalla riva, vicino a negozi, bar e ristoranti. Edificio di tre piani con ascensore, ampio giardino e aria condizionata. Si accettano animali domestici ed è perfetto per le famiglie con bambini.</p>\n",
   "curiosity": "Il residence è stato costruito all'interno di un antico giardino di limoni, da cui il nome, <em>Limonera</em>. Ed è proprio questo il bello: un piccolo complesso con giardino letteralmente nel cuore di Bellagio, ma lontano dalle orde di turisti, cosa praticamente impossibile in quel paese d'estate."
  },
  "lugares/lago-di-como-visitar-el-agroturismo-encima-de-bellagio": {
   "_h": {
-   "description": "69d37db50226",
+   "description": "dc3fff9e3f07",
    "curiosity": "b4524a33e644"
   },
   "description": "<p>Ci si arriva salendo dal paese ed è uno di quei posti dove mangi quello che viene prodotto proprio lì, con la vista sul lago dall’alto invece che dal lungolago. È l’antitesi perfetta del Bellagio da cartolina: lassù ci sono le stalle, la cucina di montagna e il silenzio; giù, i battelli e i negozi di seta.</p>\n",
@@ -974,7 +974,7 @@
  "lugares/lago-di-como-visitar-laglio": {
   "_h": {
    "description": "c6129c00869c",
-   "curiosity": "02968536976e"
+   "curiosity": "0976f3e5d535"
   },
   "description": "<p>Un paesino minuscolo in riva al lago, con stradine strette e case a sbalzo sul lago, la cui fama è legata a un solo nome: Villa Oleandra, la casa di George Clooney. È una villa color ocra del XVIII-XIX secolo proprio in riva al lago, che Clooney ha comprato nel 2002 e che ha trasformato il paesino in meta di pellegrinaggio. Si vede perfettamente dall’acqua, infatti la cosa migliore è visitarla in motoscafo, perché dalla strada si intravede a malapena.</p>\n",
   "curiosity": "L'acquisto da parte di Clooney ha cambiato l'intero paese: Laglio è passato dall'essere un paesino sconosciuto ad apparire sulla stampa internazionale, e il Comune è arrivato persino ad approvare multe fino a 500 € per chi si fermava a scattare foto o bighellonava davanti alla villa."
@@ -982,7 +982,7 @@
  "lugares/lisboa-boa-vista-social-club": {
   "_h": {
    "description": "bda1a28ac713",
-   "curiosity": "27bd632e4751"
+   "curiosity": "06d75f5d18d1"
   },
   "description": "<p>Ristorante e bar dove la musica la fa da padrona: <strong>i DJ mettono su i vinili</strong> in fondo alla sala con groove, jazz, hip-hop e disco, mentre ceni con piccoli piatti da condividere. Cucina di buon livello a prezzi ragionevoli, ottimi cocktail e un’atmosfera giovane. Dalle 19:00 alle 2:00: prima la cena, poi si balla, senza nemmeno alzarti dal tavolo.</p>\n",
   "curiosity": "Il nome è un gioco di parole sul Buena Vista Social Club cubano e sulla via in cui si trova, Rua da Boavista. Hanno persino <strong>una playlist tutta loro su Spotify</strong> con una selezione della loro collezione di dischi e vendono slipmat in vinile."
@@ -991,7 +991,7 @@
   "_h": {
    "description": "378028035d97",
    "curiosity": "93c4a4405a1b",
-   "glutenFree": "db93028aa9de"
+   "glutenFree": "54ecb7487e78"
   },
   "description": "<p>Una piccola catena di Lisbona ossessionata da una sola cosa: l’uovo in camicia. Il loro motto è <em>“Best Benedict in this crazy world”</em> e lo dimostrano con ben nove versioni di uova alla Benedict, oltre a un ricco menu di toast, pancake, succhi appena spremuti e ciotole di yogurt con açaí e frutta.</p>\n",
   "curiosity": "Hanno iniziato con un unico locale nascosto a Misericórdia e oggi hanno sedi sparse tra Lisbona, Porto e Portimão; una di queste si chiama proprio “Tram 28”, perché il tram passa proprio davanti alla porta.",
@@ -1021,7 +1021,7 @@
   "_h": {
    "description": "974efa5ac363",
    "curiosity": "153b10a4bf6a",
-   "glutenFree": "7930a245b6af"
+   "glutenFree": "ff88492c4695"
   },
   "description": "<p>Cucina tradizionale portoghese con una delle migliori viste di Lisbona, proprio ai piedi delle mura del Castelo de São Jorge e con il Tago ai tuoi piedi. Piatti forti: il riso al “pó” alla Chapitô, il bacalhau alla Conde da Guarda (brandada con spinaci, crumble di broa e pomodori secchi) e il filetto di tonno alla griglia.</p>\n",
   "curiosity": "Il ristorante si trova all’interno del Chapitô, un’ONG senza scopo di lucro che forma i giovani a rischio attraverso le arti dello spettacolo, quindi non solo mangi godendoti il panorama, ma sostieni anche il progetto. Ci sono due spazi diversi: il <em>Panorâmico</em> (primo piano, solo cene dalle 18:30, intimo e con una bella vista) e <em>l’Esplanada</em> del patio, vicino al tendone degli spettacoli, con grigliata e piatti da condividere a partire dalle 12:00. Prenotazione obbligatoria per il Panorâmico.",
@@ -1048,8 +1048,8 @@
  "lugares/lisboa-etma-bakery": {
   "_h": {
    "description": "b28f0db0f7af",
-   "curiosity": "54ad3c014b7e",
-   "glutenFree": "7657eeeab470"
+   "curiosity": "d6bb3b372316",
+   "glutenFree": "43a2aa6133a1"
   },
   "description": "<p>Una panetteria di ispirazione scandinava che, secondo NiT, <em>“ha conquistato Campo de Ourique</em>”. Fanno il pane ogni giorno e offrono una colazione piuttosto completa: muesli, uova strapazzate al parmigiano, toast, panini e frittate, oltre a pasticcini appena sfornati e caffè. Da non perdere: i croissant freschi e sfogliati e il toast al pomodoro.</p>\n",
   "curiosity": "Dietro c'è Hanna e Misha, gli stessi del Pomme Eatery e del Kefi.",
@@ -1058,7 +1058,7 @@
  "lugares/lisboa-fabrica-da-nata": {
   "_h": {
    "description": "787e7ad96955",
-   "curiosity": "0f4afad36ce7",
+   "curiosity": "85f374179b45",
    "glutenFree": "7f824b0d8b61"
   },
   "description": "<p>Tortine alla crema appena sfornate, con la pasta dorata e croccante, in un edificio centenario con il laboratorio a vista: puoi vedere come le preparano e le cuociono. Tutta l’offerta ruota attorno a queste tortine.</p>\n",
@@ -1086,7 +1086,7 @@
  "lugares/lisboa-hotel-das-amoreiras": {
   "_h": {
    "description": "6562d3d11cba",
-   "curiosity": "590b7a9ad6ac"
+   "curiosity": "e32f9b77075e"
   },
   "description": "<p>Una boutique di lusso discreta affacciata su una delle piazze più belle e meno turistiche di Lisbona, il Jardim das Amoreiras. Si definiscono <em>“un indirizzo per intenditori nel cuore di Lisbona, per i veri esteti”</em>, mentre SLH lo descrive come <em>“un luogo privilegiato che si affaccia su una piazza da cartolina piena di gelsi</em>”. I due dettagli che lo rendono speciale secondo Condé Nast Traveler: un giardino verticale sospeso e un carrello bar in ogni camera. Ha un bar tutto suo e un’intera sezione del sito dedicata al quartiere.</p>\n",
   "curiosity": "\"amoreiras\" significa gelsi, e il nome non è solo decorativo: la piazza fu piantata di gelsi nel XVIII secolo per nutrire i bachi da seta della Real Fábrica das Sedas, che si trovava proprio lì. Quindi dormi nell’antica piazza della seta di Lisbona, e il giardino verticale dell’hotel è un moderno omaggio a quel passato ricco di vegetazione. A due passi trovi l’Aqueduto das Águas Livres e la Mãe d’Água."
@@ -1094,8 +1094,8 @@
  "lugares/lisboa-la-joya-cantina": {
   "_h": {
    "description": "8b9f39b5334d",
-   "curiosity": "f0eb35b758a1",
-   "glutenFree": "b31472d3d72a"
+   "curiosity": "19739ffd26ea",
+   "glutenFree": "b5214b6f37cc"
   },
   "description": "<p>Una cantina in stile argentino, piccolissima ma con un’atmosfera fantastica, dove il menu è breve ma tutto è curato nei minimi dettagli: più che piatti, sono delle “mini-tapas di lusso”. Da non perdere la milanesa napoletana, le empanadas, il polpo alla griglia, i porri arrostiti con purea di mandorle, l’humita e, per dessert, il flan con dulce de leche o i pancake al dulce de leche.</p>\n",
   "curiosity": "Funge anche da spazio sociale di quartiere: organizzano degustazioni di vino, mostre d’arte e serate con DJ.",
@@ -1105,7 +1105,7 @@
   "_h": {
    "description": "470d10358ab9",
    "curiosity": "a8fcff3c7e17",
-   "glutenFree": "0d6beefadfa9"
+   "glutenFree": "f2beff42d550"
   },
   "description": "<p>Una piccola taquería di quartiere, rumorosa e genuina, con tortillas fatte a mano al momento e sapori che ti trasportano dritto nelle strade del Messico. Da non perdere: tacos al pastor, birria e funghi, oltre alla quesadilla al formaggio e alle patatine con guacamole. Salse a volontà per comporre il tuo taco come preferisci.</p>\n",
   "curiosity": "È la sorella minore di La Fugitiva Taco Bar e si definisce una <em>“taquería chingona di quartiere</em>”. La sua mossa virale è l’happy hour con i tacos a 1 € dalle 18:00 alle 19:00: la fila arriva fino in fondo alla strada, quindi ti conviene arrivare prima delle 18:00. Sono aperti dal lunedì al sabato «fino a esaurimento scorte».",
@@ -1115,7 +1115,7 @@
   "_h": {
    "description": "4ce38679c811",
    "curiosity": "76f3bf128713",
-   "glutenFree": "e84c5be24da1"
+   "glutenFree": "564cf2294474"
   },
   "description": "<p>Pizzeria + wine bar + musica, in quest’ordine di importanza discutibile. Pizza fatta come si deve, vini naturali e un’atmosfera da locale di quartiere accogliente che la guida <em>A Mensagem</em> ha inserito nella sua lista dei 101 migliori ristoranti di Lisbona, descrivendolo come uno dei posti migliori della città per una cena in coppia. Da martedì a sabato, dalle 19:00 alle 00:00.</p>\n",
   "curiosity": "\"lero-lero\" in portoghese brasiliano significa chiacchiere senza senso, un termine piuttosto azzeccato per un locale pensato proprio per stare a chiacchierare fino alla chiusura. Fa parte del circuito Raisin dei vini naturali.",
@@ -1131,7 +1131,7 @@
   "_h": {
    "description": "52ba56263d84",
    "curiosity": "44f59c921b73",
-   "glutenFree": "2b9e62921f92"
+   "glutenFree": "392272741826"
   },
   "description": "<p>Una pizzeria piccolissima e informale che è diventata una delle migliori di Lisbona: impasto a lievitazione naturale, in stile napoletano ma con un tocco personale, e prodotti locali di prima qualità. Classici intramontabili: la marinara e la margherita, oltre a versioni creative di stagione. Ottima carta dei vini naturali e birra artigianale di MUSA.</p>\n",
   "curiosity": "Hanno aperto nell’ottobre del 2019 e sono molto chiari sulla loro filosofia: <em>«Le nostre pizze si ispirano allo stile napoletano, ma non sono una pizza napoletana; non ci interessano né la certificazione né i requisiti sulle farine</em>». In una città dove la pizza si mangiava con coltello e forchetta, Lupita ti invita a mangiarla con le mani. Locale piccolissimo con il forno proprio nella sala, non accettano prenotazioni e le code che arrivano fino a un’ora sono all’ordine del giorno.",
@@ -1140,7 +1140,7 @@
  "lugares/lisboa-lx-factory": {
   "_h": {
    "description": "b3e413d303de",
-   "curiosity": "e3bf2fd957e9"
+   "curiosity": "304768f84564"
   },
   "description": "<p>Un vecchio complesso industriale di 23.000 m² trasformato nel quartiere creativo di Lisbona: negozi di design, studi, gallerie, caffè, ristoranti e terrazze, il tutto con l’estetica industriale intatta. Tappa imperdibile: la libreria <strong>Ler Devagar</strong>, con i suoi scaffali alti cinque metri e la bicicletta volante, inserita dal <em>Financial Times</em> tra le più belle del mondo. La domenica c’è il mercatino.</p>\n",
   "curiosity": "Nel 1846 qui si insediò la <strong>Companhia de Fiação e Tecidos Lisbonense</strong>, uno dei grandi complessi tessili della città; in seguito è stata sede di una tipografia e alla fine è stata abbandonata. Nel 2008 si è trasformato quasi dall’oggi al domani in uno dei locali più alla moda di Lisbona."
@@ -1148,8 +1148,8 @@
  "lugares/lisboa-magnolia-brunch": {
   "_h": {
    "description": "bfe5365d4e71",
-   "curiosity": "98747ee55e4a",
-   "glutenFree": "99dd0d153c92"
+   "curiosity": "b083cbb10cb2",
+   "glutenFree": "2e056deff1ca"
   },
   "description": "<p>Ha due vite nello stesso posto: un luminoso brunch di giorno e un intimo wine bar di sera, con terrazza in una delle piazze più belle di Lisbona. Piatti da condividere e una carta dei vini (molti naturali) che ti fa venire voglia di restare per un altro bicchiere. Da non perdere: il pane con burrata, pesto di basilico, pistacchi e noci, il camembert al forno in pasta sfoglia con miele al timo, il tartare di tonno con avocado e mango, le crocchette di maiale e il tiramisù alle pere e pistacchi. Per il brunch: la zuppa di pomodoro con crostina al formaggio, il French toast ai frutti di bosco e, secondo Condé Nast, «probabilmente il miglior croissant al pistacchio» che tu abbia mai mangiato.</p>\n",
   "curiosity": "La terrazza di Praça das Flores si riempie presto, quindi vai presto se vuoi trovare posto. Un consiglio da insider: servono tè della Companhia Portugueza do Chá, tra i migliori del Paese.",
@@ -1158,8 +1158,8 @@
  "lugares/lisboa-neighbourhood-lisbon": {
   "_h": {
    "description": "bf72ee491ef1",
-   "curiosity": "ae16aafc3dfa",
-   "glutenFree": "0d41a7ed1cbc"
+   "curiosity": "fde42e4f8db2",
+   "glutenFree": "b0e7a6d9bfdb"
   },
   "description": "<p>Una caffetteria dall’anima australiana e uno dei migliori brunch della città: caffè di specialità tostato in casa, flat white impeccabili e piatti da brunch che soddisfano davvero. La chicca è che la sera si trasforma in un bar dove servono smash burger e birra artigianale locale.</p>\n",
   "curiosity": "Sono apparsi due volte su Condé Nast e persino TOPJAW si è fermato lì a fare colazione.",
@@ -1168,7 +1168,7 @@
  "lugares/lisboa-patio-do-tijolo": {
   "_h": {
    "description": "0700e2d91045",
-   "curiosity": "f0026305ab00"
+   "curiosity": "f32fd2e0e53a"
   },
   "description": "<p>24 camere di design dal fascino portoghese, tra cui camere familiari, con balcone e vista sulla città. Il pezzo forte è il cortile da cui prende il nome: <em>«uno spazio tranquillo dove leggere, lavorare e contemplare»</em>, descritto dall’hotel come il suo «peaceful gathering space». È presente nella Guida Michelin degli hotel.</p>\n",
   "curiosity": "Il bello è che ci si arriva solo attraverso un passaggio segreto, come dice la stessa Michelin: <em>«Nascosto tra il Bairro Alto e il tranquillo quartiere residenziale di Príncipe Real, questo hotel boutique è accessibile solo attraverso un passaggio segreto</em>». Insomma, sei a un minuto dal quartiere più rumoroso di Lisbona e, appena varchi la soglia, regna il silenzio. «Tijolo» significa mattone: la strada prendeva il nome dalle antiche fornaci di mattoni della zona."
@@ -1176,8 +1176,8 @@
  "lugares/lisboa-pomme-eatery": {
   "_h": {
    "description": "9e03367f8cf8",
-   "curiosity": "c78f5014635e",
-   "glutenFree": "b5a6af26f337"
+   "curiosity": "4d802cd2d279",
+   "glutenFree": "06538d398f8e"
   },
   "description": "<p>Un concetto gastronomico incentrato su cibo, vini naturali e sidre, con prodotti locali, di stagione e biologici. Piatti contemporanei pensati per essere condivisi, con opzioni vegetariane. Atmosfera informale ma raffinata.</p>\n",
   "curiosity": "L'hanno fondato i ristoratori ucraini Hanna e Misha Lytvynenko, e la cucina mescola influenze internazionali e dell'Europa dell'Est con ingredienti portoghesi. C'è una piccola ondata ucraina nel settore della ristorazione portoghese e questo, di per sé, è già un argomento di conversazione.",
@@ -1195,7 +1195,7 @@
   "_h": {
    "description": "b3da8790f514",
    "curiosity": "2ec3671690ca",
-   "glutenFree": "48f616c758be"
+   "glutenFree": "352fb5dc04a0"
   },
   "description": "<p>Un bistrot di quartiere dall'atmosfera francese che si definisce un <em>\"salone del buon bere e del buon mangiare\"</em>: piccoli piatti preparati alla perfezione, buona musica e una carta dei vini notevole. Le cose che si sentono ripetere più spesso nelle recensioni sono le empanadas ai gamberetti e la panna cotta.</p>\n",
   "curiosity": "È uno dei locali più sottovalutati di Lisbona: i buongustai del posto gli danno voti altissimi (intorno all’8,9/10) e spesso dicono che è sorprendente che non sia più affollato. Il menu sembra familiare, ma la differenza sta tutta nell’esecuzione.",
@@ -1234,7 +1234,7 @@
  "lugares/lisboa-ze-da-mouraria": {
   "_h": {
    "description": "17f2618af0cf",
-   "curiosity": "c783fe673722",
+   "curiosity": "86f8d66c4dbb",
    "glutenFree": "a25b35e998fa"
   },
   "description": "<p>La tipica tasca portoghese: sala da pranzo semplice, menu solo in portoghese, fila di lisboneti davanti alla porta e porzioni gigantesche pensate per essere condivise. Il piatto forte indiscusso è il bacalhau assado all’olio d’oliva con patate e ceci, seguito dal bife de alho (bistecca all’aglio) e dalle sardine alla griglia.</p>\n",
@@ -1244,7 +1244,7 @@
  "lugares/londres-bar-des-pres": {
   "_h": {
    "description": "f7ef070637d4",
-   "curiosity": "a6dda252349d",
+   "curiosity": "7f3d7baf8c34",
    "glutenFree": "c8a474061903"
   },
   "description": "<p>La prima avventura internazionale dello chef Cyril Lignac fuori dalla Francia, una versione evoluta dell’originale di Saint-Germain. Un concept chic e cosmopolita che unisce il savoir-faire parigino all’energia londinese e a un tocco di originalità giapponese: cucina franco-asiatica con prodotti stagionali eccezionali, una ricca carta dei vini francesi e cocktail. Piatti da non perdere: il millefoglie con pralinato alle noci pecan, la galette di granchio, il sushi e la carne. Lignac è famosissimo per i suoi dolci, quindi non saltare il finale.</p>\n",
@@ -1262,7 +1262,7 @@
  "lugares/londres-borough-22": {
   "_h": {
    "description": "9e8dfb43d631",
-   "curiosity": "2832213f3f19",
+   "curiosity": "4b208422b9db",
    "glutenFree": "0bf714e7067c"
   },
   "description": "<p>Ciambelle senza glutine e vegane, al forno e fritte, premiate, con spedizione in tutto il Regno Unito.</p>\n",
@@ -1280,8 +1280,8 @@
  "lugares/londres-ceru": {
   "_h": {
    "description": "be3138a69360",
-   "curiosity": "ddd240ddd9d6",
-   "glutenFree": "fde3f73c1950"
+   "curiosity": "a5c1e762fd0a",
+   "glutenFree": "3c6a33d017bf"
   },
   "description": "<p>Cucina levantina (Mediterraneo orientale) con piatti da condividere, dai vassoi leggeri per il pranzo alle cene lunghe, in un’atmosfera davvero accogliente e con un ottimo rapporto qualità-prezzo.</p>\n",
   "curiosity": "È un progetto di una coppia, Barry e Patricia Hilton, e ha tre sedi: South Kensington, Hyde Park (11-13 Queensway, W2 4QJ) e Farringdon (9-13 Cowcross St, EC1M 6DR).",
@@ -1290,7 +1290,7 @@
  "lugares/londres-charlotte-s-cloud": {
   "_h": {
    "description": "b451cc4d38d4",
-   "curiosity": "5c7718c3d6ec",
+   "curiosity": "db15997cbf3e",
    "glutenFree": "74e164b9b26b"
   },
   "description": "<p>Un bar di quartiere aperto tutto il giorno, con brunch tutti i giorni dalle 7:30 alle 16:00 e caffè di specialità. Si presenta come <em>“il tuo locale a Chelsea e Hammersmith”</em> e il suo motto dice tutto: “dai locali, per i locali, dai locali”.</p>\n<p><em>Curiosità:</em> hanno due sedi, quella di King’s Road a Chelsea e quella di Hammersmith a Fulham Reach, e hanno persino lanciato una loro app per ordinare, prenotare un tavolo e vedere gli eventi.</p>\n<p><strong>Kitsune:</strong> Cosa ordinare: il croissant al pistacchio è il piatto forte per eccellenza, con strati glassati che sono una vera opera d’arte. Da provare anche i croissant al burro, il financier al matcha e lamponi, il biscotto alle nocciole e miso, il pain suisse salato, il croissant al tartufo e le uova. Per quanto riguarda le bevande, il loro punto forte è il matcha: latte al matcha freddo e latte al matcha con fragola, oltre a caffè speciali e chai. Il locale di Covent Garden viene descritto senza mezzi termini come «un festival del matcha».</p>\n",
@@ -1300,8 +1300,8 @@
  "lugares/londres-dendara": {
   "_h": {
    "description": "6986c960ff5b",
-   "curiosity": "fdd83e6b3a38",
-   "glutenFree": "e23b48660d62"
+   "curiosity": "55e4baa438c9",
+   "glutenFree": "851e74948a67"
   },
   "description": "<p>Laboratorio artigianale di prodotti integrali e bar a base di erbe, senza glutine, senza latticini e senza zucchero raffinato, vegano e adatto a chi segue una dieta a basso contenuto di zuccheri. Da provare e consigliati: empanada salata al pollo, dessert alle mele e latte d’avena.</p>\n",
   "curiosity": "La descrivono come <em>“una panetteria piccolissima dove tutto ha un sapore sorprendentemente goloso”</em>, nonostante non contenga né glutine, né latticini, né zucchero raffinato.",
@@ -1310,7 +1310,7 @@
  "lugares/londres-harrods-food-halls": {
   "_h": {
    "description": "b143f68df9e3",
-   "curiosity": "624c905a53a0"
+   "curiosity": "838f4223e52c"
   },
   "description": "<p>Vai dritta alla Fresh Market Hall, la più vivace: banconi di formaggi artigianali, salumi, frutti di mare del giorno, tartufi, frutta di stagione e pasta fresca, assaggiando un po’ di tutto passando da una bancarella all’altra.</p>\n<p>Tre tappe per concludere il giro: la Roastery &amp; Bake Hall con il suo Coffee Bar per una pausa caffè a metà percorso; lo spazio dedicato a vini e distillati in una sala in stile art déco; e, se vuoi sederti, la Dining Hall (11:30-22:30), con Kinoya Ramen e Sushi Bar e Pasta Evangelists by Perbellini, dello chef veronese due stelle Michelin.</p>\n",
   "curiosity": "Tra le prelibatezze del banco dei formaggi c'è un Gruyère esclusivo stagionato 36 mesi, e hanno anche il caviale di Harrods."
@@ -1319,7 +1319,7 @@
   "_h": {
    "description": "ec1555abb097",
    "curiosity": "6f14d90182ec",
-   "glutenFree": "37145010e679"
+   "glutenFree": "899ad7f409c1"
   },
   "description": "<p>Fish and chips tradizionale con pesce fresco proveniente esclusivamente da fonti sostenibili; le recensioni lo definiscono <em>\"uno dei posti migliori di Londra dove gustare il piatto più tipico della città\"</em>.</p>\n",
   "curiosity": "Un cliente non celiaco ha scritto che preferisce la pastella senza glutine a quella normale e che hanno persino della birra senza glutine da bere insieme.",
@@ -1328,7 +1328,7 @@
  "lugares/londres-honest-burgers": {
   "_h": {
    "description": "551ca3396b10",
-   "curiosity": "88d93b1daadc",
+   "curiosity": "332d102f3ef0",
    "glutenFree": "6ee458c6b5cb"
   },
   "description": "<p>Catena britannica di hamburger nata a Brixton nel 2011, che prepara quasi tutto in casa, ha una macelleria propria e propone menu locali diversi in ogni ristorante, con hamburger e birre tipiche di ogni quartiere.</p>\n",
@@ -1338,7 +1338,7 @@
  "lugares/londres-la-nonna-brixton": {
   "_h": {
    "description": "cf5e5b007db2",
-   "curiosity": "6ad1e2ce0fc3"
+   "curiosity": "917dcd5e8abd"
   },
   "description": "<p>Un ristorante italiano indipendente di quartiere nella vivace Market Row di Brixton, con piatti a base di pasta fresca fatta a mano, prezzi convenienti e un’atmosfera fantastica; offre anche servizio da asporto e consegna a domicilio.</p>\n",
   "curiosity": "La loro torta al cioccolato con una pallina di gelato alla vaniglia è una vera delizia, ed è quasi impossibile entrare senza prenotazione"
@@ -1347,7 +1347,7 @@
   "_h": {
    "description": "17c3fbfd7832",
    "curiosity": "04dea1875ac4",
-   "glutenFree": "08c1eeaf68b1"
+   "glutenFree": "7a305b5c92cf"
   },
   "description": "<p>Obrador 100% senza glutine vicino a Portobello Road: brownies, ciambelle, porzioni, pasticcini e caffè.</p>\n",
   "curiosity": "Si definiscono <em>“una piccola panetteria con un gusto da urlo”</em> e il loro motto è “Always Gluten Free”; inoltre offrono anche opzioni senza zucchero.",
@@ -1356,7 +1356,7 @@
  "lugares/londres-lina-stores": {
   "_h": {
    "description": "49fd4feefc73",
-   "curiosity": "e4bd1aed287f"
+   "curiosity": "012bd57ac2e3"
   },
   "description": "<p>Gastronomia italiana dal 1944 con pasta fresca fatta a mano, panini e dolci; è aperto a colazione, pranzo e cena, e ha i locali Bar Lina a Shoreditch, Soho e Manchester.</p>\n",
   "curiosity": "L'ha fondata Lina Parisio, una donna straordinaria di Genova, per offrire prodotti italiani ai londinesi affamati e agli italiani in nostalgia di casa; sono già passati 80 anni e il locale è ancora allo stesso numero di Brewer Street."
@@ -1364,7 +1364,7 @@
  "lugares/londres-louie-ldn": {
   "_h": {
    "description": "d3544aca45b1",
-   "curiosity": "e6341dae629c",
+   "curiosity": "123e5617cc93",
    "glutenFree": "4aca14d80745"
   },
   "description": "<p>L'unico ristorante nel centro di Londra dedicato alla cucina del sud degli Stati Uniti: cucina creola e cajun con tocchi europei contemporanei, menu alla francese con un accento di New Orleans. Piatti da condividere, raw bar di frutti di mare e portate principali da leccarsi i baffi. Si trova in una dimora signorile del XIX secolo a quattro piani con musica dal vivo e il suo Alligator Bar.</p>\n",
@@ -1374,8 +1374,8 @@
  "lugares/londres-manna-dew": {
   "_h": {
    "description": "334c95bfd94e",
-   "curiosity": "5a7524bf026b",
-   "glutenFree": "49b2d856f229"
+   "curiosity": "8aa39cc88ea1",
+   "glutenFree": "c8ec2ef014b3"
   },
   "description": "<p>Panetteria 100% senza glutine famosa per i suoi croissant e i suoi dolci pluripremiati; effettuano anche consegne online e, a quanto si legge nelle recensioni, i prodotti arrivano <em>\"freschi, perfettamente confezionati e con le istruzioni per riscaldarli\"</em>.</p>\n",
   "curiosity": "Hanno vinto il Triplo Oro agli FFFA 2025 e spediscono i loro dolci senza glutine da Londra agli Stati Uniti.",
@@ -1384,7 +1384,7 @@
  "lugares/londres-mimi-mei-fair": {
   "_h": {
    "description": "0a1f1b5446f3",
-   "curiosity": "73132d0c8a09",
+   "curiosity": "a277305eaa96",
    "glutenFree": "6f4219fe5531"
   },
   "description": "<p>Alta cucina cinese di lusso in una splendida casa georgiana in Curzon Street. “Il mondo di MiMi Mei Fair: dietro ogni porta, una storia”, ispirato ai viaggi e alle curiosità dell’imperatrice MiMi, un personaggio di fantasia. Ogni sala è un nuovo capitolo. Dim sum e cucina asiatica di alto livello. L’evento clou: “Dim Sum Dynasty”, il brunch del fine settimana, ispirato al rituale del banchetto cinese condiviso. Si inizia con un grande cesto aperto sul tavolo che svela tredici stuzzichini e dim sum artigianali in abbondanza. È considerato uno dei migliori dim sum di Londra.</p>\n",
@@ -1394,8 +1394,8 @@
  "lugares/londres-saatchi-gallery": {
   "_h": {
    "description": "731691898e47",
-   "curiosity": "623e7e23f995",
-   "glutenFree": "0b6a22516b8d"
+   "curiosity": "9cc7b437c785",
+   "glutenFree": "3171ea039215"
   },
   "description": "<p>Arte contemporanea sulla King's Road, tutti i giorni dalle 10:00 alle 18:00 (attenzione agli orari di chiusura di ogni mostra, che finiscono prima). Biglietti solo sul loro sito.</p>\n",
   "curiosity": "Ha aperto nel 1985 per esporre la collezione privata di Charles Saatchi, e nelle sue sale sono passati Damien Hirst, Warhol, Jeff Koons, Cy Twombly e Cindy Sherman.",
@@ -1405,7 +1405,7 @@
   "_h": {
    "description": "068ec8d585df",
    "curiosity": "792f03ba5d77",
-   "glutenFree": "e0d1ad4ef79d"
+   "glutenFree": "ec9d663d0d7d"
   },
   "description": "<p>Un brunch australiano pluripremiato nel cuore di Soho, a due passi da Oxford Circus. Ristorante aperto tutto il giorno e cocktail bar, dall’atmosfera rilassata ma piena di energia, famoso per i suoi brunch a consumazione libera e per essere perfetto anche per i gruppi. I piatti segnalati da SquareMeal: una ciambella al Vegemite, tartufo e formaggio e un mini toast al tonno. Fa parte della Daisy Green Collection, di ispirazione australiana.</p>\n",
   "curiosity": "Il venerdì e il sabato sera c'è musica dal vivo, quindi il locale ha una doppia vita. E tutta la collezione porta nomi di donne: Daisy, Scarlett, Audrey, Barbie Green. Si accettano cani.",
@@ -1414,7 +1414,7 @@
  "lugares/londres-sessions-arts-club": {
   "_h": {
    "description": "0157dd5aa057",
-   "curiosity": "5c6aaaef5730",
+   "curiosity": "bf089ceebc57",
    "glutenFree": "cf431a28ee40"
   },
   "description": "<p>Per una di quelle cene in cui il locale è speciale quasi quanto il cibo: candele, pareti ricche di storia e una sala da pranzo che sembra uscita da un film. La cucina è di ispirazione mediterranea e il menu cambia con le stagioni. ⁠Ti consiglio di andarci a cena: di notte il locale è davvero magico.</p>\n<p>⁠⁠</p>\n",
@@ -1434,7 +1434,7 @@
  "lugares/londres-the-berkeley": {
   "_h": {
    "description": "29cec60a695e",
-   "curiosity": "653fee7e74e5"
+   "curiosity": "d67fefc6c6a5"
   },
   "description": "<p>Hotel a 5 stelle Maybourne tra Knightsbridge e Belgravia, con suite dotate di terrazza privata e piscina sul tetto con vista su Hyde Park. Cédric Grolet è il pasticcere residente, c'è l'abc kitchens di Jean-Georges e La Môme con i sapori della Costa Azzurra.</p>\n",
   "curiosity": "Il Berkeley è nato circa 300 anni fa come caffetteria all’angolo tra Piccadilly e Berkeley Street, da cui il nome, e da lì è diventato un hotel. Ma l’edificio attuale, a Wilton Place, ha aperto nel 1972: si sono trasferiti in un altro quartiere e si sono portati dietro il nome. E la cosa più caratteristica: il “10am Club”, grazie al quale invitano gli ospiti a fare il check-in anticipato alle 10 del mattino <em>“per godersi ogni momento</em>”."
@@ -1442,7 +1442,7 @@
  "lugares/londres-ugly-dumpling": {
   "_h": {
    "description": "8e2d846cfe72",
-   "glutenFree": "c13de5029efe"
+   "glutenFree": "77aa1b366744"
   },
   "description": "<p>Dumpling che uniscono ingredienti stagionali occidentali a ricette casalinghe asiatiche, trasformando il dumpling da snack da strada a piatto da ristorante.</p>\n",
   "glutenFree": "Hanno gnocchetti senza glutine e servono il cibo in piatti di un altro colore per evitare confusione."
@@ -1450,8 +1450,8 @@
  "lugares/madrid-amis": {
   "_h": {
    "description": "73edf52125fd",
-   "curiosity": "11ba3bf532ca",
-   "glutenFree": "6b750adb20a9"
+   "curiosity": "fd2c7fec06f4",
+   "glutenFree": "2334f833dc4d"
   },
   "description": "<p>Un wine bar di vini naturali aperto da tre parigini in una stradina tranquilla, tra il trambusto di Conde Duque e l’atmosfera tradizionale del centro di Madrid. La formula: cucina a base di prodotti freschi di mercato e di stagione, oltre a tanti vini naturali al bicchiere. È un locale super accogliente, con un servizio attento e cordiale e, soprattutto, ottimi consigli sui vini: è proprio qui che danno il meglio di sé. Loro lo riassumono così: <em>«L’idea di Amis era quella di creare un posto davvero caldo e accogliente dove poter condividere bei momenti tra amici»</em>, e Vogue ha definito l’obiettivo «più che raggiunto» già tre mesi dopo l’apertura.</p>\n",
   "curiosity": "\"amis\" significa \"amici\" in francese e il locale è letteralmente costruito su questo concetto: i suoi fondatori hanno lasciato Parigi per aprire questo posticino a Madrid, e la sensazione che tutti descrivono è proprio quella di trovarsi a casa di amici.",
@@ -1467,8 +1467,8 @@
  },
  "lugares/madrid-brach-madrid": {
   "_h": {
-   "description": "7720977b578c",
-   "curiosity": "12583bf61faf"
+   "description": "a3ba8419d0df",
+   "curiosity": "9af7b0628630"
   },
   "description": "<p>Uno di quegli hotel che ti fanno dimenticare di essere proprio in piena Gran Vía. Progettato da Philippe Starck, ha 57 camere, una spa e un ristorante con cucina mediterranea dove viene voglia di trattenersi a tavola un po’ più a lungo. ⁠</p>\n",
   "curiosity": "Qui non entri direttamente in reception: la prima cosa che trovi è la pasticceria, mentre il check-in è al primo piano. \n"
@@ -1476,7 +1476,7 @@
  "lugares/madrid-cafe-santander": {
   "_h": {
    "description": "34532f13a1c1",
-   "curiosity": "84cdc95ad66d",
+   "curiosity": "96ddfdcc6e3a",
    "glutenFree": "3473b879cc5e"
   },
   "description": "<p>Cucina cantabrica, con prodotti di qualità e piatti tipici della Cantabria. Ti consiglio il pincho di tortilla (uno dei migliori di Madrid), lo steak tartare e il piatto di patate e sanguinaccio.</p>\n",
@@ -1486,7 +1486,7 @@
  "lugares/madrid-caja-de-cerillas": {
   "_h": {
    "description": "37c03cef299c",
-   "curiosity": "7bf9e9a695a1",
+   "curiosity": "b9412254ccea",
    "glutenFree": "c60eb4bb1314"
   },
   "description": "<p>Un locale piccolo, con appena otto tavoli elegantemente apparecchiati e arredato con grande gusto: <em>“tutto ti fa venire voglia di tornarci</em>”. Cucina spagnola, con le frattaglie come uno dei suoi punti di forza, tavoli rotondi e quell’atmosfera da locale frequentato dalla gente del posto e da scoprire come un vero gioiellino.</p>\n",
@@ -1496,8 +1496,8 @@
  "lugares/madrid-casa-salesas": {
   "_h": {
    "description": "25d4429f0c81",
-   "curiosity": "24a09fbd123c",
-   "glutenFree": "0b10bec48d24"
+   "curiosity": "fc9e0b6cf795",
+   "glutenFree": "9f07331d4e1f"
   },
   "description": "<p>Cucina spagnola accogliente e ben fatta. Il menu è suddiviso in antipasti e verdure, primi, carni alla griglia e dolci fatti in casa: un formato semplice, ma curato nei dettagli.</p>\n",
   "curiosity": "Il nome deriva dal quartiere, e il quartiere prende il nome da un convento: le Salesas Reales, fondato nel XVIII secolo da Barbara di Braganza, la regina portoghese che fece costruire lì il suo monastero (e dove è sepolta). Insomma, il quartiere più affascinante di Madrid prende il nome dal ritiro spirituale di una regina e «Casa Salesas» si appropria del nome completo del quartiere, il che è la mossa più ambiziosa che si possa immaginare.",
@@ -1507,7 +1507,7 @@
   "_h": {
    "description": "550488e03f77",
    "curiosity": "17694c1190d8",
-   "glutenFree": "a9e0fc57b107"
+   "glutenFree": "dece7512e620"
   },
   "description": "<p>Una taverna madrilena che loro stessi definiscono “Taberna Singular”: il nome suona un po’ alla francese e snob, ma dentro c’è una tipica osteria di sempre, rivisitata in chiave moderna.</p>\n",
   "curiosity": "\"Chez Pepito\" unisce il <em>chez</em> del bistrot parigino al \"Pepito\", che a Madrid è il panino con carne di manzo per eccellenza.",
@@ -1517,7 +1517,7 @@
   "_h": {
    "description": "e2a90ae07df0",
    "curiosity": "678ecd3ffc94",
-   "glutenFree": "137ccbaa1530"
+   "glutenFree": "a2649b8b9caf"
   },
   "description": "<p>Un locale di tacos messicani all’interno dello stadio Santiago Bernabéu: Balo Ortiz, ex chef esecutivo di Dabiz Muñoz in tutte le linee di business di DiverXO. È il vero spirito di Chihuahua, con cibo genuino preparato al momento e un menu che cambia ogni giorno e a seconda dell’ora del giorno. Da non perdere: il taco di midollo con filetto e salsa tatemada, <em>«da segnare, uno dei più originali del menu»</em>, il taco di costoletta e quello con il merluzzo. Il segno distintivo del locale è il mais blu. Ci sono anche burritos, nachos, quesadillas con fiori di zucca e cuitlacoche, gringas, enchiladas, enmoladas, micheladas e tequila</p>\n",
   "curiosity": "Il manifesto è lo slogan più azzeccato di Madrid: <em>«Non c’è un buon mercato senza un buon taco tra le sue proposte… Chiribita è un po’ un caos in un angolo del Templo, con il DNA di Chihuahua. Cibo genuino e preparato al momento.</em> È anche il primo progetto proprio di JAMZ, la società di consulenza gastronomica creativa di Balo Ortiz. Condivide lo spazio del mercato con una ventina di “microristoranti”.",
@@ -1526,7 +1526,7 @@
  "lugares/madrid-cofi": {
   "_h": {
    "description": "96bcc9b03b81",
-   "curiosity": "06568e6b63cf"
+   "curiosity": "592be4e73f0c"
   },
   "description": "<p>Caffè di specialità in un piccolo e accogliente bar espresso, con caffè e matcha come protagonisti e dolci fatti in casa. È uno di quei posti che fungono da punto di ritrovo di quartiere; una recensione lo riassume perfettamente: <em>«Ultimamente, ogni volta che mi sposto da un quartiere all’altro a Madrid, quando mi vedo con gli amici o semplicemente...»</em>,</p>\n",
   "curiosity": "Il nome è la cosa più sincera che ci sia: COFI. Con il punto, scritto proprio come si pronuncia, perché lì non c’è nient’altro che caffè. Stanno crescendo a vista d’occhio."
@@ -1535,7 +1535,7 @@
   "_h": {
    "description": "159d5ab07490",
    "curiosity": "99a0c5537163",
-   "glutenFree": "7b14f1bfda99"
+   "glutenFree": "40c64ffa25d7"
   },
   "description": "<p>Un posticino a Chamberí che unisce gelato artigianale preparato ogni giorno, caffè di qualità, pasticcini e brunch. </p>\n<p>Da non perdere da Nonna's: tagliere misto di prosciutto e formaggio con pane senza glutine e panettone al cioccolato senza glutine</p>\n",
   "curiosity": "Le fondatrici, Meli e Iari, sono argentine e si sono conosciute mentre frequentavano un master a Madrid. Una sognava di aprire una caffetteria e l’altra, una gelateria.",
@@ -1545,7 +1545,7 @@
   "_h": {
    "description": "1dd9e8628da2",
    "curiosity": "0ec7d4280e7f",
-   "glutenFree": "949e933f906d"
+   "glutenFree": "02187422ae2b"
   },
   "description": "<p>Il più ambizioso dei quattro e quello con l’idea migliore: brunch, caffè di specialità, panetteria in loco, coworking, eventi e corsi di cucina, tutto nello stesso posto. The Infatuation lo descrive così: <em>«Fare colazione da En Bruto, un mercato alimentare, una caffetteria aperta tutto il giorno e un laboratorio scientifico del cibo, tutto in uno, è più un’esperienza che un semplice pasto</em>». Il sistema è da bancone: ordini alla caffetteria, scegli il tuo posto e ti portano il cibo. Adatto ai laptop dal lunedì al venerdì, con dolci freschi e laboratori.</p>\n",
   "curiosity": "Si chiamano \"Foodmakers\" e la cosa che nessuno si aspetta è la scuola di cucina: offrono corsi che puoi anche regalare con una carta regalo, per esempio il corso di cucina peruviana a 70 €. Quindi, lo stesso posto dove fai colazione la mattina è dove il pomeriggio impari a cucinare. Il nome, “en bruto”, sta per prodotto non lavorato e senza fronzoli.",
@@ -1555,7 +1555,7 @@
   "_h": {
    "description": "4c636fb7fa5a",
    "curiosity": "d066ab198984",
-   "glutenFree": "7547e1a29211"
+   "glutenFree": "de226c9b4c5c"
   },
   "description": "<p>Una taverna in stile tradizionale con tapas e stuzzichini: tapas classiche rivisitate, sottaceti artigianali, conserve, marinate e piatti freddi, accompagnati da vermouth, birra alla spina ben spillata e prodotti gastronomici spagnoli, in un locale che unisce la tradizione madrilena a un’immagine moderna e curatissima. Traveler la definisce <em>«il tempio più acclamato della capitale</em>». Le loro patatine in busta sono fatte in casa, te le servono caldine e sono da leccarsi i baffi.</p>\n",
   "curiosity": "È gestito dai fratelli Enrique e Carlos Valentí, e il dato che spiega tutto è questo: Carlos Valentí è stato il vincitore del IV Concorso Nazionale di Pinchos e Tapas nel 2008, quindi le tapas “reinventate” sono opera di un campione nazionale. La stampa gastronomica dà per scontato che ci saranno altri Hermanos Vinagre in altri quartieri, quindi sei in tempo a parlarne finché sono ancora solo due.",
@@ -1564,7 +1564,7 @@
  "lugares/madrid-hotel-santo-mauro": {
   "_h": {
    "description": "8c6e7649d3f1",
-   "curiosity": "5f7fceb69e6e"
+   "curiosity": "ff04411cbf1b"
   },
   "description": "<p>Hotel di lusso a 5 stelle della Luxury Collection di Marriott, situato in un maestoso palazzo del XIX secolo, l’antica residenza del duca di Santo Mauro. La catena stessa lo presenta come un viaggio nel tempo: <em>«un viaggio nella Madrid del XIX secolo... esplora la storica residenza del Duca, con il suo design di ispirazione francese, i suoi eleganti giardini privati e le sue camere e suite ricche di storia e fascino. Scopri un palazzo dove ogni dettaglio racconta una storia</em>». Le Signature Suites sono firmate dall’interior designer Lorenzo Castillo. Offrono esperienze coinvolgenti: incontri all’insegna del vino e della musica, degustazioni di salumi iberici e un percorso storico proprio all’interno del Palazzo di Santo Mauro. Sul loro sito c’è persino una visita virtuale in 3D, se vuoi dare un’occhiata.</p>\n",
   "curiosity": "Era la dimora nobiliare di una famiglia del XIX secolo prima di diventare un hotel, e prima di entrare a far parte della Luxury Collection era conosciuto come AC Santo Mauro, Autograph Collection, quindi se cerchi recensioni più vecchie lo troverai con un altro nome. Il giardino privato nel cuore del quartiere Chamberí è una vera rarità: un appezzamento di terreno con giardino in stile palaziale che è sopravvissuto all’espansione urbana, mentre tutti gli altri sono stati edificati."
@@ -1572,7 +1572,7 @@
  "lugares/madrid-hotel-unico": {
   "_h": {
    "description": "3ccd420933b2",
-   "curiosity": "65be4245be34"
+   "curiosity": "7c14baf5e755"
   },
   "description": "<p>Cinque stelle in un bellissimo edificio classico di Claudio Coello, nel quartiere più esclusivo di Madrid, con interni moderni e all’avanguardia che creano un piacevole contrasto. Ciò che lo contraddistingue è il giardino rigoglioso, descritto come <em>“un lusso raro in questa zona della città”</em>, e una terrazza con giardino che è il suo grande punto di forza. Ristorazione: il Patio de Claudio e un ristorante con stella Michelin. Fa parte della catena Small Luxury Hotels, proprio come il tuo Hotel das Amoreiras di Lisbona.</p>\n",
   "curiosity": "L'hotel ha cambiato volto diverse volte e ha una storia intricata di nomi: prima si chiamava Hotel Selenza (ecco perché Condé Nast Traveler lo elenca ancora come \"Selenza Hotel Madrid\")."
@@ -1589,7 +1589,7 @@
  },
  "lugares/madrid-krudo": {
   "_h": {
-   "description": "fa16d6111ae4",
+   "description": "4a8e345d74c5",
    "curiosity": "e8e50b429da9",
    "glutenFree": "25a4bd060d4a"
   },
@@ -1600,7 +1600,7 @@
  "lugares/madrid-llagar-la-llobera": {
   "_h": {
    "description": "b59b3374fd7d",
-   "curiosity": "3b26770a9e34",
+   "curiosity": "e74fa40ce333",
    "glutenFree": "df73787b9960"
   },
   "description": "<p><em>\"Un pezzetto di Asturie proprio nel cuore di Madrid\"</em> con un menu al 100% senza glutine. Si definiscono <em>«il risultato di anni di dedizione alla ristorazione per offrire il meglio della gastronomia asturiana»</em>, e quello che esce dalla cucina è vera e propria sidrería: grande varietà di carni alla griglia, piatti tradizionali asturiani, cachopos da condividere... I piatti forti del menu sono le crocchette fatte in casa di compango (chorizo, sanguinaccio e prosciutto, la carne che si usa nella fabada) e le crocchette al formaggio Cabrales, davvero spettacolari.</p>\n",
@@ -1610,7 +1610,7 @@
  "lugares/madrid-mateo-honten": {
   "_h": {
    "description": "dc5eb80aeaf5",
-   "curiosity": "e5ad8bfec4e8",
+   "curiosity": "6339e13218a4",
    "glutenFree": "ad3226deafd7"
   },
   "description": "<p>Una taverna giapponese “da amici per amici”, così si presentano loro. È un vero izakaya: cucina giapponese da bancone, informale, rumorosa e dove si mangia un boccone, il posto giusto dove andare senza programmi e sedersi dove capita.</p>\n",
@@ -1621,7 +1621,7 @@
   "_h": {
    "description": "7e71f606bd27",
    "curiosity": "3decb6f073f5",
-   "glutenFree": "e0d1a26b55d1"
+   "glutenFree": "0b9407a183a5"
   },
   "description": "<p>Stuzzichini. Carne. Vino. Cucina argentina in un’atmosfera intima, con piccoli piatti da condividere e la carne come protagonista, nel quartiere di Conde Duque.</p>\n",
   "curiosity": "Si presentano come “cugino di Casa Roque”, non “fratello”, ma cugino: è un modo molto argentino e davvero simpatico di inserirsi in una famiglia di ristoranti senza voler essere una succursale. E anche la location ha il suo fascino: Conde Duque era la caserma delle Guardie del Corpo di Filippo V, uno degli edifici civili più grandi di Madrid, oggi centro culturale; cenare a base di carne e vino in una strada che un tempo ospitava una caserma del XVIII secolo.",
@@ -1630,7 +1630,7 @@
  "lugares/madrid-olea-madrid": {
   "_h": {
    "description": "32a458649e0d",
-   "curiosity": "bf3e1c096f8d",
+   "curiosity": "e84147486e01",
    "glutenFree": "1e6810f17583"
   },
   "description": "<p>Un bistrot mediterraneo moderno e originale, con lo slogan più diretto del mondo: <em>\"good food, good wine\"</em>. Il menu è breve e davvero invitante, e la cosa interessante è come superi i confini: sapori mediterranei del Libano, dell'Italia e della Spagna tutti nello stesso menu.</p>\n",
@@ -1640,7 +1640,7 @@
  "lugares/madrid-osom": {
   "_h": {
    "description": "d481ca8958ea",
-   "curiosity": "4d118231b048",
+   "curiosity": "d4305abeda4e",
    "glutenFree": "354a4a86c3e5"
   },
   "description": "<p>Caffè di specialità e brunch con un menu che loro descrivono così: <em>\"Il nostro menu del brunch è imperdibile a Madrid: entra e scoprilo tu stessa\"</em>. E ci sono tre diverse formule a seconda di quello che cerchi: l'Atelier, la Cantine e la Coffee House, che è perfetta per lavorare al computer.</p>\n",
@@ -1650,8 +1650,8 @@
  "lugares/madrid-pasta-balboa": {
   "_h": {
    "description": "febca06adaaf",
-   "curiosity": "5cf55d579bcc",
-   "glutenFree": "8204b1485cc3"
+   "curiosity": "d0cb3328f112",
+   "glutenFree": "50faa6e29d06"
   },
   "description": "<p>Un locale piccolo e accogliente, dall’atmosfera informale e molto piacevole, con pasta fresca preparata ogni giorno in varianti senza frumento: mais, ceci e lenticchie, oltre a pseudocereali. Cucina italiana del centro d’Italia.</p>\n",
   "curiosity": "Hanno un dettaglio davvero carino e tutto loro: sul loro sito si fermano a spiegare che il grano saraceno “è considerato uno pseudocereale”, cioè un ristorante di pasta che si mette a dare lezioni di botanica nella home page, perché tutta la loro identità ruota attorno al tipo di farina che usano.",
@@ -1661,7 +1661,7 @@
   "_h": {
    "description": "5f175293acb0",
    "curiosity": "4b5b40a4f114",
-   "glutenFree": "f783e22fc33a"
+   "glutenFree": "f271954c2ebc"
   },
   "description": "<p>barbecue giapponese a carbonella, specializzato in wagyu e manzo di Kobe, con cucina popolare giapponese a base di prodotti di prima qualità. Lo spazio è il concetto stesso: undici tavoli-barbecue di produzione propria distribuiti in due sale adiacenti, dove sei tu stesso a cuocere sulla brace. Sono categorici con la stampa: <em>«Ringraziamo per tutte le richieste, ma non facciamo questo tipo di collaborazioni</em>».</p>\n",
   "curiosity": "È una serie di \"primati\" difficile da battere. Ha aperto il 17 luglio 2020 come primo ristorante sumibiyaki di Madrid (e il secondo in Europa), è uno dei tre ristoranti in Spagna che servono la carne di Kobe, ed è uno dei soli 150 al mondo, al di fuori del Giappone, autorizzati a venderlo; è stato anche il primo locale in Europa a servire il Crown Melon, il melone giapponese di lusso che in Giappone viene regalato in scatole di legno. A gestirlo ci sono Ignasi Elías e la sua socia Chiho Murata, che già nel 2011 avevano aperto il primo ristorante sumibiyaki d’Europa: il mitico Carlota Akaneya di Barcellona.",
@@ -1670,7 +1670,7 @@
  "lugares/madrid-pinks-madrid": {
   "_h": {
    "description": "9f4b63142e09",
-   "curiosity": "5bb048a2a788",
+   "curiosity": "2c55cacd2145",
    "glutenFree": "230aaac50d90"
   },
   "description": "<p>Smashburger è un locale con un'identità ben definita: si definiscono <em>\"Premier Burger Joint\"</em> e il loro slogan è <em>\"Real is Rare®\"</em>. Il menu è breve: classico, senza glutine, carne macinata ogni giorno (“blended daily”) e schiacciata al momento (“smashed on-demand”), con patatine condite e maionese piccante, e il combo “hamburger e birra / booze &amp; bite!!”.</p>\n",
@@ -1708,7 +1708,7 @@
  "lugares/menorca-alcaufar-vell": {
   "_h": {
    "description": "828bdeecb709",
-   "curiosity": "67605820ec00",
+   "curiosity": "c7059f8c044f",
    "glutenFree": "6b5d79435e2d"
   },
   "description": "<p>Una tenuta signorile che, secondo le parole della struttura stessa, è “una meraviglia architettonica famosa in tutta l’isola”. Un’imponente dimora di famiglia circondata da giardini e vasti terreni coltivati, con piscina all’aperto, spa e cene all’aperto in un uliveto. «Il silenzio che racconta il passato» e la definisce <em>«un’oasi di pace a Sant Lluís che unisce storia, bosco e mare</em>».</p>\n<p>E la novità: il ristorante. Cucina genuina e locale, con prodotti di stagione e «i fornelli accesi a fuoco lento tutto il giorno».</p>\n<p>Torta di patata dolce, greixera, uova alla Benedict con maionese, croissant francese e una selezione di salumi e formaggio Mahón-Menorca.</p>\n",
@@ -1726,14 +1726,14 @@
  "lugares/menorca-bodegas-binifadet": {
   "_h": {
    "description": "5ddf667c710c",
-   "curiosity": "b2104242e569"
+   "curiosity": "d4da0f87d422"
   },
   "description": "<p>La cantina più antica di Minorca, attiva sull’isola dal 2004 e oggi il punto di riferimento assoluto per il vino minorchino. Puoi passeggiare tra i vigneti da solo o prenotare una visita guidata di un’ora che si conclude con una degustazione di tre vini della casa accompagnati da formaggio di capra minorchino. E poi, pranzo sulla terrazza con vista sul vigneto.</p>\n",
   "curiosity": "Producono sia vini fermi che spumanti, cosa piuttosto rara alle Baleari, e Lonely Planet la indica come “top choice” dell’isola. La degustazione guidata costa circa 25 €."
  },
  "lugares/menorca-cafeteria-anima": {
   "_h": {
-   "description": "3ed439aea641",
+   "description": "df569ced690e",
    "curiosity": "4662438a55fb",
    "glutenFree": "36615bb37f55"
   },
@@ -1743,8 +1743,8 @@
  },
  "lugares/menorca-can-faustino": {
   "_h": {
-   "description": "fe79117a4379",
-   "curiosity": "3a268d724e1c"
+   "description": "beffeda45725",
+   "curiosity": "039ba51dfb34"
   },
   "description": "<p>Hotel 5★ Relais &amp; Châteaux, distribuito in cinque dimore storiche nel centro di Ciutadella. Include la colazione, una piscina e il ristorante Casa Faustino, con cucina mediterranea a base di prodotti locali. Organizza anche gite in barca lungo la costa. ⁠⁠</p>\n<p>⁠</p>\n",
   "curiosity": "La loro spa è ricavata in un'antica grotta, con una piscina interna in pietra naturale, una sauna e un bagno turco. ⁠"
@@ -1790,7 +1790,7 @@
  "lugares/menorca-el-casino-de-ciutadella": {
   "_h": {
    "description": "1b040b33a43e",
-   "curiosity": "7801d090fc7c",
+   "curiosity": "c9ee52aa3b61",
    "glutenFree": "583806b9809b"
   },
   "description": "<p>È il bar dell’emblematico Teatro e Casinò 17 de Gener, ed è il posto perfetto per fare colazione: è aperto dalle 6:00 alle 23:00, tutti i giorni dell’anno. Un caffè-club grande e spazioso, con un’atmosfera art déco e una grande cucina a vista; le sedie e i tavoli d’epoca sono curati nei minimi dettagli. Funge da centro sociale e culturale della città. Menu: colazioni tipiche, brunch, vermouth, tapas minorchine, panini e specialità tradizionali con prodotti di qualità. Ti consiglio le uova strapazzate con la sobrasada, uno dei panini classici dell’isola, oppure le fette di pane tostato con avocado e salmone. È anche un’ottima idea venire qui per un vermouth!</p>\n",
@@ -1800,7 +1800,7 @@
  "lugares/menorca-es-cranc": {
   "_h": {
    "description": "b9857195c5ae",
-   "curiosity": "4d65b3a2bec2",
+   "curiosity": "1e432be0f4d7",
    "glutenFree": "ca24a59cca81"
   },
   "description": "<p>È un classico della cucina di mare di Minorca, dove il piatto forte è lo stufato di aragosta. Ti consiglio di non perderti le cozze alla tramontana, la frittata di gamberetti e l’aragosta con uova e patatine fritte.</p>\n",
@@ -1816,7 +1816,7 @@
  "lugares/menorca-hotel-sant-patrici": {
   "_h": {
    "description": "0c79702c97af",
-   "curiosity": "2858f9b314d3"
+   "curiosity": "f793cc481aa3"
   },
   "description": "<p>È un hotel di charme, solo per adulti, con appena otto camere, ricavato da un palazzetto costruito nel 1919 e restaurato nel 2005. Atmosfera familiare, camere curatissime, letti comodissimi, posto tranquillissimo e colazione incredibile: una tenuta signorile dove storia, paesaggio e gastronomia si fondono alla perfezione.</p>\n<p>Ma il bello è che l’hotel rappresenta solo un terzo del tutto: la tenuta è composta da hotel + cantina + caseificio. Producono il formaggio Mahón-Menorca con D.O.P., preparato proprio lì, con latte di vacca locale, salamoia e stagionatura lenta in cantina, lavorando ogni pezzo a mano, senza produzione in serie. E hanno una cantina propria con vino con la denominazione Vi de la Terra Illa de Menorca.</p>\n<p>Una delle cose che preferisco fare, se non alloggi in hotel, è partecipare a una visita guidata al caseificio e alla cantina, con degustazione dei formaggi Mahón-Menorca della tenuta e dei vini dell’isola, da gustare sulla terrazza.</p>\n",
   "curiosity": "All’interno del negozio c’è il Museo del Formaggio, l’unico del suo genere a Minorca. Lì ti raccontano la storia del formaggio Mahón-Minorca e ti mostrano gli strumenti antichi con cui veniva prodotto, <em>“un vero e proprio viaggio nel tempo</em>”. In altre parole: dormi in un palazzetto del 1919, a colazione mangi il formaggio prodotto a cinquanta metri di distanza e puoi vedere con quali strumenti lo facevano un secolo fa. Difficile chiedere di meglio in termini di coerenza."
@@ -1824,7 +1824,7 @@
  "lugares/menorca-illa-del-rei": {
   "_h": {
    "description": "ef4110abdd59",
-   "curiosity": "103d7944f7e5"
+   "curiosity": "4f10d0baadef"
   },
   "description": "<p>Il programma più completo dell’isola: l’antico ospedale navale britannico del 1711, restaurato e oggi sede minorchina della galleria Hauser &amp; Wirth, con giardini, mostre e, ciliegina sulla torta, il ristorante Cantina. Arte, gastronomia e storia tutte nello stesso isolotto. Un’ottima idea quando il tempo non è dei migliori o quando visiti Minorca fuori stagione.</p>\n",
   "curiosity": "Ci si arriva con il traghetto dal porto di Maó, che parte ogni ora (in estate, dalle 11:00 alle 21:00; in primavera e in autunno, dalle 10:00 alle 15:00, con l’ultima corsa alle 16:30). Il biglietto è di andata e ritorno con data di ritorno flessibile, quindi puoi restare quanto vuoi. <em>Consiglio:</em> ci sono anche taxi acquatici privati che vengono a prenderti quando li chiami, senza orari fissi."
@@ -1832,7 +1832,7 @@
  "lugares/menorca-imperi": {
   "_h": {
    "description": "ae24c9678f08",
-   "curiosity": "c14807a16008",
+   "curiosity": "245fb11bb2c1",
    "glutenFree": "7ad859b21074"
   },
   "description": "<p>Il classico bar di sempre per eccellenza: bancone in marmo, antichi archi in pietra, cibo senza pretese e una clientela locale chiacchierona. I suoi “cocs” appena sfornati, il croissant e l’ensaimada sono la routine mattutina di mezza Ciutadella.</p>\n",
@@ -1842,7 +1842,7 @@
  "lugares/menorca-katu": {
   "_h": {
    "description": "629d7041f151",
-   "curiosity": "1ad53247b37e",
+   "curiosity": "f9b3da9e25a9",
    "glutenFree": "8873192f2859"
   },
   "description": "<p>Il lato più disinvolto dello chef Miquel Sánchez, dove la cucina messicana incontra i prodotti del Mediterraneo. Da condividere: tostada al ceviche verde, tacos di carnitas e cocktail come il margarita o la paloma. ⁠Fatti consigliare!</p>\n",
@@ -1853,7 +1853,7 @@
   "_h": {
    "description": "98c58cba859e",
    "curiosity": "8fb0c51133ed",
-   "glutenFree": "f0c028e04ea1"
+   "glutenFree": "2211c36114a9"
   },
   "description": "<p>Caffè speciali e cocktail in un posticino davvero incantevole, proprio accanto all’Imperi: colazioni complete, merende fatte in casa, panini, succhi di frutta, matcha e vero caffè.</p>\n",
   "curiosity": "Il contrasto perfetto con il locale accanto: nella stessa piazza trovi un bar degli anni ’40 e una moderna caffetteria specializzata, a dieci metri l’uno dall’altro. Di giorno è una caffetteria, mentre di notte si trasforma in un cocktail bar.",
@@ -1863,7 +1863,7 @@
   "_h": {
    "description": "05badd3aae92",
    "curiosity": "5dfbbd40c4b6",
-   "glutenFree": "a7ba20348ee3"
+   "glutenFree": "bc2656c10cb6"
   },
   "description": "<p>Pasticceria a conduzione familiare che unisce la pasticceria tradizionale minorchina alla produzione artigianale. Tra le sue specialità ci sono le ensaimadas, i dolci tipici dell’isola e i biscotti; effettuano anche spedizioni alle Baleari e sulla penisola!</p>\n",
   "curiosity": "Lluís ha iniziato a sperimentare la pasticceria senza glutine quando a suo figlio piccolo è stata diagnosticata la celiachia. Dopo anni di tentativi, ha messo a punto le sue ricette.",
@@ -1871,7 +1871,7 @@
  },
  "lugares/menorca-marosi": {
   "_h": {
-   "description": "556045097611",
+   "description": "da4c2c8f26e5",
    "curiosity": "1a29857706bd"
   },
   "description": "<p>Piccolo hotel solo per adulti nel cuore di Ciutadella, in un edificio in pietra ristrutturato nel rispetto della tradizione minorchina. A pochi passi dalla chiesa di San Francisco. ⁠</p>\n",
@@ -1880,16 +1880,16 @@
  "lugares/menorca-mercat-del-peix": {
   "_h": {
    "description": "1cc83371d21c",
-   "curiosity": "4204553f5006"
+   "curiosity": "a363bd7e4c22"
   },
   "description": "<p>Una piazzetta porticata nel cuore del centro storico, con il chiosco del pesce fresco al centro e, sotto i portici, piccole bancarelle con il meglio dell’orto minorchino: formaggi, olio, verdure. Intorno, le terrazze dove si mangiano tapas l’hanno trasformata in uno degli angoli più vivaci e suggestivi della città: il posto perfetto per fare colazione o bere un vermouth mentre la gente del quartiere fa la spesa.</p>\n<p><em>Orari:</em> pesce fresco dal martedì al sabato, dalle 7:30 alle 13:30 (alcune bancarelle aprono già alle 9:00); il Mercat Agrari solo il mercoledì e il sabato, dalle 8:00 alle 13:30.</p>\n",
   "curiosity": "La struttura metallica centrale è stata costruita nel 1895 proprio per proteggere i banchi di vendita del pesce. E la cosa più bella di tutto: in locali come S'Aguait (Plaça de sa Llibertat 3, proprio all’interno del mercato) ti cucinano il pesce che hai appena comprato al banco accanto."
  },
  "lugares/menorca-mon": {
   "_h": {
-   "description": "10c0cfec9866",
-   "curiosity": "de6f27103a50",
-   "glutenFree": "8aeccbf8c5b0"
+   "description": "d1b3b44c577a",
+   "curiosity": "808db6e7ffd3",
+   "glutenFree": "92ac2088e8cb"
   },
   "description": "<p>Il progetto dello chef minorchino Felip Llufriu unisce la tradizione delle Baleari alla cucina d’avanguardia, con verdure a chilometro zero, pesce fresco di giornata e prodotti locali. Oltre al ristorante, c’è anche una piccola pensione dove puoi pernottare nel centro di Ciutadella. ⁠⁠⁠⁠</p>\n",
   "curiosity": "Il ristorante si trova in un edificio in stile art déco costruito nel 1935. Prima di aprire Mon, Llufriu ha fatto esperienza presso El Celler de Can Roca ed è stato capo chef del Roca Moo, a Barcellona. ⁠⁠",
@@ -1906,8 +1906,8 @@
  "lugares/menorca-nibs": {
   "_h": {
    "description": "a479cc073dca",
-   "curiosity": "7545d1b3e8b9",
-   "glutenFree": "55ba84f7eca6"
+   "curiosity": "5fd543006b3d",
+   "glutenFree": "5ec1529a0a72"
   },
   "description": "<p>Bar salutare e caffetteria specializzata in un locale rinnovato: ciotole di muesli con yogurt greco, frutta e semi (enormi), pancake, porridge, toast, bagel, frullati, Buddha bowl e opzioni vegane.</p>\n",
   "curiosity": "Solo senza prenotazione, non accettano prenotazioni, quindi d’estate ti conviene arrivare presto. Ha riaperto da poco in un locale nuovo e più luminoso.",
@@ -1916,8 +1916,8 @@
  "lugares/menorca-pintarroja": {
   "_h": {
    "description": "d4f5836d7bcd",
-   "curiosity": "279ecc06c52c",
-   "glutenFree": "7f8c33fbcfd4"
+   "curiosity": "36b613915143",
+   "glutenFree": "ca9b58c376d6"
   },
   "description": "<p>Ristorante di pesce e chiringito sul porto con un'idea davvero originale, aperto dal martedì alla domenica dalle 19:00 alle 00:00 (la cucina chiude alle 22:45). Ti chiedono di essere puntuale: il tavolo viene tenuto libero solo per 15 minuti.</p>\n",
   "curiosity": "È il progetto dello chef Eugeni de Diego, per anni braccio destro degli Adrià all’elBulli. Un ristorante di pesce sul porto visto da qualcuno di quella scuola: è proprio questo il bello.",
@@ -1934,7 +1934,7 @@
  "lugares/menorca-s-amarrador": {
   "_h": {
    "description": "7997b39e1732",
-   "curiosity": "cde9e92f7954",
+   "curiosity": "9b04eeda3c46",
    "glutenFree": "5d12caf9d85b"
   },
   "description": "<p>Classico ristorante di pesce vicino al ponte del porto di Ciutadella, con una terrazza leggendaria e la vista migliore sul porto e sul tramonto. Specialità: risotti ai frutti di mare, zuppa di pesce e aragosta; ti consiglio vivamente il pesce locale con uova e patatine fritte.</p>\n",
@@ -1943,9 +1943,9 @@
  },
  "lugares/menorca-sa-pedrera-des-pujol": {
   "_h": {
-   "description": "f3fab04c7be0",
-   "curiosity": "58885a635622",
-   "glutenFree": "fc8d5909a254"
+   "description": "7ca98e2d85f6",
+   "curiosity": "cdfc65f9e30d",
+   "glutenFree": "a8b0ec828136"
   },
   "description": "<p>Una casa di campagna dove lo chef Daniel Mora reinterpreta la cucina minorchina. Tra le sue specialità ci sono l’oliaigua con i fichi, la razza al burro nero e i piatti a base di riso; ha ottenuto un Sol Guía Repsol. ⁠⁠</p>\n",
   "curiosity": "È nato come locale per la merenda negli anni ’60 e, prima di diventare quello che è oggi, aveva come specialità la fonduta cinese. ⁠",
@@ -1954,7 +1954,7 @@
  "lugares/menorca-sant-ignasi": {
   "_h": {
    "description": "5f5c20f417b4",
-   "curiosity": "d9a3190be00b"
+   "curiosity": "aa4bd9451026"
   },
   "description": "<p>Antica dimora signorile del XVIII secolo circondata da alberi autoctoni e muri a secco, con piscina immersa nel verde, noleggio biciclette e il ristorante Smoix come grande attrazione. A 15 minuti da Plaça des Born.</p>\n",
   "curiosity": "È presente nella selezione di hotel della Guida Michelin e si vanta di essere l'hotel rurale più antico dell'isola."
@@ -1962,7 +1962,7 @@
  "lugares/menorca-santa-ponca": {
   "_h": {
    "description": "93cd504ff434",
-   "curiosity": "5cafa0375968"
+   "curiosity": "d3df79a8de75"
   },
   "description": "<p>Una tenuta tradizionale in cima a una collina con 22 camere e suite che uniscono il fascino d’altri tempi alla purezza contemporanea: piastrelle in cotto, travi a vista, tende di lino. Ha un ristorante e una delle migliori spa dell’isola.</p>\n",
   "curiosity": "La spa ha tre cabine, un hammam, una sauna, bagni nordici e una piscina sotterranea ricavata da una cisterna centenaria. Vendono pass giornalieri, così puoi goderti l'hotel anche senza pernottare lì."
@@ -1970,7 +1970,7 @@
  "lugares/menorca-son-blanc-farmhouse": {
   "_h": {
    "description": "6bd97e53e365",
-   "curiosity": "b76e03de641f"
+   "curiosity": "9252ff0d1d9e"
   },
   "description": "<p>Una tenuta del XIX secolo restaurata da architetti e artigiani e trasformata in un rifugio con 14 camere, tutte con terrazza e dal design unico, all’interno di una riserva naturale di 130 ettari in riva al mare. Ha un ristorante proprio (Son Blanc Kitchen) e pratica l’agricoltura rigenerativa.</p>\n",
   "curiosity": "Ha aperto nel 2023 ed è diventato l'hotel più \"visionario\" dell'isola secondo la stampa di viaggio: si trova proprio nel cuore di un'area protetta dall'UNESCO e offre un programma di residenze artistiche e una propria comunità. Attenzione: lo spazio per bambini e animali domestici è molto limitato."
@@ -2006,7 +2006,7 @@
  "lugares/menorca-ulisses": {
   "_h": {
    "description": "bfb411fdb434",
-   "curiosity": "420e8f082b5a",
+   "curiosity": "8077c9c87153",
    "glutenFree": "308e8b508171"
   },
   "description": "<p>La colazione proprio al mercato: un bar di sempre a Sa Plaça, perfetto per iniziare la giornata tra bancarelle di pesce e ortaggi, con il trambusto locale in sottofondo. È presente in tutte le liste delle colazioni imperdibili di Ciutadella.</p>\n",
@@ -2016,7 +2016,7 @@
  "lugares/milano-al-matarel": {
   "_h": {
    "description": "3fa226f64315",
-   "curiosity": "d114cc4c713e",
+   "curiosity": "05663071fc16",
    "glutenFree": "bc24b1269884"
   },
   "description": "<p>Uno degli ultimi baluardi dell’autentica cucina<em> meneghina</em>. Il piatto forte è il leggendario ossobuco in gremolada con risotto alla milanese, con la carne così tenera che si stacca dall’osso da sola. Le tagliatelle all’uovo fatte in casa con cinghiale, i tortelloni ai tre sapori, il <em>rostin negàa</em>, i nervetti e la torta di mele. L’antipasto è un tripudio di nervetti, cipolle, salame e funghi.</p>\n",
@@ -2025,7 +2025,7 @@
  },
  "lugares/milano-amici-miei": {
   "_h": {
-   "description": "bb40f1e4b577",
+   "description": "6d4699e22e2e",
    "curiosity": "b1b0c6746107",
    "glutenFree": "1908706de15a"
   },
@@ -2036,8 +2036,8 @@
  "lugares/milano-atelier-prato": {
   "_h": {
    "description": "2b6d1e4aa616",
-   "curiosity": "d66eaad6fc88",
-   "glutenFree": "c72150f0fa78"
+   "curiosity": "bc6cb9d935b2",
+   "glutenFree": "bdc4a6b7be15"
   },
   "description": "<p>Caffetteria specializzata, brunch tutto il giorno, aperitivi pomeridiani e... un vero negozio di fiori, il tutto nello stesso locale minimalista e molto contemporaneo. Caffè di specialità, un chai latte molto apprezzato, piatti da brunch curati e cocktail al calar del sole.</p>\n",
   "curiosity": "Ha aperto il 14 aprile 2025 ed è opera di due sorelle italo-argentine, Violeta e Pia Martínez (nate nel ’98 e nel ’94), che hanno dato vita al progetto dopo anni di formazione tra Buenos Aires, New York, Londra e Tokyo: caffè, fiori e design erano le loro tre passioni e hanno deciso di non scegliere.",
@@ -2054,7 +2054,7 @@
  "lugares/milano-bar-paradiso": {
   "_h": {
    "description": "3aa3bb770454",
-   "curiosity": "7ba3297b3113"
+   "curiosity": "dc70cc160b7f"
   },
   "description": "<p>Un aperitivo cult a Porta Romana: a metà strada tra un’osteria di nuova generazione e un wine bar all’avanguardia, con uno stile retrò anni ’60 e una carta dei vini con etichette rare provenienti da tutto il mondo. Anche il cibo è all’altezza: prodotti artigianali selezionati tra Marche, Lombardia e Sicilia, speck appena affettato e <em>panini</em> alla scamorza.</p>\n",
   "curiosity": "È piccolissimo, praticamente un bancone e quattro tavolini, quindi la gente finisce per bere per strada con il bicchiere in mano, e questo fa proprio parte del piano. È il bar della gente della moda milanese: se il tuo ruolo è “direttore creativo”, qui ti senti a casa. Organizzano una serie di <em>pop-up</em> chiamata Bar Paradiso &amp; Friends, quindi puoi gustarti dei tacos preparati da uno chef messicano che vive a Parigi o un menu speciale di un <em>arts club</em> londinese."
@@ -2062,7 +2062,7 @@
  "lugares/milano-camparino": {
   "_h": {
    "description": "b5da1bb6e20b",
-   "curiosity": "e9ae5fa80aa0"
+   "curiosity": "c92201aea45b"
   },
   "description": "<p>L'aperitivo milanese nella sua versione originale, dal 1915. Arredamento in stile Liberty, mosaici, ferro battuto e un bancone dove da sempre si ordina il Campari Seltz, perfettamente freddo, rosso e frizzante. C’è anche il Campari Shakerato, l’unico cocktail a ingrediente unico. Tre spazi: il Bar di Passo e la sua terrazza al piano terra (colazione, pranzo, aperitivo e cena), la Sala Spiritello al primo piano e la Sala Gaspare Campari negli antichi magazzini del seminterrato, solo su prenotazione.</p>\n",
   "curiosity": "È stato Davide Campari, che è letteralmente nato proprio lì nella Galleria, ad aprirlo come “fratellino” del Caffè Campari di suo padre Gaspare. La sua grande invenzione non fu una ricetta, ma una tubatura: un sistema che portava l’acqua seltz dalle cantine, in modo che il Campari con soda uscisse sempre alla temperatura giusta. Da lì nacque il rituale dell’aperitivo così come lo conosciamo oggi."
@@ -2070,8 +2070,8 @@
  "lugares/milano-casa-fiori-chiari": {
   "_h": {
    "description": "fc6ed7bb2d11",
-   "curiosity": "e9468b5c012b",
-   "glutenFree": "0541eda34ca0"
+   "curiosity": "62e80ad4b512",
+   "glutenFree": "6f38054ae198"
   },
   "description": "<p>Uno dei locali più alla moda di Brera: atmosfera elegante ma informale, luce calda e clientela piuttosto mondana (con qualche VIP in giro). Cucina italiana classica curatissima con un tocco napoletano: pizza bassa, sottile e, secondo i clienti, tra le migliori della zona, fiori di zucca ripieni di ricotta con acciughe del Cantabrico e limone, tempura di calamari con salsa tartara, tortelli di zucca e parmigiano e un bel po’ di prodotti del mare.</p>\n",
   "curiosity": "Appartiene a LMDV Hospitality, il gruppo di Leonardo Maria Del Vecchio (erede di Luxottica), lo stesso che gestisce Twiga, Vesta e Trattoria del Ciumbia. E ha delle filiali stagionali in due delle località più chic d’Italia: Marina di Pietrasanta (Versilia) e Porto Cervo (Sardegna).",
@@ -2081,7 +2081,7 @@
   "_h": {
    "description": "3d33d08071e3",
    "curiosity": "6a51b512b66d",
-   "glutenFree": "da9244e325db"
+   "glutenFree": "fa957b818b98"
   },
   "description": "<p>Un bar messicano informale dove i protagonisti sono i tacos con tortillas di mais fatte a mano. Tra le proposte ci sono il taco del Pastore con maiale e guacamole e il California con rib eye, oltre a margarita, paloma e una selezione di tequila e mezcal!</p>\n",
   "curiosity": "Le tortillas arrivano ogni giorno da un laboratorio artigianale di una famiglia messicana in Umbria, che lavora il mais italiano con la tecnica tradizionale della nixtamalizzazione.",
@@ -2090,7 +2090,7 @@
  "lugares/milano-copa-de-vino-pre-cena-ombra-de-vin": {
   "_h": {
    "description": "3ea7bf898097",
-   "curiosity": "c5689c6b8650"
+   "curiosity": "cb5b1ee6049b"
   },
   "description": "<p>Il programma perfetto per un aperitivo a Milano: un’enoteca storica e un wine bar con una selezione di vini da tutto il mondo scelta con cura, oltre a ottimi distillati. Like a Local lo definisce “il wine bar più amato di Milano per l’aperitivo”. Il locale è una grande cantina a volta con colonne massicce, pavimenti in pietra e scaffali per il vino in legno, letteralmente sostenuta dalle mura della Basilica di San Marco. Servizio cortese, ambienti arredati con gusto. È il posto per eccellenza dove tutti i milanesi vanno “dopo lavoro”.</p>\n",
   "curiosity": "Il locale era il refettorio dei frati agostiniani nel XVI secolo, e Giacomo Cora lo ha trasformato in una delle migliori enoteche di Milano quando l’ha aperta nel 1973; oggi lo gestisce suo figlio Cristiano, seconda generazione nella stessa sala da pranzo dei frati. E il nome è puro dialetto milanese: <em>«n'ombra de vin»</em> significa «un’ombra di vino», che è il modo in cui in Lombardia si chiedeva un bicchierino piccolo, un dito di vino."
@@ -2116,7 +2116,7 @@
  "lugares/milano-glufree-bakery": {
   "_h": {
    "description": "16559a263b33",
-   "curiosity": "a26704648252"
+   "curiosity": "c0feed80927a"
   },
   "description": "<p><em>Panificio</em> artigianale 100% senza glutine che sfornano ogni giorno croissant, pane, dolci, pizze, torte e persino arancini. Puoi mangiare lì o portare via, e preparano torte su ordinazione. È un po’ tutto in uno: pasticceria, panetteria, gastronomia e bar, perfetto per la colazione, la merenda del pomeriggio e uno spuntino salato, c’è proprio tutto.</p>\n",
   "curiosity": "È stata la prima panetteria senza glutine di Milano, aperta nel 2014 da Daniele Arcidiacono, che continua a guidare il progetto. E un dettaglio importante: fa parte del circuito AIC fin dal primo giorno, non come aggiunta successiva."
@@ -2124,8 +2124,8 @@
  "lugares/milano-la-gioia": {
   "_h": {
    "description": "4b9052e4d010",
-   "curiosity": "cab1fbe272e3",
-   "glutenFree": "3f5352174c63"
+   "curiosity": "65497d279993",
+   "glutenFree": "a22aa028bd62"
   },
   "description": "<p>Un classico ristorante italiano di alta cucina, di quelli che puntano sulla semplicità ben eseguita piuttosto che sulla sperimentazione: ambiente raffinato, servizio impeccabile e un menu breve con grandi classici. Quello che ordinano tutti: il cacio e pepe (disponibile anche nella versione con tartufo nero), il risotto, le linguine all’astice, la tartara di tonno rosso, la cotoletta alla milanese e, come dessert, il tiramisù al cioccolato.</p>\n",
   "curiosity": "Ha un codice di abbigliamento per la cena (elegante / business casual), cosa piuttosto insolita a Milano al giorno d’oggi. Fa parte di La Gioia Collection, il gruppo che gestisce Al Baretto San Marco (solo pesce) e Al Baretto Sant’Ambrogio, che ha coniato il concetto di “New Italian Classic”. Travellers' Choice 2025 e valutazione media di 4,83 su quasi 2.800 recensioni.",
@@ -2134,7 +2134,7 @@
  "lugares/milano-la-latteria": {
   "_h": {
    "description": "97901dc2c9d5",
-   "curiosity": "1c71fa629384",
+   "curiosity": "2c8e5a06a404",
    "glutenFree": "6d7d17346a40"
   },
   "description": "<p>Un locale milanese nella sua essenza più pura: sette o otto tavoli, una tovaglia semplice e un menù che cambia ogni giorno con piatti della cucina casalinga lombarda. Pasta fresca fatta in casa, riso al salto, zucchine trombetta, involtini di verza, polpette al limone e qualche piatto volutamente “fuori moda”, come le cervella. Niente di trendy: solo prodotti, padella e basta.</p>\n",
@@ -2144,7 +2144,7 @@
  "lugares/milano-lubar": {
   "_h": {
    "description": "4e945b40f66c",
-   "curiosity": "44a2b7d95585"
+   "curiosity": "aefeeef23d92"
   },
   "description": "<p>La Sicilia in un palazzo neoclassico: LùBar si trova nell’ala della Villa Reale che ospita la Galleria d’Arte Moderna, con una serra vetrata e tavolini immersi nel verde del giardino storico. Aperto dalla colazione fino a sera, ma dà il meglio di sé all’ora dell’aperitivo.</p>\n",
   "curiosity": "La Villa Reale (1790-1796) era la residenza del conte Belgiojoso ed è opera dell’architetto austriaco Leopoldo Pollack. Il progetto, invece, è nato per strada: LùBar ha esordito nel 2015 come street food su un Piaggio Ape, poi è passato da un lido all’Oasi di Vendicari (Sicilia) e dalla Stazione Centrale, fino a stabilirsi qui nel 2017. Oggi hanno anche LùBarino in Piazza del Carmine (solo walk-in) e un negozio online."
@@ -2152,7 +2152,7 @@
  "lugares/milano-maison-borella": {
   "_h": {
    "description": "edc000f597c9",
-   "curiosity": "180f8915b193"
+   "curiosity": "a4bc7395baf4"
   },
   "description": "<p>L'unico hotel che si affaccia direttamente sui Navigli. Si trova in un edificio del XVIII secolo restaurato e sottoposto a tutela dalla Soprintendenza di Milano: soffitti con travi a vista, boiserie, arredi selezionati con cura e un cortile interno dove il tempo sembra fermarsi. A pochi metri dal bellissimo Vicolo dei Lavandai.</p>\n",
   "curiosity": "È una vera e propria “casa di ringhiera”, una di quelle case popolari milanesi con il corridoio e il cortile interno, dove la vita del quartiere si svolgeva proprio fuori dalla porta di casa. Dormire qui significa dormire nella Milano più autentica."
@@ -2160,7 +2160,7 @@
  "lugares/milano-marchesi": {
   "_h": {
    "description": "7d74c9bf3aa7",
-   "curiosity": "cceaa060ac97"
+   "curiosity": "e72aecbbb979"
   },
   "description": "<p>Il programma è semplice e molto milanese: fare colazione in piedi al bancone della pasticceria più antica della città, aperta dal 1824. Un caffè e un dolcetto tra soffitti a cassettoni e arredi originali dei primi del Novecento, oppure lo stesso rituale nella sede della Galleria, dove si ammira il mosaico dall’alto. Funziona anche come aperitivo alla vecchia maniera. La sua grande specialità è il panettone artigianale, che puoi ordinare in anticipo e portare a casa come bel souvenir da gustare.</p>\n",
   "curiosity": "Fu Angelo Marchesi, negli anni Venti, a iniziare a servire caffè e cocktail all’ora dell’aperitivo e a trasformare una pasticceria in un caffè elegante. Dal 2014 fa parte del gruppo Prada, che l’ha ristrutturata e l’ha portata a Londra (tra Mount Street e Brompton Road). Ecco perché i locali di Montenapoleone e della Galleria sembrano boutique di moda; quello di Via Santa Maria alla Porta rimane l’originale, e il meno affollato."
@@ -2184,8 +2184,8 @@
  "lugares/milano-pizzeria-positano": {
   "_h": {
    "description": "edc4e230ca59",
-   "curiosity": "d0761e794ede",
-   "glutenFree": "2fd8b548670e"
+   "curiosity": "15fa76f0a259",
+   "glutenFree": "aa85339a3dd2"
   },
   "description": "<p>La pizza campana per eccellenza, cotta nel forno a legna, con quell’impasto napoletano leggero e profumato. Il locale di Carrobbio si trova in una posizione d’eccezione: a dieci metri da Via Torino, con le Colonne di San Lorenzo proprio accanto e il Duomo a soli 700 metri. Ha ricevuto il Travellers' Choice di Tripadvisor.</p>\n",
   "curiosity": "Il locale non è milanese: è nato in Campania (a Battipaglia, con sedi anche a Paestum e Acciaroli) e il 18 novembre 2021 ha varcato per la prima volta i confini della regione per approdare a Milano. E il dettaglio che raccontano loro stessi sul loro sito: dietro alla pizzeria c’è «una grande storia d’amore». Oltre alla pizzeria, hanno anche una loro linea di rosticcerie, <em>Positano Street</em>.",
@@ -2194,7 +2194,7 @@
  "lugares/milano-portrait": {
   "_h": {
    "description": "e3f31cdc955d",
-   "curiosity": "b6dd62b287c3"
+   "curiosity": "a7203cca2429"
   },
   "description": "<p>Il bar-ristorante 10_11 dell’hotel Portrait della famiglia Ferragamo (Lungarno Collection) si affaccia su una piazza porticata di 2.800 m² con giardino e loggia: cocktail d’autore all’ora d’oro, cucina italiana da condividere e un brunch domenicale che è diventato un vero e proprio rituale. Premiato anche come miglior colazione d’Italia nel 2024 e nel 2025, quindi va benissimo sia per la tua rubrica sulle colazioni che per quella sui drink.</p>\n<p>Il Bar Basso è l’autentico aperitivo milanese senza pretese; il Portrait è l’aperitivo da vetrina. Insieme raccontano benissimo le due facce della città.</p>\n",
   "curiosity": "L'edificio è l'antico Seminario Arcivescovile che San Carlo Borromeo fece costruire nel XVI secolo. Per oltre quattro secoli la Chiesa ha tenuto quel chiostro chiuso alla città: è stato aperto al pubblico solo nel dicembre 2022, quando i Ferragamo l'hanno trasformato in un hotel. L’hanno ribattezzata Piazza del Quadrilatero perché il quartiere della moda, con i suoi 450 marchi, non aveva una piazza tutta sua. Oggi è un passaggio pedonale tra Corso Venezia e Via Sant’Andrea, e sede di installazioni artistiche durante la Design Week."
@@ -2202,7 +2202,7 @@
  "lugares/milano-room-mate-giulia": {
   "_h": {
    "description": "fd31d027ed9a",
-   "curiosity": "12fce0cd13cf"
+   "curiosity": "c1b469556def"
   },
   "description": "<p>Una boutique hotel da 85 camere firmata da Patricia Urquiola in collaborazione con DWA Design Studio. Arredamento retrò ispirato alla Milano degli anni ’60, con fantasie audaci e tanti colori: il più divertente e conveniente di questa lista, e probabilmente quello con la posizione migliore di tutti.</p>\n",
   "curiosity": "È stato il primo hotel progettato interamente da Urquiola, e i suoi elementi estetici traggono ispirazione direttamente dalla storia culturale della città."
@@ -2210,7 +2210,7 @@
  "lugares/milano-sandi": {
   "_h": {
    "description": "7d7fbed50bf8",
-   "curiosity": "12ef528cef2c",
+   "curiosity": "89718ec3ff68",
    "glutenFree": "7b517344aa65"
   },
   "description": "<p>Un bistrot dalla cucina moderna con influenze francesi, ma con una solida base di cucina italiana. Il menu è breve: 5-6 antipasti, altrettanti primi e secondi, e una breve lista di dessert con un paio di formaggi e tre dolci.</p>\n",
@@ -2220,8 +2220,8 @@
  "lugares/milano-sfoorno": {
   "_h": {
    "description": "2585037b31b5",
-   "curiosity": "7b82c6c85e28",
-   "glutenFree": "eb76fa685ce9"
+   "curiosity": "e6802ea1d3c9",
+   "glutenFree": "743a5fdb2a2a"
   },
   "description": "<p>Una panetteria moderna con una doppia anima: al mattino, viennoiserie e caffè di qualità (cornetti ripieni, cinnamon rolls, pain suisse, babka, sfogliati); a pranzo e a cena, pizza alla pala e aperitivo con un bicchiere di vino.</p>\n",
   "curiosity": "Il progetto è nato nel 2018 dall’incontro con Antonio Giacomini, che proveniva dal mondo della finanza e si è dedicato al pane. Il suo motto lo riassume bene: «Condividiamo la nostra passione per il pane e per la pizza, la buona pizza». Adesso hanno già due locali a Milano e continuano ad espandersi.",
@@ -2230,7 +2230,7 @@
  "lugares/milano-signor-lievito": {
   "_h": {
    "description": "b4700d65967a",
-   "curiosity": "4df2338c3281"
+   "curiosity": "f75b36993238"
   },
   "description": "<p>Piccola <em>panetteria</em> con lievito madre dedicata all’arte della lievitazione lenta, e per molti la migliore colazione di Milano in questo momento. Il bancone è pieno di cornetti e lievitati morbidissimi, con novità continue, e ciò che la rende davvero speciale è la pasticceria in stile nordico che si affianca al pane a lievitazione naturale e al caffè. I suoi <em>sfogliati</em> sono tra i più apprezzati della città. Troverai anche pane artigianale e focacce ripiene.</p>\n",
   "curiosity": "Il progetto è di Natalija Nikitina, una lettone trasferitasi a Milano, che ha lasciato il mondo della moda per diventare panettiera. Non è stata una decisione impulsiva: l’idea è maturata nel corso degli anni e la pandemia l’ha convinta definitivamente che il pane fosse un modo per entrare in contatto con le persone. Il locale sembra più una galleria d’arte che una panetteria. Ha ricevuto il Travellers’ Choice di Tripadvisor."
@@ -2248,7 +2248,7 @@
  "lugares/milano-trattoria-masuelli": {
   "_h": {
    "description": "2c4b026479dd",
-   "curiosity": "ddd3f99ea9d2",
+   "curiosity": "2141773c9cfb",
    "glutenFree": "88ea431b3a13"
   },
   "description": "<p>Un vero e proprio classico milanese. I piatti storici sono il motivo per cui vale la pena andarci: il risotto alla milanese con pistilli di zafferano, l’ossobuco di vitello al forno con risotto allo zafferano, la costoletta alla milanese che le recensioni chiamano <em>“orecchio di elefante”</em> per le sue dimensioni, e i mundeghili, le tradizionali polpette milanesi. Hanno una carta dei vini tutta loro, oltre a una selezione di distillati e liquori.</p>\n",
@@ -2258,8 +2258,8 @@
  "lugares/milano-veramente": {
   "_h": {
    "description": "12609c74cd69",
-   "curiosity": "ecba05a4fa3e",
-   "glutenFree": "788754e560ec"
+   "curiosity": "758a419e3858",
+   "glutenFree": "c811ccb4043d"
   },
   "description": "<p>Cucina regionale di tutta la penisola, senza fronzoli né rivisitazioni, pensata per condividere e prolungare il dopocena. <em>“Oggi esco, ho proprio voglia di mangiare DAVVERO</em>”. Piatti di punta: l’arancina alla milanese (una sua invenzione, omaggio sia al Duomo che alla Sicilia), la pizza scrocchiarella, il risotto alla milanese, il polpo con le patate e gli spaghetti alla Nerano. Carta dei vini al 100% italiana.</p>\n",
   "curiosity": "Dietro a tutto questo ci sono i fondatori de Il Mannarino insieme ai fratelli che hanno lanciato Miscusi, con la consulenza dello chef stellato Andrea Berton. Ed è proprio in linea con la loro filosofia anti-pretenziosa: «Siamo per chi si dimentica di fotografare il piatto perché ha già la forchetta dentro». Travellers' Choice 2025.",
@@ -2269,7 +2269,7 @@
   "_h": {
    "description": "64b76652a4b4",
    "curiosity": "271b7142686f",
-   "glutenFree": "eb76fa685ce9"
+   "glutenFree": "743a5fdb2a2a"
   },
   "description": "<p>Un bistrot-panificio di quartiere che la sera si trasforma in un bar à vin. La giornata inizia con pane caldo a lievitazione naturale e burro fatto in casa, e si conclude con piatti di stagione e una carta dei vini curatissima; <em>The Infatuation</em> lo descrive come un neo-bistrot dall’anima scandinava. Hanno un menu con pane a lievitazione naturale, due piatti a scelta, dessert e acqua, con abbinamento facoltativo del sommelier.</p>\n",
   "curiosity": "I prodotti da forno sono firmati da La Bruma Bakery, quindi il pane non è solo un contorno, ma è praticamente il cuore del locale. Si trova in un angolo nascosto a due passi dal Duomo, il che, in pieno centro, è quasi un miracolo. Ci sono alcune recensioni negative sul servizio, se vuoi tenerne conto.",
@@ -2286,7 +2286,7 @@
  "lugares/milano-villa-necchi-campiglio": {
   "_h": {
    "description": "daba95a568bc",
-   "curiosity": "7dfbb9ba7603"
+   "curiosity": "2a286794995f"
   },
   "description": "<p>Casa-museo degli anni ’30 in uno dei quartieri più eleganti della città: piscina, campo da tennis, giardino con magnolie e interni perfettamente conservati, tra marmi, legni pregiati e opere d’arte del XX secolo. È l’ideale per una mattinata, perché ha anche <strong>una caffetteria con terrazza sul giardino,</strong> uno degli angoli più tranquilli del centro. Ingresso ridotto per i soci del FAI; ci sono visite a tema e un’audioguida gratuita scaricabile.</p>\n",
   "curiosity": "Fu costruita tra il 1932 e il 1935 dall’architetto <strong>Piero Portaluppi</strong> per le sorelle Necchi (sì, proprio quelle delle macchine da cucire) e Gigina Necchi Campiglio. Il suo razionalismo futurista è stato poi parzialmente “addolcito” in stile settecentesco da un altro architetto, Tomaso Buzzi. L’ultima erede l’ha donata al <strong>FAI</strong> e l’ha aperta al pubblico nel 2001. Se ti suona familiare, è perché è la casa del <em>film *Io sono l’amore*</em>, con Tilda Swinton."
@@ -2323,7 +2323,7 @@
   "_h": {
    "description": "b9442c498af2",
    "curiosity": "9ec7c59ef735",
-   "glutenFree": "f943d6a5c002"
+   "glutenFree": "38f958b11a88"
   },
   "description": "<p>Non è solo un ristorante: si presenta come “un ristorante, un bar, un giardino, un bosco culturale”, uno spazio di fusione che ti invita ad apprezzare l’arte e la vita. Menu stagionale che cambia con il passare delle stagioni.</p>\n",
   "curiosity": "Il nome è italiano, <em>bosco</em>, e il concetto lo porta all’estremo: hanno un giardino tutto loro e si definiscono letteralmente un <em>“bosco culturale</em>”. La loro frase per l’ora dell’aperitivo è di quelle che si citano: «L’incontro tra la luce che si spegne e il fiocco che...», Arte e Vita è il loro motto, ed è così che firmano sui social.",
@@ -2332,7 +2332,7 @@
  "lugares/oporto-com-cuore": {
   "_h": {
    "description": "00370d35c107",
-   "curiosity": "38196f885f4c"
+   "curiosity": "e885da376896"
   },
   "description": "<p>Pasticceria, sala da tè e caffetteria 100% senza glutine, situata in Praça das Cardosas, proprio di fronte alla stazione di São Bento, ovvero nel punto più centrale e fotografato di Porto.</p>\n",
   "curiosity": "Sono stati i primi a Porto a ottenere la certificazione di locale senza glutine. Lo dicono loro stessi nel menu, con evidente orgoglio: <em>«Siamo i primi a Porto ad aver ottenuto la certificazione di locale senza glutine. Ci teniamo all’alimentazione dei celiaci e ci impegniamo per offrire piatti gustosi e salutari».</em> Il nome è un mix tra portoghese e italiano: <em>com cuore</em>, «con cuore»."
@@ -2340,7 +2340,7 @@
  "lugares/oporto-do-norte": {
   "_h": {
    "description": "4bab21e1ed0d",
-   "curiosity": "44347cc812bd",
+   "curiosity": "2610ff22dc4e",
    "glutenFree": "e27b1f659470"
   },
   "description": "<p>Nel cuore di Porto, brunch tutto il giorno in un locale accogliente e rustico, pieno di tesori vintage provenienti da tutta Europa. Piatti da colazione fatti in casa e sostanziosi: waffle appena sfornati, torrijas e pancake. Due piatti che ti consiglio in particolare sono: i waffle salati al pastrami e il “French toast Do Porto”, la loro versione delle fette biscottate portoghesi. Non si accettano prenotazioni.</p>\n",
@@ -2350,8 +2350,8 @@
  "lugares/oporto-flow": {
   "_h": {
    "description": "47d8728f7241",
-   "curiosity": "1239fa208f42",
-   "glutenFree": "8edc50f9a987"
+   "curiosity": "7e05b91944d4",
+   "glutenFree": "301df6ef6873"
   },
   "description": "<p>Cucina mediterranea con un tocco di tradizione portoghese, in un edificio dall’architettura neo-araba ristrutturato e ricco di dettagli: mattoni a vista, arredamento eclettico e tre ambienti distinti: ristorante, bar e terrazza.</p>\n",
   "curiosity": "È nato da una visita casuale. Due amici del mondo della ristorazione e dell’ospitalità sono entrati per caso in quell’edificio in stile neoarabo della Baixa, si sono innamorati della struttura e delle centinaia di metri quadrati ancora da sfruttare, e hanno dato vita al progetto. Da lì è poi nato tutto il gruppo Flow &amp; Co, Mistu compreso.",
@@ -2361,7 +2361,7 @@
   "_h": {
    "description": "4e57b39bf4e5",
    "curiosity": "dc4dc8f98e45",
-   "glutenFree": "11b369d2ded7"
+   "glutenFree": "08b1bea7b9c3"
   },
   "description": "<p>Si trova in Rua de Miguel Bombarda, la via delle gallerie d’arte di Porto, e già il nome completo è un vero e proprio manifesto: “vino naturale e buon cibo”. È il posto giusto in città per i vini naturali, i vermouth artigianali e la cucina di stagione curata dallo chef. È stato recensito su Falstaff e su Eater.</p>\n",
   "curiosity": "Si trova proprio nel cuore del circuito dell'arte contemporanea di El Puerto: Miguel Bombarda è la strada dove tutte le gallerie inaugurano le mostre lo stesso giorno, tutte insieme, diverse volte all'anno. Se azzecchi la data giusta, puoi cenare da Genuíno e fare il giro delle inaugurazioni senza muoverti dalla strada.",
@@ -2370,7 +2370,7 @@
  "lugares/oporto-hotel-catalonia-porto": {
   "_h": {
    "description": "738ac8b980e8",
-   "curiosity": "20f48fd5028e"
+   "curiosity": "ae73f8d37566"
   },
   "description": "<p>Hotel a 4 stelle in ottima posizione vicino alla vivace Rua de Santa Catarina, con piscina, terrazza, giardino, sauna, idromassaggio e servizio massaggi. Ottimo punto di partenza per girare il centro a piedi.</p>\n",
   "curiosity": "Accanto ci sono due luoghi imperdibili molto diversi tra loro: le cantine della Real Companhia Velha (una delle più antiche case vinicole di Porto) e il Mercado do Bolhão, oltre alla cattedrale."
@@ -2386,7 +2386,7 @@
  "lugares/oporto-hotel-vincci-porto": {
   "_h": {
    "description": "977d0dc0928d",
-   "curiosity": "e759957220a6"
+   "curiosity": "515f493846d7"
   },
   "description": "<p>Hotel boutique a 4 stelle con 182 camere, molte delle quali con vista sul fiume, ristorante à la carte e bar sul tetto. Zona molto vivace, piena di caffè frequentati dagli studenti e di vita locale, lontana dal trambusto turistico della Ribeira.</p>\n",
   "curiosity": "Si trova proprio accanto all'antico edificio della Bolsa do Pescado, l'ex mercato del pesce di Porto, e a due passi dal Mercado do Bom Sucesso, il mercato gourmet con enoteche e bancarelle di prodotti locali. Il Centro Português de Fotografia dista circa 25 minuti a piedi."
@@ -2395,7 +2395,7 @@
   "_h": {
    "description": "066c5ce2f404",
    "curiosity": "8aae909ce7c2",
-   "glutenFree": "b2695a828589"
+   "glutenFree": "a5ca757fe4c9"
   },
   "description": "<p>Il primo moderno caffè-bistrot greco nel centro di Lisbona, nel quartiere di Lapa-Estrela, tra l’Assemblea della Repubblica e la Basilica da Estrela. Atlas Lisboa lo descrive come <em>«una nuova e vivace aggiunta a Estrela che serve piatti davvero di qualità, dal pranzo alla cena</em>».</p>\n",
   "curiosity": "\"kefi\" è una di quelle parole greche che non si traducono: significa gioia, spirito e quella spensieratezza che ti regalano la buona compagnia, la musica e il cibo. Non è il nome di un piatto, è il nome di uno stato d'animo. Fa parte della famiglia di @neptunecommune.",
@@ -2405,7 +2405,7 @@
   "_h": {
    "description": "164b2e70903c",
    "curiosity": "5f0f5566414d",
-   "glutenFree": "8edc50f9a987"
+   "glutenFree": "301df6ef6873"
   },
   "description": "<p>Cucina fusion in un’ex officina di fabbro dall’atmosfera industriale: soffitti alti, ferro e mattoni. Il menu dello chef Rui Mingatos si divide in piatti freddi e caldi e mescola sapori da tutto il mondo con prodotti portoghesi: ceviche di salmone con leche de tigre, pesce burro alla griglia con foie gras, wakame e ponzu, “causa” di granchio delle nevi con tempura di granchio soft shell, polpo e ottime carni. Dolci molto curati (fondente al burro di arachidi con gelato alla fava tonka, mousse allo yuzu con matcha e cocco).</p>\n",
   "curiosity": "Fa parte del gruppo Flow &amp; Co, che gestisce anche Flow, Okra e Barôco, tutti situati nella zona della Media Baixa di Porto, in pratica. Il locale, proprio accanto al Palácio da Bolsa, conserva tutta la struttura industriale originale della falegnameria.",
@@ -2424,7 +2424,7 @@
  "lugares/provenza-atelier-de-cezanne": {
   "_h": {
    "description": "0ba3f6e4ce06",
-   "curiosity": "76ba94d75f9c"
+   "curiosity": "6265b4274cca"
   },
   "description": "<p>L'atelier e il giardino dove Paul Cézanne dipinse le sue ultime opere. Le Parisien lo riassume meglio di chiunque altro: <em>«Tutti gli ammiratori di Cézanne lo sanno bene: è qui che si avverte con maggiore intensità la presenza del pittore</em>». Ha il marchio ufficiale «Maison des Illustres» del Ministero della Cultura francese. Visite autoguidate con audioguida e, in estate, proiezioni di film all’aperto, incontri con artisti, spettacoli multimediali e appuntamenti gastronomici.</p>\n",
   "curiosity": "C'è un secondo luogo legato a Cézanne che quasi nessuno visita: la Bastide du Jas de Bouffan, la casa di famiglia dove Cézanne ha dipinto per quarant'anni. Inoltre, Aix organizza un percorso guidato chiamato «Cézanne ad Aix: sulle tracce del maestro provenzale», tre ore a piedi per le strade che lo hanno plasmato, con un laboratorio creativo incluso."
@@ -2442,7 +2442,7 @@
  "lugares/provenza-bacheto": {
   "_h": {
    "description": "f48acd7c724b",
-   "curiosity": "e0d374318b86",
+   "curiosity": "3b4df0edcc82",
    "glutenFree": "ef6b6fc9456a"
   },
   "description": "<p>Ristorante bistronomico provenzale che valorizza i prodotti locali e di stagione con una cucina provenzale e mediterranea, accogliente e generosa.</p>\n",
@@ -2452,7 +2452,7 @@
  "lugares/provenza-beau-bar": {
   "_h": {
    "description": "4b10a85dc3d5",
-   "curiosity": "0089ffe13703"
+   "curiosity": "327db8e80a5d"
   },
   "description": "<p>La terrazza all’ombra più accogliente di Saint-Rémy: aperta tutto il giorno, dalla colazione alla cena, con una cucina semplice ma ben fatta. È quel posto dove finisci per stare seduta tre ore a guardare la gente che passa e ci torni sia per il cibo che per l’entusiasmo contagioso del personale di sala.</p>\n",
   "curiosity": "Ha 60 posti a sedere sulla terrazza in una delle piazze più belle del centro storico, proprio di fronte al municipio."
@@ -2460,7 +2460,7 @@
  "lugares/provenza-bici-renting": {
   "_h": {
    "description": "86aaa516ee94",
-   "curiosity": "9ad871160ae7"
+   "curiosity": "b7f5bde63383"
   },
   "description": "<p>Il modo più bello per scoprire gli Alpilles: noleggio di bici elettriche, mountain bike e bici da strada, con percorsi nel Parco Naturale Regionale degli Alpilles inclusi e possibilità di consegna direttamente al tuo alloggio. Partenza direttamente dal centro del paese in cui ti trovi.</p>\n",
   "curiosity": "Hanno tre negozi sparsi per la Provenza (Saint-Rémy, Vaison-la-Romaine e Bonnieux), quindi puoi organizzarti una gita di qualche giorno passando da uno all’altro."
@@ -2514,7 +2514,7 @@
  "lugares/provenza-honore": {
   "_h": {
    "description": "36a199684c2d",
-   "curiosity": "d29ad8c47478",
+   "curiosity": "11fa2195b792",
    "glutenFree": "7dbe13c13bb1"
   },
   "description": "<p>Il tempio del brunch in Provenza: toast all’avocado, pancake soffici, insalate, latte, matcha... Un menu ricco e sempre disponibile, 7 giorni su 7, così puoi fare colazione alle tre del pomeriggio senza che nessuno ti giudichi.</p>\n",
@@ -2535,7 +2535,7 @@
   "_h": {
    "description": "e7652f5e004f",
    "curiosity": "b9b402db4d19",
-   "glutenFree": "0701e4ff8bc6"
+   "glutenFree": "69492266ffe6"
   },
   "description": "<p>Un vero e proprio angolo di pace: una casa in stile provenzale-chic circondata da un bellissimo parco, con piscina e tanta tranquillità. Le camere sono arredate in modo personalizzato, tutte dotate di aria condizionata e vasca o doccia idromassaggio. Quello che mi è piaciuto di più di questo posto è stata l’accoglienza del personale: mi sembrava proprio di essere a casa. Infatti, i proprietari sono una famiglia italo-francese che ha tramandato questa struttura di generazione in generazione.</p>\n",
   "curiosity": "Gioca a confonderti: geograficamente compare sia come Saint-Rémy-de-Provence che come Graveson, perché si trova proprio al confine tra i due comuni, in piena campagna tra i due paesi. Perfetto se vuoi goderti gli Alpilles senza dormire in centro.",
@@ -2572,7 +2572,7 @@
  "lugares/provenza-le-cloitre": {
   "_h": {
    "description": "f89b6913653d",
-   "curiosity": "d1141620204b"
+   "curiosity": "e58bbf3071d2"
   },
   "description": "<p>Un hotel boutique con 19 camere in un edificio con otto secoli di storia, a due passi dall’anfiteatro romano. Divertenti murales, pareti blu e un’atmosfera spensierata ben lontana da quella di un hotel classico; al piano terra, L’Épicerie du Cloître con la sua terrazza.</p>\n",
   "curiosity": "L'arredamento è opera di India Mahdavi, l'architetta-interior designer di culto (quella dello Sketch rosa di Londra), che qui ha firmato persino i tavolini in rattan. Ha rispettato gli strati architettonici che l'edificio ha accumulato fin dal Medioevo, così la pietra medievale e i colori pop convivono armoniosamente."
@@ -2614,7 +2614,7 @@
  "lugares/provenza-wine-tasting": {
   "_h": {
    "description": "3d564cbe1a3a",
-   "curiosity": "e5b0856ba581"
+   "curiosity": "71a4013de743"
   },
   "description": "<p>La degustazione con il miglior rapporto qualità-prezzo della zona: visita guidata della tenuta, dai vigneti e dagli uliveti fino alla cantina (45 min, 10 €) e degustazione di 3 vini accompagnati da tartinades (altri 10 €). Producono vino <em>e</em> olio d’oliva, tipicamente del territorio di Les Baux.</p>\n",
   "curiosity": "L'AOP Les Baux-de-Provence è una delle più piccole e particolari di Francia, con quasi tutta la superficie coltivata con metodi biologici o biodinamici grazie al maestrale, che asciuga le vigne ed evita l'uso di trattamenti."
@@ -2642,7 +2642,7 @@
  "lugares/roma-casa-monti": {
   "_h": {
    "description": "d29f127a22e3",
-   "curiosity": "75e018a2aed0"
+   "curiosity": "6f70cc577e65"
   },
   "description": "<p>Un hotel a cinque stelle che aprirà alla fine del 2023 nel quartiere più bohémien di Roma, quello degli atelier e dell’aperitivo. Con un’estetica massimalista e molto artistica, si definisce «la residenza dell’artista reinventata», con bar sul tetto, ristorante in terrazza e spa. A quindici minuti a piedi da Via Nazionale e dalla Fontana di Trevi.</p>\n",
   "curiosity": "È la struttura italiana del gruppo Leitmotiv Hotels e gioca molto sul concetto di “home of artists”: arte ovunque, maggiordomo e un’atmosfera che ricorda più una casa privata che un hotel. Suitcase l’ha definita letteralmente “more is more”."
@@ -2658,8 +2658,8 @@
  "lugares/roma-ciampini-mornings": {
   "_h": {
    "description": "455928817ab2",
-   "curiosity": "7c25cda57925",
-   "glutenFree": "bab4dcb5e519"
+   "curiosity": "35a0a9f77d85",
+   "glutenFree": "9d6c4befc682"
   },
   "description": "<p>Caffetteria, pasticceria, gelateria e bistrot affacciato sul “salotto di Roma”: una delle piazze più belle ed esclusive del centro, tra le vie dello shopping e il cuore politico della città, dominata dalla basilica di San Lorenzo in Lucina. Colazione veloce al bancone o a tavolino sulla terrazza per godertela con calma. Tra i gelati, quelli allo yogurt e al mango sono quelli che ti consigliano se sei solo di passaggio.</p>\n",
   "curiosity": "La famiglia Ciampini ha rilevato nel 1989 un bar che all’epoca era piuttosto malandato e l’ha trasformato nell’elegante caffetteria che ha finito per dare prestigio a tutta la piazza. Oggi è riconosciuto come Negozio Storico di Eccellenza di Roma, e il suo fiore all’occhiello è la gelateria: il gelato viene ancora preparato artigianalmente con il tradizionale metodo della pala verticale, steso a mano e conservato nelle stesse vecchie gelatiere di sempre.",
@@ -2668,7 +2668,7 @@
  "lugares/roma-da-enzo": {
   "_h": {
    "description": "1fa2a0568b4e",
-   "curiosity": "546930c99335",
+   "curiosity": "f560068d6aeb",
    "glutenFree": "80ae8ccd60cb"
   },
   "description": "<p>La trattoria di Trastevere di sempre: una saletta minuscola, tavoli uno accanto all’altro e fila davanti alla porta fin dall’apertura. I classici romani: cacio e pepe, carbonara, amatriciana e gricia (tra le migliori di Roma secondo le classifiche locali), oltre a polpette, carciofi alla giudia, trippa e coda alla vaccinara.</p>\n",
@@ -2678,7 +2678,7 @@
  "lugares/roma-fatamorgana": {
   "_h": {
    "description": "58d2600ee5d0",
-   "curiosity": "c13654046a98"
+   "curiosity": "a19a2d0a2070"
   },
   "description": "<p>La gelateria dai gusti impossibili. Ha più di trecento ricette a rotazione, a base di latte, zucchero, spezie, fiori, frutta, cacao e persino formaggi. Combinazioni insolite ma equilibrate che non troverai da nessun’altra parte.</p>\n",
   "curiosity": "La sua fondatrice, Maria Agnese Spagnuolo, è celiaca e per questo l'intero locale è stato progettato fin dall'inizio in modo che chiunque potesse mangiare lì: adulti, bambini, intolleranti, celiaci."
@@ -2696,8 +2696,8 @@
  "lugares/roma-forno-conti": {
   "_h": {
    "description": "85195cce9087",
-   "curiosity": "375ceec7d17e",
-   "glutenFree": "c91fdcd3ccb7"
+   "curiosity": "771eb8daa428",
+   "glutenFree": "6a60945ddaf5"
   },
   "description": "<p>Panificio artigianale + caffetteria moderna specializzata in<em> caffè di qualità</em>: a differenza dei precedenti, classici romani, qui facciamo un salto nella modernità. Sul bancone: cornetti semplici e sfogliati, brioche, maritozzi (anche in versione salata), l’immancabile babka e la carrot cake, crostate, quiche, focaccia bianca genovese, pizze e panini farciti come quello con carciofi e pecorino.</p>\n",
   "curiosity": "Dietro c’è Sergio Conti, panettiere di quarta generazione, che ha aperto questo locale alla fine del 2021 e in soli quattro anni è diventato un posto “già storico” della ristorazione romana, con il dibattito ancora aperto su se sia o meno il miglior forno della città. Il locale ha un design così poco italiano che sembra quasi fuori posto nel quartiere. E la saga continua a crescere: a luglio del 2026 hanno aperto il Cafè Conti a pochi metri di distanza, e ora il gruppo ha già tre rami (Forno, Bistrot e Magazzino).",
@@ -2716,7 +2716,7 @@
  "lugares/roma-giolitti": {
   "_h": {
    "description": "e6389f3e87dd",
-   "curiosity": "4b604d9503f4"
+   "curiosity": "a0fcfc510a1e"
   },
   "description": "<p>La gelateria più antica di Roma. I gusti sono classici e il fiore all’occhiello della casa è la panna, quella chantilly montata che ti mettono sopra e alla quale devi sempre dire di sì. Oltre al gelato, offrono una pasticceria completa: torte fatte in casa, dolci da forno e il maritozzo con panna, quel dolce romano ripieno di panna che è allo stesso tempo colazione e dessert. Il locale, a due passi dal Pantheon, è un gioiello di eleganza in stile Art Nouveau.</p>\n",
   "curiosity": "La storia inizia nel 1890, quando Giuseppe e Bernardina Giolitti aprirono una latteria per vendere il latte della loro fattoria nella campagna romana. La qualità era tale che finirono per diventare fornitori della casa reale italiana, e nel 1900 nacque la gelateria che diede vita a una vera e propria dinastia: quattro generazioni della stessa famiglia. Ai loro tavoli sono passati artisti, sportivi, politici e star di Hollywood che sono diventati amici di casa."
@@ -2724,8 +2724,8 @@
  "lugares/roma-giulietta": {
   "_h": {
    "description": "116fd898bbfc",
-   "curiosity": "7a2755d72495",
-   "glutenFree": "5f2e76b697c3"
+   "curiosity": "cda2e44d1027",
+   "glutenFree": "c55bbf4b1905"
   },
   "description": "<p>Un \"salotto\" romano vicinissimo a Campo de' Fiori, dove Alessandro Pistoia propone una cucina romana tradizionale ma curatissima: da non perdere i fiori di zucca ripieni di ricotta su fonduta allo zafferano, la gricia e un cacio e pepe che molti considerano tra i migliori di Roma.</p>\n",
   "curiosity": "Si trova in Via Giulia, la strada rinascimentale che fece aprire papa Giulio II",
@@ -2734,7 +2734,7 @@
  "lugares/roma-hotel-trame": {
   "_h": {
    "description": "a599af3f9288",
-   "curiosity": "4e6fed38b279"
+   "curiosity": "6315f2752637"
   },
   "description": "<p>Un boutique hotel a quattro stelle dove si fondono soffitti con affreschi originali e arredi contemporanei: da qui il nome, “tramas”. Ha il suo SLOW Cafe e una posizione difficile da battere: a cinque minuti a piedi dal Pantheon e da Piazza Navona.</p>\n",
   "curiosity": "Si affaccia sull’Area Sacra di Largo Argentina, cioè proprio sul luogo esatto dove fu assassinato Giulio Cesare. Poche viste così suggestive dalla finestra della sala colazioni."
@@ -2751,7 +2751,7 @@
  },
  "lugares/roma-la-casetta-monti": {
   "_h": {
-   "description": "eea8dede6e38",
+   "description": "c3d0418c210e",
    "curiosity": "51e5efc8f3e5",
    "glutenFree": "7d36a8355f31"
   },
@@ -2772,7 +2772,7 @@
  "lugares/roma-mamma-eat": {
   "_h": {
    "description": "686bf85ff0b5",
-   "curiosity": "33167e1cfd8d"
+   "curiosity": "820cec5fe18b"
   },
   "description": "<p>Cucina napoletana con un tocco romano proprio in piazza San Cosimato, e il posto perfetto se mangi senza glutine a Roma: qui tutto il menu è disponibile in versione GF senza che si noti la differenza. Da non perdere la pizza napoletana con impasto leggero e ben lievitato, i crocchè e gli arancini fritti, la carbonara e la pasta e piselli alla napoletana.</p>\n",
   "curiosity": "Lavorano con due cucine, due forni per la pizza, due chef e due team completamente separati, e i piatti senza glutine vengono sempre serviti su stoviglie trasparenti o colorate per non confonderli. Il progetto è di Marcella Navarro e tutti i suoi locali sono certificati dall’AIC (Associazione Italiana Celiachia)."
@@ -2798,7 +2798,7 @@
  "lugares/roma-palazzo-colonna": {
   "_h": {
    "description": "a52560001bb8",
-   "curiosity": "78dce33eafb7"
+   "curiosity": "c8459444ada9"
   },
   "description": "<p>Il palazzo privato più spettacolare di Roma, aperto solo due mattine alla settimana e nient’altro. All’interno, una galleria barocca che non ha nulla da invidiare a Versailles e appartamenti decorati che appartengono ancora alla famiglia.</p>\n",
   "curiosity": "È di proprietà della stessa famiglia dal 1200, ottocento anni nella stessa casa. E il dettaglio che ti colpisce di più durante la visita: sulla scalinata di marmo della galleria c’è un proiettile di cannone incastrato, sparato dalle truppe francesi nel 1849 durante l’assedio della Repubblica Romana. Non l’hanno mai tolto."
@@ -2822,7 +2822,7 @@
  "lugares/roma-quartiere-coppede": {
   "_h": {
    "description": "cdf9006c0302",
-   "curiosity": "09d40ecaf51a"
+   "curiosity": "9586a68bee74"
   },
   "description": "<p>Un intero quartiere che sembra uscito da un film: 17 palazzi e 27 edifici che mescolano stili Art Nouveau, medievale, barocco e greco, con l’Arco d’ingresso e la sua enorme lampada in ferro battuto e la Fontana delle Rane al centro. Turismo Roma lo definisce <em>«uno dei quartieri più caratteristici della città, a due passi dal centro storico»</em>, ed è una zona residenziale, quindi lo percorri in 30-40 minuti.</p>\n",
   "curiosity": "Il regista di film horror Dario Argento ne rimase così colpito che la scelse come ambientazione per due delle sue opere più famose, <em>*Inferno*</em> e <em>*L’uccello dalle piume di cristallo</em>*. E c’è una leggenda ancora più bella: si dice che i Beatles si siano fatti un bagno nella Fontana delle Rane dopo un concerto a Roma nel 1965."
@@ -2840,7 +2840,7 @@
  "lugares/roma-roscioli": {
   "_h": {
    "description": "ee56036da9cb",
-   "curiosity": "a2e36759f8d9",
+   "curiosity": "8305add89971",
    "glutenFree": "77348c61cbd1"
   },
   "description": "<p>Metà salumeria gourmet, metà ristorante: ti siedi tra prosciutti appesi e scaffali pieni di prodotti, con una cantina che conta oltre 2.800 etichette. Qui si viene a gustare i classici romani rivisitati: carbonara, cacio e pepe, gricia e amatriciana, oltre alla burrata con acciughe del Cantabrico e un tagliere di salumi e formaggi da urlo.</p>\n",
@@ -2849,7 +2849,7 @@
  },
  "lugares/roma-sant-eustachio": {
   "_h": {
-   "description": "6d88a386098a",
+   "description": "8b792816a67d",
    "curiosity": "27031a289e5c"
   },
   "description": "<p>Una tappa imperdibile tra il Pantheon e Piazza Navona per provare uno dei caffè più famosi di Roma. Ordina un <em>Gran Caffè</em>, bevilo al bancone come un vero romano e poi continua a perderti per le strade del centro. ⁠⁠</p>\n",
@@ -2857,7 +2857,7 @@
  },
  "lugares/roma-schostal": {
   "_h": {
-   "description": "9b3e6daec501",
+   "description": "de426becf6ab",
    "curiosity": "3c846c386955"
   },
   "description": "<p>una storica <em>boutique</em> romana specializzata in pigiami, camicie da notte, calzini, boxer e intimo in cotone finissimo, tutto con le classiche righe e senza un solo logo in vista. Pigiama a circa 205-225 €. Si trova a due passi da Via dei Condotti e da Piazza di Spagna, quindi è perfetta per una mattinata di passeggiate in centro.</p>\n",
@@ -2899,7 +2899,7 @@
  },
  "lugares/roma-via-appia-antica-en-bici": {
   "_h": {
-   "description": "fc62757ac587",
+   "description": "fedab7e7ca91",
    "curiosity": "ec41e9004ae1"
   },
   "description": "<p>circa 16 km di strada romana originale tra tombe, mausolei, acquedotti e pini, con diversi accessi lungo il percorso. Il punto chiave: ogni domenica e nei giorni festivi è vietato il traffico dei veicoli a motore (dalle 9:00 alle 19:00, salvo autorizzazioni), quindi pedali su una strada di 2.300 anni in assoluto silenzio</p>\n",
@@ -2933,7 +2933,7 @@
    "homeIntro": "2f5a1298140d",
    "description": "797c4a8cc3da",
    "contactText": "c38d5325f8d9",
-   "followLabel": "e64e99a94617"
+   "followLabel": "8f5486b62b8f"
   },
   "homeIntro": "Viaggiare, scoprire e ritrovarci sempre a tavola.",
   "description": "Guide di viaggio autentiche per scoprire le città attraverso la loro gastronomia: dove fare colazione, pranzare, dormire e cosa fare. Con opzioni senza glutine.",

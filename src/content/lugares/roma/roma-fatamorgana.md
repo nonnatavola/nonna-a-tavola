@@ -3,9 +3,7 @@ name: Fatamorgana
 destino: roma
 category: gelato
 image: /media/fatamorganasabrina-rossi20191j3a8238jpg.webp
-curiosity: "su fundadora, Maria Agnese Spagnuolo, es celíaca y por eso toda la
-  casa se diseñó desde el principio para que cualquiera pudiera comer: adultos,
-  niños, intolerantes, celíacos."
+curiosity: "Su fundadora, Maria Agnese Spagnuolo, es celíaca y por eso toda la casa se diseñó desde el principio para que cualquiera pudiera comer: adultos, niños, intolerantes, celíacos."
 order: 3
 hidden: false
 coords: "41.905989, 12.478966"

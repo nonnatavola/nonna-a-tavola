@@ -4,14 +4,7 @@ category: stays
 image: /media/lisboa/patio-do-tijolo.jpg
 gallery:
   - /media/lisboa/patio-do-tijolo-2.jpg
-curiosity: >-
-  el gancho es que solo se accede por un pasadizo oculto, así lo dice la propia
-  Michelin: *"escondido entre el Bairro Alto y el distrito residencial más
-  tranquilo de Príncipe Real, este hotel boutique solo es accesible a través de
-  un pasaje oculto"*. Es decir, estás a un minuto del barrio más ruidoso de
-  Lisboa y, en cuanto cruzas la puerta, el silencio. "Tijolo" significa
-  ladrillo: la calle se llamaba así por los antiguos hornos de ladrillo de la
-  zona.
+curiosity: "El gancho es que solo se accede por un pasadizo oculto, así lo dice la propia Michelin: *\"escondido entre el Bairro Alto y el distrito residencial más tranquilo de Príncipe Real, este hotel boutique solo es accesible a través de un pasaje oculto\"*. Es decir, estás a un minuto del barrio más ruidoso de Lisboa y, en cuanto cruzas la puerta, el silencio. \"Tijolo\" significa ladrillo: la calle se llamaba así por los antiguos hornos de ladrillo de la zona."
 instagram: https://www.instagram.com/patiodotijolo/?hl=es
 coords: 38.715446, -9.14719
 geoStatus: revisar

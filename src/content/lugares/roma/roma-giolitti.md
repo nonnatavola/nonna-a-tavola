@@ -2,13 +2,7 @@
 name: Giolitti
 category: gelato
 image: /media/55fff140-af8d-4626-bbdc-c869b317c587.webp
-curiosity: "la historia arranca en 1890, cuando Giuseppe y Bernardina Giolitti
-  abrieron una lechería para vender la leche de su vaquería en la campiña
-  romana. La calidad era tal que acabaron siendo proveedores de la casa real
-  italiana, y en 1900 nació la heladería que fundó una auténtica dinastía:
-  cuatro generaciones de la misma familia. Por sus mesas han pasado artistas,
-  deportistas, políticos y estrellas de Hollywood que acabaron siendo amigos de
-  la casa."
+curiosity: "La historia arranca en 1890, cuando Giuseppe y Bernardina Giolitti abrieron una lechería para vender la leche de su vaquería en la campiña romana. La calidad era tal que acabaron siendo proveedores de la casa real italiana, y en 1900 nació la heladería que fundó una auténtica dinastía: cuatro generaciones de la misma familia. Por sus mesas han pasado artistas, deportistas, políticos y estrellas de Hollywood que acabaron siendo amigos de la casa."
 address: Via degli Uffici del Vicario, 40, 00186 Roma RM, Italia
 order: 1
 hidden: false

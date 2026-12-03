@@ -2,10 +2,7 @@
 name: Pueblo de es Castell + Cena
 category: places
 image: /media/12331dbc84f2b4733725591301f7c250.jpg
-curiosity: >-
-  el rastro inglés sigue vivo más allá de la arquitectura, en Maó quedan las
-  casas georgianas con bow windows, y en el menorquín sobreviven préstamos del
-  inglés como "mèrvels" (de *marbles*, canicas)... y, por supuesto, la ginebra.
+curiosity: "El rastro inglés sigue vivo más allá de la arquitectura: en Maó quedan las casas georgianas con bow windows, y en el menorquín sobreviven préstamos del inglés como \"mèrvels\" (de *marbles*, canicas)... y, por supuesto, la ginebra."
 coords: 39.885649, 4.270924
 order: 4
 hidden: false

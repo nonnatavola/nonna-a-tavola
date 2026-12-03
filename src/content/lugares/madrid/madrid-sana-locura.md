@@ -4,13 +4,7 @@ category: mornings
 image: /media/igexport-dfjqr1gnvwf.jpg
 gallery:
   - /media/igexport-dfzl-bodulu.jpg
-curiosity: >-
-  el nombre es un guiño al diagnóstico: durante décadas, a quien pedía pan sin
-  gluten se le miraba como a un excéntrico, y ellos convirtieron esa "locura" en
-  marca , "Sana Locura", literalmente. Han crecido hasta cuatro tiendas y modelo
-  de franquicias, lo que en el mundo GF español es rarísimo: la mayoría de
-  obradores sin gluten se quedan en uno solo porque no pueden escalar sin
-  arriesgar la contaminación cruzada.
+curiosity: "El nombre es un guiño al diagnóstico: durante décadas, a quien pedía pan sin gluten se le miraba como a un excéntrico, y ellos convirtieron esa \"locura\" en marca: \"Sana Locura\", literalmente. Han crecido hasta cuatro tiendas y modelo de franquicias, lo que en el mundo GF español es rarísimo: la mayoría de obradores sin gluten se quedan en uno solo porque no pueden escalar sin arriesgar la contaminación cruzada."
 instagram: https://www.instagram.com/sanalocuraglutenfreebakery/?hl=es
 cuisine:
   - vegetariana

@@ -4,16 +4,8 @@ category: lunch-dinners
 image: /media/unnamed-2.jpg
 gallery:
   - /media/r.jpg
-curiosity: >-
-  el nombre es puro afecto familiar. "Hugo es Ugo Chan. Ugo Chan es Hugo", el
-  chef es Hugo Muñoz, y el nombre *"nace de la admiración y amor por su abuelo
-  materno, Emilio, que poseía lazos comerciales con Japón"*. El -chan es el
-  sufijo cariñoso japonés que se usa con los niños y la gente querida:
-  literalmente se llama "Huguito". Y se describe a sí mismo como *"entusiasta,
-  puro nervio y cercano"*.
-glutenFree: >-
-  con estrella Michelin y propuesta cambiante te montan el menú adaptado si
-  avisas con antelación por teléfono o email.
+curiosity: "El nombre es puro afecto familiar. \"Hugo es Ugo Chan. Ugo Chan es Hugo\": el chef es Hugo Muñoz, y el nombre *\"nace de la admiración y amor por su abuelo materno, Emilio, que poseía lazos comerciales con Japón\"*. El -chan es el sufijo cariñoso japonés que se usa con los niños y la gente querida: literalmente se llama \"Huguito\". Y se describe a sí mismo como *\"entusiasta, puro nervio y cercano\"*."
+glutenFree: "Con estrella Michelin y propuesta cambiante: te montan el menú adaptado si avisas con antelación por teléfono o email."
 instagram: https://www.instagram.com/ugo.chan/?hl=es
 cuisine:
   - autor

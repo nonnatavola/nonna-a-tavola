@@ -5,10 +5,8 @@ image: /media/menorca/nibs.jpg
 gallery:
   - /media/menorca/nibs-2.jpg
   - /media/menorca/nibs-3.jpg
-curiosity: >-
-  solo walk-in, no aceptan reservas, así que madruga en verano. Reabrió hace
-  poco en un espacio nuevo y más luminoso.
-glutenFree: Tienen pan sin gluten casero de Lluis Febrer 100% GF
+curiosity: "Solo walk-in, no aceptan reservas, así que madruga en verano. Reabrió hace poco en un espacio nuevo y más luminoso."
+glutenFree: "Tienen pan sin gluten casero de Lluis Febrer 100% GF."
 instagram: https://www.instagram.com/nibsmenorca/?hl=es
 cuisine:
   - griega

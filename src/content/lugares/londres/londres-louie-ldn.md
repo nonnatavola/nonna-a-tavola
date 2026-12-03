@@ -4,11 +4,7 @@ category: lunch-dinners
 image: /media/londres/louie-ldn.jpg
 gallery:
   - /media/londres/louie-ldn-2.jpg
-curiosity: >-
-  se llama Louie en honor a Louis Armstrong, nativo de Nueva Orleans. Y el
-  edificio tiene pedigrí: fue la sede de L'Atelier de Joël Robuchon y está justo
-  al lado del Ivy original. A dos pasos de Leicester Square, Tottenham Court
-  Road y Covent Garden.
+curiosity: "Se llama Louie en honor a Louis Armstrong, nativo de Nueva Orleans. Y el edificio tiene pedigrí: fue la sede de L'Atelier de Joël Robuchon y está justo al lado del Ivy original. A dos pasos de Leicester Square, Tottenham Court Road y Covent Garden."
 glutenFree: Hay varias opciones.
 gfLevel: opciones
 instagram: https://www.instagram.com/houseoflouie_london/?hl=es

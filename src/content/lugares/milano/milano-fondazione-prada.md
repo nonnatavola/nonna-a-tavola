@@ -6,7 +6,7 @@ order: 3
 zone: ""
 image: "/media/milano/fondazione-prada.jpg"
 address: ""
-curiosity: "el Bar Luce lo diseñó Wes Anderson, recreando un café milanés clásico de los 50-60 con formica, pinball y una simetría enfermiza es exactamente lo que te imaginas. Las zonas exteriores, la biblioteca y el Bar Luce son de acceso libre, sin entrada. Puedes ir solo a tomar café."
+curiosity: "El Bar Luce lo diseñó Wes Anderson, recreando un café milanés clásico de los 50-60 con formica, pinball y una simetría enfermiza: es exactamente lo que te imaginas. Las zonas exteriores, la biblioteca y el Bar Luce son de acceso libre, sin entrada. Puedes ir solo a tomar café."
 glutenFree: ""
 coords: "45.443922, 9.204322"
 geoStatus: osm

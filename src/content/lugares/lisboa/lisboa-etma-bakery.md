@@ -2,8 +2,8 @@
 name: Etma Bakery
 category: mornings
 image: /media/lisboa/etma-bakery.jpg
-curiosity: detrás están Hanna y Misha, los mismos de Pomme Eatery y Kefi.
-glutenFree: No preparado
+curiosity: "Detrás están Hanna y Misha, los mismos de Pomme Eatery y Kefi."
+glutenFree: "No preparado."
 instagram: https://www.instagram.com/etma_bakery/?hl=es
 cuisine:
   - pasteleria

@@ -4,11 +4,7 @@ category: lunch-dinners
 image: /media/provenza/grand-cafe-riche.jpg
 gallery:
   - /media/provenza/grand-cafe-riche-2.jpg
-curiosity: >-
-  se creó en 1892 en el corazón del pueblo y ha atravesado todo el siglo XX
-  hasta convertirse en una institución, es uno de los comercios más antiguos de
-  Saint-Rémy. Está en el top 5 de Saint-Rémy de SNCF Connect, "de la brasserie
-  al restaurante con estrella".
+curiosity: "Se creó en 1892 en el corazón del pueblo y ha atravesado todo el siglo XX hasta convertirse en una institución: es uno de los comercios más antiguos de Saint-Rémy. Está en el top 5 de Saint-Rémy de SNCF Connect, \"de la brasserie al restaurante con estrella\"."
 glutenFree: >-
   Brasserie clásica francesa: ensaladas, carnes a la plancha y verduras son la
   opción.
@@ -25,4 +21,5 @@ order: 3
 hidden: false
 gfLevel: "opciones"
 ---
-Bistró auténtico y la institución del pueblo. Abren todos los días, lo cual lo convierte en el comodín absoluto: café de la mañana, comida, cena y copa. Platos hechos en casa con producto fresco y local, y una pastelería con especial buena pinta.
+
+Bistró auténtico y la institución del pueblo. Abren todos los días, lo cual lo convierte en el comodín absoluto: café de la mañana, comida, cena y copa. Platos hechos en casa con producto fresco y local, y una pastelería con muy buena pinta.

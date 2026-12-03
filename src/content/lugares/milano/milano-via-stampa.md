@@ -3,12 +3,8 @@ name: Via Stampa
 category: mornings
 image: /media/milano/via-stampa.jpg
 zone: Porta Romana - Bocconi
-curiosity: >-
-  el horneado lo firma La Bruma Bakery, así que el pan no es un acompañamiento
-  sino medio concepto del local. Está en una esquina escondida a un paso del
-  Duomo, lo cual en pleno centro es casi un milagro. Hay alguna reseña crítica
-  con el servicio, por si quieres matizarlo.
-glutenFree: sin información oficial.
+curiosity: "El horneado lo firma La Bruma Bakery, así que el pan no es un acompañamiento sino medio concepto del local. Está en una esquina escondida a un paso del Duomo, lo cual en pleno centro es casi un milagro."
+glutenFree: "Sin información oficial."
 instagram: https://www.instagram.com/viastampa_milano/?hl=es
 cuisine:
   - pasteleria

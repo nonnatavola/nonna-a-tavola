@@ -6,7 +6,7 @@ order: 3
 zone: ""
 image: "/media/lago-di-como/mandarin-oriental.jpg"
 address: ""
-curiosity: "su experiencia estrella es el \"Aperitivo a bordo\" el aperitivo se toma navegando, no en tierra. Tienen además Pizza Class como actividad. Y el hotel está puerta con puerta con L'Aria, su restaurante gastronómico."
+curiosity: "Su experiencia estrella es el \"Aperitivo a bordo\": el aperitivo se toma navegando, no en tierra. Tienen además Pizza Class como actividad. Y el hotel está puerta con puerta con L'Aria, su restaurante gastronómico."
 glutenFree: ""
 coords: "45.848961, 9.10849"
 cuisine: ["pizza", "autor", "pasteleria", "cocteles"]

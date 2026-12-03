@@ -6,7 +6,7 @@ order: 3
 zone: ""
 image: "/media/a-coruna/the-mop-foundation.jpg"
 address: ""
-curiosity: "la Fundación Marta Ortega Pérez se constituyó en 2022 y ya ha traído a Coruña muestras de Peter Lindbergh (2021), Steven Meisel (2022) y Helmut Newton (*Fact & Fiction*). Lo mejor: la entrada suele ser gratuita y las exposiciones son temporales, así que conviene mirar qué hay en cartel antes de ir."
+curiosity: "La Fundación Marta Ortega Pérez se constituyó en 2022 y ya ha traído a Coruña muestras de Peter Lindbergh (2021), Steven Meisel (2022) y Helmut Newton (*Fact & Fiction*). Lo mejor: la entrada suele ser gratuita y las exposiciones son temporales, así que conviene mirar qué hay en cartel antes de ir."
 glutenFree: ""
 coords: "43.365554, -8.402176"
 geoStatus: osm

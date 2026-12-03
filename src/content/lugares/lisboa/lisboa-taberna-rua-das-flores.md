@@ -4,13 +4,8 @@ category: lunch-dinners
 image: /media/lisboa/taberna-rua-das-flores.jpg
 gallery:
   - /media/lisboa/taberna-rua-das-flores-2.jpg
-curiosity: >-
-  no aceptan reservas y solo cobran en efectivo el ritual es esperar en la calle
-  a que un camarero salga a buscarte. Es de esos sitios donde se mezclan
-  turistas con lisboetas exigentes.
-glutenFree: >-
-  Su cocina es muy de producto pescado, marisco y verdura a la plancha, así que
-  suele haber platos naturalmente aptos.
+curiosity: "No aceptan reservas y solo cobran en efectivo; el ritual es esperar en la calle a que un camarero salga a buscarte. Es de esos sitios donde se mezclan turistas con lisboetas exigentes."
+glutenFree: "Su cocina es muy de producto (pescado, marisco y verdura a la plancha), así que suele haber platos naturalmente aptos."
 instagram: https://www.instagram.com/tabernadasflores/?hl=es
 cuisine:
   - portuguesa

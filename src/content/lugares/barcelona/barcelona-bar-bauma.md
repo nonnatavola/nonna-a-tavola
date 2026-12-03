@@ -4,11 +4,8 @@ category: lunch-dinners
 image: /media/barcelona/bar-bauma.jpg
 gallery:
   - /media/barcelona/bar-bauma-2.jpg
-curiosity: >-
-  fue punto de encuentro de políticos, actores, escritores y figuras literarias
-  de la Barcelona del siglo XX, y lleva 50 años en la misma esquina. Lo resumen
-  genial: *"el Bar Bauma no intenta ser nada. Simplemente es."*
-glutenFree: Hay varias opciones sin gluten
+curiosity: "Fue punto de encuentro de políticos, actores, escritores y figuras literarias de la Barcelona del siglo XX, y lleva 50 años en la misma esquina. Lo resumen genial: *\"el Bar Bauma no intenta ser nada. Simplemente es.\"*"
+glutenFree: "Hay varias opciones sin gluten."
 instagram: https://www.instagram.com/barbauma.es/
 cuisine:
   - tapas

@@ -2,14 +2,8 @@
 name: Aux Envies
 category: lunch-dinners
 image: /media/provenza/aux-envies.jpg
-curiosity: >-
-  es un proyecto recién nacido, la sociedad se constituyó en marzo de 2025, y lo
-  llevan Alexandre Andrianoff y Elsa Galbiati. Es la definición de "equipo de
-  estrellas en un sitio diminuto": chef italiano, dueños que te atienden en mesa
-  y carta que cambia con el mercado.
-glutenFree: >-
-  Con carta tan corta y producto fresco, es terreno favorable, avisar al
-  reservar.
+curiosity: "Es un proyecto recién nacido (la sociedad se constituyó en marzo de 2025) y lo llevan Alexandre Andrianoff y Elsa Galbiati. Es la definición de \"equipo de estrellas en un sitio diminuto\": chef italiano, dueños que te atienden en mesa y carta que cambia con el mercado."
+glutenFree: "Con carta tan corta y producto fresco, es terreno favorable; avisa al reservar."
 instagram: https://www.instagram.com/auxenvies_restaurant/?hl=es
 cuisine:
   - italiana

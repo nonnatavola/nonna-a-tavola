@@ -5,10 +5,8 @@ image: /media/igexport-de0dnebpylc.jpg
 gallery:
   - /media/igexport-dcn3qa9ccbo.jpg
   - /media/igexport-dzulmefifhk.jpg
-curiosity: >-
-  Su propuesta toma como inspiración el Paia Fish Market de Hawái, fundado en
-  1989, y la combina con cocina japonesa y peruana. ⁠
-glutenFree: Muchas opciones GF y muy atentos con el tema
+curiosity: "Su propuesta toma como inspiración el Paia Fish Market de Hawái, fundado en 1989, y la combina con cocina japonesa y peruana."
+glutenFree: "Muchas opciones GF y muy atentos con el tema."
 gfLevel: opciones
 instagram: https://www.instagram.com/ulu.fishmarket/?hl=es
 cuisine:

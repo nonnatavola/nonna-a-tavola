@@ -5,14 +5,8 @@ image: /media/lago-di-como/da-luciano.jpg
 gallery:
   - /media/lago-di-como/da-luciano-2.jpg
   - /media/lago-di-como/da-luciano-3.jpg
-curiosity: >-
-  es "uno de los aperitivos más famosos del Lago di Como, y se hace en una
-  carnicería, al lado de la villa de Clooney. Laglio es precisamente el pueblo
-  de Villa Oleandra, uno de los 4 borghi más bonitos del lago. Tienen además una
-  Ape Car vintage que alquilan para eventos.
-glutenFree: >-
-  el fuerte son quesos y embutidos, naturalmente sin gluten: pide la bandeja con
-  grissini sin gluten ¡están buenísimos!
+curiosity: "Es \"uno de los aperitivos más famosos del Lago di Como\", y se hace en una carnicería, al lado de la villa de Clooney. Laglio es precisamente el pueblo de Villa Oleandra, uno de los 4 borghi más bonitos del lago. Tienen además una Ape Car vintage que alquilan para eventos."
+glutenFree: "El fuerte son quesos y embutidos, naturalmente sin gluten: pide la bandeja con grissini sin gluten ¡están buenísimos!"
 instagram: https://www.instagram.com/dalucianolaglio/?hl=es
 seating:
   - vistas

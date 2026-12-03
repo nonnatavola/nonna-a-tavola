@@ -4,15 +4,8 @@ category: lunch-dinners
 image: /media/a-coruna/charrua.jpg
 gallery:
   - /media/a-coruna/charrua-2.jpg
-curiosity: >-
-  nació de un asado improvisado en la terraza de un piso de 10 m² en A Coruña,
-  donde su fundador uruguayo, Ignacio Juanvelz, cocinó para unos amigos sobre la
-  tabla de planchar porque no había mesa; alguien soltó "parrillada al charrúa,
-  atendida por su propio dueño" y se quedó el nombre. Hoy el proyecto ya ha
-  saltado a Madrid.
-glutenFree: >-
-  muy buena base, la parrilla es naturalmente apta y su pan sin gluten está
-  realmente bueno.
+curiosity: "Nació de un asado improvisado en la terraza de un piso de 10 m² en A Coruña, donde su fundador uruguayo, Ignacio Juanvelz, cocinó para unos amigos sobre la tabla de planchar porque no había mesa; alguien soltó \"parrillada al charrúa, atendida por su propio dueño\" y se quedó el nombre. Hoy el proyecto ya ha saltado a Madrid."
+glutenFree: "Muy buena base, la parrilla es naturalmente apta y su pan sin gluten está realmente bueno."
 instagram: https://www.instagram.com/charrua_madrid/?hl=es
 cuisine:
   - gallega

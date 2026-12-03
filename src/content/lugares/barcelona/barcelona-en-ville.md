@@ -22,4 +22,5 @@ hidden: false
 seating: []
 gfLevel: "100"
 ---
-Restaurante 100 % sin gluten de cocina catalana y mediterránea con ingredientes del mundo y estética de bistrot francés. Carta muy extensa; mis preferidos son: calamares, canelones sin gluten, alcachofa a la brasa croquetas, y 'pa amb tomàquet' sin gluten.
+
+Restaurante 100 % sin gluten de cocina catalana y mediterránea con ingredientes del mundo y estética de bistrot francés. Carta muy extensa; mis preferidos son: calamares, canelones sin gluten, alcachofa a la brasa, croquetas y 'pa amb tomàquet' sin gluten.

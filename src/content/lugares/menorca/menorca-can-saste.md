@@ -17,8 +17,5 @@ hidden: false
 cuisine: []
 seating: []
 ---
-Hotel boutique familiar en pleno casco histórico de Ciutadella, instalado en una casa del siglo XVII. Tiene habitaciones con vistas a las calles antiguas, una suite con terraza y un desayuno con productos artesanales y locales. *Es solo para mayores de 14 años. ⁠
 
-
-
-&nbsp;
+Hotel boutique familiar en pleno casco histórico de Ciutadella, instalado en una casa del siglo XVII. Tiene habitaciones con vistas a las calles antiguas, una suite con terraza y un desayuno con productos artesanales y locales. Es solo para mayores de 14 años.

@@ -5,12 +5,8 @@ image: /media/barcelona/bodega-marin.jpg
 gallery:
   - /media/barcelona/bodega-marin-2.jpg
   - /media/barcelona/bodega-marin-3.jpg
-curiosity: >-
-  lleva desde 1916 conquistando paladares. Y la historia detrás es de película:
-  una pareja lo dejó todo en Perú y volvió para rescatar la Bodega Marín,
-  salvando una bodega con más de 120 años a punto de desaparecer. Se la conoce
-  como "patrimonio vermut de Gràcia".
-glutenFree: formato bodega clásica. Vino a granel, vermut y conservas.
+curiosity: "Lleva desde 1916 conquistando paladares. Y la historia detrás es de película: una pareja lo dejó todo en Perú y volvió para rescatar la Bodega Marín, salvando una bodega con más de 120 años a punto de desaparecer. Se la conoce como \"patrimonio vermut de Gràcia\"."
+glutenFree: "Formato bodega clásica. Vino a granel, vermut y conservas."
 instagram: https://www.instagram.com/bodegamarin/?hl=es
 cuisine:
   - tapas

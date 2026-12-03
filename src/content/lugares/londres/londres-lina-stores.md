@@ -5,10 +5,7 @@ image: /media/londres/lina-stores.jpg
 gallery:
   - /media/londres/lina-stores-2.jpg
   - /media/londres/lina-stores-3.jpg
-curiosity: >-
-  la fundó Lina Parisio, una mujer formidable de Génova, para dar producto
-  italiano a londinenses hambrientos y a italianos con morriña; ya han pasado 80
-  años y el local sigue en el mismo número de Brewer Street.
+curiosity: "La fundó Lina Parisio, una mujer formidable de Génova, para dar producto italiano a londinenses hambrientos y a italianos con morriña; ya han pasado 80 años y el local sigue en el mismo número de Brewer Street."
 instagram: https://www.instagram.com/linastores/?hl=es
 cuisine:
   - italiana

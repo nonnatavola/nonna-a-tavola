@@ -8,7 +8,7 @@ gallery:
 curiosity: >-
   Tiene una segunda sede en Milán llamada Amici Miei – Atto II, como si fuera el
   segundo acto de la trattoria.
-glutenFree: La clásica cotoletta milanese GF! Muchas opciones adaptables.
+glutenFree: "¡La clásica cotoletta milanese GF! Muchas opciones adaptables."
 instagram: https://www.instagram.com/amicimieimilano/?hl=es
 cuisine:
   - italiana
@@ -19,4 +19,5 @@ hidden: false
 seating: []
 gfLevel: "opciones"
 ---
-Trattoria de ambiente familiar donde descubrir la cocina tradicional milanesa: ossobuco con risotto al azafrán, cotoletta alla milanese y recetas lombardas acompañadas de vinos italianos. ⁠
+
+Trattoria de ambiente familiar donde descubrir la cocina tradicional milanesa: ossobuco con risotto al azafrán, cotoletta alla milanese y recetas lombardas acompañadas de vinos italianos.

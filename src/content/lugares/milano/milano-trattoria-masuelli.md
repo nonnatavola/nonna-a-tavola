@@ -2,17 +2,8 @@
 name: Trattoria Masuelli
 category: lunch-dinners
 image: /media/milano/trattoria-masuelli.jpg
-curiosity: >-
-  la casa abrió en 1921 y la lleva la misma familia Masuelli, hoy en su cuarta
-  generación, con Massimiliano Masuelli en los fogones. Un siglo exacto de
-  risotto. La trattoria forma parte del circuito Il Buon Ricordo, esa asociación
-  de restaurantes históricos italianos donde te regalan un plato de cerámica
-  pintado con su plato insignia. La revista D de Repubblica eligió su risotto
-  como uno de los ocho platos que definen Milán.
-glutenFree: >-
-  Su carta está llena de platos naturalmente sin gluten: el risotto alla
-  milanese y el ossobuco son candidatos perfectos (confirmando que no espesan
-  con harina).
+curiosity: "La casa abrió en 1921 y la lleva la misma familia Masuelli, hoy en su cuarta generación, con Massimiliano Masuelli en los fogones. Un siglo exacto de risotto. La trattoria forma parte del circuito Il Buon Ricordo, esa asociación de restaurantes históricos italianos donde te regalan un plato de cerámica pintado con su plato insignia. La revista D de Repubblica eligió su risotto como uno de los ocho platos que definen Milán."
+glutenFree: "Su carta está llena de platos naturalmente sin gluten: el risotto alla milanese y el ossobuco son candidatos perfectos (confirma que no espesan con harina)."
 instagram: https://www.instagram.com/trattoriamasuelli/?hl=es
 cuisine:
   - italiana

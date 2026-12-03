@@ -6,7 +6,7 @@ order: 1
 zone: ""
 image: "/media/milano/bar-basso.jpg"
 address: ""
-curiosity: "en 1967 Mirko Stocchetto veinte años de barman en el Posta de Cortina, donde servía a Hemingway compró el bar del señor Giuseppe Basso. Un año después, preparando un Negroni, cogió por error la botella de prosecco en vez de la de ginebra y nació el \"sbagliato\" (literalmente, \"equivocado\"). Inventó más de cien cócteles, todos dosificados a mano. Hoy lo lleva su hijo Maurizio, y durante el Salone del Mobile el bar se convierte en el cuartel general extraoficial del mundo del diseño. *Le Monde* lo describió hace poco como \"un lugar auténtico en un Milán que cada vez lo es menos\"."
+curiosity: "En 1967 Mirko Stocchetto (veinte años de barman en el Posta de Cortina, donde servía a Hemingway) compró el bar del señor Giuseppe Basso. Un año después, preparando un Negroni, cogió por error la botella de prosecco en vez de la de ginebra y nació el \"sbagliato\" (literalmente, \"equivocado\"). Inventó más de cien cócteles, todos dosificados a mano. Hoy lo lleva su hijo Maurizio, y durante el Salone del Mobile el bar se convierte en el cuartel general extraoficial del mundo del diseño. *Le Monde* lo describió hace poco como \"un lugar auténtico en un Milán que cada vez lo es menos\"."
 glutenFree: ""
 gallery:
   - /media/milano/bar-basso-2.jpg

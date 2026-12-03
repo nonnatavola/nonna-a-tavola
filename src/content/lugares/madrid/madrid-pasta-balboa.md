@@ -4,12 +4,8 @@ category: lunch-dinners
 image: /media/balboa.jpg
 gallery:
   - /media/obrador3.jpg
-curiosity: >-
-  tienen un detalle muy simpático y muy suyo: en su propia web se paran a
-  explicar que el trigo sarraceno "es considerado un pseudocereal", o sea, un
-  restaurante de pasta que se pone a dar clase de botánica en la home, porque
-  toda su identidad se juega en qué harina usan.
-glutenFree: Es un sitio especializado en pasta sin gluten
+curiosity: "Tienen un detalle muy simpático y muy suyo: en su propia web se paran a explicar que el trigo sarraceno \"es considerado un pseudocereal\", o sea, un restaurante de pasta que se pone a dar clase de botánica en la home, porque toda su identidad se juega en qué harina usan."
+glutenFree: "Es un sitio especializado en pasta sin gluten."
 instagram: https://www.instagram.com/pastabalboa/?hl=es
 cuisine:
   - italiana

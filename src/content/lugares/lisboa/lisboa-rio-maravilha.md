@@ -6,7 +6,7 @@ order: 2
 zone: ""
 image: "/media/lisboa/rio-maravilha.jpg"
 address: ""
-curiosity: "su emblema era una **estatua dorada de una figura femenina señalando hacia el río** (la \"Crista Rainha\"), guiño descarado al Cristo Rei de enfrente pero **la retiraron**, así que ya no está."
+curiosity: "Su emblema era una **estatua dorada de una figura femenina señalando hacia el río** (la \"Crista Rainha\"), guiño descarado al Cristo Rei de enfrente, pero **la retiraron**, así que ya no está."
 glutenFree: ""
 geoStatus: notfound
 autofill: "-"

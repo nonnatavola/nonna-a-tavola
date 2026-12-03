@@ -5,10 +5,8 @@ image: /media/a-coruna/terreo.jpg
 gallery:
   - /media/a-coruna/terreo-2.jpg
   - /media/a-coruna/terreo-3.jpg
-curiosity: >-
-  está en la Guía Michelin, que destaca que se puede pedir casi todo en media
-  ración, plan perfecto para picotear muchas cosas.
-glutenFree: Arroces, pescados y carnes a la brasa son tu terreno seguro
+curiosity: "Está en la Guía Michelin, que destaca que se puede pedir casi todo en media ración, plan perfecto para picotear muchas cosas."
+glutenFree: "Arroces, pescados y carnes a la brasa son tu terreno seguro."
 instagram: https://www.instagram.com/terreococinacasual/?hl=es
 cuisine:
   - autor

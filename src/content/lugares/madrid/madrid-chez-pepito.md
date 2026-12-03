@@ -7,7 +7,7 @@ gallery:
 curiosity: >-
   "Chez Pepito" mezcla el *chez* del bistró parisino con el Pepito, que en
   Madrid es el bocadillo de ternera por antonomasia.
-glutenFree: conservas, encurtidos, ibéricos y carnes a la plancha. Avisa al reservar.
+glutenFree: "Conservas, encurtidos, ibéricos y carnes a la plancha. Avisa al reservar."
 instagram: https://www.instagram.com/chezpepitobar/?hl=es
 cuisine:
   - portuguesa

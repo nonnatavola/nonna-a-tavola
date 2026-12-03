@@ -9,7 +9,7 @@ curiosity: >-
   Barcelona"*. Al frente está Ramon Tolrà, un chico de 25 años, de ahí el
   nombre, *"el xiquet"*, que en valenciano/castellonense significa literalmente
   "el chico".
-glutenFree: vermut, gildas, encurtidos y conservas son naturalmente sin gluten.
+glutenFree: "Vermut, gildas, encurtidos y conservas son naturalmente sin gluten."
 instagram: https://www.instagram.com/elxiquet_vermuteria/?hl=es
 cuisine:
   - vinos

@@ -6,9 +6,7 @@ curiosity: >-
   Condé Nast lo llamó "la respuesta de Lisboa al movimiento global del aussie
   brekkie". No aceptan reservas y tienen carta de vinos que rota cada pocos
   meses, algo poco habitual en un sitio de desayunos.
-glutenFree: >-
-  Tienen ''opciones sin gluten" en las guías, pero sin cocina dedicada ni
-  certificación.
+glutenFree: "Figuran con \"opciones sin gluten\" en las guías, pero sin cocina dedicada ni certificación."
 instagram: https://www.instagram.com/themillpt/?hl=es
 cuisine:
   - brunch

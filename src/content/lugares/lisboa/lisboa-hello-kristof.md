@@ -2,14 +2,8 @@
 name: Hello Kristof
 category: mornings
 image: /media/lisboa/hello-kristof.jpg
-curiosity: >-
-  es un espacio libre de portátiles la idea es desconectar y estar presente, así
-  que nada de trabajar aquí. Tampoco aceptan reservas (primero que llega,
-  primero que se sienta) Detalle que me encanta: la leche de avena es gratis.
-glutenFree: >-
-  tienen pan sin gluten como opción en la carta, así que puedes pedir casi
-  cualquier tosta en versión GF salmón, aguacate, tamago, osso buco. También son
-  aptos el chia pudding (confirma la granola) y el yogur griego con fruta.
+curiosity: "Es un espacio libre de portátiles: la idea es desconectar y estar presente, así que nada de trabajar aquí. Tampoco aceptan reservas (primero que llega, primero que se sienta). Detalle que me encanta: la leche de avena es gratis."
+glutenFree: "Tienen pan sin gluten como opción en la carta, así que puedes pedir casi cualquier tosta en versión GF: salmón, aguacate, tamago, osso buco. También son aptos el chia pudding (confirma la granola) y el yogur griego con fruta."
 instagram: https://www.instagram.com/hellokristof/?hl=es
 cuisine:
   - griega

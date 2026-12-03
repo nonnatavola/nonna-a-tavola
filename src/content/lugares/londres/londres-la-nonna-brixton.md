@@ -4,9 +4,7 @@ category: lunch-dinners
 image: /media/londres/la-nonna-brixton.jpg
 gallery:
   - /media/londres/la-nonna-brixton-2.jpg
-curiosity: >-
-  su torta de chocolate con una bola de helado de vainilla es lo más, y es casi
-  imposible entrar sin reserva
+curiosity: "Su torta de chocolate con una bola de helado de vainilla es lo más, y es casi imposible entrar sin reserva."
 instagram: https://www.instagram.com/lanonnaldn/?hl=es
 cuisine:
   - italiana

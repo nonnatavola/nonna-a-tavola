@@ -4,11 +4,8 @@ category: lunch-dinners
 image: /media/provenza/honore-lunch-dinners.jpg
 gallery:
   - /media/provenza/honore-lunch-dinners-2.jpg
-curiosity: >-
-  la dirección es Avenue des Quatre Otages , "de los Cuatro Rehenes", una de las
-  calles centrales del pueblo. Es literalmente el eje por donde se monta el
-  mercado de antigüedades.
-glutenFree: Opciones de platos
+curiosity: "La dirección es Avenue des Quatre Otages (\"de los Cuatro Rehenes\"), una de las calles centrales del pueblo. Es literalmente el eje por donde se monta el mercado de antigüedades."
+glutenFree: "Tienen opciones de platos sin gluten."
 instagram: https://www.instagram.com/honorebrunch/?hl=es
 cuisine:
   - brunch

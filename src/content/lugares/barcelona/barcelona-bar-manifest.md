@@ -18,4 +18,5 @@ hidden: false
 gfLevel: "opciones"
 ambience: ["animado"]
 ---
-Bar de vinos naturales, vinilos y buena comida en pleno Raval: luz baja, madera, estanterías de botellas del suelo al techo y una pared de discos girando detrás de la barra toda la noche. Las guías lo llaman *"la sala de vinos naturales más animada del Raval y uno de los sitios más emocionantes para beber de la ciudad"*; personal encantador y aunque pinta de bar de copas de después de cenar, tiene carta completa de comida. Recomiendo la ensaladilla rusa, el platito de quesos con higos y el steak tartar.
+
+Bar de vinos naturales, vinilos y buena comida en pleno Raval: luz baja, madera, estanterías de botellas del suelo al techo y una pared de discos girando detrás de la barra toda la noche. Las guías lo llaman *"la sala de vinos naturales más animada del Raval y uno de los sitios más emocionantes para beber de la ciudad"*. Personal encantador y, aunque parece un bar de copas para después de cenar, tiene carta completa de comida. Recomiendo la ensaladilla rusa, el platito de quesos con higos y el steak tartar.

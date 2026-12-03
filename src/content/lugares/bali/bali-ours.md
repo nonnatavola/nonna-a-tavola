@@ -5,9 +5,7 @@ image: /media/igexport-dcayxj2nj4s-3.jpg
 gallery:
   - /media/igexport-db98a-odx7m.jpg
   - /media/igexport-doxomtmj-yb.jpg
-curiosity: >-
-  El espacio mezcla diseño escandinavo y artesanía balinesa: maderas cálidas,
-  ratán y vegetación por todas partes. ⁠
+curiosity: "El espacio mezcla diseño escandinavo y artesanía balinesa: maderas cálidas, ratán y vegetación por todas partes."
 glutenFree: >-
   Tienen pan y pasta GF muy buena. En el local te informan de los platos que se
   pueden adaptar.
@@ -26,6 +24,5 @@ geoStatus: osm
 autofill: "-"
 hidden: false
 ---
-Ours tiene brunch, burrata, pasta y cócteles, así que funciona igual de bien para empezar el día sin prisas que para volver después de la playa. ⁠Si vais a desayunar recomiendo pedir los huevos revueltos con parmesano y aguacate y si vais a comer son un must sus pastas carbonara con trufa (hay opción GF) o bien la hamburguesa de wagyu.
 
-⁠
+Ours tiene brunch, burrata, pasta y cócteles, así que funciona igual de bien para empezar el día sin prisas que para volver después de la playa. Si vais a desayunar, recomiendo pedir los huevos revueltos con parmesano y aguacate, y si vais a comer, son un must su pasta carbonara con trufa (hay opción GF) o la hamburguesa de wagyu.

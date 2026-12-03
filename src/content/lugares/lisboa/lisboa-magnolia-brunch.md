@@ -5,13 +5,8 @@ image: /media/lisboa/magnolia-brunch.jpg
 gallery:
   - /media/lisboa/magnolia-brunch-2.jpg
   - /media/lisboa/magnolia-brunch-3.jpg
-curiosity: >-
-  la terraza de Praça das Flores se llena temprano, así que ve pronto si la
-  quieres. Detalle de insider: sirven tés de la Companhia Portugueza do Chá, de
-  los mejores del país.
-glutenFree: >-
-  está reportado como local con menú sin gluten en las guías para celíacos, con
-  reseñas positivas de celíacos.
+curiosity: "La terraza de Praça das Flores se llena temprano, así que ve pronto si la quieres. Detalle de insider: sirven tés de la Companhia Portugueza do Chá, de los mejores del país."
+glutenFree: "Está reportado como local con menú sin gluten en las guías para celíacos, con reseñas positivas de celíacos."
 instagram: https://www.instagram.com/magnolia_lisboa/?hl=es
 cuisine:
   - brunch

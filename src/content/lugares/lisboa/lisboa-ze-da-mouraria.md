@@ -2,12 +2,8 @@
 name: Ze da Mouraria
 category: lunch-dinners
 image: /media/lisboa/ze-da-mouraria.jpg
-curiosity: >-
-  el local nació hace más de un siglo como carbonería-asador conocido como "Zé
-  dos Grelhados", y está en Mouraria, el barrio donde nació el fado.
-glutenFree: >-
-  el tipo de cocina juega a favor bacalao asado con patatas y garbanzos, bife de
-  alho, sardinas a la parrilla y las verduras son naturalmente sin gluten.
+curiosity: "El local nació hace más de un siglo como carbonería-asador conocido como \"Zé dos Grelhados\", y está en Mouraria, el barrio donde nació el fado."
+glutenFree: "El tipo de cocina juega a favor: bacalao asado con patatas y garbanzos, bife de alho, sardinas a la parrilla y las verduras son naturalmente sin gluten."
 instagram: https://www.instagram.com/ze_da_mouraria/?hl=es
 cuisine:
   - portuguesa

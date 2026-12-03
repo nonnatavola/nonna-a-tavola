@@ -6,12 +6,8 @@ gallery:
   - /media/oporto/genuino-porto-2.jpg
   - /media/oporto/genuino-porto-3.jpg
   - /media/oporto/genuino-porto-4.jpg
-curiosity: >-
-  está en el epicentro del circuito de arte contemporáneo portuense , Miguel
-  Bombarda es la calle donde todas las galerías inauguran el mismo día, a la
-  vez, varias veces al año. Si aciertas con la fecha, cenas en Genuíno y haces
-  la ruta de inauguraciones sin moverte de la calle.
-glutenFree: Cocina de mercado con carta corta, adaptable; pregunta al reservar
+curiosity: "Está en el epicentro del circuito de arte contemporáneo portuense: Miguel Bombarda es la calle donde todas las galerías inauguran el mismo día, a la vez, varias veces al año. Si aciertas con la fecha, cenas en Genuíno y haces la ruta de inauguraciones sin moverte de la calle."
+glutenFree: "Cocina de mercado con carta corta, adaptable; pregunta al reservar."
 instagram: https://www.instagram.com/genuino.porto/?hl=es
 cuisine:
   - vinos

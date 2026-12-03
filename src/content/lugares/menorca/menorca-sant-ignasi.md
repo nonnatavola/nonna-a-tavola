@@ -6,9 +6,7 @@ gallery:
   - /media/menorca/sant-ignasi-2.jpg
   - /media/menorca/sant-ignasi-3.jpg
   - /media/menorca/sant-ignasi-4.jpg
-curiosity: >-
-  está en la selección de hoteles de la Guía Michelin, y presume de ser el hotel
-  rural más antiguo de la isla.
+curiosity: "Está en la selección de hoteles de la Guía Michelin, y presume de ser el hotel rural más antiguo de la isla."
 instagram: https://www.instagram.com/santignasihotel/
 coords: 39.880356, 4.292189
 geoStatus: revisar

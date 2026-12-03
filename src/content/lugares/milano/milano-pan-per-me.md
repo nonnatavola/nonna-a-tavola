@@ -4,10 +4,7 @@ category: mornings
 image: /media/milano/pan-per-me.jpg
 gallery:
   - /media/igexport-dcf0juaowan.jpg
-curiosity: >-
-  su lema lo resume todo *"Senza glutine. Senza compromessi"* y el juego de
-  palabras del nombre es doble: "Pàn per me" suena a *"pan para mí"*, pero en
-  italiano *rendere pan per focaccia* significa devolver la pelota.
+curiosity: "Su lema lo resume todo: *\"Senza glutine. Senza compromessi\"* y el juego de palabras del nombre es doble: \"Pàn per me\" suena a *\"pan para mí\"*, pero en italiano *rendere pan per focaccia* significa devolver la pelota."
 instagram: "@panperme"
 cuisine:
   - pizza

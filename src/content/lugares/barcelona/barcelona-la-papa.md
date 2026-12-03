@@ -4,10 +4,8 @@ category: mornings
 image: /media/barcelona/la-papa.jpg
 gallery:
   - /media/barcelona/la-papa-2.jpg
-curiosity: >-
-  su chia pudding con mango, maracuyá y lima es vegano y sin gluten a la vez, y
-  está disponible tanto en Barcelona como en Madrid.
-glutenFree: opciones GF marcadas en carta.
+curiosity: "Su chia pudding con mango, maracuyá y lima es vegano y sin gluten a la vez, y está disponible tanto en Barcelona como en Madrid."
+glutenFree: "Opciones GF marcadas en carta."
 instagram: https://www.instagram.com/lapapa______/?hl=es
 cuisine:
   - vegetariana

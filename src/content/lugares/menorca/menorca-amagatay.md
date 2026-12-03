@@ -5,10 +5,7 @@ image: /media/menorca/amagatay.jpg
 gallery:
   - /media/menorca/amagatay-2.jpg
   - /media/menorca/amagatay-3.jpg
-curiosity: >-
-  parte de una explotación agrícola del siglo XIX y el nombre lo explica todo:
-  *amagatay* viene del catalán *amagar*, "esconder" un escondite rural en honor
-  al pasado agrícola de la isla.
+curiosity: "Parte de una explotación agrícola del siglo XIX y el nombre lo explica todo: *amagatay* viene del catalán *amagar*, \"esconder\": un escondite rural en honor al pasado agrícola de la isla."
 instagram: https://www.instagram.com/amagataymenorca/?hl=es
 coords: 39.910372, 4.292525
 geoStatus: revisar

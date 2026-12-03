@@ -16,4 +16,5 @@ hidden: false
 cuisine: []
 seating: []
 ---
-Boutique adults only de 22 habitaciones en un callejón del Gótico, todas con vistas al jardín vertical. En la azotea, piscina, solárium y bar de terraza; además restaurante, masajes, música en directo y alquiler de bicis. A 400 m del Museo Picasso y a 400 m de la Plaça Reial; Small Luxury Hotels
+
+Boutique adults only de 22 habitaciones en un callejón del Gótico, todas con vistas al jardín vertical. En la azotea, piscina, solárium y bar de terraza; además restaurante, masajes, música en directo y alquiler de bicis. A 400 m del Museo Picasso y a 400 m de la Plaça Reial. Forma parte de Small Luxury Hotels.

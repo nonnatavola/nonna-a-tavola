@@ -6,11 +6,8 @@ gallery:
   - /media/menorca/pintarroja-2.jpg
   - /media/menorca/pintarroja-3.jpg
   - /media/menorca/pintarroja-4.jpg
-curiosity: >-
-  es el proyecto del chef Eugeni de Diego, mano derecha durante años de los
-  Adrià en elBulli. Marisquería de puerto vista por alguien de esa escuela: esa
-  es toda la gracia.
-glutenFree: marisco y pescado son terreno seguro
+curiosity: "Es el proyecto del chef Eugeni de Diego, mano derecha durante años de los Adrià en elBulli. Marisquería de puerto vista por alguien de esa escuela: esa es toda la gracia."
+glutenFree: "Marisco y pescado son terreno seguro."
 instagram: https://www.instagram.com/pintarrojamenorca/?hl=es
 cuisine:
   - marisco

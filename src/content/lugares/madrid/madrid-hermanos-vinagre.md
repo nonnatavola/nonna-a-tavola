@@ -4,15 +4,8 @@ category: lunch-dinners
 image: /media/foto-aperitivo-cana.jpg
 gallery:
   - /media/hermanos-vinagrejpeg.webp
-curiosity: >-
-  lo llevan los hermanos Enrique y Carlos Valentí, y el dato que lo explica
-  todo: Carlos Valentí fue el campeón del IV Concurso Nacional de Pinchos y
-  Tapas en 2008 o sea que las tapas "reinventadas" las firma un campeón
-  nacional. La prensa gastronómica da por hecho que habrá más Hermanos Vinagre
-  en otros barrios, así que vas a tiempo de contarlo cuando aún son dos.
-glutenFree: >-
-  encurtidos, conservas, escabeches, gildas y platillos fríos son naturalmente
-  sin gluten.
+curiosity: "Lo llevan los hermanos Enrique y Carlos Valentí, y el dato que lo explica todo: Carlos Valentí fue el campeón del IV Concurso Nacional de Pinchos y Tapas en 2008, o sea que las tapas \"reinventadas\" las firma un campeón nacional. La prensa gastronómica da por hecho que habrá más Hermanos Vinagre en otros barrios, así que vas a tiempo de contarlo cuando aún son dos."
+glutenFree: "Encurtidos, conservas, escabeches, gildas y platillos fríos son naturalmente sin gluten."
 instagram: https://www.instagram.com/hermanosvinagre_/?hl=es
 cuisine:
   - tapas

@@ -4,10 +4,7 @@ category: stays
 image: /media/oporto/hotel-porto-bay-flores.jpg
 gallery:
   - /media/oporto/hotel-porto-bay-flores-2.jpg
-curiosity: >-
-  el edificio acumula 500 años de historia y el hotel los ha preservado a
-  conciencia azulejos, molduras y patios originales conviven con diseño actual.
-  Está en la selección de hoteles de la Guía Michelin.
+curiosity: "El edificio acumula 500 años de historia y el hotel los ha preservado a conciencia: azulejos, molduras y patios originales conviven con diseño actual. Está en la selección de hoteles de la Guía Michelin."
 instagram: https://www.instagram.com/portobayflores/?hl=es
 coords: 41.144437, -8.613002
 geoStatus: revisar

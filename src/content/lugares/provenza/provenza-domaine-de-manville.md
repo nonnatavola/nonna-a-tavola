@@ -6,10 +6,7 @@ gallery:
   - /media/provenza/domaine-de-manville-2.jpg
   - /media/provenza/domaine-de-manville-3.jpg
   - /media/provenza/domaine-de-manville-4.jpg
-curiosity: >-
-  su campo de golf de 18 hoyos es eco-certificado, fue uno de los primeros de
-  Francia en obtener esa certificación. Un golf ecológico dentro de un parque
-  natural protegido.
+curiosity: "Su campo de golf de 18 hoyos tiene certificación ecológica: fue uno de los primeros de Francia en obtener esa certificación. Un golf ecológico dentro de un parque natural protegido."
 glutenFree: >-
   5★ con restaurante estrellado y bistró; avisa al reservar y lo tienen
   resuelto.

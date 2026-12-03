@@ -2,11 +2,8 @@
 name: Pandelino
 category: mornings
 image: /media/a-coruna/pandelino.jpg
-curiosity: >-
-  el modelo es poco habitual y muy bonito de contar: en lugar de hornearlo todo
-  ellos, funcionan como escaparate de obradores pequeños de la zona, vas a
-  Pandelino y pruebas panes de varias casas gallegas en el mismo mostrador.
-glutenFree: Tienen opciones sin gluten tanto en tienda como en obrador
+curiosity: "El modelo es poco habitual y muy bonito de contar: en lugar de hornearlo todo ellos, funcionan como escaparate de obradores pequeños de la zona, vas a Pandelino y pruebas panes de varias casas gallegas en el mismo mostrador."
+glutenFree: "Tienen opciones sin gluten tanto en tienda como en obrador."
 instagram: https://www.instagram.com/pandelino/?hl=es
 cuisine:
   - gallega

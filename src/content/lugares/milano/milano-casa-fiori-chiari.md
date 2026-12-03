@@ -5,14 +5,8 @@ image: /media/milano/casa-fiori-chiari.jpg
 gallery:
   - /media/bfd9efc47cbe026fbedc3392b67937f02f0caf82-5464x8192-jpg-1.avif
   - /media/igexport-dfo5tuyedk0.jpg
-curiosity: >-
-  pertenece a LMDV Hospitality, el grupo de Leonardo Maria Del Vecchio (heredero
-  de Luxottica), el mismo de Twiga, Vesta y Trattoria del Ciumbia. Y tiene
-  hermanas estacionales en dos de los destinos más pijos de Italia: Marina di
-  Pietrasanta (Versilia) y Porto Cervo (Cerdeña).
-glutenFree: >-
-  hay platos naturalmente sin gluten (crudos de pescado, carnes, verduras,
-  risottos)
+curiosity: "Pertenece a LMDV Hospitality, el grupo de Leonardo Maria Del Vecchio (heredero de Luxottica), el mismo de Twiga, Vesta y Trattoria del Ciumbia. Y tiene hermanas estacionales en dos de los destinos más pijos de Italia: Marina di Pietrasanta (Versilia) y Porto Cervo (Cerdeña)."
+glutenFree: "Hay platos naturalmente sin gluten (crudos de pescado, carnes, verduras, risottos)."
 gfLevel: opciones
 instagram: https://www.instagram.com/casafiorichiari/?hl=es
 cuisine:

@@ -5,14 +5,8 @@ image: /media/igexport-dbncid8kue4-2.jpg
 gallery:
   - /media/igexport-dbncid8kue4-5.jpg
   - /media/igexport-dbncid8kue4-6.jpg
-curiosity: >-
-  es el hermano pequeño de Osteria Franca, y el nombre no es casual: *Olea
-  europaea* es el nombre científico del olivo, el árbol que define exactamente
-  ese triángulo Líbano-Italia-España que tienen en la carta.
-glutenFree: >-
-  cocina mediterránea de verduras, mezze y producto de calidad hummus,
-  ensaladas, pescados, verduras asadas... Carta corta, así que es fácil que te
-  la repasen plato a plato.
+curiosity: "Es el hermano pequeño de Osteria Franca, y el nombre no es casual: *Olea europaea* es el nombre científico del olivo, el árbol que define exactamente ese triángulo Líbano-Italia-España que tienen en la carta."
+glutenFree: "Cocina mediterránea de verduras, mezze y producto de calidad: hummus, ensaladas, pescados, verduras asadas... Carta corta, así que es fácil que te la repasen plato a plato."
 instagram: https://www.instagram.com/olea.madrid/
 cuisine:
   - italiana

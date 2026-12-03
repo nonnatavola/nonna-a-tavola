@@ -2,13 +2,8 @@
 name: Hobson's Fish & Chips
 category: lunch-dinners
 image: /media/londres/hobson-s-fish-chips.jpg
-curiosity: >-
-  un cliente no celíaco escribió que prefiere el rebozado sin gluten al normal y
-  tienen hasta cerveza sin gluten para acompañar.
-glutenFree: >-
-  freidora dedicada exclusiva para sin gluten y sección entera de carta GF:
-  pescado rebozado, aros de cebolla y postres como apple crumble y sticky toffee
-  pudding.
+curiosity: "Un cliente no celíaco escribió que prefiere el rebozado sin gluten al normal, y tienen hasta cerveza sin gluten para acompañar."
+glutenFree: "Freidora dedicada exclusiva para sin gluten y sección entera de carta GF: pescado rebozado, aros de cebolla y postres como apple crumble y sticky toffee pudding."
 gfLevel: opciones
 instagram: https://www.instagram.com/hobsons_fc/?hl=es
 cuisine:

@@ -7,11 +7,8 @@ gallery:
   - /media/menorca/cantina-3.jpg
   - /media/menorca/cantina-4.jpg
   - /media/menorca/cantina-5.jpg
-curiosity: >-
-  está en la Isla del Rey, un islote en mitad del puerto de Maó que fue hospital
-  naval británico y hoy alberga la sede menorquina de la galería Hauser & Wirth.
-  Se llega en barquita, el trayecto ya es parte del plan.
-glutenFree: arroces increçibles y opción de Pan sin gluten de calidad.
+curiosity: "Está en la Isla del Rey, un islote en mitad del puerto de Maó que fue hospital naval británico y hoy alberga la sede menorquina de la galería Hauser & Wirth. Se llega en barquita y el trayecto ya es parte del plan."
+glutenFree: "Arroces increíbles y opción de pan sin gluten de calidad."
 instagram: https://www.instagram.com/cantinamenorca/?hl=es
 cuisine:
   - tapas

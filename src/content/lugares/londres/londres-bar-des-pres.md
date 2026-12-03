@@ -4,13 +4,8 @@ category: lunch-dinners
 image: /media/londres/bar-des-pres.jpg
 gallery:
   - /media/londres/bar-des-pres-2.jpg
-curiosity: >-
-  la cita del propio chef explica el sitio entero: *"siempre me ha encantado
-  Londres, su cultura, su energía y su arte de vivir. Abrir un restaurante aquí
-  era una evidencia: integrarme en la comunidad, descubrir una nueva forma de
-  trabajar, una sensibilidad diferente y una nueva forma de creatividad"*. La
-  casa tiene sedes en París, Londres, Dubái y Saint-Barth.
-glutenFree: Hay opciones sin gluten saladas, las pastelerías no.
+curiosity: "La cita del propio chef explica el sitio entero: *\"siempre me ha encantado Londres, su cultura, su energía y su arte de vivir. Abrir un restaurante aquí era una evidencia: integrarme en la comunidad, descubrir una nueva forma de trabajar, una sensibilidad diferente y una nueva forma de creatividad\"*. La casa tiene sedes en París, Londres, Dubái y Saint-Barth."
+glutenFree: "Hay opciones saladas sin gluten; los pasteles, no."
 instagram: https://www.instagram.com/bardespres/?hl=es
 cuisine:
   - francesa

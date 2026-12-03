@@ -4,12 +4,8 @@ category: lunch-dinners
 image: /media/oporto/a-despensa.jpg
 gallery:
   - /media/oporto/a-despensa-2.jpg
-curiosity: >-
-  lleva ya una década en la misma calle del centro histórico, y es de los pocos
-  italianos de Oporto que se ha ganado a la clientela local y no solo a la
-  turística en las reseñas aparece recurrentemente como "la mejor cena del
-  viaje".
-glutenFree: opciones sin gluten (también de pasta GF)
+curiosity: "Lleva ya una década en la misma calle del centro histórico, y es de los pocos italianos de Oporto que se ha ganado a la clientela local y no solo a la turística: en las reseñas aparece recurrentemente como \"la mejor cena del viaje\"."
+glutenFree: "Opciones sin gluten (también pasta GF)."
 instagram: https://www.instagram.com/grupodespensa/?hl=es
 cuisine:
   - italiana

@@ -2,13 +2,8 @@
 name: Gianfornaio
 category: mornings
 image: /media/57358935.jpg
-curiosity: >-
-  la casa nació en 1983 en Ponte Milvio con una idea muy concreta: que los
-  productos de horno son joyas, y que un forno podía ser también un sitio
-  acogedor donde sentarse. De ahí salió una pequeña saga romana con el lema *"il
-  buono di Roma"*. El de Testaccio es el más local cappuccino y pizza romana con
-  el barrio entero desfilando.
-glutenFree: Un día a la semana, traen productos de newfood Roma GF como pizza, galletas...
+curiosity: "La casa nació en 1983 en Ponte Milvio con una idea muy concreta: que los productos de horno son joyas, y que un forno podía ser también un sitio acogedor donde sentarse. De ahí salió una pequeña saga romana con el lema *\"il buono di Roma\"*. El de Testaccio es el más local: cappuccino y pizza romana con el barrio entero desfilando."
+glutenFree: "Un día a la semana traen productos GF de New Food Roma, como pizza, galletas..."
 instagram: "@ilgianfornaio"
 cuisine:
   - pizza

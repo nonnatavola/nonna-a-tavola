@@ -6,10 +6,8 @@ gallery:
   - /media/menorca/s-amarrador-2.jpg
   - /media/menorca/s-amarrador-3.jpg
   - /media/menorca/s-amarrador-4.jpg
-curiosity: >-
-  nació con la vocación expresa de preservar la cocina tradicional de la isla, y
-  está tanto en Michelin como en la Guía Repsol.
-glutenFree: Adaptan los fritos a GF con harina de garbanzo!!!
+curiosity: "Nació con la vocación expresa de preservar la cocina tradicional de la isla, y está tanto en Michelin como en la Guía Repsol."
+glutenFree: "¡Adaptan los fritos a GF con harina de garbanzo!"
 instagram: https://www.instagram.com/restaurantesamarador/?hl=es
 cuisine:
   - menorquina

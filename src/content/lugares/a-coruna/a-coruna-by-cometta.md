@@ -5,12 +5,7 @@ image: /media/a-coruna/by-cometta.jpg
 gallery:
   - /media/a-coruna/by-cometta-2.jpg
   - /media/a-coruna/by-cometta-3.jpg
-curiosity: >-
-  lo que lo distingue no es la pizza, es la bodega. Ellos mismos lo cuentan:
-  apuestan por una selección de vinos naturales que cambia con la temporada y
-  con lo que más les inspira en cada momento. Un italiano de vinos naturales en
-  Federico Tapia, que además está en el Camino de Santiago. Tienen un foto matón
-  dentro!
+curiosity: "Lo que lo distingue no es la pizza, es la bodega. Ellos mismos lo cuentan: apuestan por una selección de vinos naturales que cambia con la temporada y con lo que más les inspira en cada momento. Un italiano de vinos naturales en Federico Tapia, que además está en el Camino de Santiago. ¡Tienen un fotomatón dentro!"
 instagram: https://www.instagram.com/by.cometta/?hl=es
 cuisine:
   - pizza

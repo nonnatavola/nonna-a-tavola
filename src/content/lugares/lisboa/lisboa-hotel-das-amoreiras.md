@@ -4,13 +4,7 @@ category: stays
 image: /media/lisboa/hotel-das-amoreiras.jpg
 gallery:
   - /media/lisboa/hotel-das-amoreiras-2.jpg
-curiosity: >-
-  "amoreiras" significa moreras, y el nombre no es decorativo: la plaza se
-  plantó de moreras en el siglo XVIII para alimentar los gusanos de seda de la
-  Real Fábrica das Sedas, que estaba justo ahí. Así que duermes en la antigua
-  plaza de la seda de Lisboa, y el jardín vertical del hotel es un guiño moderno
-  a ese pasado vegetal. A dos pasos tienes el Aqueduto das Águas Livres y la Mãe
-  d'Água.
+curiosity: "\"Amoreiras\" significa moreras, y el nombre no es decorativo: la plaza se plantó de moreras en el siglo XVIII para alimentar los gusanos de seda de la Real Fábrica das Sedas, que estaba justo ahí. Así que duermes en la antigua plaza de la seda de Lisboa, y el jardín vertical del hotel es un guiño moderno a ese pasado vegetal. A dos pasos tienes el Aqueduto das Águas Livres y la Mãe d'Água."
 instagram: https://www.instagram.com/hoteldasamoreiras/
 coords: 38.722665, -9.156423
 geoStatus: osm

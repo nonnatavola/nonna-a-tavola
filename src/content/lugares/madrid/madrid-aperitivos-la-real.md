@@ -11,8 +11,5 @@ hidden: false
 cuisine: []
 seating: []
 ---
-Si eres de las que piensa que un aperitivo siempre mejora con una gilda, este sitio es para ti. En el Mercado de San Antón las preparan artesanales y las hay para todos los gustos: con anchoa, salmón, queso de cabra o langostino. ⁠
 
-⁠
-
-⁠
+Si eres de las que piensan que un aperitivo siempre mejora con una gilda, este sitio es para ti. En el Mercado de San Antón las preparan artesanales y las hay para todos los gustos: con anchoa, salmón, queso de cabra o langostino.

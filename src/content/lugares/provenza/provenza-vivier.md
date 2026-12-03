@@ -2,13 +2,8 @@
 name: Vivier
 category: lunch-dinners
 image: /media/provenza/vivier.jpg
-curiosity: >-
-  el juego de palabras es perfecto y Michelin no se resiste: en la capital de
-  los anticuarios, este restaurante es *"un vivier de talents"* , un vivero de
-  talentos. Y *vivier* significa literalmente vivero de peces, apropiadísimo
-  para una casa a orillas de la Sorgue. Tienen además un bistró gourmet aparte
-  en el mismo pueblo.
-glutenFree: estrella Michelin con menú degustación y reserva previa sin gluten.
+curiosity: "El juego de palabras es perfecto y Michelin no se resiste: en la capital de los anticuarios, este restaurante es *\"un vivier de talents\"*, un vivero de talentos. Y *vivier* significa literalmente vivero de peces, apropiadísimo para una casa a orillas de la Sorgue. Tienen además un bistró gourmet aparte en el mismo pueblo."
+glutenFree: "Estrella Michelin con menú degustación y reserva previa: pide la versión sin gluten al reservar."
 instagram: https://www.instagram.com/levivierrestaurant/
 cuisine:
   - autor

@@ -2,10 +2,8 @@
 name: Saatchi Gallery
 category: places
 image: /media/londres/saatchi-gallery.jpg
-curiosity: abrió en 1985 para mostrar la colección privada de Charles Saatchi, y
-  por sus salas han pasado Damien Hirst, Warhol, Jeff Koons, Cy Twombly y Cindy
-  Sherman.
-glutenFree: está a dos pasos de Charlotte's Cloud (191 King's Road) para desayunar antes.
+curiosity: "Abrió en 1985 para mostrar la colección privada de Charles Saatchi, y por sus salas han pasado Damien Hirst, Warhol, Jeff Koons, Cy Twombly y Cindy Sherman."
+glutenFree: "Está a dos pasos de Charlotte's Cloud (191 King's Road) para desayunar antes."
 order: 1
 hidden: false
 coords: "51.490648, -0.158794"

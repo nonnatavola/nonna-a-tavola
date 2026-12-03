@@ -6,7 +6,7 @@ order: 3
 zone: ""
 image: "/media/provenza/ruta-anticuarios.jpg"
 address: ""
-curiosity: "dos veces al año (Semana Santa y mediados de agosto) se celebra la Foire Internationale Antiquités & Brocante, que en 2026 cumple su 120ª edición y 60 años. Hay incluso una ruta con QR por el pueblo para hacerla tipo gymkhana. *Tip:* aquí mismo está la segunda sede de Honoré (11 av. des Quatre Otages), justo en la calle de la brocante brunch + anticuarios en el mismo paseo."
+curiosity: "Dos veces al año (Semana Santa y mediados de agosto) se celebra la Foire Internationale Antiquités & Brocante, que en 2026 cumple su 120ª edición y 60 años. Hay incluso una ruta con QR por el pueblo para hacerla tipo gymkhana. *Tip:* aquí mismo está la segunda sede de Honoré (11 av. des Quatre Otages), justo en la calle de la brocante: brunch + anticuarios en el mismo paseo."
 glutenFree: ""
 geoStatus: notfound
 autofill: "-"

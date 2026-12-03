@@ -6,12 +6,7 @@ gallery:
   - /media/provenza/domaine-les-martins-2.jpg
   - /media/provenza/domaine-les-martins-3.jpg
   - /media/provenza/domaine-les-martins-4.jpg
-curiosity: >-
-  está en el caserío de Les Martins, del siglo XV, justo en el centro del
-  llamado "triángulo dorado" del Luberon: Gordes, Ménerbes y Lacoste. Gordes,
-  por cierto, está en la lista de los 100 pueblos más bonitos de Francia.
-  Recomiendo visitarlo en temporada 'baja', te ahorras cantidad de gente en cada
-  esquina.
+curiosity: "Está en el caserío de Les Martins, del siglo XV, justo en el centro del llamado \"triángulo dorado\" del Luberon: Gordes, Ménerbes y Lacoste. Gordes, por cierto, está en la lista de los 100 pueblos más bonitos de Francia. Recomiendo visitarlo en temporada baja: te ahorras cantidad de gente en cada esquina."
 instagram: https://www.instagram.com/domainelesmartins/?hl=es
 coords: 43.816858, 5.931379
 geoStatus: revisar

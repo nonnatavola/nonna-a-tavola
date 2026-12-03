@@ -4,12 +4,8 @@ category: lunch-dinners
 image: /media/roma/fiaschetteria-marini.jpg
 gallery:
   - /media/roma/fiaschetteria-marini-2.jpg
-curiosity: >-
-  abrió en 1913 y hoy la lleva la cuarta generación de la misma familia un siglo
-  largo de carbonaras seguidas. Y un detalle que no sale en las guías: presumen
-  de tener una de las vistas más bonitas de Roma desde el local, algo muy poco
-  habitual en una trattoria de barrio.
-glutenFree: Tienen opciones, las albóndigas son sin pan rallado! Quesos muy buenos
+curiosity: "Abrió en 1913 y hoy la lleva la cuarta generación de la misma familia: un siglo largo de carbonaras seguidas. Y un detalle que no sale en las guías: presumen de tener una de las vistas más bonitas de Roma desde el local, algo muy poco habitual en una trattoria de barrio."
+glutenFree: "Tienen opciones: ¡las albóndigas son sin pan rallado! Quesos muy buenos."
 instagram: "@fiaschetteria_marini"
 cuisine:
   - italiana

@@ -2,12 +2,7 @@
 name: OMMA
 category: lunch-dinners
 image: /media/provenza/omma.jpg
-curiosity: >-
-  lo que lo hace inolvidable es la vista. Michelin la describe con una sola
-  palabra: "espectacular", se come mirando el Luberon y los célebres acantilados
-  de ocre de Roussillon, el pueblo construido literalmente sobre canteras de
-  pigmento rojo y amarillo. Es el único de tus sitios de Provenza donde el
-  paisaje es de color naranja.
+curiosity: "Lo que lo hace inolvidable es la vista. Michelin la describe con una sola palabra: \"espectacular\": se come mirando el Luberon y los célebres acantilados de ocre de Roussillon, el pueblo construido literalmente sobre canteras de pigmento rojo y amarillo. Es el único sitio de Provenza de esta guía donde el paisaje es de color naranja."
 glutenFree: >-
   Al ser gastronómico con menús cortos y reserva previa, avisando lo adaptan sin
   problema.

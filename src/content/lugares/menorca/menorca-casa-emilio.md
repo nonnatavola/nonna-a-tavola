@@ -10,7 +10,7 @@ gallery:
 curiosity: >-
   Aunque comparte nombre con el chef, Casa Emilio es también un homenaje a su
   padre.
-glutenFree: Consulta al reservar qué platos pueden adaptar, arroces aptos.
+glutenFree: "Consulta al reservar qué platos pueden adaptar; los arroces son aptos."
 instagram: https://www.instagram.com/casa_emilio_fornells/?hl=es
 cuisine:
   - menorquina

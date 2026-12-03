@@ -6,10 +6,7 @@ gallery:
   - /media/a-coruna/o-cabo-2.jpg
   - /media/a-coruna/o-cabo-3.jpg
   - /media/a-coruna/o-cabo-4.jpg
-curiosity: >-
-  es de esos sitios donde comen los locales y eso tiene un precio: el único
-  problema real, según las guías gastronómicas de la ciudad, es conseguir mesa.
-  Hay que reservar con antelación. Muy de barrio, muy gallego.
+curiosity: "Es de esos sitios donde comen los locales y eso tiene un precio: el único problema real, según las guías gastronómicas de la ciudad, es conseguir mesa. Hay que reservar con antelación. Muy de barrio, muy gallego."
 glutenFree: >-
   Terreno adaptable aun así: tortilla, pescado y marisco a la plancha,
   zamburiñas son naturalmente sin gluten.

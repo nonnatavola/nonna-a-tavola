@@ -5,10 +5,7 @@ image: /media/menorca/santa-ponca.jpg
 gallery:
   - /media/menorca/santa-ponca-2.jpg
   - /media/menorca/santa-ponca-3.jpg
-curiosity: >-
-  el spa tiene tres cabinas, hammam, sauna, baños nórdicos y una piscina
-  subterránea excavada en una cisterna centenaria. Venden Day Passes, así que
-  puedes disfrutar del hotel sin dormir allí.
+curiosity: "El spa tiene tres cabinas, hammam, sauna, baños nórdicos y una piscina subterránea excavada en una cisterna centenaria. Venden Day Passes, así que puedes disfrutar del hotel sin dormir allí."
 instagram: https://www.instagram.com/santaponsamenorca/
 geoStatus: notfound
 autofill: "-"

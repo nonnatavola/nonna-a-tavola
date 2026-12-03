@@ -8,7 +8,7 @@ curiosity: >-
   Lluís empezó a investigar la repostería sin gluten cuando diagnosticaron
   celiaquía a su hijo pequeño. Tras años de pruebas, desarrolló sus propias
   recetas.
-glutenFree: Desde 2024 elaboran únicamente productos sin gluten
+glutenFree: "Desde 2024 elaboran únicamente productos sin gluten."
 instagram: https://www.instagram.com/pastisseriartesana/?hl=es
 cuisine:
   - menorquina
@@ -20,4 +20,5 @@ hidden: false
 seating: []
 gfLevel: "opciones"
 ---
-Pastelería familiar que combina repostería tradicional menorquina y elaboración artesanal. Entre sus especialidades están las ensaimadas, los dulces típicos de la isla y las pastas; también hacen envíos a Baleares y la península!
+
+Pastelería familiar que combina repostería tradicional menorquina y elaboración artesanal. Entre sus especialidades están las ensaimadas, los dulces típicos de la isla y las pastas; ¡también hacen envíos a Baleares y a la península!

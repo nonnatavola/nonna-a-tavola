@@ -4,11 +4,8 @@ category: lunch-dinners
 image: /media/igexport-ddmcjujia-s.jpg
 gallery:
   - /media/igexport-duqsizkcelj-3.jpg
-curiosity: >-
-  es la hermana marinera de Bar Pimentel y conserva la barra original del
-  antiguo bar La Parrilla; su nombre homenajea a la madre de su fundador, Martín
-  Pimentel. ⁠
-glutenFree: Muchos de los platos son a la plancha aptos. Preguntar siempre en barra.
+curiosity: "Es la hermana marinera de Bar Pimentel y conserva la barra original del antiguo bar La Parrilla; su nombre homenajea a la madre de su fundador, Martín Pimentel."
+glutenFree: "Muchos de los platos a la plancha son aptos. Preguntar siempre en barra."
 instagram: https://www.instagram.com/tabernanardi/?hl=es
 cuisine:
   - marisco

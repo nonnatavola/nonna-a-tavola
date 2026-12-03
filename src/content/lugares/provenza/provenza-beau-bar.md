@@ -2,9 +2,7 @@
 name: Beau Bar
 category: mornings
 image: /media/images-6.jpeg
-curiosity: >-
-  tiene 60 plazas de terraza en una de las plazas más bonitas del centro
-  histórico, justo frente a la mairie.
+curiosity: "Tiene 60 plazas de terraza en una de las plazas más bonitas del centro histórico, justo frente a la mairie."
 instagram: https://www.instagram.com/lebeaubar/
 cuisine:
   - cafe

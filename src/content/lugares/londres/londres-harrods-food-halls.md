@@ -4,8 +4,7 @@ category: places
 image: /media/1584-1584-harrods-dining-hall-preview-1571416181jpg.avif
 gallery:
   - /media/3harrodsfreshcjpg.jpg
-curiosity: entre las rarezas del mostrador de quesos está un gruyère exclusivo
-  de 36 meses de maduración, y tienen caviar propio de Harrods.
+curiosity: "Entre las rarezas del mostrador de quesos está un gruyère exclusivo de 36 meses de maduración, y tienen caviar propio de Harrods."
 order: 3
 hidden: false
 geoStatus: notfound

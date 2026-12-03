@@ -4,12 +4,8 @@ category: mornings
 image: /media/londres/borough-22.jpg
 gallery:
   - /media/londres/borough-22-2.jpg
-curiosity: >-
-  lo fundó Ryan Panchoo en 2014 con un objetivo muy personal: *"crear un donut
-  seguro, delicioso y apto para alergias para mis hijos y sus amigos"*.
-glutenFree: >-
-  100 % GF y vegano, además Kosher certificado SKA y con opciones bajas en
-  FODMAP y bajas en azúcar.
+curiosity: "Lo fundó Ryan Panchoo en 2014 con un objetivo muy personal: *\"crear un donut seguro, delicioso y apto para alergias para mis hijos y sus amigos\"*."
+glutenFree: "100 % GF y vegano, además, kosher certificado SKA y con opciones bajas en FODMAP y bajas en azúcar."
 instagram: https://www.instagram.com/borough22doughnuts/?hl=es
 cuisine:
   - vegetariana
