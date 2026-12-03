@@ -7,6 +7,8 @@ import { abs, inLang, publisher } from '../lib/seo';
 
 const lang = langFromPath(Astro.url.pathname);
 const destinos = (await getCollection('destinos', (d) => !d.data.hidden)).sort((a, b) => a.data.order - b.data.order);
+// color de fondo del «coming soon» sin foto: un tono cálido distinto por ciudad
+const hue = (s: string) => [...s].reduce((a, c) => a + c.charCodeAt(0), 0) % 50 + 10;
 const title = (d: (typeof destinos)[number]) => tr(lang, `destinos/${d.data.slug}`, 'title') ?? d.data.title;
 
 // Group by country, keeping the order of the first destination of each country.
@@ -21,7 +23,7 @@ for (const d of destinos) {
 <Base active="tavolas" jsonld={[
   { '@context': 'https://schema.org', '@type': 'WebSite', '@id': abs('/#website'), name: settings.siteTitle, url: abs(href(lang, '/')), inLanguage: inLang(lang), description: setting(lang, 'description'), publisher: { '@id': abs('/#org') } },
   { '@context': 'https://schema.org', ...publisher() },
-  { '@context': 'https://schema.org', '@type': 'ItemList', name: t(lang, 'tavolas'), itemListElement: destinos.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: title(d), url: abs(href(lang, `/tavolas/${d.data.slug}/`)) })) },
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: t(lang, 'tavolas'), itemListElement: destinos.filter((d) => !d.data.comingSoon).map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: title(d), url: abs(href(lang, `/tavolas/${d.data.slug}/`)) })) },
 ]}>
   <h1 class="sr-only">{settings.siteTitle}</h1>
   <div class="home">
@@ -29,7 +31,15 @@ for (const d of destinos) {
       <section class="country" id={slugify(c.key) || 'otros'} aria-labelledby={`c-${ci}`}>
         <h2 class="country-name" id={`c-${ci}`}>{c.name}</h2>
         <div class="grid">
-          {c.items.map((d, i) => (
+          {c.items.map((d, i) => d.data.comingSoon ? (
+            <div class="city-card is-soon" aria-label={`${title(d)} · Coming soon`}>
+              <div class="soon-media" style={`--h:${hue(d.data.slug)}`}>
+                {d.data.cover ? <img src={d.data.cover} alt="" loading="lazy" decoding="async" /> : <span class="soon-blobs" aria-hidden="true"></span>}
+                <span class="soon-label">Coming soon</span>
+              </div>
+              <h3>{title(d)}</h3>
+            </div>
+          ) : (
             <a class="city-card" href={href(lang, `/tavolas/${d.data.slug}/`)}>
               <Photo src={d.data.cover} alt={title(d)} label={title(d)} eager={ci === 0 && i < 3} />
               <h3>{title(d)}</h3>

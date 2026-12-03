@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import View from '../../views/City.astro';
 export async function getStaticPaths() {
-  const destinos = await getCollection('destinos', (d) => !d.data.hidden);
+  const destinos = await getCollection('destinos', (d) => !d.data.hidden && !d.data.comingSoon);
   return destinos.map((d) => ({ params: { slug: d.data.slug }, props: { destino: d } }));
 }
 ---

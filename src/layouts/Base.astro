@@ -19,7 +19,7 @@ const { title, description = setting(lang, 'description'), active = '', noindex 
 const siteTitle = settings.siteTitle;
 const pageTitle = title ? `${title} — ${siteTitle}` : `${siteTitle} — ${t(lang, 'siteTagline')}`;
 // Imagen para redes y Google: la de la página o, si no tiene, la portada del primer destino.
-const firstCover = (await getCollection('destinos', (d) => !d.data.hidden && !!d.data.cover)).sort((a, b) => a.data.order - b.data.order)[0]?.data.cover;
+const firstCover = (await getCollection('destinos', (d) => !d.data.hidden && !d.data.comingSoon && !!d.data.cover)).sort((a, b) => a.data.order - b.data.order)[0]?.data.cover;
 const image = Astro.props.image || firstCover || '';
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogLocale = (l: Lang) => LOCALES[l].replace('-', '_');

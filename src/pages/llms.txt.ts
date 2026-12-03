@@ -5,7 +5,7 @@ import { plain } from '../lib/seo';
 
 export async function GET() {
   const SITE = 'https://nonnatavola.com';
-  const destinos = (await getCollection('destinos', (d) => !d.data.hidden)).sort((a, b) => a.data.order - b.data.order);
+  const destinos = (await getCollection('destinos', (d) => !d.data.hidden && !d.data.comingSoon)).sort((a, b) => a.data.order - b.data.order);
   const lugares = await getCollection('lugares', (l) => !l.data.hidden);
   const lines: string[] = [
     `# ${settings.siteTitle}`,

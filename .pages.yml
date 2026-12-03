@@ -2974,6 +2974,1602 @@ content:
         label: Ocultar en la web
         type: boolean
 
+  - name: lugares-mallorca
+    label: "Lugares · Mallorca"
+    type: collection
+    path: src/content/lugares/mallorca
+    filename: "bali-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
+      - name: category
+        label: Categoría
+        type: select
+        description: Si la dejas vacía, se elige sola al guardar.
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: La foto principal. Mejor vertical, en JPG y de menos de 3 MB.
+      - name: gallery
+        label: Más fotos
+        type: image
+        list: true
+        description: Fotos extra que se pasan en la tarjeta (deslizando en el móvil, con flechas en el ordenador). Puedes reordenarlas arrastrando.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten (local sin gluten)"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: ambience
+        label: Ambiente
+        type: select
+        description: "Cómo es el sitio. Se usa en Dates para recomendar planes de cita. Puedes elegir varios."
+        options:
+          multiple: true
+          values:
+            - name: "romantico"
+              label: "Romántico"
+            - name: "intimo"
+              label: "Íntimo"
+            - name: "tranquilo"
+              label: "Tranquilo (para hablar)"
+            - name: "animado"
+              label: "Animado"
+            - name: "informal"
+              label: "Informal"
+            - name: "especial"
+              label: "Especial (para celebrar)"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-sevilla
+    label: "Lugares · Sevilla"
+    type: collection
+    path: src/content/lugares/sevilla
+    filename: "bali-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
+      - name: category
+        label: Categoría
+        type: select
+        description: Si la dejas vacía, se elige sola al guardar.
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: La foto principal. Mejor vertical, en JPG y de menos de 3 MB.
+      - name: gallery
+        label: Más fotos
+        type: image
+        list: true
+        description: Fotos extra que se pasan en la tarjeta (deslizando en el móvil, con flechas en el ordenador). Puedes reordenarlas arrastrando.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten (local sin gluten)"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: ambience
+        label: Ambiente
+        type: select
+        description: "Cómo es el sitio. Se usa en Dates para recomendar planes de cita. Puedes elegir varios."
+        options:
+          multiple: true
+          values:
+            - name: "romantico"
+              label: "Romántico"
+            - name: "intimo"
+              label: "Íntimo"
+            - name: "tranquilo"
+              label: "Tranquilo (para hablar)"
+            - name: "animado"
+              label: "Animado"
+            - name: "informal"
+              label: "Informal"
+            - name: "especial"
+              label: "Especial (para celebrar)"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-costa-brava
+    label: "Lugares · Costa Brava"
+    type: collection
+    path: src/content/lugares/costa-brava
+    filename: "bali-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
+      - name: category
+        label: Categoría
+        type: select
+        description: Si la dejas vacía, se elige sola al guardar.
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: La foto principal. Mejor vertical, en JPG y de menos de 3 MB.
+      - name: gallery
+        label: Más fotos
+        type: image
+        list: true
+        description: Fotos extra que se pasan en la tarjeta (deslizando en el móvil, con flechas en el ordenador). Puedes reordenarlas arrastrando.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten (local sin gluten)"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: ambience
+        label: Ambiente
+        type: select
+        description: "Cómo es el sitio. Se usa en Dates para recomendar planes de cita. Puedes elegir varios."
+        options:
+          multiple: true
+          values:
+            - name: "romantico"
+              label: "Romántico"
+            - name: "intimo"
+              label: "Íntimo"
+            - name: "tranquilo"
+              label: "Tranquilo (para hablar)"
+            - name: "animado"
+              label: "Animado"
+            - name: "informal"
+              label: "Informal"
+            - name: "especial"
+              label: "Especial (para celebrar)"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-lanzarote
+    label: "Lugares · Lanzarote"
+    type: collection
+    path: src/content/lugares/lanzarote
+    filename: "bali-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
+      - name: category
+        label: Categoría
+        type: select
+        description: Si la dejas vacía, se elige sola al guardar.
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: La foto principal. Mejor vertical, en JPG y de menos de 3 MB.
+      - name: gallery
+        label: Más fotos
+        type: image
+        list: true
+        description: Fotos extra que se pasan en la tarjeta (deslizando en el móvil, con flechas en el ordenador). Puedes reordenarlas arrastrando.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten (local sin gluten)"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: ambience
+        label: Ambiente
+        type: select
+        description: "Cómo es el sitio. Se usa en Dates para recomendar planes de cita. Puedes elegir varios."
+        options:
+          multiple: true
+          values:
+            - name: "romantico"
+              label: "Romántico"
+            - name: "intimo"
+              label: "Íntimo"
+            - name: "tranquilo"
+              label: "Tranquilo (para hablar)"
+            - name: "animado"
+              label: "Animado"
+            - name: "informal"
+              label: "Informal"
+            - name: "especial"
+              label: "Especial (para celebrar)"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-florencia
+    label: "Lugares · Florencia"
+    type: collection
+    path: src/content/lugares/florencia
+    filename: "bali-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
+      - name: category
+        label: Categoría
+        type: select
+        description: Si la dejas vacía, se elige sola al guardar.
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: La foto principal. Mejor vertical, en JPG y de menos de 3 MB.
+      - name: gallery
+        label: Más fotos
+        type: image
+        list: true
+        description: Fotos extra que se pasan en la tarjeta (deslizando en el móvil, con flechas en el ordenador). Puedes reordenarlas arrastrando.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten (local sin gluten)"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: ambience
+        label: Ambiente
+        type: select
+        description: "Cómo es el sitio. Se usa en Dates para recomendar planes de cita. Puedes elegir varios."
+        options:
+          multiple: true
+          values:
+            - name: "romantico"
+              label: "Romántico"
+            - name: "intimo"
+              label: "Íntimo"
+            - name: "tranquilo"
+              label: "Tranquilo (para hablar)"
+            - name: "animado"
+              label: "Animado"
+            - name: "informal"
+              label: "Informal"
+            - name: "especial"
+              label: "Especial (para celebrar)"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-paris
+    label: "Lugares · París"
+    type: collection
+    path: src/content/lugares/paris
+    filename: "bali-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
+      - name: category
+        label: Categoría
+        type: select
+        description: Si la dejas vacía, se elige sola al guardar.
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: La foto principal. Mejor vertical, en JPG y de menos de 3 MB.
+      - name: gallery
+        label: Más fotos
+        type: image
+        list: true
+        description: Fotos extra que se pasan en la tarjeta (deslizando en el móvil, con flechas en el ordenador). Puedes reordenarlas arrastrando.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten (local sin gluten)"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: ambience
+        label: Ambiente
+        type: select
+        description: "Cómo es el sitio. Se usa en Dates para recomendar planes de cita. Puedes elegir varios."
+        options:
+          multiple: true
+          values:
+            - name: "romantico"
+              label: "Romántico"
+            - name: "intimo"
+              label: "Íntimo"
+            - name: "tranquilo"
+              label: "Tranquilo (para hablar)"
+            - name: "animado"
+              label: "Animado"
+            - name: "informal"
+              label: "Informal"
+            - name: "especial"
+              label: "Especial (para celebrar)"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
+  - name: lugares-ubud
+    label: "Lugares · Ubud"
+    type: collection
+    path: src/content/lugares/ubud
+    filename: "bali-{name}.md"
+    view:
+      fields: [name, category, image]
+      primary: name
+      sort: [name, category]
+      default:
+        sort: name
+        order: asc
+    fields:
+      - name: name
+        label: Nombre del sitio
+        type: string
+        required: true
+      - name: mapsUrl
+        label: Enlace de Google Maps
+        type: string
+        description: "Opcional. Pega el enlace de compartir de Google Maps y, al guardar, en 1-2 minutos se rellenan solos el punto del mapa, la dirección, el barrio, la categoría y (si se encuentran) Instagram, cocina y terraza. Con solo el nombre también lo intenta. Sin foto, el sitio no se publica."
+      - name: category
+        label: Categoría
+        type: select
+        description: Si la dejas vacía, se elige sola al guardar.
+        options:
+          values:
+            - name: mornings
+              label: Mornings (desayunos)
+            - name: gelato
+              label: Gelato
+            - name: lunch-dinners
+              label: Lunch & Dinners
+            - name: aperitivo
+              label: Aperitivo
+            - name: vermut
+              label: Vermut
+            - name: stays
+              label: Stays (hoteles)
+            - name: places
+              label: Places & Plans (planes)
+      - name: image
+        label: Foto
+        type: image
+        description: La foto principal. Mejor vertical, en JPG y de menos de 3 MB.
+      - name: gallery
+        label: Más fotos
+        type: image
+        list: true
+        description: Fotos extra que se pasan en la tarjeta (deslizando en el móvil, con flechas en el ordenador). Puedes reordenarlas arrastrando.
+      - name: zone
+        label: Barrio / zona
+        type: string
+        description: Ej. «Duomo-Cordusio». Aparece bajo el nombre.
+      - name: body
+        label: Descripción
+        type: rich-text
+      - name: curiosity
+        label: Dato curioso
+        type: text
+        description: Se muestra en un desplegable. Déjalo vacío si no hay.
+      - name: glutenFree
+        label: Sin gluten
+        type: text
+        description: Qué opciones sin gluten hay. Déjalo vacío si no hay información.
+      - name: gfLevel
+        label: Nivel sin gluten
+        type: select
+        description: "Para el filtro y la etiqueta verde. Si lo dejas vacío, se deduce del texto de «Sin gluten»."
+        options:
+          values:
+            - name: "opciones"
+              label: "Con opciones sin gluten (puede haber contaminación cruzada)"
+            - name: "100"
+              label: "100% sin gluten (local sin gluten)"
+            - name: "ninguno"
+              label: "Sin opciones / no lo sé (no mostrar etiqueta)"
+      - name: instagram
+        label: Instagram
+        type: string
+        description: El usuario de Instagram del sitio (ej. @pastarellaroma) o el enlace a su perfil. Sale como enlace en la tarjeta.
+      - name: price
+        label: Precio
+        type: select
+        description: Estimación de precio. Déjalo vacío si no lo sabes.
+        options:
+          values:
+            - name: "€"
+              label: "€ · económico"
+            - name: "€€"
+              label: "€€ · medio"
+            - name: "€€€"
+              label: "€€€ · alto"
+            - name: "€€€€"
+              label: "€€€€ · muy alto"
+      - name: cuisine
+        label: Tipo de cocina
+        type: select
+        description: Puedes elegir varias. Sirve para los filtros de cada ciudad.
+        options:
+          multiple: true
+          values:
+            - name: "italiana"
+              label: "Italiana"
+            - name: "pizza"
+              label: "Pizza"
+            - name: "tapas"
+              label: "Tapas"
+            - name: "espanola"
+              label: "Española"
+            - name: "catalana"
+              label: "Catalana"
+            - name: "gallega"
+              label: "Gallega"
+            - name: "menorquina"
+              label: "Menorquina"
+            - name: "portuguesa"
+              label: "Portuguesa"
+            - name: "francesa"
+              label: "Francesa"
+            - name: "mediterranea"
+              label: "Mediterránea"
+            - name: "griega"
+              label: "Griega"
+            - name: "turca"
+              label: "Turca"
+            - name: "britanica"
+              label: "Británica"
+            - name: "japonesa"
+              label: "Japonesa"
+            - name: "china"
+              label: "China"
+            - name: "asiatica"
+              label: "Asiática"
+            - name: "indonesia"
+              label: "Indonesia"
+            - name: "mexicana"
+              label: "Mexicana"
+            - name: "latina"
+              label: "Latinoamericana"
+            - name: "marisco"
+              label: "Pescado y marisco"
+            - name: "brasa"
+              label: "Carne y brasa"
+            - name: "vegetariana"
+              label: "Vegetariana / vegana"
+            - name: "autor"
+              label: "De autor"
+            - name: "fusion"
+              label: "Fusión"
+            - name: "brunch"
+              label: "Brunch"
+            - name: "cafe"
+              label: "Café de especialidad"
+            - name: "pasteleria"
+              label: "Panadería y pastelería"
+            - name: "helado"
+              label: "Helado"
+            - name: "vinos"
+              label: "Vinos"
+            - name: "cocteles"
+              label: "Cócteles"
+      - name: ambience
+        label: Ambiente
+        type: select
+        description: "Cómo es el sitio. Se usa en Dates para recomendar planes de cita. Puedes elegir varios."
+        options:
+          multiple: true
+          values:
+            - name: "romantico"
+              label: "Romántico"
+            - name: "intimo"
+              label: "Íntimo"
+            - name: "tranquilo"
+              label: "Tranquilo (para hablar)"
+            - name: "animado"
+              label: "Animado"
+            - name: "informal"
+              label: "Informal"
+            - name: "especial"
+              label: "Especial (para celebrar)"
+      - name: seating
+        label: Tipo de mesa / espacio
+        type: select
+        description: Puedes elegir varias (terraza, barra, sala privada…). Sirve para los filtros.
+        options:
+          multiple: true
+          values:
+            - name: "terraza"
+              label: "Terraza"
+            - name: "barra"
+              label: "Barra"
+            - name: "aire-libre"
+              label: "Al aire libre / jardín"
+            - name: "vistas"
+              label: "Con vistas"
+            - name: "mar"
+              label: "Junto al mar"
+            - name: "sala-privada"
+              label: "Sala privada"
+            - name: "grupos"
+              label: "Mesas para grupos"
+            - name: "mesa-compartida"
+              label: "Mesa compartida"
+            - name: "cocina-vista"
+              label: "Cocina a la vista"
+      - name: address
+        label: Dirección
+        type: string
+        description: Se convierte en un enlace a Google Maps.
+      - name: coords
+        label: Coordenadas (mapa)
+        type: string
+        description: Se rellenan solas al guardar. Si el punto sale mal o falta, en Google Maps haz clic derecho sobre el sitio, pulsa en los números para copiarlos y pégalos aquí (ej. 41.8906, 12.4711).
+      - name: geoStatus
+        type: string
+        hidden: true
+      - name: autofill
+        type: string
+        hidden: true
+      - name: order
+        label: Orden dentro de su categoría
+        type: number
+        description: 1 = primero. Los que tengan el mismo número se ordenan alfabéticamente.
+      - name: hidden
+        label: Ocultar en la web
+        type: boolean
+
   - name: destinos
     label: Destinos (Tavolas)
     type: collection
@@ -3011,6 +4607,10 @@ content:
         label: Frase de entrada
         type: text
         description: La cita grande que abre la página del destino. Opcional.
+      - name: comingSoon
+        label: "Próximamente (Coming soon)"
+        type: boolean
+        description: "Actívalo para que salga en la portada con la foto borrosa y «Coming soon», sin enlace. Desactívalo cuando tenga sitios para publicarlo."
       - name: order
         label: Orden en la portada
         type: number

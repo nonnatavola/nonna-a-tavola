@@ -25,6 +25,7 @@ const destinos = defineCollection({
     cover: z.string().nullish().transform((v) => v ?? ''),
     quote: z.string().nullish().transform((v) => v ?? ''),
     hidden: z.boolean().optional().default(false),
+    comingSoon: z.boolean().optional().default(false),
   // un sitio sin foto es un borrador: no se publica hasta que tenga foto
   }).transform(withCoords),
 });
@@ -54,6 +55,7 @@ const lugares = defineCollection({
     lng: coord,
     geoStatus: z.string().optional().nullable(),
     hidden: z.boolean().optional().default(false),
+    comingSoon: z.boolean().optional().default(false),
   // un sitio sin foto es un borrador: no se publica hasta que tenga foto
   }).transform((d) => withCoords({ ...d, hidden: d.hidden || !d.image, gf: gfLevel(d.gfLevel, d.glutenFree) })),
 });

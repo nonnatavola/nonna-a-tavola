@@ -5,7 +5,7 @@ import Base from '../layouts/Base.astro';
 import { catLabel, href, langFromPath, placeCity, t, tr } from '../lib/i18n';
 
 const lang = langFromPath(Astro.url.pathname);
-const destinos = (await getCollection('destinos', (d) => !d.data.hidden)).sort((a, b) => a.data.order - b.data.order);
+const destinos = (await getCollection('destinos', (d) => !d.data.hidden && !d.data.comingSoon)).sort((a, b) => a.data.order - b.data.order);
 const order = Object.fromEntries(destinos.map((d, i) => [d.data.slug, i]));
 const places = (await getCollection('lugares', (l) => !l.data.hidden))
   .filter((l) => placeCity(l) in order)

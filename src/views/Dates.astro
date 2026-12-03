@@ -49,7 +49,7 @@ const L = {
   },
 }[lang];
 
-const destinos = (await getCollection('destinos', (d) => !d.data.hidden)).sort((a, b) => a.data.order - b.data.order);
+const destinos = (await getCollection('destinos', (d) => !d.data.hidden && !d.data.comingSoon)).sort((a, b) => a.data.order - b.data.order);
 const lugares = await getCollection('lugares', (l) => !l.data.hidden && ['mornings', 'gelato', 'lunch-dinners', 'aperitivo', 'vermut', 'stays'].includes(l.data.category));
 const catLabel = Object.fromEntries(CATEGORIES.map((c) => [c.id, c.label]));
 const cityTitle = (slug: string) => { const d = destinos.find((x) => x.data.slug === slug); return d ? tr(lang, `destinos/${slug}`, 'title') ?? d.data.title : slug; };

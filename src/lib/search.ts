@@ -4,7 +4,7 @@ import { CATEGORIES, CUISINES, SEATING, GF_LEVELS, href, labelOf, placeCity, tr,
 import { sized } from './img';
 
 export async function searchIndex(lang: Lang) {
-  const destinos = (await getCollection('destinos', (d) => !d.data.hidden)).sort((a, b) => a.data.order - b.data.order);
+  const destinos = (await getCollection('destinos', (d) => !d.data.hidden && !d.data.comingSoon)).sort((a, b) => a.data.order - b.data.order);
   const lugares = await getCollection('lugares', (l) => !l.data.hidden);
   const catLabel = Object.fromEntries(CATEGORIES.map((c) => [c.id, c.label]));
   const cityTitle = (d: (typeof destinos)[number]) => tr(lang, `destinos/${d.data.slug}`, 'title') ?? d.data.title;
