@@ -2978,7 +2978,7 @@ content:
     label: "Lugares · Mallorca"
     type: collection
     path: src/content/lugares/mallorca
-    filename: "bali-{name}.md"
+    filename: "mallorca-{name}.md"
     view:
       fields: [name, category, image]
       primary: name
@@ -3206,7 +3206,7 @@ content:
     label: "Lugares · Sevilla"
     type: collection
     path: src/content/lugares/sevilla
-    filename: "bali-{name}.md"
+    filename: "sevilla-{name}.md"
     view:
       fields: [name, category, image]
       primary: name
@@ -3434,7 +3434,7 @@ content:
     label: "Lugares · Costa Brava"
     type: collection
     path: src/content/lugares/costa-brava
-    filename: "bali-{name}.md"
+    filename: "costa-brava-{name}.md"
     view:
       fields: [name, category, image]
       primary: name
@@ -3662,7 +3662,7 @@ content:
     label: "Lugares · Lanzarote"
     type: collection
     path: src/content/lugares/lanzarote
-    filename: "bali-{name}.md"
+    filename: "lanzarote-{name}.md"
     view:
       fields: [name, category, image]
       primary: name
@@ -3890,7 +3890,7 @@ content:
     label: "Lugares · Florencia"
     type: collection
     path: src/content/lugares/florencia
-    filename: "bali-{name}.md"
+    filename: "florencia-{name}.md"
     view:
       fields: [name, category, image]
       primary: name
@@ -4118,7 +4118,7 @@ content:
     label: "Lugares · París"
     type: collection
     path: src/content/lugares/paris
-    filename: "bali-{name}.md"
+    filename: "paris-{name}.md"
     view:
       fields: [name, category, image]
       primary: name
@@ -4346,7 +4346,7 @@ content:
     label: "Lugares · Ubud"
     type: collection
     path: src/content/lugares/ubud
-    filename: "bali-{name}.md"
+    filename: "ubud-{name}.md"
     view:
       fields: [name, category, image]
       primary: name
