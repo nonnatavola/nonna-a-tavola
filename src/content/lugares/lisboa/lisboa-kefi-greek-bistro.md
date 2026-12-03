@@ -10,8 +10,6 @@ glutenFree: "Cocina griega: carnes a la parrilla, ensaladas, feta, berenjena, sa
 instagram: https://www.instagram.com/kefi.estiatorio/?hl=es
 cuisine:
   - griega
-geoStatus: notfound
-autofill: "-"
 order: 6
 hidden: false
 seating: []

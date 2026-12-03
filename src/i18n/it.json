@@ -1147,6 +1147,16 @@
   "description": "<p>Una boutique di lusso discreta affacciata su una delle piazze più belle e meno turistiche di Lisbona, il Jardim das Amoreiras. Si definiscono <em>“un indirizzo per intenditori nel cuore di Lisbona, per i veri esteti”</em>, mentre SLH lo descrive come <em>“un luogo privilegiato che si affaccia su una piazza da cartolina piena di gelsi</em>”. I due dettagli che lo rendono speciale secondo Condé Nast Traveler: un giardino verticale sospeso e un carrello bar in ogni camera. Ha un bar tutto suo e un’intera sezione del sito dedicata al quartiere.</p>\n",
   "curiosity": "\"amoreiras\" significa gelsi, e il nome non è solo decorativo: la piazza fu piantata di gelsi nel XVIII secolo per nutrire i bachi da seta della Real Fábrica das Sedas, che si trovava proprio lì. Quindi dormi nell’antica piazza della seta di Lisbona, e il giardino verticale dell’hotel è un moderno omaggio a quel passato ricco di vegetazione. A due passi trovi l’Aqueduto das Águas Livres e la Mãe d’Água."
  },
+ "lugares/lisboa-kefi-greek-bistro": {
+  "_h": {
+   "description": "066c5ce2f404",
+   "curiosity": "16a5f2acb4ac",
+   "glutenFree": "a5ca757fe4c9"
+  },
+  "description": "<p>Il primo moderno caffè-bistrot greco nel centro di Lisbona, nel quartiere di Lapa-Estrela, tra l’Assemblea della Repubblica e la Basilica da Estrela. Atlas Lisboa lo descrive come <em>«una nuova e vivace aggiunta a Estrela che serve piatti davvero di qualità, dal pranzo alla cena</em>».</p>\n",
+  "curiosity": "\"Kefi\" è una di quelle parole greche che non si traducono: significa la gioia, lo spirito e l'euforia che ti regalano la buona compagnia, la musica e il cibo. Non è il nome di un piatto, è il nome di uno stato d’animo. Appartiene alla famiglia di @neptunecommune.",
+  "glutenFree": "Cucina greca: carne alla griglia, insalate, feta, melanzane, salse allo yogurt, legumi. Evita la pita e il pane."
+ },
  "lugares/lisboa-la-joya-cantina": {
   "_h": {
    "description": "6bb2fe44313b",
@@ -2446,16 +2456,6 @@
   },
   "description": "<p>Hotel boutique a 4 stelle con 182 camere, molte delle quali con vista sul fiume, ristorante à la carte e bar sul tetto. Zona molto vivace, piena di caffè frequentati dagli studenti e di vita locale, lontana dal trambusto turistico della Ribeira.</p>\n",
   "curiosity": "Si trova proprio accanto all'antico edificio della Bolsa do Pescado, l'ex mercato del pesce di Porto, e a due passi dal Mercado do Bom Sucesso, il mercato gourmet con enoteche e bancarelle di prodotti locali. Il Centro Português de Fotografia dista circa 25 minuti a piedi."
- },
- "lugares/oporto-kefi-greek-bistro": {
-  "_h": {
-   "description": "066c5ce2f404",
-   "curiosity": "16a5f2acb4ac",
-   "glutenFree": "a5ca757fe4c9"
-  },
-  "description": "<p>Il primo moderno caffè-bistrot greco nel centro di Lisbona, nel quartiere di Lapa-Estrela, tra l’Assemblea della Repubblica e la Basilica da Estrela. Atlas Lisboa lo descrive come <em>«una nuova e vivace aggiunta a Estrela che serve piatti davvero di qualità, dal pranzo alla cena</em>».</p>\n",
-  "curiosity": "\"Kefi\" è una di quelle parole greche che non si traducono: significa la gioia, lo spirito e l'euforia che ti regalano la buona compagnia, la musica e il cibo. Non è il nome di un piatto, è il nome di uno stato d’animo. Appartiene alla famiglia di @neptunecommune.",
-  "glutenFree": "Cucina greca: carne alla griglia, insalate, feta, melanzane, salse allo yogurt, legumi. Evita la pita e il pane."
  },
  "lugares/oporto-mistu": {
   "_h": {

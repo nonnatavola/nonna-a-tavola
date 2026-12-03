@@ -1147,6 +1147,16 @@
   "description": "<p>A discreet luxury boutique overlooking one of Lisbon’s prettiest and least touristy squares, the Jardim das Amoreiras. They describe themselves as <em>“an insider’s destination in the heart of Lisbon, for the true aesthete”</em>, whilst SLH describes it as <em>“a privileged spot overlooking a picture-postcard square filled with mulberry trees</em>”. According to Condé Nast Traveler, the two features that set it apart are a suspended vertical garden and a bar trolley in every room. It has its own bar and an entire section of its website dedicated to the neighbourhood.</p>\n",
   "curiosity": "\"Amoreiras\" means mulberry trees, and the name is no mere ornament: the square was planted with mulberry trees in the 18th century to feed the silkworms at the Royal Silk Factory, which stood right there. So you’re staying in Lisbon’s former silk square, and the hotel’s vertical garden is a modern nod to that botanical past. Just a stone’s throw away are the Águas Livres Aqueduct and the Mãe d’Água."
  },
+ "lugares/lisboa-kefi-greek-bistro": {
+  "_h": {
+   "description": "066c5ce2f404",
+   "curiosity": "16a5f2acb4ac",
+   "glutenFree": "a5ca757fe4c9"
+  },
+  "description": "<p>The first modern Greek café-bistro in central Lisbon, in the Lapa-Estrela neighbourhood, between the Assembly of the Republic and the Basílica da Estrela. Atlas Lisboa describes it as <em>“a vibrant new addition to Estrela serving up some seriously good food from lunch through to dinner</em>”.</p>\n",
+  "curiosity": "\"Kefi\" is one of those Greek words that cannot be translated: it means the joy, the spirit and the carefree exuberance that good company, music and food bring. It isn’t the name of a dish; it’s the name of a state of mind. It belongs to the @neptunecommune family.",
+  "glutenFree": "Greek cuisine: grilled meats, salads, feta, aubergine, yoghurt-based sauces, pulses. Avoid pita bread and bread."
+ },
  "lugares/lisboa-la-joya-cantina": {
   "_h": {
    "description": "6bb2fe44313b",
@@ -2446,16 +2456,6 @@
   },
   "description": "<p>A 4★ boutique hotel with 182 rooms, several of which have river views, an à la carte restaurant and a rooftop bar. A lively area, full of student cafés and local life, far from the tourist hustle and bustle of the Ribeira.</p>\n",
   "curiosity": "It is right next to the old Bolsa do Pescado building, Porto’s former fish market, and just a stone’s throw from the Mercado do Bom Sucesso, the gourmet market with wine bars and stalls selling local produce. The Centro Português de Fotografia is about a 25-minute walk away."
- },
- "lugares/oporto-kefi-greek-bistro": {
-  "_h": {
-   "description": "066c5ce2f404",
-   "curiosity": "16a5f2acb4ac",
-   "glutenFree": "a5ca757fe4c9"
-  },
-  "description": "<p>The first modern Greek café-bistro in central Lisbon, in the Lapa-Estrela neighbourhood, between the Assembly of the Republic and the Basílica da Estrela. Atlas Lisboa describes it as <em>“a vibrant new addition to Estrela serving up some seriously good food from lunch through to dinner</em>”.</p>\n",
-  "curiosity": "\"Kefi\" is one of those Greek words that cannot be translated: it means the joy, the spirit and the carefree exuberance that good company, music and food bring. It isn’t the name of a dish; it’s the name of a state of mind. It belongs to the @neptunecommune family.",
-  "glutenFree": "Greek cuisine: grilled meats, salads, feta, aubergine, yoghurt-based sauces, pulses. Avoid pita bread and bread."
  },
  "lugares/oporto-mistu": {
   "_h": {
