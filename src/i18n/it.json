@@ -2731,6 +2731,14 @@
   "curiosity": "Il locale si trova al numero 29 fin dagli anni ’30, quando era un’osteria dove si serviva solo vino del posto e i clienti portavano la pasta fatta in casa. Oggi gli ingredienti provengono dall’azienda agricola di famiglia, Le Terre di Enzo.",
   "glutenFree": "Hanno pasta senza glutine (i classici piatti romani in versione senza glutine, oltre a piatti naturalmente adatti come i carciofi, la coda o la trippa)."
  },
+ "lugares/roma-enoteca-il-piccolo": {
+  "_h": {
+   "description": "01fc04f4a97e",
+   "curiosity": "c29e4d5127ae"
+  },
+  "description": "<p>È uno di quei posti dove ordini un bicchiere di vino o un Aperol con qualcosa da sgranocchiare… e, senza accorgertene, ti ritrovi lì per tutto il pomeriggio. È piccolo, ha un’atmosfera molto locale ed è a due passi da Piazza Navona; se puoi, cerca un tavolo all’aperto.</p>\n",
+  "curiosity": "Ha aperto nel 1980 in un vecchio locale dove si vendevano vino e olio, e oggi ha circa 150 etichette di vino. ⁠\n"
+ },
  "lugares/roma-fatamorgana": {
   "_h": {
    "description": "58d2600ee5d0",

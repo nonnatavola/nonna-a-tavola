@@ -10,10 +10,14 @@ curiosity: >
   150 referencias de vino. ⁠
 gfLevel: opciones
 instagram: https://www.instagram.com/enoteca_il_piccolo/?hl=es
-cuisine:
-  - italiana
 hidden: false
-ambience: []
 seating: []
+coords: "41.898083, 12.471505"
+geoStatus: osm
+address: "Via del Governo Vecchio 75, 00186"
+zone: "Parione"
+cuisine: ["vinos"]
+ambience: ["informal"]
+autofill: "-"
 ---
 De esos sitios donde pides una copa de vino/aperol y algo para picar… y, sin darte cuenta, se te pasa la tarde. Es pequeño, tiene mucho ambiente local y está a un paso de Piazza Navona; si puedes, busca una mesa fuera.

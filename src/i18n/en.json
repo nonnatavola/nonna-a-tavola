@@ -2731,6 +2731,14 @@
   "curiosity": "The restaurant has been at number 29 since the 1930s, when it was a tavern serving only local wine and where customers brought their own homemade pasta. Today, the ingredients come from the family estate, Le Terre di Enzo.",
   "glutenFree": "They serve gluten-free pasta (gluten-free versions of classic Roman dishes, as well as naturally suitable dishes such as artichokes, coda and trippa)."
  },
+ "lugares/roma-enoteca-il-piccolo": {
+  "_h": {
+   "description": "01fc04f4a97e",
+   "curiosity": "c29e4d5127ae"
+  },
+  "description": "<p>It’s one of those places where you order a glass of wine or an Aperol and something to nibble on… and, before you know it, the afternoon has flown by. It’s small, has a great local atmosphere and is just a stone’s throw from Piazza Navona; if you can, try to get a table outside.</p>\n",
+  "curiosity": "It opened in 1980 in a former wine and oil shop, and today stocks around 150 different wines. ⁠\n"
+ },
  "lugares/roma-fatamorgana": {
   "_h": {
    "description": "58d2600ee5d0",
