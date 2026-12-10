@@ -2833,6 +2833,14 @@
   "description": "<p>Cucina napoletana con un tocco romano proprio in piazza San Cosimato, e il posto perfetto se mangi senza glutine a Roma: qui tutto il menu è disponibile in versione GF senza che si noti la differenza. Da non perdere la pizza napoletana con impasto leggero e ben lievitato, i crocchè e gli arancini fritti, la carbonara e la pasta e piselli alla napoletana.</p>\n",
   "curiosity": "Lavorano con due cucine, due forni per la pizza, due chef e due team completamente separati, e i piatti senza glutine vengono sempre serviti su stoviglie trasparenti o colorate per non confonderli. Il progetto è di Marcella Navarro e tutti i suoi locali sono certificati dall’AIC (Associazione Italiana Celiachia)."
  },
+ "lugares/roma-mercato-rionale": {
+  "_h": {
+   "description": "ba5aa92652bb",
+   "curiosity": "0b9e9aa7c011"
+  },
+  "description": "<p>Un mercatino di quartiere al coperto, piccolissimo e pieno di fascino, dove passeggiare senza fretta tra bancarelle di frutta e verdura, pesce, carne e pasta fresca. La giornata può concludersi con un pranzo improvvisato proprio lì o con una borsa piena di prodotti di qualità e a chilometro zero da cucinare a casa. ⁠</p>\n",
+  "curiosity": "Il mercato è stato costruito nel 1933 e, durante gli scavi, sono stati rinvenuti resti risalenti all'epoca di Augusto, tra cui pavimenti a mosaico romani. ⁠\n"
+ },
  "lugares/roma-montecarlo": {
   "_h": {
    "description": "d8c5d6884167",
