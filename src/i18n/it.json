@@ -809,6 +809,16 @@
   "curiosity": "Il nome è un gioco di parole che richiama un detto spagnolo: il loro motto è “Estás en tu salsa” e lo completano con “ti mancheranno le dita per tutta questa salsa”. Lo spiegano così: <em>«Siamo di quelli che scelgono una strada nuova per tornare a casa, ecco perché abbiamo 5 salse, una per ogni giorno della settimana</em>». Il quotidiano «El Periódico» le ha inserite tra le <em>«taquerías mediterranee che fondono la gastronomia messicana con quella catalana</em>».",
   "glutenFree": "Le tortillas di mais e la maggior parte dei ripieni sono naturalmente senza glutine."
  },
+ "lugares/barcelona-suiss": {
+  "_h": {
+   "description": "9eeda4e925ff",
+   "curiosity": "fa4cfa0a37be",
+   "glutenFree": "482225bd4e71"
+  },
+  "description": "<p>Una caffetteria di quartiere a Gràcia, perfetta per quei giorni in cui hai voglia di fermarti a prendere una seconda tazza e restare ancora un po’! Fare colazione in questo quartiere durante il fine settimana ha qualcosa di speciale.</p>\n<p>⁠</p>\n",
+  "curiosity": "Max, il cane della proprietaria, Cris, è sempre lì nel locale!",
+  "glutenFree": "Hanno sia i brownie che i couland senza glutine"
+ },
  "lugares/barcelona-vermuteria-el-xiquet": {
   "_h": {
    "description": "0bd8a9169a00",

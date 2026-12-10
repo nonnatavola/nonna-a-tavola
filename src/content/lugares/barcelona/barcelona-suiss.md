@@ -8,11 +8,12 @@ curiosity: ¡Max, el perro de la dueña, Cris, siempre está en el local!
 glutenFree: Tienen tanto brownie como couland GF
 gfLevel: opciones
 instagram: https://www.instagram.com/suisgracia/?hl=es
-cuisine:
-  - espanola
 hidden: false
-ambience: []
 seating: []
+cuisine: ["cafe"]
+ambience: ["informal"]
+autofill: "-"
+coords: "41.395913, 2.152458"
 ---
 Una cafetería de barrio en Gràcia para esos días en los que apetece parar a pedir una segunda taza y quedarse un poquito más! Desayunar en este barrio durante el día de fin de semana tiene algo especial.
 
