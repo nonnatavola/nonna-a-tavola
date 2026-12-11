@@ -591,6 +591,16 @@
   "curiosity": "The name pays tribute to Enric Sagnier, the architect who built the building in 1892 as his home and studio: the café is named after the man who designed the house in which it is situated.",
   "glutenFree": "In-house chef and a menu featuring Mediterranean produce, gluten-free bread and plenty of suitable options."
  },
+ "lugares/barcelona-can-pizza": {
+  "_h": {
+   "description": "9f02b03615dd",
+   "curiosity": "ac5394ad1c76",
+   "glutenFree": "a2cc7eeefda5"
+  },
+  "description": "<p>A Neapolitan pizzeria with dough left to prove for 72 hours to achieve a light, crispy and easily digestible base. It serves classic pizzas, all with a touch of humour and a gourmet twist, as well as ‘white’ pizzas, which contain no tomato, and ‘red’ pizzas, which contain no mozzarella. Added to this is a fairly extensive menu of starters. It’s a place designed for sharing! Must-tries: the lasagne (I think it’s the best lasagne I’ve ever tasted) and their mortadella and burrata pizza.</p>\n<p>What makes the Universitat branch special is its ‘symmetrical’ menu: all starters, all pizzas and all desserts can be ordered in either a traditional or gluten-free version, and the gluten-free options are prepared without any risk of cross-contamination.</p>\n",
+  "curiosity": "Can Pizza opened in 2014 in El Prat, an area where nobody would have expected to find a pizzeria like this, right next to the airport. That first restaurant is huge and looks like a Tuscan country house, with an inner courtyard dominated by a large olive tree. Today, the group has around ten restaurants in Barcelona and the surrounding area, as well as one in Madrid and another in Ibiza.",
+  "glutenFree": "100% GF"
+ },
  "lugares/barcelona-canete": {
   "_h": {
    "description": "6bf544f8a02a",

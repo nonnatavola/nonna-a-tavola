@@ -13,11 +13,15 @@ curiosity: >-
 glutenFree: 100% GF
 gfLevel: "100"
 instagram: https://www.instagram.com/canpizzaoficial/?hl=es
-cuisine:
-  - italiana
 hidden: false
 ambience: []
 seating: []
+coords: "41.404617, 2.173431"
+geoStatus: osm
+address: "Carrer del Rosselló, 08025"
+zone: "la Sagrada Família"
+cuisine: ["pizza"]
+autofill: "-"
 ---
 Pizzería napolitana con masa fermentada durante 72 horas para conseguir una base ligera, crujiente y fácil de digerir. Tiene pizzas clásicas, todas con su toque de humor y algo gourmet, y también blancas, que no llevan tomate, y rojas, que no llevan mozzarella. A eso se suma una carta de entrantes bastante amplia. Es un sitio pensado para compartir! Must: la lasaña (creo que es la mejor lasaña que he probado en mi vida) y su pizza de mortadella y burrata.
 
