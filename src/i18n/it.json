@@ -1673,6 +1673,16 @@
   "curiosity": "Il nome è un gioco ortografico voluto: “Krudo” con la K, una grafia impossibile in spagnolo, per far capire che non è un ristorante come gli altri, ma un <em>raw bar</em> in stile nordico/newyorkese. E il locale è importante tanto quanto il nome: il Mercado de Vallehermoso era un mercato comunale di quartiere in declino che si è trasformato nel mercato gastronomico di culto di Chamberí senza cadere nel formato turistico del San Miguel: rimane un vero e proprio mercato, con bancarelle di pesce e verdura proprio accanto ai banconi.",
   "glutenFree": "Ostriche, pesce crudo, tartare e ceviche non contengono farina da nessuna parte, e sul loro sito c'è una scheda degli allergeni scaricabile, cosa davvero rara per una bancarella al mercato."
  },
+ "lugares/madrid-la-materia-cafe": {
+  "_h": {
+   "description": "cde3c7531776",
+   "curiosity": "efbce5913aa9",
+   "glutenFree": "a2cc7eeefda5"
+  },
+  "description": "<p>Nel cuore del quartiere di Malasaña, La Matería ha aperto nel 2025 e la sua specialità è il mate, in omaggio alle radici latinoamericane del suo fondatore. Tutto il menu è al 100% senza glutine e ogni settimana organizza degustazioni in cui si assaggiano tre tipi di yerba mate, accompagnati da piatti tipici del Río de la Plata. Ti consiglio di provare il croissant salato alla piastra!</p>\n",
+  "curiosity": "È la prima caffetteria di Madrid specializzata in mate. Il nome gioca sulle parole: \"Matería\" unisce \"mate\" e \"materia\", come se fosse una \"caffetteria\", ma di mate.",
+  "glutenFree": "100% senza glutine"
+ },
  "lugares/madrid-llagar-la-llobera": {
   "_h": {
    "description": "f1d2c7c5ac82",
