@@ -1047,6 +1047,16 @@
   "description": "<p>The choice with character and a sensible budget. 11 flats with kitchenettes, right in the heart of Bellagio’s historic centre and just 100 metres from the waterfront, next to shops, cafés and restaurants. A three-storey building with a lift, a large garden and air conditioning. Pets are welcome and it’s ideal for families with children.</p>\n",
   "curiosity": "The residence is set within a former lemon grove, hence the name, <em>Limonera</em>. And that’s the beauty of it: a small complex with a garden literally in the heart of Bellagio, yet tucked away from the hordes of tourists – something that’s practically impossible in that town during the summer."
  },
+ "lugares/lago-di-como-ristorante-sali-e-tabacchi": {
+  "_h": {
+   "description": "6a0eea7c9af3",
+   "curiosity": "d4211bc224a6",
+   "glutenFree": "2dc7cb569d79"
+  },
+  "description": "<p>It is a traditional osteria in Maggiana, a small hamlet above Mandello del Lario, on the Lecco side of Lake Como. The Lafranconi family opened it in 1999 and have been running it ever since. Here, the focus is on fish from the lake and handmade pasta. Among its best-known dishes are tagliolini with missoltini, ravioli stuffed with smoked lavarello, and a mixed starter of fish from the lake. Missoltino is a sun-dried fish from the lake, very typical of the area. For those who prefer meat, there is porchetta-style rabbit, stews, game and cheeses from Valtellina and Valsassina. It holds Slow Food’s ‘Chiocciola’ award, which is given to restaurants that serve seasonal cuisine, are rooted in their local area and support small-scale producers. It is a simple and very cosy restaurant.</p>\n",
+  "curiosity": "The osteria opened in 1999 in the village’s old bakery, at the foot of the Barbarossa Tower. So, in the very place where locals used to bake their bread, they now enjoy fish ravioli made with fish from the lake. It also featured in an episode of “Quattro Ristoranti”, Alessandro Borghese’s Italian TV programme.",
+  "glutenFree": "Please ring in advance to enquire about options."
+ },
  "lugares/lago-di-como-visitar-el-agroturismo-encima-de-bellagio": {
   "_h": {
    "description": "dc3fff9e3f07",

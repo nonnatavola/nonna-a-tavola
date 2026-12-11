@@ -1047,6 +1047,16 @@
   "description": "<p>La scelta con carattere e un prezzo ragionevole. 11 appartamenti con angolo cottura, proprio nel cuore del centro storico di Bellagio e a soli 100 metri dalla riva, vicino a negozi, bar e ristoranti. Edificio di tre piani con ascensore, ampio giardino e aria condizionata. Si accettano animali domestici ed è perfetto per le famiglie con bambini.</p>\n",
   "curiosity": "Il residence è stato costruito all'interno di un antico giardino di limoni, da cui il nome, <em>Limonera</em>. Ed è proprio questo il bello: un piccolo complesso con giardino letteralmente nel cuore di Bellagio, ma lontano dalle orde di turisti, cosa praticamente impossibile in quel paese d'estate."
  },
+ "lugares/lago-di-como-ristorante-sali-e-tabacchi": {
+  "_h": {
+   "description": "6a0eea7c9af3",
+   "curiosity": "d4211bc224a6",
+   "glutenFree": "2dc7cb569d79"
+  },
+  "description": "<p>È una di quelle osterie di una volta a Maggiana, un piccolo borgo sopra Mandello del Lario, sulla sponda di Lecco del Lago di Como. La famiglia Lafranconi l’ha aperta nel 1999 e da allora la gestisce. Qui l’importante è il pesce del lago e la pasta fatta a mano. Tra i piatti più famosi ci sono i tagliolini con i missoltini, i ravioli ripieni di lavarello affumicato e un antipasto misto a base di pesce del lago. Il missoltino è un pesce del lago essiccato al sole, molto tipico della zona. Per chi preferisce la carne, ci sono il coniglio alla porchetta, gli stufati, la selvaggina e i formaggi della Valtellina e della Valsassina. Il locale ha ottenuto il riconoscimento “Chiocciola” di Slow Food, assegnato alle cucine stagionali, radicate nel territorio e che sostengono i piccoli produttori. È un locale semplice e molto accogliente.</p>\n",
+  "curiosity": "L'osteria ha aperto nel 1999 nell'antico forno del paese, ai piedi della Torre del Barbarossa. Quindi, proprio dove un tempo gli abitanti portavano a cuocere il pane, ora si mangiano ravioli di pesce del lago. Inoltre, è apparsa in una puntata di “Quattro Ristoranti”, il programma italiano di Alessandro Borghese.",
+  "glutenFree": "Chiama prima per chiedere quali sono le opzioni disponibili."
+ },
  "lugares/lago-di-como-visitar-el-agroturismo-encima-de-bellagio": {
   "_h": {
    "description": "dc3fff9e3f07",
