@@ -1419,6 +1419,16 @@
   "curiosity": "Le loro patate al sale e rosmarino sono incluse nell'hamburger, non si pagano a parte, e sono il fiore all'occhiello del locale.",
   "glutenFree": "Tra i migliori di Londra: hanno hamburger senza glutine, le patatine al rosmarino sono naturalmente senza glutine e lo stesso vale per gli anelli di cipolla."
  },
+ "lugares/londres-kuro": {
+  "_h": {
+   "description": "d8aabd134287",
+   "curiosity": "296d64747956",
+   "glutenFree": "e63f85614522"
+  },
+  "description": "<p>KURO Coffee si trova in una strada tranquilla a sud della stazione di Notting Hill Gate, lontano dal trambusto di Portobello. È una caffetteria specializzata dall’estetica minimalista giapponese: linee pulite, tonalità neutre e materiali naturali. Qui puoi gustare caffè e matcha, e il loro matcha, preparato in modo tradizionale, è all’altezza dei migliori di Londra. I dolci provengono dal loro laboratorio, la KURO Bakery, che si trova proprio dietro l’angolo.</p>\n",
+  "curiosity": "Il nome deriva dal giapponese, dove “kuro” significa “nero”. Ecco perché hanno chiamato così il locale: la caffetteria del caffè nero, il “black coffee”. Inoltre, l’idea è nata per necessità. Julian, uno dei fondatori, lavorava nel settore editoriale e cercava un bel posto nel quartiere per i suoi incontri creativi, ma a Notting Hill trovava solo catene di caffetterie.",
+  "glutenFree": "Il biscotto alle mandorle della casa.  KURO Bagels (il locale di fronte, al numero 5 di Hillgate St): offrono opzioni vegetariane, vegane e senza glutine.\n"
+ },
  "lugares/londres-la-nonna-brixton": {
   "_h": {
    "description": "cf5e5b007db2",

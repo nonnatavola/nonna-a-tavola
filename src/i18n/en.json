@@ -1419,6 +1419,16 @@
   "curiosity": "Their rosemary-salted chips come with the burger – they’re not charged for separately – and are the restaurant’s signature dish.",
   "glutenFree": "One of the best in London: they have gluten-free burgers, the rosemary chips are naturally gluten-free, and so are the onion rings."
  },
+ "lugares/londres-kuro": {
+  "_h": {
+   "description": "d8aabd134287",
+   "curiosity": "296d64747956",
+   "glutenFree": "e63f85614522"
+  },
+  "description": "<p>KURO Coffee is situated on a quiet street south of Notting Hill Gate station, away from the hustle and bustle of Portobello. It is a speciality coffee shop with a Japanese minimalist aesthetic: clean lines, neutral tones and natural materials. You can enjoy coffee and matcha there, and their matcha, prepared in the traditional way, is on a par with the best in London. The pastries come from their own bakery, KURO Bakery, which is just round the corner.</p>\n",
+  "curiosity": "The name comes from Japanese, where ‘kuro’ means ‘black’. That’s why they named the place after it: the café specialising in black coffee. What’s more, the idea arose out of necessity. Julian, one of the founders, worked in publishing and was looking for a good spot in the neighbourhood for his creative meetings, but in Notting Hill he could only find coffee chains.",
+  "glutenFree": "Our house speciality: the almond biscuit.  KURO Bagels (the shop opposite, at 5 Hillgate St): they have vegetarian, vegan and gluten-free options.\n"
+ },
  "lugares/londres-la-nonna-brixton": {
   "_h": {
    "description": "cf5e5b007db2",
