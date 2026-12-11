@@ -17,5 +17,10 @@ hidden: false
 cuisine: []
 ambience: []
 seating: []
+coords: "39.937522, 4.039101"
+geoStatus: osm
+address: "Mercadal-Sant Adeodat, 07749"
+zone: "es Migjorn Gran"
+autofill: "-"
 ---
 Binigaus Vell es una antigua finca menorquina convertida en hotel rural, en el sur de la isla. Con 89 hectáreas de naturaleza salvaje, muy cerca del mar. Sus 27 habitaciones se han reformado manteniendo el estilo menorquín original. Cuenta con cuadras propias, así que se puede montar a caballo sin salir de la finca. Las playas de Binigaus y Sant Tomàs están a menos de 3 km.

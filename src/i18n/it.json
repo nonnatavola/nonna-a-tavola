@@ -1837,6 +1837,14 @@
   "description": "<p>Agriturismo 5★ solo per adulti in una tenuta di oltre 30 ettari tra ulivi e ulivi selvatici: piscina con vista, colazione inclusa, palestra, sala yoga e ristorante.</p>\n",
   "curiosity": "Fa parte di un’azienda agricola del XIX secolo e il nome dice già tutto: <em>Amagatay</em> deriva dal catalano <em>amagar</em>, che significa “nascondere”: un rifugio rurale in omaggio al passato agricolo dell’isola."
  },
+ "lugares/menorca-binigaus-vell": {
+  "_h": {
+   "description": "b930a81f0300",
+   "curiosity": "6005cb8279e2"
+  },
+  "description": "<p>Binigaus Vell è un’antica tenuta minorchina trasformata in hotel rurale, nel sud dell’isola. Con 89 ettari di natura selvaggia, vicinissima al mare. Le sue 27 camere sono state ristrutturate mantenendo lo stile minorchino originale. Dispone di scuderie proprie, quindi puoi andare a cavallo senza uscire dalla tenuta. Le spiagge di Binigaus e Sant Tomàs sono a meno di 3 km.</p>\n",
+  "curiosity": "L'hotel si trova lungo il percorso di una delle escursioni più belle di Minorca. Superata la casa di Binigaus Vell, il sentiero si divide in due: a destra si va verso la spiaggia e a sinistra si scende lungo il burrone fino alla Cova des Coloms. È un’enorme grotta naturale che la gente chiama “la Cattedrale”. Potrebbe essere stata usata come luogo funerario e di culto magico-religioso nel periodo post-talayotico, ed è dichiarata Bene di Interesse Culturale dal 1966. "
+ },
  "lugares/menorca-bodegas-binifadet": {
   "_h": {
    "description": "5ddf667c710c",
