@@ -14,11 +14,11 @@ curiosity: >-
   después es celíaco y llevaba tiempo siendo cliente fiel de la pastelería. 
 gfLevel: "100"
 instagram: https://www.instagram.com/jansanaglutenfree/?hl=es
-cuisine:
-  - espanola
-  - catalana
 hidden: false
 ambience: []
 seating: []
+cuisine: ["pasteleria"]
+autofill: "-"
+coords: "41.363417, 2.117435"
 ---
 Jansana está a pocos pasos del Passeig de Gràcia y es una panadería y pastelería donde todo es sin gluten. En su obrador solo se trabaja con harinas e ingredientes sin gluten, y desde 2015 cuenta con la acreditación de la Asociación de Celíacos de Cataluña. Must y de mis preferidos: Croissants salados, todas las quiche y los dónuts clásicos!
