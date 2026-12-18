@@ -1553,6 +1553,16 @@
   "description": "<p>Hotel a 5 stelle Maybourne tra Knightsbridge e Belgravia, con suite dotate di terrazza privata e piscina sul tetto con vista su Hyde Park. Cédric Grolet è il pasticcere residente, c'è l'abc kitchens di Jean-Georges e La Môme con i sapori della Costa Azzurra.</p>\n",
   "curiosity": "Il Berkeley è nato circa 300 anni fa come caffetteria all’angolo tra Piccadilly e Berkeley Street, da cui il nome, e da lì è diventato un hotel. Ma l’edificio attuale, a Wilton Place, ha aperto nel 1972: si sono trasferiti in un altro quartiere e si sono portati dietro il nome. E la cosa più caratteristica: il “10am Club”, grazie al quale invitano gli ospiti a fare il check-in anticipato alle 10 del mattino <em>“per godersi ogni momento</em>”."
  },
+ "lugares/londres-the-plimsoll": {
+  "_h": {
+   "description": "b0c602969b8b",
+   "curiosity": "3ba94c461974",
+   "glutenFree": "313b5d4b2286"
+  },
+  "description": "<p>Il Plimsoll è uno di quei pub londinesi che nascondono molto più di quanto sembri. A Finsbury Park, conserva l’aspetto di un autentico pub di quartiere britannico, con un’atmosfera informale, tavolini piccoli e un’atmosfera vivace, ma la sua cucina è di tutt’altro livello.</p>\n<p>Dietro a questo progetto ci sono Ed McIlroy e Jamie Allan, gli chef del famoso collettivo Four Legs, che sono riusciti a trasformare questo vecchio pub tradizionale in una delle mete gastronomiche più chiacchierate del nord di Londra.</p>\n<p>Cucina britannica contemporanea, prodotti di stagione e piatti da condividere. Il menu cambia spesso e può includere carne, pesce, frutti di mare e preparazioni con influenze internazionali.</p>\n<p>Il suo grande protagonista è il famoso Dexter Cheeseburger, un hamburger di manzo che è diventato una vera e propria icona della gastronomia londinese.</p>\n",
+  "curiosity": "Il nome “The Plimsoll” fa riferimento alla linea di Plimsoll, un segno che si trova sullo scafo delle navi per indicare il limite di carico di sicurezza. La sua origine è legata a Samuel Plimsoll, un politico britannico del XIX secolo che si batté per migliorare la sicurezza dei marinai ed evitare che le navi navigassero sovraccariche. Prima di diventare The Plimsoll, il locale era un pub irlandese chiamato The Auld Triangle, molto frequentato dai tifosi dell’Arsenal. ",
+  "glutenFree": "Piatti a base di carne e pesce con opzioni personalizzabili. Non lo consiglierei come ristorante con un’alta percentuale di piatti senza glutine, se è quello che cerchi."
+ },
  "lugares/londres-ugly-dumpling": {
   "_h": {
    "description": "8e2d846cfe72",

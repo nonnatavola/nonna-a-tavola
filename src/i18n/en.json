@@ -1553,6 +1553,16 @@
   "description": "<p>A 5★ Maybourne hotel between Knightsbridge and Belgravia, featuring suites with private terraces and a rooftop pool overlooking Hyde Park. Cédric Grolet is the resident pastry chef, alongside Jean-Georges’ abc kitchens and La Môme, offering flavours of the Riviera.</p>\n",
   "curiosity": "The Berkeley began some 300 years ago as a café on the corner of Piccadilly and Berkeley Street – hence the name – and later became a hotel. But the current building, on Wilton Place, opened in 1972: they moved to a new neighbourhood and took the name with them. And its most distinctive feature: the ‘10am Club’, through which guests are invited to check in early at 10 o’clock in the morning <em>‘to make the most of every moment</em>’."
  },
+ "lugares/londres-the-plimsoll": {
+  "_h": {
+   "description": "b0c602969b8b",
+   "curiosity": "3ba94c461974",
+   "glutenFree": "313b5d4b2286"
+  },
+  "description": "<p>The Plimsoll is one of those London pubs that are much more than meets the eye. Located in Finsbury Park, it retains the look and feel of a proper British neighbourhood pub, with a relaxed vibe, small tables and a lively atmosphere, but its cuisine is in a league of its own.</p>\n<p>Behind the venture are Ed McIlroy and Jamie Allan, the chefs from the well-known Four Legs collective, who have managed to transform this former traditional pub into one of north London’s most talked-about dining destinations.</p>\n<p>Contemporary British cuisine, seasonal produce and dishes designed for sharing. The menu changes frequently and may include meat, fish, seafood and dishes with international influences.</p>\n<p>The star of the show is the famous Dexter Cheeseburger, a beef burger that has become a true icon of London’s culinary scene.</p>\n",
+  "curiosity": "The name ‘The Plimsoll’ refers to the Plimsoll line, a mark on a ship’s hull indicating the safe load limit. Its origin is linked to Samuel Plimsoll, a 19th-century British politician who campaigned to improve seafarers’ safety and prevent ships from sailing overloaded. Before becoming The Plimsoll, the venue was an Irish pub called The Auld Triangle, which was very popular with Arsenal fans. ",
+  "glutenFree": "Meat and seafood dishes that can be adapted. I wouldn’t recommend it as a restaurant with a high proportion of gluten-free food if that’s what you’re looking for."
+ },
  "lugares/londres-ugly-dumpling": {
   "_h": {
    "description": "8e2d846cfe72",

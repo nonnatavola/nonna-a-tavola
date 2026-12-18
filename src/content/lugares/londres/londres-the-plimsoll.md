@@ -13,23 +13,23 @@ curiosity: >-
   origen está relacionado con Samuel Plimsoll, un político británico del siglo
   XIX que luchó por mejorar la seguridad de los marineros y evitar que los
   barcos navegaran sobrecargados.
-
-
   Antes de convertirse en The Plimsoll, el local era un pub irlandés llamado The
   Auld Triangle, muy frecuentado por aficionados del Arsenal. 
 glutenFree: >-
   Platos de carne y marisco adaptables.
-
-
   No lo recomendaría como restaurante con % alto de comida GF si es lo que
   buscas.
 gfLevel: opciones
 instagram: https://www.instagram.com/the.plimsoll?igshid=OGQ5ZDc2ODk2ZA%3D%3D
-cuisine:
-  - britanica
 hidden: false
-ambience: []
 seating: []
+coords: "51.562031, -0.105136"
+geoStatus: osm
+address: "Plimsoll Road, N4 2EW"
+zone: "Finsbury Park"
+cuisine: ["britanica", "marisco"]
+ambience: ["animado", "informal"]
+autofill: "-"
 ---
 The Plimsoll es uno de esos pubs londinenses que esconden mucho más de lo que aparentan. En Finsbury Park, conserva la estética de un auténtico pub británico de barrio, con ambiente informal, mesas pequeñas y una atmósfera animada, pero su cocina juega en otra liga.
 
