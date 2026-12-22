@@ -1579,6 +1579,14 @@
   "description": "<p>Hotel a 5 stelle Maybourne tra Knightsbridge e Belgravia, con suite dotate di terrazza privata e piscina sul tetto con vista su Hyde Park. Cédric Grolet è il pasticcere residente, c'è l'abc kitchens di Jean-Georges e La Môme con i sapori della Costa Azzurra.</p>\n",
   "curiosity": "Il Berkeley è nato circa 300 anni fa come caffetteria all’angolo tra Piccadilly e Berkeley Street, da cui il nome, e da lì è diventato un hotel. Ma l’edificio attuale, a Wilton Place, ha aperto nel 1972: si sono trasferiti in un altro quartiere e si sono portati dietro il nome. E la cosa più caratteristica: il “10am Club”, grazie al quale invitano gli ospiti a fare il check-in anticipato alle 10 del mattino <em>“per godersi ogni momento</em>”."
  },
+ "lugares/londres-the-hari": {
+  "_h": {
+   "description": "031cfecc134a",
+   "curiosity": "15ad8accd37e"
+  },
+  "description": "<p>L'Hari è un hotel boutique a cinque stelle situato in un angolo tranquillo di Belgravia, tra Knightsbridge e Sloane Square. È il primo hotel del gruppo Harilela, che appartiene a una delle famiglie più ricche di Hong Kong. Si nota subito per la sua facciata blu navy, in una zona dove quasi tutte le case sono in stile georgiano con intonaco bianco. Ha 85 camere e fa parte della Vignette Collection di IHG. Al piano terra c’è l’Hari Bar, famoso per i suoi cocktail ispirati ai movimenti artistici, e una terrazza con giardino dotata di tettoia retrattile e riscaldamento, che puoi usare tutto l’anno.</p>\n",
+  "curiosity": "L'hotel ha una propria collezione d'arte. Nelle camere sono esposte opere di artisti come Tracey Emin, Mario Testino e Juergen Teller, e inoltre l'hotel sostiene i giovani artisti con un proprio premio, l'Hari Art Prize. Persino il menu del bar è un omaggio all’arte: ogni cocktail si ispira a un movimento artistico, dal Realismo alla Pop Art."
+ },
  "lugares/londres-the-plimsoll": {
   "_h": {
    "description": "b0c602969b8b",

@@ -15,5 +15,10 @@ hidden: false
 cuisine: []
 ambience: []
 seating: []
+coords: "51.497366, -0.156332"
+geoStatus: osm
+address: "Chesham Place 20, SW1X 8HQ"
+zone: "Hans Town"
+autofill: "-"
 ---
 The Hari es un hotel boutique de cinco estrellas en una esquina tranquila de Belgravia, entre Knightsbridge y Sloane Square. Es el primer hotel del grupo Harilela, que pertenece a una de las familias más ricas de Hong Kong. Destaca a primera vista porque su fachada es azul marino, en una zona donde casi todas las casas son georgianas de estuco blanco. Tiene 85 habitaciones y forma parte de la Vignette Collection de IHG. En la planta baja está el Hari Bar, conocido por sus cócteles inspirados en movimientos artísticos, y una terraza ajardinada con techo retráctil y calefacción, que se puede usar todo el año.

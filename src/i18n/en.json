@@ -1579,6 +1579,14 @@
   "description": "<p>A 5★ Maybourne hotel between Knightsbridge and Belgravia, featuring suites with private terraces and a rooftop pool overlooking Hyde Park. Cédric Grolet is the resident pastry chef, alongside Jean-Georges’ abc kitchens and La Môme, offering flavours of the Riviera.</p>\n",
   "curiosity": "The Berkeley began some 300 years ago as a café on the corner of Piccadilly and Berkeley Street – hence the name – and later became a hotel. But the current building, on Wilton Place, opened in 1972: they moved to a new neighbourhood and took the name with them. And its most distinctive feature: the ‘10am Club’, through which guests are invited to check in early at 10 o’clock in the morning <em>‘to make the most of every moment</em>’."
  },
+ "lugares/londres-the-hari": {
+  "_h": {
+   "description": "031cfecc134a",
+   "curiosity": "15ad8accd37e"
+  },
+  "description": "<p>The Hari is a five-star boutique hotel in a quiet corner of Belgravia, between Knightsbridge and Sloane Square. It is the first hotel run by the Harilela Group, which is owned by one of Hong Kong’s wealthiest families. It stands out at first glance because of its navy blue façade, in an area where almost all the houses are white stucco Georgian buildings. It has 85 rooms and forms part of IHG’s Vignette Collection. On the ground floor is the Hari Bar, renowned for its cocktails inspired by artistic movements, and a landscaped terrace with a retractable roof and heating, which can be used all year round.</p>\n",
+  "curiosity": "The hotel has its own art collection. The rooms feature works by artists such as Tracey Emin, Mario Testino and Juergen Teller, and the hotel also supports young artists through its own award, the Hari Art Prize. Even the bar menu pays homage to art: each cocktail is inspired by an artistic movement, from Realism to Pop Art."
+ },
  "lugares/londres-the-plimsoll": {
   "_h": {
    "description": "b0c602969b8b",
