@@ -769,6 +769,16 @@
   "curiosity": "Il nome e il tono sono il progetto tutto intero. Il loro motto è “Menjars de p*ta mare” e lo completano con un proverbio catalano appeso al muro: <em>“Chi canta a tavola e fischia a letto... è un malparito»</em> (chi canta a tavola e fischietta a letto... è un malparito). Anche il sito web avverte con ironia: <em>«Persino il Malparit più Malparito avverte prima di venire</em>».",
   "glutenFree": "Hanno diverse opzioni senza glutine."
  },
+ "lugares/barcelona-martinet": {
+  "_h": {
+   "description": "dba0f8e7be0c",
+   "curiosity": "c1be6a8c6524",
+   "glutenFree": "beeb78dc66db"
+  },
+  "description": "<p>Martinet è un ristorante all’interno di una macelleria di quartiere. La famiglia di Gerard gestisce la macelleria Casanovas, in via Calàbria 113, e sono ormai alla quarta generazione nel mestiere. Gerard è un giovane chef che fa anche il salumiere e tutto quello che serve. Al ristorante cucina con i salumi e i prodotti che preparano loro stessi. Appena entri c’è il negozio, e in fondo c’è un bancone in metallo perfetto per cenare in coppia. Piatti da non perdere: cipolla ripiena di botifarra de perol, uovo e tete de mine e lo spiedino di Bull negre con tartara di gamberi.</p>\n",
+  "curiosity": "Il ristorante è nato per salvare la macelleria. Oggi molte macellerie artigianali chiudono perché non c'è nessuno che prenda il testimone. I Martí, invece, hanno trovato un modo per rendere redditizia l'attività: unire la macelleria al ristorante. ",
+  "glutenFree": "Adattano tutti i piatti per i celiaci"
+ },
  "lugares/barcelona-merendar-en-federal-cafe": {
   "_h": {
    "description": "4efd3020e7e1",

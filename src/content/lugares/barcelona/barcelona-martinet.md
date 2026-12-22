@@ -17,9 +17,10 @@ gfLevel: opciones
 instagram: https://www.instagram.com/martinetbcn/?hl=es
 cuisine:
   - catalana
-ambience:
-  - intimo
 hidden: false
-seating: []
+seating: ["barra"]
+ambience: ["romantico", "informal"]
+autofill: "-"
+coords: "41.49155, 2.167847"
 ---
 Martinet es un restaurante dentro de una carnicería de barrio. La familia de Gerard leva la carnicería Casanovas, en la calle Calàbria 113, y ya van por la cuarta generación en el oficio. Gerard es un cocinero joven que también hace de charcutero y de lo que haga falta. En el restaurante cocina con los embutidos y productos que elaboran ellos mismos. Al entrar está la tienda, y al fondo hay una barra metálica ideal para cenar en pareja. Platos que no podéis dejar escapar: Cebolla rellena de botifarra de perol, huevo y tete de mine y la brocheta de Bull negre y tartar de gambas.

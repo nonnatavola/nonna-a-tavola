@@ -769,6 +769,16 @@
   "curiosity": "The name and the tone are the whole project. Their slogan is “Menjars de p*ta mare” and they top it off with a Catalan saying pinned to the wall: <em>“Qui canta a la taula i xiula al llit... is a good-for-nothing”.</em> Even the website warns with a touch of irony: <em>“Even the most good-for-nothing of good-for-nothings gives warning before coming.”</em>",
   "glutenFree": "They have a number of gluten-free options."
  },
+ "lugares/barcelona-martinet": {
+  "_h": {
+   "description": "dba0f8e7be0c",
+   "curiosity": "c1be6a8c6524",
+   "glutenFree": "beeb78dc66db"
+  },
+  "description": "<p>Martinet is a restaurant housed within a neighbourhood butcher’s shop. Gerard’s family runs the Casanovas butcher’s shop at 113 Calàbria Street, and they are now in their fourth generation in the trade. Gerard is a young chef who also works as a charcutier and does whatever else is needed. In the restaurant, he cooks with the cured meats and produce they make themselves. As you enter, you’ll find the shop, and at the back there’s a metal bar, perfect for a romantic dinner for two. Dishes you simply mustn’t miss: onion stuffed with ‘botifarra de perol’, egg and ‘tete de mine’, and the skewer of ‘Bull negre’ and prawn tartare.</p>\n",
+  "curiosity": "The restaurant was set up to save the butcher’s shop. Today, many traditional butcher’s shops are closing down because there is no one to take over. The Martí family, however, found a way to make the business profitable: by combining the butcher’s shop with a restaurant. ",
+  "glutenFree": "All dishes are adapted for coeliacs"
+ },
  "lugares/barcelona-merendar-en-federal-cafe": {
   "_h": {
    "description": "4efd3020e7e1",
