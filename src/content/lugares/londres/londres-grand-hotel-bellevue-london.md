@@ -20,5 +20,7 @@ hidden: false
 cuisine: []
 ambience: []
 seating: []
+autofill: "-"
+coords: "51.504993, -0.147249"
 ---
 El Grand Hotel Bellevue es un hotel boutique de 4 estrellas en Norfolk Square, una plaza tranquila a pocos pasos de la estación de Paddington. Es el primer hotel en Reino Unido del grupo francés Lignée Hotels, y ocupa cinco plantas de una casa victoriana protegida que da a la plaza, con 60 habitaciones. El interiorismo es del arquitecto Fabrizio Casiraghi, que vive en París, y mezcla muebles hechos a medida con antigüedades. Al entrar hay una chimenea encendida en la recepción. La habitación más grande es la Grand Norfolk Suite, con techos altos y ventanales que miran a la plaza. El hotel tiene alma francesa: el bar sirve solo vinos del Valle del Loira, y el desayuno es un bufé de bollería casera, magdalenas y otros clásicos franceses.

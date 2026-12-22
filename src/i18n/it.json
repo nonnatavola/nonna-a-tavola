@@ -1421,6 +1421,14 @@
   "curiosity": "La descrivono come <em>“una panetteria piccolissima dove tutto ha un sapore sorprendentemente goloso”</em>, nonostante non contenga né glutine, né latticini, né zucchero raffinato.",
   "glutenFree": "laboratorio dedicato al 100% senza glutine."
  },
+ "lugares/londres-grand-hotel-bellevue-london": {
+  "_h": {
+   "description": "0037fcfd5233",
+   "curiosity": "f29c954d5da4"
+  },
+  "description": "<p>Il Grand Hotel Bellevue è un hotel boutique a 4 stelle a Norfolk Square, una piazza tranquilla a pochi passi dalla stazione di Paddington. È il primo hotel nel Regno Unito del gruppo francese Lignée Hotels e occupa cinque piani di una casa vittoriana sottoposta a tutela che si affaccia sulla piazza, con 60 camere. Il design degli interni è opera dell’architetto Fabrizio Casiraghi, che vive a Parigi, e mescola mobili su misura con pezzi d’antiquariato. Appena entri, alla reception trovi un caminetto acceso. La camera più grande è la Grand Norfolk Suite, con soffitti alti e ampie vetrate che si affacciano sulla piazza. L’hotel ha un’anima francese: il bar serve solo vini della Valle della Loira e la colazione è un buffet con dolci fatti in casa, madeleine e altri classici francesi.</p>\n",
+  "curiosity": "Casiraghi ha immaginato l'hotel come la casa londinese di una coppia aristocratica, eccentrica e che viaggia molto. Uno dei due è l’eleganza aristocratica, l’altro un personaggio colto e stravagante. Questa idea si nota soprattutto al Pondicherry Bar, che si ispira ai legami storici tra Gran Bretagna e India. Le pareti sono ricoperte da arazzi della stilista newyorkese Emily Bode, con elefanti, tigri e uomini in abiti tradizionali. Bode è amica di Casiraghi da anni, e parlavano già di realizzare insieme il bar prima ancora che il suo marchio diventasse famoso."
+ },
  "lugares/londres-harrods-food-halls": {
   "_h": {
    "description": "b143f68df9e3",
