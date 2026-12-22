@@ -22,5 +22,11 @@ hidden: false
 cuisine: []
 ambience: []
 seating: []
+coords: "51.513558, -0.121937"
+geoStatus: osm
+address: "Bow Street 28, WC2E 7AW"
+zone: "St Clement Danes"
+instagram: "@thenomadhotel"
+autofill: "-"
 ---
 NoMad London está en el antiguo Juzgado y Comisaría de Bow Street, frente a la Royal Opera House. Es un edificio protegido de 1881, de estilo victoriano, que el estudio Roman and Williams convirtió en hotel. Tiene 91 habitaciones y 16 suites, y la Guía Michelin le ha dado una Llave. El restaurante principal ocupa un atrio de tres plantas que recuerda a un invernadero lleno de plantas. Además hay otros espacios: Side Hustle, con cocina latinoamericana y del sur de California, y la Library, que sirve desde el desayuno hasta la copa de después de cenar. La antigua sala del tribunal es ahora el Magistrates' Ballroom, y se sigue entrando por la puerta original de la calle.

@@ -1515,6 +1515,14 @@
   "curiosity": "Oltre al ristorante \"L'Imperatrice\" (che in realtà è un'invenzione), hanno un secondo locale proprio di fronte, il MIKO Mei Fair, al numero 54 di Curzon Street, e si sono espansi fino a Dubai. Fa parte del gruppo LSL Capital. House &amp; Garden ne ha parlato.",
   "glutenFree": "Ristoranti di alta cucina: possono adattarsi alle tue esigenze."
  },
+ "lugares/londres-nomad-london": {
+  "_h": {
+   "description": "c4370b7c952f",
+   "curiosity": "b357a0a72da6"
+  },
+  "description": "<p>Il NoMad London si trova nell’ex tribunale e commissariato di Bow Street, di fronte alla Royal Opera House. È un edificio storico del 1881, in stile vittoriano, che lo studio Roman and Williams ha trasformato in un hotel. Ha 91 camere e 16 suite, e la Guida Michelin gli ha assegnato una Chiave. Il ristorante principale occupa un atrio di tre piani che ricorda una serra piena di piante. Ci sono anche altri spazi: il Side Hustle, con cucina latinoamericana e della California meridionale, e la Library, dove puoi fare colazione o bere un drink dopo cena. L’ex aula di tribunale è ora la Magistrates’ Ballroom, e si entra ancora dalla porta originale che dà sulla strada.</p>\n",
+  "curiosity": "In questo edificio sono stati processati alcuni dei personaggi più famosi della storia britannica. Oscar Wilde comparve per la prima volta nell’Aula 1 il 6 aprile 1895 e, quindici anni dopo, il dottor Crippen si sedette sullo stesso banco degli imputati. Ci sono passati anche i gemelli Kray, la suffragista Emmeline Pankhurst e Augusto Pinochet. Inoltre, questa strada compare anche nella letteratura: in “Oliver Twist”, Dickens porta l’Artful Dodger proprio in questo tribunale per aver rubato dei portafogli. A Bow Street è nata anche la prima forza di polizia di Londra, i Bow Street Runners, fondata dal romanziere Henry Fielding intorno al 1750. Gli ospiti possono visitare gratuitamente il Bow Street Police Museum, nelle vecchie celle della stazione di polizia."
+ },
  "lugares/londres-saatchi-gallery": {
   "_h": {
    "description": "731691898e47",
