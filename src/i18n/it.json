@@ -2561,6 +2561,14 @@
   "curiosity": "Fa parte del gruppo Flow &amp; Co, che gestisce anche Flow, Okra e Barôco: praticamente tutta la zona della Baixa di Porto. Il locale, proprio accanto al Palácio da Bolsa, conserva tutta la struttura industriale originale della fabbrica di serrature.",
   "glutenFree": "È presente nelle guide per celiaci con la precisazione che non si tratta di un locale senza glutine, ma che adattano i piatti eliminando gli ingredienti che contengono glutine."
  },
+ "lugares/oporto-river-soul": {
+  "_h": {
+   "description": "8c8d74ae3236",
+   "curiosity": "d2ce886af0e9"
+  },
+  "description": "<p>Hotel boutique a 4 stelle del gruppo Art &amp; Soul. Si trova a Vila Nova de Gaia, sulla riva del Douro di fronte alla Ribeira di Porto. L'hotel si presenta come \"Vínico &amp; Único\" e punta tutto sulla vista sul fiume e sulla tradizione vinicola del Douro e di Porto. Dispone di 65 camere di sei tipologie diverse, dalle doppie interne alle doppie con balcone e vista sul fiume, oltre a camere comunicanti pensate per le famiglie. Sul tetto si trova il ristorante Rabelo, aperto tutti i giorni, con vista sul fiume e sulla città.</p>\n",
+  "curiosity": "Il ristorante sul tetto si chiama Rabelo, proprio come le barche “rabelo”, quelle imbarcazioni di legno a fondo piatto che per secoli hanno trasportato lungo il Douro le botti di vino dai vigneti dell’entroterra alle cantine di Gaia. Ancora oggi le vedi ormeggiate davanti all’hotel. "
+ },
  "lugares/oporto-rosi-cafe-porto": {
   "_h": {
    "description": "98ae64ec8b99",

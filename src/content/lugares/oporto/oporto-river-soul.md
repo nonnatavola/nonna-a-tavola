@@ -16,5 +16,10 @@ hidden: false
 cuisine: []
 ambience: []
 seating: []
+coords: "41.137812, -8.610282"
+geoStatus: osm
+address: "Rua de General Torres 95, 4430-108"
+zone: "Santa Marinha"
+autofill: "-"
 ---
 Hotel boutique de 4 estrellas del grupo Art &amp; Soul. Está en Vila Nova de Gaia, en la orilla del Douro que queda frente a la Ribeira de Oporto. El hotel se presenta como "Vínico &amp; Único" y gira en torno a las vistas al río y a la tradición del vino del Douro y del Oporto. Tiene 65 habitaciones de seis tipos, desde dobles interiores hasta dobles con balcón y vistas al río, y habitaciones comunicadas pensadas para familias. En la azotea está el restaurante Rabelo, abierto todos los días, con vistas al río y a la ciudad.
