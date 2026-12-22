@@ -2765,6 +2765,16 @@
   },
   "description": "<p>Il B&amp;B di Beaumier si trova in una bastide provenzale del XVIII secolo con solo 6 alloggi indipendenti in un parco privato ai piedi del Luberon, alle porte di Lourmarin (uno dei borghi più belli di Francia). Ha un proprio Café-Épicerie in Place du Moulin e il negozio \"Les Commissions\". Piscina spettacolare.</p>\n"
  },
+ "lugares/provenza-le-saint-hubert": {
+  "_h": {
+   "description": "952cb6029019",
+   "curiosity": "7393b748d90f",
+   "glutenFree": "953d5ffaee8f"
+  },
+  "description": "<p>Le Saint Hubert è l’antica locanda di Saint-Saturnin-lès-Apt, un paesino del Luberon, e oggi è un hotel e un ristorante. A gestirlo ci sono Lise Kvan ed Eric Montéléon. Lei ha lavorato a L'Astrance e all'Holybelly, a Parigi, mentre lui al Relais de la Poste di Magescq. Entrambi sostengono un'agricoltura rispettosa dell'ambiente e nel 2019 hanno rilevato questa locanda del XVIII secolo. In cucina propongono una “bistronomia del terroir”: piatti di stagione preparati con prodotti degli agricoltori del Luberon e del Ventoux, con opzioni vegetariane. Il menu parte da 45 €. Le 6 camere sono state completamente ristrutturate nel 2024 e ognuna ha un colore diverso. Inoltre, accettano i cani.</p>\n",
+  "curiosity": "L'edificio ha avuto tante vite diverse dal 1852. È stato una stazione di posta, un cinema e una sala da ballo, e ora inizia una nuova avventura come hotel e ristorante. Lise ed Eric non sono arrivati qui per caso. Prima hanno girato la Francia incontrando agricoltori per il loro progetto “Bon Fond”, che valorizza i mestieri tradizionali: l’agricoltura biologica, l’allevamento, la panificazione o la produzione di formaggio. Alla fine hanno scelto il Saint Hubert come loro “casa e ragione d’essere”.",
+  "glutenFree": "Adattano alcuni piatti"
+ },
  "lugares/provenza-omma": {
   "_h": {
    "description": "2a90965e44f0",

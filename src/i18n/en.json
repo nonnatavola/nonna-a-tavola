@@ -2765,6 +2765,16 @@
   },
   "description": "<p>Beaumier’s B&amp;B is set in an 18th-century Provençal bastide with just six individual guest rooms, set in private grounds at the foot of the Luberon, on the outskirts of Lourmarin (one of the most beautiful villages in France). It has its own Café-Épicerie on the Place du Moulin and the shop ‘Les Commissions’. Spectacular swimming pool.</p>\n"
  },
+ "lugares/provenza-le-saint-hubert": {
+  "_h": {
+   "description": "952cb6029019",
+   "curiosity": "7393b748d90f",
+   "glutenFree": "953d5ffaee8f"
+  },
+  "description": "<p>Le Saint Hubert is the former coaching inn in Saint-Saturnin-lès-Apt, a village in the Luberon, and now operates as a hotel and restaurant. It is run by Lise Kvan and Eric Montéléon. She worked at L’Astrance and Holybelly in Paris, whilst he worked at the Relais de la Poste in Magescq. Both are advocates of sustainable farming and, in 2019, they took over this 18th-century inn. In the kitchen, they specialise in ‘bistronomy of the terroir’: seasonal dishes made with produce from farmers in the Luberon and Ventoux regions, and they also offer vegetarian options. The set menu starts at €45. The six rooms were completely refurbished in 2024, and each one is decorated in a different colour. Dogs are also welcome.</p>\n",
+  "curiosity": "The building has had many lives since 1852. It has been a coaching inn, a cinema and a dance hall, and is now embarking on a new chapter as a hotel and restaurant. Lise and Eric didn’t end up here by chance. They had previously travelled around France meeting farmers for their ‘Bon Fond’ project, which promotes traditional trades: organic farming, livestock rearing, baking and cheese-making. In the end, they chose the Saint Hubert as their ‘home and raison d’être’.",
+  "glutenFree": "They adapt certain dishes"
+ },
  "lugares/provenza-omma": {
   "_h": {
    "description": "2a90965e44f0",
