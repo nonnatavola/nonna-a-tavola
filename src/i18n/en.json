@@ -2325,6 +2325,14 @@
   "description": "<p>A completely gluten-free bakery and patisserie with the widest selection in the city: pizza, focaccia, bread, biscuits, cakes, pastries, sandwiches and full meals with starters and main courses. They have two set lunch menus that change every week and, on Sundays, serve brunch from 11.00 to 15.00. They also offer a home delivery service.</p>\n",
   "curiosity": "Their slogan says it all: <em>“Senza glutine. Senza compromessi”</em> – and there’s a double pun in the name: “Pàn per me” sounds like <em>“bread for me”</em>, but in Italian, <em>rendere pan per focaccia</em> means to return the favour."
  },
+ "lugares/milano-peck": {
+  "_h": {
+   "description": "37ea28bd680c",
+   "curiosity": "5184aa585ef7"
+  },
+  "description": "<p>Peck is Milan’s most famous delicatessen and the one most frequented by locals. It covers more than 4,000 square metres, with production areas, retail spaces and two restaurants. There are long counters laden with vol-au-vents, pâtés, Russian salad, caviar, cheeses, cold cuts, seafood salads, arancini, crêpes and roast chicken. It also has a well-known wine shop, with Barolos organised by region, and champagnes from both major houses and small producers. My grandmother, Nonna, used to visit it every week, and their pâté is a must-buy souvenir.</p>\n",
+  "curiosity": "It all began with a Prague butcher. In 1883, Francesco Peck, a butcher from Prague, brought the Central European tradition of smoked sausages to Italy. He opened his first shop on Via Orefici, and in time Peck became an official supplier to the Royal Household. One of its signature dishes is vitel tonné. The recipe is a closely guarded secret, passed down from one head chef to the next. Peck served it at a banquet at the Archbishop’s Palace in Milan, attended by 120 prelates, during the Pope’s visit."
+ },
  "lugares/milano-pinacoteca-di-brera": {
   "_h": {
    "description": "c7eb7b9d44a1",

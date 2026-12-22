@@ -2325,6 +2325,14 @@
   "description": "<p>Panificio e pasticceria completamente senza glutine con l’offerta più ampia della città: pizza, focaccia, pane, biscotti, torte, pasticcini, panini e pasti completi con primi e secondi. Hanno due menu per il pranzo che cambiano ogni settimana e, la domenica, il brunch dalle 11:00 alle 15:00. Fanno anche consegne a domicilio.</p>\n",
   "curiosity": "Il loro slogan dice tutto: <em>\"Senza glutine. Senza compromessi\"</em> e il gioco di parole del nome è doppio: \"Pàn per me\" suona come <em>\"pane per me\"</em>, ma in italiano <em>rendere pan per focaccia</em> significa \"restituire il favore\"."
  },
+ "lugares/milano-peck": {
+  "_h": {
+   "description": "37ea28bd680c",
+   "curiosity": "5184aa585ef7"
+  },
+  "description": "<p>Peck è il negozio di gastronomia più famoso e frequentato dai milanesi. Più di 4.000 metri quadrati, con laboratori, aree di vendita e due ristoranti. Ci sono lunghi banconi pieni di vol-au-vent, paté, insalata russa, caviale, formaggi, salumi, insalate di mare, arancini, crêpes e polli arrosto. Ha anche un’enoteca molto rinomata, con Baroli ordinati per zone, champagne delle grandi case e di piccoli produttori. Mia nonna, la nonna, ci andava ogni settimana e il suo paté è un must da portare a casa come souvenir.</p>\n",
+  "curiosity": "Tutto è iniziato con un salumiere di Praga. Nel 1883, Francesco Peck, salumiere di Praga, portò in Italia la tradizione centroeuropea dei salumi affumicati. Aprì il suo primo negozio in Via Orefici e, col tempo, Peck divenne fornitore ufficiale della Casa Reale. Uno dei suoi piatti di punta è il vitel tonné. La ricetta è segreta e viene tramandata da un capo partita all’altro. Peck lo servì durante un pranzo all’Arcivescovado di Milano, con 120 prelati, in occasione della visita del Papa."
+ },
  "lugares/milano-pinacoteca-di-brera": {
   "_h": {
    "description": "c7eb7b9d44a1",
